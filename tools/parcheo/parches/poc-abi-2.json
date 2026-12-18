@@ -1,0 +1,13 @@
+{
+ "nombre": "poc-abi-2",
+ "objetivo": "nxw_game_abi: la comprobacion de ABI que hace nxrt.exe al cargar el DLL",
+ "modificaciones": [
+  {
+   "rva": "0x179fc990",
+   "_nota": "rva = 0x179fc990; va absoluta equivalente = 0x1979fc990 (image_base 0x180000000)",
+   "esperado": "0100000000000000",
+   "nuevo": "0200000000000000",
+   "motivo": "declara ABI 2 para que el runtime, que es ABI 1, rechace el DLL: es el efecto mas barato de observar sin arrancar el juego"
+  }
+ ]
+}

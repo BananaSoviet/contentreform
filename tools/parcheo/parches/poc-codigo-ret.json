@@ -1,0 +1,13 @@
+{
+ "nombre": "poc-codigo-ret",
+ "objetivo": "primer byte del cuerpo nativo de la funcion que el corpus situa en main+0xbdf1a8 (helper de depuracion)",
+ "modificaciones": [
+  {
+   "rva": "0x654fc70",
+   "_nota": "va absoluta equivalente = 0x18654fc70 (dentro de .text)",
+   "esperado": "41",
+   "nuevo": "c3",
+   "motivo": "sustituye el primer push del prologo por un ret: la funcion pasa a devolver sin hacer nada. Comprueba que el parcheo llega al CODIGO, no solo a los datos"
+  }
+ ]
+}

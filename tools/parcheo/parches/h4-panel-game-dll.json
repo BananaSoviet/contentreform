@@ -1,0 +1,29 @@
+{
+ "nombre": "h4-panel-game-dll",
+ "objetivo": "game.dll (PE32+ x64 del port nativo): los dos umbrales del lector de fotogramas, equivalentes a los dos `b.lt` de main+0x17a2988 y main+0x17a2a58",
+ "nota": "Cada sitio es un `jne rel32` de 6 B; el equivalente del `nop` de AArch64 es NOPear los 6. Dos sitios = 12 B, no 8: en x86-64 el salto condicional corto con destino lejano ocupa 6 B y en AArch64 la instruccion son 4.",
+ "modificaciones": [
+  {
+   "sitio": "umbral 1: main+0x17a2988 (`cmp w8, #1` + `b.lt`)",
+   "guest": "0x17a2988",
+   "umbral": 1,
+   "rva": "0xbb716da",
+   "esperado": "0f85580c0000",
+   "nuevo": "909090909090",
+   "siguiente_esperado": "4589530c45896b10",
+   "siguiente_texto": "mov [r11+0xc], r10d / mov [r11+0x10], r13d = `stp w22, w20, [sp, #0xc]` de main+0x17a298c",
+   "motivo": "con el jne anulado nunca se toma la rama: el bloque del panel se ejecuta en todos los fotogramas, igual que con el `nop` de AArch64"
+  },
+  {
+   "sitio": "umbral 2: main+0x17a2a58 (`cmp w8, #2` + `b.lt`)",
+   "guest": "0x17a2a58",
+   "umbral": 2,
+   "rva": "0xbb71f71",
+   "esperado": "0f8571040000",
+   "nuevo": "909090909090",
+   "siguiente_esperado": "488b81b84d0000",
+   "siguiente_texto": "mov rax, [rcx+0x4db8] = `ldr x0, [x19, #0x4db8]` de main+0x17a2a5c",
+   "motivo": "idem en la segunda comparacion de umbral"
+  }
+ ]
+}

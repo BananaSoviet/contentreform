@@ -1,0 +1,13 @@
+{
+ "nombre": "poc-build-id",
+ "objetivo": "nxw_game_build_id: cadena de 64 caracteres hex que el runtime imprime",
+ "modificaciones": [
+  {
+   "rva": "0x179fc9a0",
+   "_nota": "va absoluta equivalente = 0x1979fc9a0",
+   "esperado": "37366134",
+   "nuevo": "504f4330",
+   "motivo": "cambia los cuatro primeros caracteres del identificador por 'POC0': el cambio se ve en la linea de build que nxrt.exe escribe en su informe de fallo"
+  }
+ ]
+}
