@@ -24,7 +24,7 @@ import tomllib
 
 import pytest
 
-from pokopia import paths
+from pokopia import bases, paths
 from pokopia.mod import overlay as ov
 from pokopia.mod.errors import GuardError, ModError
 from pokopia.mod.manifest import load_mod, romfs_path_problem
@@ -140,6 +140,8 @@ def test_romfs_path_problem_acepta_las_rutas_del_juego():
         assert romfs_path_problem(ruta) is None
 
 
+@pytest.mark.skipif(bases.current().name != "3.0.0",
+                    reason="ejemplos re-baselinizados a 3.0.0 (md5/ids de esa base)")
 def test_un_mod_de_datos_sigue_siendo_valido():
     """Compatibilidad: un mod sin `romfs[]` valida igual que antes (t_5f0dbae7, t_f2665f94)."""
     for ejemplo in ("ejemplos/editar-fila", "ejemplos/editar-texto",

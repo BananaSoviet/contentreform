@@ -473,22 +473,49 @@ def dump_romfs() -> str:
         pytest.skip("sin dump del juego (exporta PKP_ROMFS)")
     return ROMFS_REAL
 
+#: Cifras medidas en cada base (18-dic-2026): el dump 3.0.0 tiene 13 scripts mas.
+_MUD_POR_BASE = {
+    "2.0.1a": {
+        "kscl": 361, "firmas": {"LCSK2600": 360, "LCSK1600": 1},
+        "recuentos": {5: 28, 6: 14, 7: 319}, "suma_bytes": 3742924,
+        "ficheros_fdata": 24, "entradas_fdata": 79710,
+        "por_contenedor": {".": 351, "MountPoint_1": 5, "MountPoint_2": 5},
+        "bloques": 2096,
+    },
+    "3.0.0": {
+        "kscl": 374, "firmas": {"LCSK2600": 373, "LCSK1600": 1},
+        "recuentos": {5: 28, 6: 15, 7: 331}, "suma_bytes": 3909973,
+        "ficheros_fdata": 31, "entradas_fdata": 85189,
+        "por_contenedor": {".": 351, "MountPoint_1": 5, "MountPoint_2": 5,
+                           "MountPoint_3": 13},
+        "bloques": 2173,
+    },
+}
+
+
+def _esperado_mud() -> dict:
+    from pokopia import bases
+
+    return _MUD_POR_BASE[bases.current().name]
+
+
 def test_dump_real_lcsk_361(dump_romfs):
+    esperado = _esperado_mud()
     doc = sm.anatomias(dump_romfs)
     inv = doc["invariantes"]
-    assert inv["entradas_kscl"] == 361
-    assert inv["tamano_casa"] == 361
-    assert inv["firmas"] == {"LCSK2600": 360, "LCSK1600": 1}
-    assert inv["recuentos"] == {5: 28, 6: 14, 7: 319}
-    assert inv["recuento_igual_bloques_mas_uno"] == 361
-    assert inv["ultimo_bloque_4_de_mas"] == 361
+    assert inv["entradas_kscl"] == esperado["kscl"]
+    assert inv["tamano_casa"] == esperado["kscl"]
+    assert inv["firmas"] == esperado["firmas"]
+    assert inv["recuentos"] == esperado["recuentos"]
+    assert inv["recuento_igual_bloques_mas_uno"] == esperado["kscl"]
+    assert inv["ultimo_bloque_4_de_mas"] == esperado["kscl"]
     assert (inv["min_bytes"], inv["max_bytes"]) == (484, 109680)
-    assert inv["suma_bytes"] == 3742924
+    assert inv["suma_bytes"] == esperado["suma_bytes"]
 
 
 def test_dump_real_rey_sin_nombres(dump_romfs):
     doc = sm.rey(dump_romfs)
-    assert doc["kscl"] == 361
+    assert doc["kscl"] == _esperado_mud()["kscl"]
     assert doc["kscl_con_agujas"] == 0
 
 
@@ -501,33 +528,35 @@ def test_dump_real_kidstask(dump_romfs):
 
 
 def test_dump_real_enlaces(dump_romfs):
+    kscl = _esperado_mud()["kscl"]
     doc = sm.refs(dump_romfs)
-    assert doc["kscl"] == 361
-    assert doc["enlaces"] == 361
-    assert doc["kscl_enlazados"] == 361
+    assert doc["kscl"] == kscl
+    assert doc["enlaces"] == kscl
+    assert doc["kscl_enlazados"] == kscl
     assert doc["kscl_sin_enlace"] == []
-    assert doc["type_hash_de_registro"] == {"0x63336873": 361}
-    assert doc["par_del_script"] == {"0x15be61ad": 361}
+    assert doc["type_hash_de_registro"] == {"0x63336873": kscl}
+    assert doc["par_del_script"] == {"0x15be61ad": kscl}
 
 
 def test_dump_real_contenedores(dump_romfs):
-    """Los 361 se reparten 351 / 5 / 5 y en cada montaje los lleva un solo fichero."""
+    """Los scripts se reparten entre los montajes; cada montaje con su fichero."""
+    esperado = _esperado_mud()
     doc = sm.contenedores(dump_romfs)
-    assert doc["ficheros"] == 24
-    assert doc["entradas"] == 79710
-    assert doc["scripts"] == 361
-    assert doc["por_contenedor"]["."]["scripts"] == 351
-    assert doc["por_contenedor"]["MountPoint_1"]["scripts"] == 5
-    assert doc["por_contenedor"]["MountPoint_2"]["scripts"] == 5
+    assert doc["ficheros"] == esperado["ficheros_fdata"]
+    assert doc["entradas"] == esperado["entradas_fdata"]
+    assert doc["scripts"] == esperado["kscl"]
+    for carpeta, scripts in esperado["por_contenedor"].items():
+        assert doc["por_contenedor"][carpeta]["scripts"] == scripts
     assert len(doc["por_contenedor"]["MountPoint_1"]["detalle"]) == 1
     assert len(doc["por_contenedor"]["MountPoint_2"]["detalle"]) == 1
 
 
 def test_dump_real_magics_sin_kslt(dump_romfs):
     """Misma firma que el KSCL de layout publico, pero sin su subchunk `KSLT`."""
+    esperado = _esperado_mud()
     doc = sm.magics(dump_romfs)
-    assert doc["ficheros"] == 361
+    assert doc["ficheros"] == esperado["kscl"]
     assert doc["firmas_conocidas_dentro"]["KSLT"] == 0
     assert doc["firmas_conocidas_dentro"]["GSTK"] == 0
-    assert doc["bloques_de_nivel_superior"] == 2096
+    assert doc["bloques_de_nivel_superior"] == esperado["bloques"]
     assert list(doc["firma_de_bloque"]) == ["(sin firma ascii)"]

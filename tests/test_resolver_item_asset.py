@@ -30,6 +30,11 @@ def resultados():
         pytest.skip("sin PKP_ROMFS (dump no disponible)")
     if not os.path.isfile(os.path.join(romfs, "LI_C0_R.IDX")):
         pytest.skip("PKP_ROMFS no es un contenedor KTGL")
+    from pokopia import bases
+
+    base = bases.detect_env()
+    if base is not None and not base.catalog_names:
+        pytest.skip("sin catalogo de objetos identificado en la base %s" % base.name)
     r = r_item.Resolvedor(romfs)
     return romfs, {i: r.resolver(i) for i in IDIOMAS_PRUEBA}
 
@@ -44,11 +49,14 @@ def test_los_tres_items_resuelven_sin_fallos(resultados):
 
 def test_salto_por_indice_ref_a_partid(resultados):
     _romfs, res = resultados
+    from pokopia import bases
+
+    pieza_stride = 84 if bases.current().name == "3.0.0" else 80
     for dato in res.values():
         assert dato["ref_a"] > 0
         assert dato["part_id"] is not None and 0 <= dato["part_id"] < 4096
         assert len(bytes.fromhex(dato["fila_41_hex"])) == 16
-        assert len(bytes.fromhex(dato["fila_40_hex"])) == 80
+        assert len(bytes.fromhex(dato["fila_40_hex"])) == pieza_stride
         assert struct.unpack_from("<H", bytes.fromhex(dato["fila_40_hex"]))[0] == dato["part_id"]
 
 

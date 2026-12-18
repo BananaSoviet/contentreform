@@ -304,18 +304,30 @@ necesita_dump = pytest.mark.skipif(
     not HAY_DUMP, reason="sin dump del juego (exporta PKP_ROMFS)")
 
 
+#: Cifras medidas del `fdata stat` en cada base (18-dic-2026).
+_STAT_POR_BASE = {
+    "2.0.1a": {"entries": 79710, "g1s": 26137, "g1a": 17457, "g1t": 14412,
+               "kidsobjdb": 4144, "kscl": 361, "files": 24},
+    "3.0.0": {"entries": 85189, "g1s": 26161, "g1a": 18114, "g1t": 16332,
+              "kidsobjdb": 4894, "kscl": 374, "files": 31},
+}
+
+
 @necesita_dump
 def test_stat_del_romfs_real(tmp_path, capsys):
+    from pokopia import bases
+
+    esperado = _STAT_POR_BASE[bases.current().name]
     assert main(["fdata", "stat", ROMFS, "--json"]) == 0
     doc = json.loads(capsys.readouterr().out)
-    assert doc["entries"] == 79710
+    assert doc["entries"] == esperado["entries"]
     tipos = {t["type"]: t["entries"] for t in doc["types"]}
-    assert tipos["g1s"] == 26137
-    assert tipos["g1a"] == 17457
-    assert tipos["g1t"] == 14412
-    assert tipos["kidsobjdb"] == 4144
-    assert tipos["kscl"] == 361
-    assert doc["files"] == 24
+    assert tipos["g1s"] == esperado["g1s"]
+    assert tipos["g1a"] == esperado["g1a"]
+    assert tipos["g1t"] == esperado["g1t"]
+    assert tipos["kidsobjdb"] == esperado["kidsobjdb"]
+    assert tipos["kscl"] == esperado["kscl"]
+    assert doc["files"] == esperado["files"]
 
 
 @necesita_dump

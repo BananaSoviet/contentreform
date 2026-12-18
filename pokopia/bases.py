@@ -93,7 +93,10 @@ BASES: dict[str, BaseSpec] = {
         new_tables=(40, 41, 42, 43),
         anim_entries=18114, fdata_entries=85189,
         scripts_mud_files=374, scripts_mud_containers=31,
-        rdb_entries=65017, rdb_named_entries=4864, catalog_names=63,
+        rdb_entries=65017, rdb_named_entries=4864,
+        # 3.0.0: el IDOK de 0x2943e4da.fdata trae 63 nombres PC sin hashes en el
+        # registro; el diccionario de objetos (2.043) no esta identificado (0 = desconocido).
+        catalog_names=0,
         g1s_entry=6292,
     ),
 }

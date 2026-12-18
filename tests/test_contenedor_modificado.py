@@ -33,15 +33,17 @@ if os.path.dirname(os.path.abspath(__file__)) not in sys.path:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import save_fixture as fx  # noqa: E402
-from pokopia import nombres as N  # noqa: E402
+from pokopia import bases, nombres as N  # noqa: E402
 from pokopia import tables  # noqa: E402
 from pokopia.cli import main as cli_main  # noqa: E402
 
 from tests import helpers  # noqa: E402
 
-ITEM_TABLE = 983
-TEXT_TABLE = 4650
-FILAS = 8            # count declarado de #983 en el fixture
+_B = bases.current()
+ITEM_TABLE = _B.item_table
+TEXT_TABLE = _B.text_names_start + 5
+ITEM_STRIDE = _B.item_stride
+FILAS = 8            # count declarado de la tabla de items en el fixture
 FILA_NUEVA = 8       # la fila que solo existe en el contenedor derivado (count 9)
 NAME_INDEX_NUEVO = 7  # r = 7 + 3 = 10
 TEXT_COUNT = 10       # count declarado de #4650 (ids 4..13)
@@ -58,7 +60,7 @@ EXISTENTE = "MARCADOR-CUATRO"                  # id de texto 4 (bloque de siempr
 def _spec_items():
     """`#983` declarado como el registro real: 8 filas, version 3, nameIndex en +34."""
     return helpers.temp_spec(
-        index=ITEM_TABLE, kind="records", header=64, stride=68, count=FILAS,
+        index=ITEM_TABLE, kind="records", header=64, stride=ITEM_STRIDE, count=FILAS,
         version=3, confidence="verified", source="tests",
         fields=(tables.FieldSpec(N.NAME_INDEX_OFFSET, "u16", "nameIndex",
                                  confidence="verified"),))
@@ -72,7 +74,7 @@ def _filas(con_nueva: bool) -> dict[int, bytes]:
 
 
 def _fila_name_index(name_index: int) -> bytes:
-    fila = bytearray(68)
+    fila = bytearray(ITEM_STRIDE)
     struct.pack_into("<H", fila, N.NAME_INDEX_OFFSET, name_index)
     return bytes(fila)
 
@@ -80,7 +82,7 @@ def _fila_name_index(name_index: int) -> bytes:
 def _items(con_nueva: bool, version: int = 3) -> bytes:
     count = FILAS + 1 if con_nueva else FILAS
     return helpers.records_payload(_filas(con_nueva), count=count,
-                                   stride=68, version=version)
+                                   stride=ITEM_STRIDE, version=version)
 
 
 def _texto(con_nueva: bool, version: int = 2) -> bytes:
@@ -121,7 +123,7 @@ def test_sin_bandera_la_deriva_del_count_falla(specs):
 
 
 def test_cli_sin_bandera_no_lee_la_fila_nueva(romfs_derivado, capsys):
-    assert cli_main(["--container", romfs_derivado, "row", "983", str(FILA_NUEVA)]) == 1
+    assert cli_main(["--container", romfs_derivado, "row", str(ITEM_TABLE), str(FILA_NUEVA)]) == 1
     error = capsys.readouterr().err
     assert "count del header 9 != 8 declarado" in error
 
@@ -156,11 +158,12 @@ def test_con_conteo_sin_cambio_devuelve_el_mismo_spec(specs):
 
 
 def test_con_conteo_en_la_tabla_real_de_nombres():
-    """#4650 del registro: 96.102 con count 3001 y 96.134 con count 3002."""
-    spec = tables.get(4650)
-    assert spec is not None and spec.pool_start == 96102
-    derivado = tables.con_conteo(spec, 3002)
-    assert derivado.count == 3002 and derivado.pool_start == 96134
+    """Tabla de nombres del registro: pool en el medido, +32 por fila anadida."""
+    spec = tables.get(TEXT_TABLE)
+    assert spec is not None and spec.pool_start == _B.text_pool_names
+    derivado = tables.con_conteo(spec, spec.count + 1)
+    assert derivado.count == spec.count + 1
+    assert derivado.pool_start == _B.text_pool_names + 32
 
 
 def test_nameindex_modificado_resuelve_la_fila_anadida(specs):
@@ -181,7 +184,7 @@ def test_nameindex_modificado_resuelve_la_fila_anadida(specs):
 
 def test_cli_con_bandera_lee_la_fila_nueva(romfs_derivado, capsys):
     assert cli_main(["--container", romfs_derivado, "--modificado",
-                     "row", "983", str(FILA_NUEVA)]) == 0
+                     "row", str(ITEM_TABLE), str(FILA_NUEVA)]) == 0
     salida = capsys.readouterr().out
     assert "aviso: count del header 9 != 8 declarado" in salida
     assert "fila 8 de 9" in salida
@@ -190,13 +193,13 @@ def test_cli_con_bandera_lee_la_fila_nueva(romfs_derivado, capsys):
 
 def test_cli_texto_muestra_el_bloque_en_claro(romfs_derivado, capsys):
     assert cli_main(["--container", romfs_derivado, "--modificado",
-                     "row", "4650", "10", "--texto"]) == 0
+                     "row", str(TEXT_TABLE), "10", "--texto"]) == 0
     salida = capsys.readouterr().out
     assert "pool en %d" % (64 + 32 * TEXT_COUNT_NUEVO) in salida
     assert "texto: %s" % MARCADOR in salida
     # sin --texto no se imprime en claro ni un byte de texto
     assert cli_main(["--container", romfs_derivado, "--modificado",
-                     "row", "4650", "10"]) == 0
+                     "row", str(TEXT_TABLE), "10"]) == 0
     assert MARCADOR not in capsys.readouterr().out
 
 

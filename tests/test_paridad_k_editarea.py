@@ -1,6 +1,6 @@
 """Lote K — EditImage/EditMap declarativos (Content Patcher 2.9.0).
 
-Todo sintetico: un `.g1t` rgba8 construido aqui, una entrada #41 con la
+Todo sintetico: un `.g1t` rgba8 construido aqui, una entrada de variaciones con la
 geometria declarada y un PNG propio. No se lee el dump para construirlos; la
 copia real del contenedor se usa solo si el test de integracion corre.
 """
@@ -18,12 +18,15 @@ import pytest
 np = pytest.importorskip("numpy")
 Image = pytest.importorskip("PIL.Image")
 
-from pokopia import g1t, paths, tables, textures
+from pokopia import bases, g1t, paths, tables, textures
 from pokopia.container import compare_payloads, read_container, unpack_entry, verify
 from pokopia.mod import toml_manifest
 from pokopia.mod.apply import apply_mod
 from pokopia.mod.overlay import Origen, empaquetar
 from tests import helpers
+
+#: Tabla de variaciones de la base activa (2.0.1a: #41; 3.0.0: #45).
+VARIACIONES = bases.current().variations_table
 
 
 def _cuerpo(mip_sys: int, fmt: int, dxdy: int, pixeles: bytes) -> bytes:
@@ -59,7 +62,7 @@ def _png(rgba) -> bytes:
 
 
 def _estructuras41() -> bytes:
-    spec = tables.get(41)
+    spec = tables.get(VARIACIONES)
     assert spec is not None and spec.kind == "records"
     buf = bytearray(spec.records_end)
     struct.pack_into("<II", buf, 0, spec.count, 3)
@@ -80,7 +83,7 @@ def _modo(container: paths.Container, *, area_mapa: bool = False) -> dict:
         "patch_mode": "Overlay", "why": "area declarativa sobre g1t propio",
     }]
     mapa: dict = {
-        "target": 41, "why": "propiedad medida de #41",
+        "target": VARIACIONES, "why": "propiedad medida de la tabla de variaciones",
         "properties": [{"row": 2, "offset": 4, "type": "u16",
                         "expect": "100", "value": "1768",
                         "why": "mismo campo que el lote D"}],
@@ -154,7 +157,7 @@ def test_composite_rechaza_area_fuera_y_modo_desconocido():
 def test_manifiesto_parsea_edit_image_y_edit_map(tmp_path):
     container = helpers.make_container(os.path.join(str(tmp_path), "cont"),
                                        {7: _g1t(4, 4, 0x01, bytes(4 * 4 * 4)),
-                                        41: _estructuras41()})
+                                        VARIACIONES: _estructuras41()})
     root = _carpeta_mod(tmp_path, container)
     from pokopia.mod.manifest import load_mod
 
@@ -172,7 +175,7 @@ def test_manifiesto_parsea_edit_image_y_edit_map(tmp_path):
 def test_edit_map_sin_geometria_rechaza_areas(tmp_path):
     container = helpers.make_container(os.path.join(str(tmp_path), "cont"),
                                        {7: _g1t(4, 4, 0x01, bytes(4 * 4 * 4)),
-                                        41: _estructuras41()})
+                                        VARIACIONES: _estructuras41()})
     root = _carpeta_mod(tmp_path, container, area_mapa=True)
     from pokopia.mod.manifest import load_mod
 
@@ -187,7 +190,7 @@ def test_edit_map_sin_geometria_rechaza_areas(tmp_path):
 def test_pack_declarativo_se_aplica_a_copia_con_diff(tmp_path):
     original = helpers.make_container(os.path.join(str(tmp_path), "original"),
                                       {7: _g1t_base(),
-                                       41: _estructuras41()})
+                                       VARIACIONES: _estructuras41()})
     root = _carpeta_mod(tmp_path, original)
     paquete = empaquetar(root, salida=os.path.join(str(tmp_path), "paquete"))
     with zipfile.ZipFile(paquete["package"]) as zf:
@@ -205,7 +208,7 @@ def test_pack_declarativo_se_aplica_a_copia_con_diff(tmp_path):
     cmp = compare_payloads(original.idx, original.bin,
                            os.path.join(copia, paths.IDX_NAME),
                            os.path.join(copia, paths.BIN_NAME))
-    assert cmp["different"] == [7, 41] and cmp["different_count"] == 2
+    assert cmp["different"] == [7, VARIACIONES] and cmp["different_count"] == 2
     assert verify(os.path.join(copia, paths.IDX_NAME),
                   os.path.join(copia, paths.BIN_NAME), verbose=False)["problems"] == []
     assert paths.container_md5(original) == antes
@@ -218,8 +221,9 @@ def test_pack_declarativo_se_aplica_a_copia_con_diff(tmp_path):
                                tex.width, tex.height, tex.format)
     assert tuple(pix[3, 3]) == (105, 60, 40, 255)     # ToArea(2,2) <- FromArea(1,1)
     assert tuple(pix[2, 2]) == (200, 100, 50, 255)    # FromArea(0,0) es transparente
-    assert struct.unpack_from("<H", unpack_entry(data, entries[41], index=41),
-                              tables.get(41).row_offset(2) + 4)[0] == 1768
+    assert struct.unpack_from("<H", unpack_entry(data, entries[VARIACIONES],
+                                                 index=VARIACIONES),
+                              tables.get(VARIACIONES).row_offset(2) + 4)[0] == 1768
     origen.cerrar()
 
 

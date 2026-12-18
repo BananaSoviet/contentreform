@@ -281,8 +281,19 @@ HAY_DUMP = os.path.isfile(os.path.join(ROMFS, catalog.CATALOG_FDATA))
 necesita_dump = pytest.mark.skipif(
     not HAY_DUMP, reason="sin dump del juego (exporta PKP_ROMFS)")
 
+#: En 3.0.0 el diccionario IDOK de 2.043 nombres no esta identificado (el
+#: registro mayor trae 63 nombres PC sin hashes): los tests contra el dump se
+#: saltan declarado hasta que se mida donde vive.
+from pokopia import bases as _bases  # noqa: E402
+
+_BASE_DUMP = _bases.detect_env()
+sin_catalogo = pytest.mark.skipif(
+    _BASE_DUMP is not None and not _BASE_DUMP.catalog_names,
+    reason="catalogo de objetos no identificado en esta base")
+
 
 @necesita_dump
+@sin_catalogo
 def test_el_array_de_hashes_va_en_el_orden_de_la_lista():
     """2062 de 2062: el hash calculado coincide con el que guarda el motor, y en orden.
 
@@ -309,6 +320,7 @@ def test_el_array_de_hashes_va_en_el_orden_de_la_lista():
 
 
 @necesita_dump
+@sin_catalogo
 def test_catalogo_del_dump_real():
     cat = catalog.load(ROMFS)
     assert len(cat.names) == catalog.EXPECTED_NAMES
@@ -320,6 +332,7 @@ def test_catalogo_del_dump_real():
 
 
 @necesita_dump
+@sin_catalogo
 def test_cli_del_dump_real(capsys):
     assert main(["catalog", "list", "--container", ROMFS]) == 0
     lineas = capsys.readouterr().out.splitlines()

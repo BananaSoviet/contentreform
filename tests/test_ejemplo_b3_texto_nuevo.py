@@ -48,6 +48,9 @@ MASCARA_ES = (True, False, True, True, False, True)
 
 HAY_DUMP = os.path.isfile(os.path.join(paths.configured_romfs(), paths.IDX_NAME))
 necesita_dump = pytest.mark.skipif(not HAY_DUMP, reason="sin dump del juego")
+pytestmark = pytest.mark.skipif(
+    _B.name != "3.0.0",
+    reason="ejemplo b3 re-baselinizado a 3.0.0 (ids/md5 de esa base)")
 
 
 def _manifiesto() -> dict:

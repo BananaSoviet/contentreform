@@ -71,6 +71,8 @@ def test_mod_apply_yes_exige_container_explicito(capsys):
 
 
 @necesita_dump
+@pytest.mark.skipif(bases.current().name != "3.0.0",
+                    reason="ejemplo editar-fila re-baselinizado a 3.0.0")
 def test_mod_apply_dry_run_sin_container_usa_el_dump_y_no_escribe(capsys):
     cont = paths.resolve_container(None)
     antes = paths.container_md5(cont)

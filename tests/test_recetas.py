@@ -412,7 +412,16 @@ def _romfs_real():
     return root
 
 
+def _sin_catalogo() -> bool:
+    from pokopia import bases
+
+    base = bases.detect_env()
+    return base is not None and not base.catalog_names
+
+
 @pytest.mark.skipif(_romfs_real() is None, reason="sin romfs real (PKP_ROMFS)")
+@pytest.mark.skipif(_sin_catalogo(),
+                    reason="catalogo de objetos no identificado en esta base")
 def test_el_diccionario_real_da_los_2043_nombres_y_todos_los_hashes():
     root = _romfs_real()
     tabla = recetas.read_entities(root)
@@ -422,6 +431,8 @@ def test_el_diccionario_real_da_los_2043_nombres_y_todos_los_hashes():
 
 
 @pytest.mark.skipif(_romfs_real() is None, reason="sin romfs real (PKP_ROMFS)")
+@pytest.mark.skipif(_sin_catalogo(),
+                    reason="catalogo de objetos no identificado en esta base")
 def test_el_control_positivo_ve_lo_que_inyecta_sobre_el_dump_real():
     root = _romfs_real()
     hashes = recetas.read_entities(root)["hashes"]

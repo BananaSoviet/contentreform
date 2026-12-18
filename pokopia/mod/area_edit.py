@@ -226,9 +226,11 @@ def parse_map_patches(doc: dict, rep) -> list[MapPatch]:
             continue
         target = _entero(raw.get("target", raw.get("Target")), rep, where,
                          "target", minimo=0)
-        if target is not None and target not in (40, 41, 43, 44):
-            rep.error("schema.map.table", "tabla #%d fuera del alcance medido "
-                      "(#40, #41, #43, #44)" % target, where)
+        from .. import bases as _bases
+        alcance = _bases.current().lote_tables
+        if target is not None and target not in alcance:
+            rep.error("schema.map.table", "tabla #%d fuera del alcance medido (%s)"
+                      % (target, ", ".join("#%d" % t for t in alcance)), where)
             target = None
         areas = [Area.parse(raw.get("from_area", raw.get("FromArea")),
                             rep, where, "from_area"),

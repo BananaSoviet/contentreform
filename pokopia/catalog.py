@@ -367,11 +367,27 @@ def catalog_path(romfs: str | None = None) -> str:
 
 
 def load(romfs: str | None = None) -> Catalog:
-    """Catalogo completo (con procedencia) del romfs indicado. Se cachea."""
+    """Catalogo completo (con procedencia) del romfs indicado. Se cachea.
+
+    Base 3.0.0: el diccionario de objetos (2.043 nombres) NO esta identificado:
+    el registro `IDOK` mayor de `0x2943e4da.fdata` trae 63 nombres `PC*` que no
+    llevan sus hashes en el registro y son disjuntos del catalogo 2.0.1a; un
+    barrido de las entradas `.fdata`/`.file` de `motor_asset_re` (10 kB..3 MB)
+    no encuentra ningun tramo de >= 30 nombres del formato. Se falla claro en
+    vez de devolver esa tabla como catalogo.
+    """
     ruta = catalog_path(romfs)
     cacheado = _CACHE.get(ruta)
     if cacheado is not None:
         return cacheado
+    from . import bases, paths
+
+    base = bases.detect_romfs(os.path.abspath(romfs or paths.configured_romfs()))
+    if base is not None and not base.catalog_names:
+        raise CatalogError(
+            "catalogo de objetos no identificado en la base %s: el registro IDOK "
+            "de %s no es el diccionario de 2.043 nombres (no se inventa)"
+            % (base.name, os.path.basename(ruta)))
     if not os.path.isfile(ruta):
         raise CatalogError(
             "no encuentro el .fdata del catalogo: %s\n"

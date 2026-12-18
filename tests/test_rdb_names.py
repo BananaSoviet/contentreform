@@ -157,24 +157,42 @@ necesita_dump = pytest.mark.skipif(
     not HAY_DUMP, reason="sin root.rdb en el dump (exporta PKP_ROMFS)")
 
 
+#: Censo medido de `root.rdb` en cada base (18-dic-2026).
+_RDB_CENSO = {
+    "2.0.1a": {"entradas": 60722, "cola": 60717, "nombres": 4485, "coinciden": 54651},
+    "3.0.0": {"entradas": 65017, "cola": 65011, "nombres": 4864, "coinciden": 60130},
+}
+
+
+def _esperado_censo() -> dict:
+    from pokopia import bases
+
+    return _RDB_CENSO[bases.current().name]
+
+
 @necesita_dump
 def test_censo_del_dump_real(capsys):
+    esperado = _esperado_censo()
     assert rdb_names.main(["--rdb", RDB, "censo"]) == 0
     salida = capsys.readouterr().out
-    assert "entradas           60722" in salida
-    assert "cola 0x401         60717 de 60722 entradas" in salida
-    assert "0xbf6b52c7 name           4485" in salida
+    assert "entradas           %d" % esperado["entradas"] in salida
+    assert ("cola 0x401         %d de %d entradas"
+            % (esperado["cola"], esperado["entradas"])) in salida
+    assert ("0xbf6b52c7 name           %d" % esperado["nombres"]) in salida
     # el contrato con el bundle: la cola es la direccion, y apunta donde dice
-    assert "coinciden en name_hash+entry_size+tkid+file_size: 54651 (100.00 %)" in salida
-    assert "entry_size: {69: 4485}" in salida
+    assert ("coinciden en name_hash+entry_size+tkid+file_size: %d (100.00 %%)"
+            % esperado["coinciden"]) in salida
+    assert "entry_size: {69: %d}" % esperado["nombres"] in salida
 
 
 @necesita_dump
 def test_las_name_apuntan_a_bundles_que_no_estan(capsys):
     """El hallazgo que cierra el encargo en negativo, comprobado en la suite."""
+    esperado = _esperado_censo()
     assert rdb_names.main(["--rdb", RDB, "censo"]) == 0
     salida = capsys.readouterr().out
-    assert "entradas `name` cuyo bundle esta en el volcado: 0 de 4485" in salida
+    assert ("entradas `name` cuyo bundle esta en el volcado: 0 de %d"
+            % esperado["nombres"]) in salida
 
 
 @necesita_dump
@@ -203,7 +221,16 @@ def test_resolver_por_hash_y_por_nombre(capsys):
     assert "no esta en el indice" in capsys.readouterr().out
 
 
+def _sin_catalogo() -> bool:
+    from pokopia import bases
+
+    base = bases.detect_env()
+    return base is not None and not base.catalog_names
+
+
 @necesita_dump
+@pytest.mark.skipif(_sin_catalogo(),
+                    reason="catalogo de objetos no identificado en esta base")
 def test_identificadores_en_claro_del_objdb(capsys):
     assert rdb_names.main(["--rdb", RDB, "identificadores"]) == 0
     salida = capsys.readouterr().out

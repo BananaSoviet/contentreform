@@ -204,6 +204,8 @@ def test_expect_incorrecto_dice_que_esperaba_y_que_encontro(tmp_path):
 # --------------------------------------------------------------------------
 
 @necesita_dump
+@pytest.mark.skipif(bases.current().name != "3.0.0",
+                    reason="ejemplos re-baselinizados a 3.0.0 (md5/ids de esa base)")
 @pytest.mark.parametrize("carpeta", sorted(os.listdir(EJEMPLOS)))
 def test_ejemplos_del_repo_validan(carpeta):
     ruta = os.path.join(EJEMPLOS, carpeta)
