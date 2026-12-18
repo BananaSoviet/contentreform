@@ -22,7 +22,7 @@ import re
 import tomllib
 import zipfile
 
-from .. import paths, tables
+from .. import bases, paths, tables
 from . import fields
 from . import types as mt
 from .errors import ModError, Report
@@ -351,8 +351,9 @@ def _check_text(item: object, line_map: LineMap, index: int, report: Report) -> 
                where, field="id")
         return True
     counts = []
+    inicio = bases.current().text_names_start
     for i in range(len(tables.NAMES_LANGS)):
-        spec = tables.get(4645 + i)      # tablas de nombres, SPEC-NAMES §3.1
+        spec = tables.get(inicio + i)     # tablas de nombres, SPEC-NAMES §3.1
         if spec is not None:
             counts.append(spec.count)
     tope = max(counts) + 3 if counts else 3

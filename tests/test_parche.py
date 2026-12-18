@@ -327,6 +327,11 @@ def test_mostrar_define_el_parche_en_texto(tmp_path):
     assert espec.juego.sha256 in texto
 
 
+@pytest.mark.skipif(
+    not os.path.isdir(os.path.join(os.path.dirname(os.path.dirname(
+        os.path.abspath(__file__))), "parches")),
+    reason="parches/ no viaja en este repo (archivo del port); si falta, "
+           "el test no aplica")
 def test_los_parches_del_repo_cargan():
     """Todo `parches/*.parche.json` del repo tiene que cumplir el contrato."""
     raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

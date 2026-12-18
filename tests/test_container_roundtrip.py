@@ -12,7 +12,7 @@ import struct
 
 import pytest
 
-from pokopia import paths
+from pokopia import bases, paths
 from pokopia.container import (
     DEFAULT_BLOCK_SIZE,
     ENTRY_ALIGN,
@@ -90,22 +90,33 @@ def test_write_container_solo_cambia_la_entrada_sustituida(tmp_path):
 # Contenedor real (solo lectura)
 # --------------------------------------------------------------------------
 
+_TOTALES = {
+    "2.0.1a": {"flags": (4169, 8129), "raw": 548327864, "packed": 246615606,
+               "blocks": (8834, 19)},
+    "3.0.0": {"flags": (4430, 8467), "raw": 602619398, "packed": 280756204,
+              "blocks": (9351, 20)},
+}
+
+
 @necesita_dump
 def test_indice_del_dump():
+    b = bases.current()
+    t = _TOTALES[b.name]
     entries = read_index(IDX)
-    assert len(entries) == 12298
-    assert sum(1 for e in entries if e.flag == 0) == 4169
-    assert sum(1 for e in entries if e.flag == 1) == 8129
-    assert sum(e.raw_size for e in entries) == 548327864
-    assert sum(e.packed_size for e in entries) == 246615606
+    assert len(entries) == b.entries
+    assert sum(1 for e in entries if e.flag == 0) == t["flags"][0]
+    assert sum(1 for e in entries if e.flag == 1) == t["flags"][1]
+    assert sum(e.raw_size for e in entries) == t["raw"]
+    assert sum(e.packed_size for e in entries) == t["packed"]
 
 
 @necesita_dump
 def test_verify_sin_problemas():
+    t = _TOTALES[bases.current().name]
     res = verify(IDX, BIN, verbose=False)
     assert res["problems"] == []
-    assert res["blocks_comp"] == 8834
-    assert res["blocks_raw"] == 19
+    assert res["blocks_comp"] == t["blocks"][0]
+    assert res["blocks_raw"] == t["blocks"][1]
 
 
 @necesita_dump
@@ -131,17 +142,17 @@ def test_reempaquetado_de_la_muestra_es_byte_a_byte():
 @necesita_dump
 @pytest.mark.skipif(not os.environ.get("PKP_FULL"),
                     reason="barrido completo: define PKP_FULL=1")
-def test_roundtrip_completo_12298(tmp_path):
+def test_roundtrip_completo(tmp_path):
     comp = _compresor_stock()
     if comp is None:
         pytest.skip("hace falta una zlib stock (identidad byte a byte)")
+    b = bases.current()
     res = roundtrip(IDX,
                     BIN,
                     str(tmp_path / "o.IDX"), str(tmp_path / "o.BIN"),
                     comp, verbose=False)
-    assert res["entries"] == 12298
+    assert res["entries"] == b.entries
     assert res["distintas"] == 0
-    assert res["entradas_reempaquetadas_identicas"] == 12298
+    assert res["entradas_reempaquetadas_identicas"] == b.entries
     assert res["bin_identico"] and res["idx_identico"]
-    assert hashlib.md5(open(str(tmp_path / "o.BIN"), "rb").read()).hexdigest() == \
-        "358a672d506ce2b0399149ede64a6760"
+    assert hashlib.md5(open(str(tmp_path / "o.BIN"), "rb").read()).hexdigest() == b.bin_md5

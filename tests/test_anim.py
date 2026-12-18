@@ -29,7 +29,7 @@ import zlib
 
 import pytest
 
-from pokopia import anim, fdata
+from pokopia import anim, bases, fdata
 from pokopia.anim import g2a
 from pokopia.cli import main
 
@@ -438,8 +438,10 @@ def test_dump_cabeceras_de_las_17457():
         assert cab.version == b"0400"
         assert cab.file_size == entry.uncompressed_size
         g2a_ok += 1
-    assert total == 17457
-    assert g2a_ok == 17428
+    b = bases.current()
+    esperado = {"2.0.1a": (17457, 17428), "3.0.0": (18114, 18081)}[b.name]
+    assert total == esperado[0]
+    assert g2a_ok == esperado[1]
 
 
 @sin_dump

@@ -66,51 +66,97 @@ def _records(index: int, stride: int, count: int, *, version=None,
 
 NAMES_LANGS = ("jp", "en", "fr", "it", "de", "es", "zh-TW", "kr", "zh-CN")
 
+#: Mapa activo de la base en curso. Se muta en sitio (no se reasigna) para que
+#: los `from .registry import TABLES` y los tests sinteticos que lo tocan sigan
+#: viendo el mismo objeto.
 TABLES: dict[int, TableSpec] = {}
+_BY_BASE: dict[str, dict[int, TableSpec]] = {}
 
 
-def _add(spec: TableSpec) -> None:
-    TABLES[spec.index] = spec
+def _base_tables(base) -> dict[int, TableSpec]:
+    out: dict[int, TableSpec] = {}
 
+    def add(spec: TableSpec) -> None:
+        out[spec.index] = spec
 
-# --- tablas de registros medidas (sin semantica de campo) -------------------
-_add(_records(40, 80, 4096, confidence="inference",
-              note="64 + 4096*80 = 327.744 B (medido)"))
-_add(_records(41, 16, 4096, version=3, confidence="inference",
-              fields=(FieldSpec(4, "u16", "partId",
-                                note="índice en #40; salto medido, interpretación como geometría inferida "
-                                     "(docs/CAMPO-ASPECTO.md §5)",
-                                confidence="inference"),),
-              note="64 + 4096*16 = 65.600 B (medido)"))
-_add(_records(42, 4, 256, confidence="inference",
-              note="64 + 256*4 = 1.088 B; el u32 de +0 dice 255 y no 256 (medido)"))
-_add(_records(43, 8, 4096, confidence="inference",
-              note="64 + 4096*8 = 32.832 B (medido 25-nov); semántica NO demostrada"))
-_add(_records(44, 100, 4096, confidence="inference",
-              note="64 + 4096*100 = 409.664 B (medido)"))
+    # Tablas nuevas de 3.0.0 (geometria medida; semantica NO demostrada).
+    if base.new_tables:
+        add(_records(40, 4, 256, confidence="inference",
+                     note="3.0.0: 64 + 256*4 = 1.088 B (medido); tabla nueva, "
+                          "semántica desconocida"))
+        add(_records(41, 16, 32, confidence="inference",
+                     note="3.0.0: 64 + 32*16 = 576 B (medido); tabla nueva, "
+                          "semántica desconocida"))
+        add(_records(42, 4, 256, confidence="inference",
+                     note="3.0.0: 64 + 256*4 = 1.088 B; count en +0=256 (medido); "
+                          "tabla nueva, semántica desconocida"))
+        add(_records(43, 4, 64, confidence="inference",
+                     note="3.0.0: 64 + 64*4 = 320 B; count en +0=64 (medido); "
+                          "tabla nueva, semántica desconocida"))
 
-# --- tabla de items: unica con un campo demostrado -------------------------
-_add(_records(
-    983, 68, 4600, version=3,
-    fields=(FieldSpec(34, "u16", "nameIndex",
-                      note="id de texto = nameIndex + 3 (docs/SPEC-NAMES.md §6.3)",
-                      confidence="verified"),),
-    confidence="inference",
-    note="64 + 4600*68 = 312.864 B; count=4600 en +0 y version=3 en +4 (medido). "
-         "El resto de la ficha no esta demostrado: ver SPEC-ITEM-ROW.",
-))
+    add(_records(base.pieces_table,
+                 (84 if base.name == "3.0.0" else 80), 4096, confidence="inference",
+                 fields=(
+                     FieldSpec(38, "u8", "new_38", note="3.0.0: 5 bytes nuevos en "
+                               "+38..+42 (valores 0/1/2; semántica desconocida)",
+                               confidence="inference"),
+                     FieldSpec(39, "u8", "new_39", confidence="inference"),
+                     FieldSpec(40, "u8", "new_40", confidence="inference"),
+                     FieldSpec(41, "u8", "new_41", confidence="inference"),
+                     FieldSpec(42, "u8", "new_42", confidence="inference"),
+                 ) if base.name == "3.0.0" else (),
+                 note=("3.0.0: 64 + 4096*84 = 344.128 B; fila = 2.0.1a #40 [0:38] + "
+                       "5 B nuevos (+38..+42) + [38:79] (el +79 de 2.0.1a, siempre 0, "
+                       "no se copia); 2.978/4.096 filas exactas byte a byte y el resto "
+                       "con datos actualizados (medido)"
+                       if base.name == "3.0.0" else
+                       "2.0.1a: 64 + 4096*80 = 327.744 B (medido)")))
+    add(_records(base.variations_table, 16, 4096, version=3, confidence="inference",
+                 fields=(FieldSpec(4, "u16", "partId",
+                                   note="índice en la tabla de piezas; salto medido, "
+                                        "interpretación como geometría inferida "
+                                        "(docs/CAMPO-ASPECTO.md §5)",
+                                   confidence="inference"),),
+                 note="64 + 4096*16 = 65.600 B (medido)"))
+    add(_records(base.dimensions_table, 4, 256, confidence="inference",
+                 note="64 + 256*4 = 1.088 B; el u32 de +0 dice 255 y no 256 (medido)"))
+    add(_records(base.table43, 8, 4096, confidence="inference",
+                 note="64 + 4096*8 = 32.832 B (medido); semántica NO demostrada"))
+    add(_records(base.aspect_table, 100, 4096, confidence="inference",
+                 note="64 + 4096*100 = 409.664 B (medido)"))
 
-# --- tablas de texto -------------------------------------------------------
-for i, lang in enumerate(NAMES_LANGS):
-    _add(TableSpec(index=4636 + i, kind="text", header=64, stride=32, count=3001,
-                   version=2, pool_start=96096, language=lang,
-                   confidence="verified", source="docs/SPEC-NAMES.md §3.2",
-                   note="descripciones; pool en 96.096 (medido)"))
-for i, lang in enumerate(NAMES_LANGS):
-    _add(TableSpec(index=4645 + i, kind="text", header=64, stride=32, count=3001,
-                   version=2, pool_start=96102, language=lang,
-                   confidence="verified", source="docs/SPEC-NAMES.md §3.1",
-                   note="nombres; pool en 96.102 (6 ceros de separacion, medido)"))
+    # Tabla de items: unico campo demostrado (`nameIndex`).
+    add(_records(
+        base.item_table, base.item_stride, base.item_count, version=3,
+        fields=(FieldSpec(34, "u16", "nameIndex",
+                          note="id de texto = nameIndex + 3 (docs/SPEC-NAMES.md §6.3)",
+                          confidence="verified"),),
+        confidence="inference",
+        note=("3.0.0: 64 + 6000*56 = 336.064 B; count=6000 y version=3 en +0/+4; "
+              "fila = 2.0.1a #983 sin los 12 B de +44..+55: [0:44] + [56:68]→[44:56]; "
+              "el u16 de +16 pasa a 0x270F (9999) en las vacias; +32 y +34 cambian "
+              "de valor en algunas filas (medido)"
+              if base.name == "3.0.0" else
+              "2.0.1a: 64 + 4600*68 = 312.864 B; count=4600 y version=3 en +0/+4 "
+              "(medido). El resto de la ficha no esta demostrado: ver SPEC-ITEM-ROW.")))
+
+    for i, lang in enumerate(NAMES_LANGS):
+        add(TableSpec(index=base.text_desc_start + i, kind="text", header=64,
+                      stride=32, count=base.text_count, version=base.text_version,
+                      pool_start=base.text_pool_desc, language=lang,
+                      confidence="verified", source="docs/SPEC-NAMES.md §3.2",
+                      note=("3.0.0: 4000 filas; pool en 64+4000*32=128.064 (medido)"
+                            if base.name == "3.0.0" else
+                            "2.0.1a: 3001 filas; pool en 96.096 (medido)")))
+    for i, lang in enumerate(NAMES_LANGS):
+        add(TableSpec(index=base.text_names_start + i, kind="text", header=64,
+                      stride=32, count=base.text_count, version=base.text_version,
+                      pool_start=base.text_pool_names, language=lang,
+                      confidence="verified", source="docs/SPEC-NAMES.md §3.1",
+                      note=("3.0.0: 4000 filas; pool en 128.070 (=128.064+6, medido)"
+                            if base.name == "3.0.0" else
+                            "2.0.1a: 3001 filas; pool en 96.102 (6 ceros, medido)")))
+    return out
 
 #: primera/ultima id de texto valida (`r` en 4..count+3, docs/SPEC-NAMES.md §6)
 TEXT_FIRST_ID = 4
@@ -119,16 +165,83 @@ SINGULAR_SLOT = 0
 PLURAL_SLOT = 2
 
 
-def get(index: int) -> TableSpec | None:
-    return TABLES.get(index)
+_identificado = False
 
 
-def known() -> list[TableSpec]:
-    return [TABLES[k] for k in sorted(TABLES)]
+def activate(name: str, identificado: bool = False) -> None:
+    """Activa una base: sustituye las tablas conocidas y sincroniza lectores.
+
+    `TABLES` se muta en sitio para que las referencias ya importadas sigan
+    apuntando al mapa vivo. Los modulos que guardan ids de tabla en globals
+    (`nombres`, `estructuras`) se re-sincronizan aqui (import diferido para
+    evitar ciclos).
+    """
+    import sys
+    from .. import bases
+
+    global _identificado
+    _identificado = _identificado or identificado
+    spec = bases.by_name(name)
+    if name not in _BY_BASE:
+        _BY_BASE[name] = _base_tables(spec)
+    bases.set_active(name)
+    TABLES.clear()
+    TABLES.update(_BY_BASE[name])
+
+    nombres = sys.modules.get("pokopia.nombres")
+    if nombres is not None:
+        nombres.ITEM_TABLE = spec.item_table
+        nombres.TEXT_TABLES.clear()
+        nombres.TEXT_TABLES.update({lang: spec.text_names_start + i
+                                    for i, lang in enumerate(NAMES_LANGS)})
+    estructuras = sys.modules.get("pokopia.estructuras")
+    if estructuras is not None:
+        estructuras.ITEM_TABLE = spec.item_table
+        estructuras.LOTE_TABLES = spec.lote_tables
 
 
-def table_name(index: int) -> str:
-    spec = TABLES.get(index)
+def current_base():
+    from .. import bases
+    return bases.current()
+
+
+def get(index: int, base: str | None = None) -> TableSpec | None:
+    if base is None:
+        spec = TABLES.get(index)
+        if spec is not None or _identificado:
+            return spec
+        # Sin contenedor identificado (p. ej. mods sinteticos de test) se
+        # admite el id de cualquier base registrada si es unico.
+        from .. import bases
+        hallado = None
+        for nombre in bases.names():
+            if nombre not in _BY_BASE:
+                _BY_BASE[nombre] = _base_tables(bases.by_name(nombre))
+            otro = _BY_BASE[nombre].get(index)
+            if otro is not None:
+                if hallado is not None:
+                    return None
+                hallado = otro
+        return hallado
+    if base not in _BY_BASE:
+        from .. import bases
+        _BY_BASE[base] = _base_tables(bases.by_name(base))
+    return _BY_BASE[base].get(index)
+
+
+def known(base: str | None = None) -> list[TableSpec]:
+    if base is None:
+        table = TABLES
+    else:
+        if base not in _BY_BASE:
+            from .. import bases
+            _BY_BASE[base] = _base_tables(bases.by_name(base))
+        table = _BY_BASE[base]
+    return [table[k] for k in sorted(table)]
+
+
+def table_name(index: int, base: str | None = None) -> str:
+    spec = get(index, base)
     if spec is None:
         return "#%d (sin geometria declarada)" % index
     if spec.kind == "text":
@@ -260,3 +373,13 @@ def block_sha256(spec: TableSpec, slots: list[bytes], text_id: int) -> str:
     recodificar. Hexadecimal en minusculas, 64 caracteres.
     """
     return hashlib.sha256(b"".join(block_slots(spec, slots, text_id))).hexdigest()
+
+
+def _initial_base() -> str:
+    from .. import bases
+
+    detected = bases.detect_env()
+    return detected.name if detected is not None else bases.DEFAULT
+
+
+activate(_initial_base())

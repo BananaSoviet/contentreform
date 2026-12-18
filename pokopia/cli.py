@@ -143,6 +143,7 @@ def cmd_info(args) -> int:
     md5s = paths.container_md5(container)
     doc = {
         "container": container.dir,
+        "base": tables.current_base().name,
         "bin": {"size": os.path.getsize(container.bin), "md5": md5s[paths.BIN_NAME]},
         "idx": {"size": os.path.getsize(container.idx), "md5": md5s[paths.IDX_NAME]},
         "entries": len(entries),
@@ -163,6 +164,7 @@ def cmd_info(args) -> int:
         out(sys.stdout)
         return EXIT_OK
     out(sys.stdout, "contenedor : %s" % container.dir)
+    out(sys.stdout, "base       : %s" % doc["base"])
     out(sys.stdout, "  %s  %d B  md5 %s" % (paths.BIN_NAME, doc["bin"]["size"],
                                             doc["bin"]["md5"]))
     out(sys.stdout, "  %s  %d B  md5 %s" % (paths.IDX_NAME, doc["idx"]["size"],
@@ -217,9 +219,9 @@ def _cabecera_derivada(args, spec, blob):
 
 
 def cmd_table(args) -> int:
-    spec = tables.get(args.table)
     container = paths.resolve_container(args.container)
     view = ContainerView(container)
+    spec = tables.get(args.table)
     blob = view.payload(args.table)
     if spec is None:
         size = len(blob)

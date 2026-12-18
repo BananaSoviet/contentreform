@@ -24,12 +24,13 @@ from __future__ import annotations
 
 from typing import cast
 
-from pokopia import tables
+from pokopia import bases, tables
 from pokopia.mod import types as mt
 
-#: Unico conjunto de tablas que esta modulo acepta escribir.
-LOTE_TABLES = (40, 41, 43, 44)
-ITEM_TABLE = 983
+#: Conjunto de tablas de la base activa (2.0.1a: #40/#41/#43/#44; 3.0.0:
+#: #44/#45/#47/#48). `tables.activate` re-sincroniza estos globals.
+LOTE_TABLES = bases.current().lote_tables
+ITEM_TABLE: int = bases.current().item_table
 
 #: Offset medido del campo de variacion en la ficha de item (#983).
 ITEM_VARIATION_OFFSET = 12
@@ -42,9 +43,10 @@ class StructureError(ValueError):
 
 
 def _spec(table: int) -> tables.TableSpec:
-    if table not in LOTE_TABLES:
+    lote = bases.current().lote_tables
+    if table not in lote:
         raise StructureError("tabla #%d fuera del alcance del lote D (%s)"
-                             % (table, ", ".join("#%d" % i for i in LOTE_TABLES)))
+                             % (table, ", ".join("#%d" % i for i in lote)))
     spec = tables.get(table)
     if spec is None or spec.kind != "records":
         raise StructureError("tabla #%d sin geometria de registros declarada" % table)
@@ -115,11 +117,12 @@ def variation_chain(item_blob: bytes, item_row: int, variations_blob: bytes,
     describe la cadena de datos; NO afirma que el motor haya leido esa cadena
     en pantalla (eso exigiria banco con Edu).
     """
-    item_spec = tables.get(ITEM_TABLE)
-    var_spec = _spec(41)
-    piece_spec = _spec(40)
+    base = bases.current()
+    item_spec = tables.get(base.item_table)
+    var_spec = _spec(base.variations_table)
+    piece_spec = _spec(base.pieces_table)
     if item_spec is None:
-        raise StructureError("tabla #983 sin geometria declarada")
+        raise StructureError("tabla #%d sin geometria declarada" % base.item_table)
     _checked(item_spec, item_blob)
     _checked(var_spec, variations_blob)
     _checked(piece_spec, pieces_blob)

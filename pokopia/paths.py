@@ -77,6 +77,11 @@ def resolve_container(path: str | None = None, *, must_exist: bool = True) -> Co
                 "  ficheros con PKP_ROMFS=<carpeta>, o pasala con --container <carpeta>.\n"
                 "  por defecto se busca en ./%s"
                 % (", ".join(os.path.basename(p) for p in missing), base, DEFAULT_ROMFS))
+    if os.path.isfile(idx) and os.path.isfile(binp):
+        from . import bases, tables
+        encontrada = bases.identify(idx, binp)
+        if encontrada is not None:
+            tables.activate(encontrada.name, identificado=True)
     return Container(base, idx, binp)
 
 

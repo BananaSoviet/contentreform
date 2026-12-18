@@ -40,14 +40,15 @@ from __future__ import annotations
 
 import struct
 
-from . import paths, tables
+from . import bases, paths, tables
 from .mod.manifest import ContainerView
 
-#: Tabla de items: la unica con un campo demostrado (`+34 u16 nameIndex`).
-ITEM_TABLE = 983
+#: Tabla de items de la base activa (2.0.1a: #983; 3.0.0: #1097). `tables.activate`
+#: re-sincroniza este global al cambiar de base.
+ITEM_TABLE: int = bases.current().item_table
 
-#: Tablas de nombres por idioma (SPEC-NAMES §3.1), en el orden de `tables.NAMES_LANGS`.
-TEXT_TABLES: dict[str, int] = {lang: 4645 + i
+#: Tablas de nombres por idioma de la base activa (SPEC-NAMES §3.1).
+TEXT_TABLES: dict[str, int] = {lang: bases.current().text_names_start + i
                                for i, lang in enumerate(tables.NAMES_LANGS)}
 
 #: Idioma por defecto: el del save de Edu y el que mide la spec.
@@ -72,9 +73,17 @@ class NameIndex:
     __slots__ = ("items_spec", "text_spec", "blob_items", "slots", "_cache")
 
     def __init__(self, blob_items: bytes, blob_text: bytes, *,
-                 item_table: int = ITEM_TABLE,
-                 text_table: int = TEXT_TABLES[IDIOMA_POR_DEFECTO],
+                 item_table: int | None = None,
+                 text_table: int | None = None,
                  modificado: bool = False):
+        if item_table is None:
+            item_table = ITEM_TABLE
+        if text_table is None:
+            if IDIOMA_POR_DEFECTO not in TEXT_TABLES:
+                raise tables.TableError(
+                    "idioma %r sin tabla de nombres (hay: %s)"
+                    % (IDIOMA_POR_DEFECTO, ", ".join(TEXT_TABLES)))
+            text_table = TEXT_TABLES[IDIOMA_POR_DEFECTO]
         items_spec = tables.get(item_table)
         text_spec = tables.get(text_table)
         if items_spec is None or text_spec is None:

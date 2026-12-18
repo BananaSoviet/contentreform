@@ -20,6 +20,8 @@ import datetime as dt
 import os
 import subprocess
 
+import pytest
+
 from pokopia import estado_ahora as est
 from pokopia.cli import main
 
@@ -110,6 +112,10 @@ def test_estado_imprime_el_conteo_del_tsv_de_prueba(tmp_path, capsys):
     assert salida.endswith("\n")
 
 
+@pytest.mark.skipif(
+    not os.path.isfile(os.path.join(RAIZ, est.TSV_POR_DEFECTO)),
+    reason="docs/ESTADO-VEHICULOS.tsv no viaja en este repo (archivo del port); "
+           "si falta, el test no aplica")
 def test_tsv_real_del_repo():
     """El TSV del repo: 22 unidades; firmadas, las que dicen FIRMADA.
 

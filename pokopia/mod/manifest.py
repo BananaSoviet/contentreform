@@ -1074,6 +1074,10 @@ class ContainerView:
     """Contenedor leido una vez; payloads descomprimidos bajo demanda y cacheados."""
 
     def __init__(self, container: paths.Container):
+        from .. import bases, tables
+        encontrada = bases.identify(container.idx, container.bin)
+        if encontrada is not None:
+            tables.activate(encontrada.name, identificado=True)
         self.container = container
         self.entries, self.bin_data = read_container(container.idx, container.bin)
         self._cache: dict[int, bytes] = {}

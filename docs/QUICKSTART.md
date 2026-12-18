@@ -9,8 +9,8 @@ You need: **your own legally obtained game files** (the folder that contains `LD
 `LI_C0_R.IDX`), and **Python 3.11**. Nothing else — no .NET, no compiler, no internet.
 
 > CLI output is in Spanish in version 0.1.0. The interface that matters is the numbers and the
-> exit code (`0` ok, `1` invalid, `2` usage error); every term is translated in
-> [GLOSSARY.md](GLOSSARY.md).
+> exit code (`0` ok, `1` invalid, `2` usage error); the terms are in
+> [MOD-FORMAT.md](MOD-FORMAT.md).
 
 ---
 
@@ -49,7 +49,7 @@ tablas conocidas:
       ...
 ```
 
-Compare the two md5 values with the table in the [README](../README.md#supported-build).
+Compare the two md5 values with the table in the [README](../README.md#bases-soportadas).
 
 * **They match** → continue.
 * **They do not match** → you are on a different build. Nothing in this kit is measured
@@ -104,7 +104,7 @@ Read the three lines that decide everything:
   nothing was written.
 
 `90130` is `64 + 1324*68 + 34`: header, then the row, then the field. The arithmetic of the
-container is in [GLOSSARY.md](GLOSSARY.md#2--table-geometry).
+container is in [MOD-FORMAT.md](MOD-FORMAT.md).
 
 ## 5 · Apply it for real
 
@@ -187,7 +187,7 @@ is applied. Refusing beats guessing.
 ## What this quickstart does not cover
 
 * **Saves.** `pkp save read/write` exists, works on save version 2.0.1 only, and is
-  documented in [GLOSSARY.md](GLOSSARY.md#6--save-parameters). Read it before writing: a save is
+  documented in the repository notes; read it before writing: a save is
   not a copy you can regenerate.
 * **Adding new content** to the container. Version 0.1.0 rewrites bytes and text in existing
   tables; it does not create entries, and it does not create models.

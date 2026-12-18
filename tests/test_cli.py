@@ -8,7 +8,7 @@ import tomllib
 
 import pytest
 
-from pokopia import paths
+from pokopia import bases, paths, tables
 from pokopia.cli import main
 
 from tests import helpers
@@ -17,32 +17,44 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HAY_DUMP = os.path.isfile(os.path.join(paths.configured_romfs(), paths.IDX_NAME))
 necesita_dump = pytest.mark.skipif(not HAY_DUMP, reason="sin dump del juego")
 
+_FLAGS = {"2.0.1a": {"0": 4169, "1": 8129},
+          "3.0.0": {"0": 4430, "1": 8467}}
+
 
 @necesita_dump
 def test_info_json(capsys):
     assert main(["info", "--json"]) == 0
     doc = json.loads(capsys.readouterr().out)
-    assert doc["entries"] == 12298
-    assert doc["flags"] == {"0": 4169, "1": 8129}
-    assert doc["bin"]["md5"] == "358a672d506ce2b0399149ede64a6760"
+    b = bases.current()
+    assert doc["base"] == b.name
+    assert doc["entries"] == b.entries
+    assert doc["flags"] == _FLAGS[b.name]
+    assert doc["bin"]["md5"] == b.bin_md5
+    assert doc["idx"]["md5"] == b.idx_md5
     assert doc["problems"] == 0
 
 
 @necesita_dump
 def test_table_y_row(capsys):
-    assert main(["table", "983", "--rows", "1324:1325"]) == 0
+    b = bases.current()
+    spec = tables.get(b.item_table)
+    assert spec is not None and spec.count == b.item_count
+    assert main(["table", str(b.item_table), "--rows", "1324:1325"]) == 0
     salida = capsys.readouterr().out
-    assert "count 4600" in salida and "nameIndex=2278" in salida
-    assert main(["row", "983", "1324"]) == 0
+    assert "count %d" % b.item_count in salida and "nameIndex=2278" in salida
+    assert main(["row", str(b.item_table), "1324"]) == 0
     salida = capsys.readouterr().out
     assert "nameIndex" in salida and "2278" in salida
 
 
 @necesita_dump
 def test_dump_de_una_entrada(tmp_path, capsys):
-    destino = str(tmp_path / "e40.bin")
-    assert main(["dump", "40", destino]) == 0
-    assert os.path.getsize(destino) == 327744
+    b = bases.current()
+    destino = str(tmp_path / "piezas.bin")
+    assert main(["dump", str(b.pieces_table), destino]) == 0
+    spec = tables.get(b.pieces_table)
+    assert spec is not None
+    assert os.path.getsize(destino) == spec.records_end
 
 
 @necesita_dump
