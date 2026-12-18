@@ -23,6 +23,7 @@ import zipfile
 
 import pytest
 
+from pokopia import bases
 from pokopia.cli import main
 from pokopia.mod import load_mod, validate
 from pokopia.mod.errors import ModError
@@ -31,6 +32,10 @@ from pokopia.mod.overlay import Origen
 from pokopia.mod.toml_manifest import dumps, id_problema
 
 from tests import helpers
+
+_B = bases.current()
+ITEM_TABLE = _B.item_table
+TEXT_TABLE_ES = _B.text_names_start + 5
 
 #: Claves que `pkp mod new` puede escribir. Ninguna es nueva: todas existian en
 #: `mod.json` o son las que Modtopia pide en su `mod.toml`.
@@ -144,9 +149,9 @@ def test_3c_los_dos_formatos_cargan_lo_mismo(tmp_path):
         {"path": "motor_asset/x.bin", "file": "payload/x.bin", "why": "x",
          "size": 3, "sha256": "a" * 64, "original_sha256": "b" * 64}],
         requires=[{"id": "otro-mod", "version": "^1.0"}])
-    doc["edits"] = [{"table": 983, "row": 63, "offset": 34, "type": "u16",
+    doc["edits"] = [{"table": ITEM_TABLE, "row": 63, "offset": 34, "type": "u16",
                      "expect": 2997, "value": 2998, "why": "celda"}]
-    doc["text"] = [{"table": 4650, "id": 3001, "slot": 0,
+    doc["text"] = [{"table": TEXT_TABLE_ES, "id": 3001, "slot": 0,
                     "expect_sha256": "c" * 64, "value": "Banco", "why": "texto"}]
     json_dir = str(tmp_path / "json")
     toml_dir = str(tmp_path / "toml")
@@ -217,20 +222,20 @@ def test_19_seccion_de_celdas_de_f19_viaja_sin_que_el_kit_la_rechace(tmp_path):
             'mod_format = 1\ntitle = "pokopia"\n'
             'container_md5 = { "LD_C0_R.BIN" = "%s", "LI_C0_R.IDX" = "%s" }\n'
             'contract = "1"\npriority = 0\n\n'
-            '[[set]]\ntable = 983\nrow = 63\noffset = 34\ntype = "u16"\n'
+            '[[set]]\ntable = %d\nrow = 63\noffset = 34\ntype = "u16"\n'
             'value = 2998\n\n'
-            '[[add]]\ntable = 983\ncopy_from = 63\n'
+            '[[add]]\ntable = %d\ncopy_from = 63\n'
             'why = "nameIndex: u16 at +34; the text id is nameIndex + 3"\n'
-            % ("0" * 32, "1" * 32))
+            % ("0" * 32, "1" * 32, ITEM_TABLE, ITEM_TABLE))
     mod = load_mod(str(tmp_path / "celdas"))
     assert mod.report.ok, [str(i) for i in mod.report.issues]
     assert main(["mod", "validate", str(tmp_path / "celdas"),
                  "--no-container"]) == 0
     # la seccion esta en el documento, no desaparece al cargarla
     assert mod.doc["contract"] == "1"
-    assert mod.doc["set"] == [{"table": 983, "row": 63, "offset": 34,
+    assert mod.doc["set"] == [{"table": ITEM_TABLE, "row": 63, "offset": 34,
                                "type": "u16", "value": 2998}]
-    assert mod.doc["add"] == [{"table": 983, "copy_from": 63,
+    assert mod.doc["add"] == [{"table": ITEM_TABLE, "copy_from": 63,
                                "why": "nameIndex: u16 at +34; "
                                       "the text id is nameIndex + 3"}]
     # y si el kit reescribe el manifiesto, la seccion se queda
@@ -253,7 +258,7 @@ def test_dumps_loads_es_idempotente(tmp_path):
         {"path": "motor_asset/x.bin", "file": "payload/x.bin", "why": "x"}],
         requires=[{"id": "otro-mod", "version": "^1.0"}],
         description='texto con "comillas", \\ barra y\nsalto de linea')
-    doc["edits"] = [{"table": 983, "row": 63, "offset": 34, "type": "u16",
+    doc["edits"] = [{"table": ITEM_TABLE, "row": 63, "offset": 34, "type": "u16",
                      "expect": 2997, "value": 2998, "why": "celda"}]
     doc["merged_from"] = [{"name": "a", "version": "0.1.0"},
                           {"name": "b", "version": "0.2.0"}]

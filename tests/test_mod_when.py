@@ -5,9 +5,10 @@ payload **original**. Una edición con `when` solo se aplica si todos sus
 tokens toman uno de los valores declarados (OR dentro de un token, AND entre
 tokens), como `When` de Content Patcher 2.9.0 (`CP-fuentes/tokens.md:67-91`).
 
-Los tokens de los tests sintéticos usan la tabla #983 redeclared con 8 filas. El test con dump
-usa los dos campos medidos de `#983`: `count` en `+0` (4600) y `version`
-en `+4` (3), ambos `u32` (`docs/CATALOGO-SISTEMAS.md:75,140`).
+Los tokens de los tests sintéticos redeclaran la tabla de items activa con 8 filas.
+El test con dump usa los dos campos medidos de la tabla de items (2.0.1a `#983`
+4600×68; 3.0.0 `#1097` 6000×56): `count` en `+0` y `version` en `+4`, ambos
+`u32` (`docs/CATALOGO-SISTEMAS.md:75,140`).
 """
 
 from __future__ import annotations
@@ -17,15 +18,20 @@ import struct
 
 import pytest
 
-from pokopia import paths, tables
+from pokopia import bases, paths, tables
 from pokopia.container import read_container, unpack_entry
 from pokopia.mod import apply_mod, load_mod, validate
 
 from tests import helpers
 
-#: Tabla real del dump con stride 68 y cabecera count/version; el test
-#: sintético la redeclara con 8 filas sólamente para no copiar 312 KB.
-TABLE = 983
+#: Tabla de items de la base activa; el test sintético la redeclara con 8
+#: filas (stride 68) sólo para no copiar el payload real entero.
+_B = bases.current()
+TABLE = _B.item_table
+COUNT = _B.item_count
+STRIDE = _B.item_stride
+#: Tabla de etiqueta de texto medida (identica en ambas bases, 13×2, 312 B).
+LABEL_TABLE = {"2.0.1a": 5010, "3.0.0": 5288}[_B.name]
 
 
 def _doc(contenedor, nombre, *, tokens, edits):
@@ -76,11 +82,11 @@ def test_when_verdadero_aplica_solo_la_edicion_activa(contenedor, tmp_path):
     assert paths.container_md5(cont) != antes
     assert helpers.u32(helpers.read_payload(cont, TABLE),
                        64 + 68) == 43
-    assert res["when"]["active"] == ["edits[0] #983 fila 1 +0 u16"]
+    assert res["when"]["active"] == [f"edits[0] #{TABLE} fila 1 +0 u16"]
     assert res["when"]["skipped"] == []
     check = res["when"]["checks"][0]
     assert check["token"] == "version"
-    assert check["field"] == "#983 fila 0 +4 u32"
+    assert check["field"] == f"#{TABLE} fila 0 +4 u32"
     assert check["value"] == "3" and check["expected"] == ["3"]
     assert check["matched"] is True
 
@@ -96,7 +102,7 @@ def test_when_falso_no_escribe_nada(contenedor, tmp_path):
     assert not res["written"] and res["tables"] == []
     assert paths.container_md5(cont) == antes
     assert res["when"]["active"] == []
-    assert res["when"]["skipped"] == ["edits[0] #983 fila 1 +0 u16"]
+    assert res["when"]["skipped"] == [f"edits[0] #{TABLE} fila 1 +0 u16"]
     assert res["when"]["checks"][0]["matched"] is False
 
 
@@ -157,71 +163,72 @@ def test_when_sobrevive_al_puente_toml(contenedor, tmp_path):
 
 @pytest.mark.skipif(not os.environ.get("PKP_ROMFS"),
                     reason="sin PKP_ROMFS: el test de campos reales se salta")
-def test_when_sobre_campos_medidos_de_983(tmp_path):
-    """Demostración sobre payload real: `#983` count=4600, version=3."""
+def test_when_sobre_campos_medidos_de_la_tabla_de_items(tmp_path):
+    """Demostración sobre payload real: count/version medidos de la tabla activa."""
     romfs = os.environ["PKP_ROMFS"]
     cont0 = paths.Container(os.path.dirname(os.path.join(romfs, paths.BIN_NAME)),
                             os.path.join(romfs, paths.IDX_NAME),
                             os.path.join(romfs, paths.BIN_NAME))
     entries, bin_data = read_container(cont0.idx, cont0.bin)
-    payload = unpack_entry(bin_data, entries[983], index=983)
-    assert len(payload) == 312864
-    assert struct.unpack_from("<II", payload, 0) == (4600, 3)
+    payload = unpack_entry(bin_data, entries[TABLE], index=TABLE)
+    assert len(payload) == 64 + COUNT * STRIDE
+    assert struct.unpack_from("<II", payload, 0) == (COUNT, 3)
 
     # Copia sintética que conserva la entrada real #983 y su índice.
-    cont = helpers.make_container(str(tmp_path / "copia983"),
-                                  {983: payload}, entries=984)
-    token_count = {"name": "fichas", "table": 983, "row": 0, "offset": 0,
-                   "type": "u32", "why": "count medido en #983 +0"}
-    token_ver = {"name": "version", "table": 983, "row": 0, "offset": 4,
-                 "type": "u32", "why": "version medido en #983 +4"}
-    valor_fila = struct.unpack_from("<H", payload, 64 + 68)[0]
-    edicion = {"table": 983, "row": 1, "offset": 0, "type": "u16",
+    cont = helpers.make_container(str(tmp_path / "copia-items"),
+                                  {TABLE: payload}, entries=TABLE + 1)
+    token_count = {"name": "fichas", "table": TABLE, "row": 0, "offset": 0,
+                   "type": "u32", "why": "count medido en la tabla de items +0"}
+    token_ver = {"name": "version", "table": TABLE, "row": 0, "offset": 4,
+                 "type": "u32", "why": "version medida en la tabla de items +4"}
+    valor_fila = struct.unpack_from("<H", payload, 64 + STRIDE)[0]
+    edicion = {"table": TABLE, "row": 1, "offset": 0, "type": "u16",
                "expect": str(valor_fila), "value": str((valor_fila + 1) % 65536),
-               "why": "demostración: condición lee #983 +0/+4 y escribe una celda real",
-               "when": {"fichas": ["4600"], "version": ["3"]}}
+               "why": "demostración: condición lee +0/+4 y escribe una celda real",
+               "when": {"fichas": [str(COUNT)], "version": ["3"]}}
     mod = load_mod(_guardar(tmp_path, _doc(
         cont, "when-983", tokens=[token_count, token_ver], edits=[edicion])))
     res = apply_mod(mod, cont.dir, write=True)
     assert res["ok"] and res["written"], res["issues"]
     checks = {c["token"]: c for c in res["when"]["checks"]}
-    assert checks["fichas"]["field"] == "#983 fila 0 +0 u32"
-    assert checks["fichas"]["value"] == "4600"
-    assert checks["version"]["field"] == "#983 fila 0 +4 u32"
+    assert checks["fichas"]["field"] == f"#{TABLE} fila 0 +0 u32"
+    assert checks["fichas"]["value"] == str(COUNT)
+    assert checks["version"]["field"] == f"#{TABLE} fila 0 +4 u32"
     assert checks["version"]["value"] == "3"
-    final = struct.unpack_from("<H", helpers.read_payload(cont, 983), 64 + 68)[0]
+    final = struct.unpack_from("<H", helpers.read_payload(cont, TABLE), 64 + STRIDE)[0]
     assert final == (valor_fila + 1) % 65536
 
-    edicion_falsa = dict(edicion, when={"fichas": ["4599"], "version": ["3"]})
+    edicion_falsa = dict(edicion, when={"fichas": [str(COUNT - 1)], "version": ["3"]})
     mod2 = load_mod(_guardar(tmp_path, _doc(
         cont, "when-983-no", tokens=[token_count, token_ver],
         edits=[edicion_falsa])))
     res2 = apply_mod(mod2, cont.dir, write=True)
     assert res2["ok"] and not res2["written"], res2["issues"]
-    assert struct.unpack_from("<H", helpers.read_payload(cont, 983), 64 + 68)[0] == final
+    assert struct.unpack_from("<H", helpers.read_payload(cont, TABLE), 64 + STRIDE)[0] == final
 
 
 @pytest.mark.skipif(not os.environ.get("PKP_ROMFS"),
                     reason="sin PKP_ROMFS: el test de etiquetas reales se salta")
 def test_when_sobre_etiqueta_de_texto_medida(tmp_path):
-    """`#5010·5` en offset 222: condición por sha256, sin imprimir el texto."""
+    """Etiqueta medida en offset 222: condición por sha256, sin imprimir el texto."""
     romfs = os.environ["PKP_ROMFS"]
     entries, bin_data = read_container(
         os.path.join(romfs, paths.IDX_NAME), os.path.join(romfs, paths.BIN_NAME))
-    p5010 = unpack_entry(bin_data, entries[5010], index=5010)
-    p983 = unpack_entry(bin_data, entries[983], index=983)
+    p5010 = unpack_entry(bin_data, entries[LABEL_TABLE], index=LABEL_TABLE)
+    p983 = unpack_entry(bin_data, entries[TABLE], index=TABLE)
     assert len(p5010) == 312 and struct.unpack_from("<II", p5010, 0) == (13, 2)
     assert p5010[235] == 0  # slot de 13 B terminado en NUL
 
     cont = helpers.make_container(str(tmp_path / "copia-texto"),
-                                  {983: p983, 5010: p5010}, entries=5011)
-    token = {"name": "calor", "table": 5010, "row": 0, "offset": 222,
+                                  {TABLE: p983, LABEL_TABLE: p5010},
+                                  entries=max(TABLE, LABEL_TABLE) + 1)
+    token = {"name": "calor", "table": LABEL_TABLE, "row": 0, "offset": 222,
              "type": "text",
-             "why": "etiqueta 5010·5, slot en offset 222 del payload de #5010"}
-    valor = struct.unpack_from("<H", p983, 64 + 68)[0]
-    edicion = {"table": 983, "row": 1, "offset": 0, "type": "u16",
+             "why": "etiqueta medida, slot en offset 222 del payload"}
+    valor = struct.unpack_from("<H", p983, 64 + STRIDE)[0]
+    edicion = {"table": TABLE, "row": 1, "offset": 0, "type": "u16",
                "expect": str(valor), "value": str((valor + 1) % 65536),
-               "why": "edición de demostración sobre celda real de #983",
+               "why": "edición de demostración sobre celda real de la tabla de items",
                "when": {"calor": [
                    "7b14998f5b307830d37827b776537ed1cdddca8f0bcbcf6bfe380b8648cdb15e"]}}
     mod = load_mod(_guardar(tmp_path, _doc(
@@ -230,7 +237,7 @@ def test_when_sobre_etiqueta_de_texto_medida(tmp_path):
     res = apply_mod(mod, cont.dir, write=True)
     assert res["ok"] and res["written"], res["issues"]
     check = res["when"]["checks"][0]
-    assert check["field"] == "#5010 fila 0 +222 text"
+    assert check["field"] == f"#{LABEL_TABLE} fila 0 +222 text"
     assert check["value"] == \
         "7b14998f5b307830d37827b776537ed1cdddca8f0bcbcf6bfe380b8648cdb15e"
     assert check["matched"] is True

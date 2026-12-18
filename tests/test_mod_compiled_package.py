@@ -19,7 +19,7 @@ import zipfile
 
 import pytest
 
-from pokopia import paths, tables
+from pokopia import bases, paths, tables
 from pokopia.container import compare_payloads, read_container, unpack_entry
 from pokopia.mod import apply_mod, load_mod, validate
 from pokopia.mod.manifest import MANIFEST
@@ -27,8 +27,11 @@ from pokopia.mod.overlay import empaquetar
 from pokopia.mod.toml_manifest import dumps, from_toml, loads
 from tests import helpers
 
-#: Celda sintética 983/fila 0/+34, u16, escrita con el mismo plan que el dump.
-TABLA = 983
+#: Celda sintética de la tabla de items activa, fila 0/+34, u16.
+_B = bases.current()
+TABLA = _B.item_table
+COUNT = _B.item_count
+STRIDE = _B.item_stride
 FILA = 0
 OFFSET = 34
 ANTES = 1
@@ -48,7 +51,7 @@ def _fuente(tmp_path):
     """Contenedor de 984 entradas y mod declarativo, ambos deterministas."""
     payload = helpers.records_payload(
         {FILA: b"\x00" * OFFSET + struct.pack("<H", ANTES)},
-        count=1, stride=68, version=3)
+        count=COUNT, stride=STRIDE, version=3)
     contenedor = helpers.make_container(
         os.path.join(str(tmp_path), "contenedor"),
         {TABLA: payload}, entries=TABLA + 1)

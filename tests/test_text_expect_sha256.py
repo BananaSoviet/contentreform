@@ -12,7 +12,7 @@ import hashlib
 
 import pytest
 
-from pokopia import paths, tables
+from pokopia import bases, paths, tables
 from pokopia.cli import main
 from pokopia.mod import apply_mod, load_mod, merge_mods, validate
 from pokopia.mod.apply import make_plan
@@ -91,12 +91,15 @@ def test_id_fuera_de_rango_no_se_silencia():
 # Esquema (sin contenedor)
 # ---------------------------------------------------------------------------
 
+TEXT_TABLE = bases.current().text_names_start + 5
+
+
 def _doc(**campos) -> dict:
-    edit = {"table": 4650, "id": 5, "slot": 0, "value": "MOD-INVENTADO-1", "why": "prueba"}
+    edit = {"table": TEXT_TABLE, "id": 5, "slot": 0, "value": "MOD-INVENTADO-1", "why": "prueba"}
     edit.update(campos)
     return {
         "mod_format": 1, "name": "m", "version": "0.1.0", "authors": ["t"],
-        "game": {"title": "pokopia", "version": "2.0.1a",
+        "game": {"title": "pokopia", "version": "2.0.1",
                  "container_md5": {paths.BIN_NAME: "0" * 32, paths.IDX_NAME: "1" * 32}},
         "edits": [], "text": [edit],
     }
@@ -147,13 +150,13 @@ def test_expect_sha256_mal_formado_es_error(tmp_path, valor):
 
 
 def test_as_dict_conserva_el_hash_y_no_inventa_texto():
-    edit = TextEdit(table=4650, id=5, value="MOD-INVENTADO-1", why="t",
+    edit = TextEdit(table=TEXT_TABLE, id=5, value="MOD-INVENTADO-1", why="t",
                     expect_sha256=SHA_BLOQUE)
     doc = edit.as_dict()
     assert doc["expect_sha256"] == SHA_BLOQUE
     assert "expect" not in doc
 
-    claro = TextEdit(table=4650, id=5, value="MOD-INVENTADO-1", why="t", expect="")
+    claro = TextEdit(table=TEXT_TABLE, id=5, value="MOD-INVENTADO-1", why="t", expect="")
     doc = claro.as_dict()
     assert doc["expect"] == "" and "expect_sha256" not in doc
 

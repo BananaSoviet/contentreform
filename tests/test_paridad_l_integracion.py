@@ -17,7 +17,7 @@ import numpy as np
 import pytest
 from PIL import Image
 
-from pokopia import g1t, paths, save as S, tables, textures
+from pokopia import bases, g1t, paths, save as S, tables, textures
 from pokopia.cli import main as cli_main
 from pokopia.container import compare_payloads, read_container, unpack_entry, verify
 from pokopia.mod import when as w
@@ -27,10 +27,13 @@ from pokopia.mod.overlay import Origen, empaquetar
 from pokopia.mod.toml_manifest import dumps
 from tests import helpers, save_fixture as fx
 
-TABLA_CELDA = 983                         # registro con geometría declarada (#983)
+_B = bases.current()
+TABLA_CELDA = _B.item_table              # tabla de items de la base activa
+COUNT_CELDA = _B.item_count
+STRIDE_CELDA = _B.item_stride
 TABLA_TEXTO = helpers.TEXT_TABLE          # 6, texto sintético
 TABLA_IMAGEN = 7                          # g1t rgba8 sintético
-TABLA_MAPA = 41                           # geometría declarada en el registro
+TABLA_MAPA = _B.variations_table          # variaciones: 4096×16 en ambas bases
 
 
 def _g1t(width: int, height: int, fmt: int, pixeles: bytes) -> bytes:
@@ -68,9 +71,10 @@ def geometria_texto():
 
 def _mundo(tmp_path):
     """Contenedor sintético con los cuatro recursos que tocan los lotes."""
+    fila = struct.pack("<I", 5) + b"\x00" * (STRIDE_CELDA - 4)
     celdas = helpers.records_payload(
-        {0: struct.pack("<I", 5) + b"\x00" * 64,
-         1: struct.pack("<I", 5) + b"\x00" * 64}, version=3)
+        {0: fila, 1: fila},
+        count=COUNT_CELDA, stride=STRIDE_CELDA, version=3)
     textos = helpers.text_payload(
         [b"MARK-L0", b"MARK-L1", b"MARK-L2", b"MARK-L3"] + [b""] * 6)
     base = np.zeros((4, 4, 4), dtype=np.uint8)
@@ -102,7 +106,7 @@ def _documento(container: paths.Container) -> dict:
                              "why": "CP-fuentes/tokens.md; valor declarado por el pack"}]
     doc["alias_token_names"] = {"hora_local": "time"}
     doc["tokens"] = [{"name": "version", "table": TABLA_CELDA, "row": 0,
-                      "offset": 4, "type": "u32", "why": "version de la cabecera de #983 (+4), sintético del lote L"}]
+                      "offset": 4, "type": "u32", "why": "version de la cabecera de la tabla de items (+4), sintético del lote L"}]
     doc["edits"] = [{
         "table": TABLA_CELDA, "row": 2, "offset": 0, "type": "u32",
         "expect": "0", "value": "43", "when": {"time": ["600"]},
@@ -116,7 +120,7 @@ def _documento(container: paths.Container) -> dict:
     }]
     # J: el único tipo con anclaje medido en el kit.
     doc["migrate_ids"] = [{"type": "Items", "pairs": [[101, 202]]}]
-    # K: áreas declarativas sobre g1t propio y propiedad de #41.
+    # K: áreas declarativas sobre g1t propio y propiedad de la tabla de variaciones.
     img = np.zeros((2, 2, 4), dtype=np.uint8)
     img[..., :3] = (10, 20, 30)
     img[0, 0, 3] = 0
@@ -128,7 +132,7 @@ def _documento(container: paths.Container) -> dict:
         "patch_mode": "Overlay", "why": "área declarativa del lote K",
     }]
     doc["edit_map"] = [{
-        "target": TABLA_MAPA, "why": "propiedad sintética de #41",
+        "target": TABLA_MAPA, "why": "propiedad sintetica de la tabla de variaciones",
         "properties": [{"row": 2, "offset": 4, "type": "u16",
                         "expect": "100", "value": "1768",
                         "why": "mismo campo medido del lote D"}],

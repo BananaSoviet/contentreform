@@ -8,17 +8,17 @@
   "description": "Ejemplo: sustituye un texto que YA existe usando expect_sha256 (sha256 del bloque de 6 slots) en vez del texto en claro. El valor escrito es un marcador inventado, no contenido del juego.",
   "game": {
     "title": "pokopia",
-    "version": "2.0.1a",
+    "version": "3.0.0",
     "container_md5": {
-      "LD_C0_R.BIN": "358a672d506ce2b0399149ede64a6760",
-      "LI_C0_R.IDX": "7e056a097f28a62f002ad961a611edf8"
+      "LD_C0_R.BIN": "13b92e73cb22de116762d9a838a7e4a3",
+      "LI_C0_R.IDX": "4b20a3165d10e7eb672d527754a5e328"
     }
   },
   "requires": [],
   "edits": [],
   "text": [
     {
-      "table": 4650,
+      "table": 4919,
       "id": 5,
       "slot": 0,
       "expect_sha256": "4f1bac17691a8d4b7ed44ee3c0d4587f770a0cb2deb6920b01add38dd24b5813",
@@ -27,7 +27,7 @@
       "confidence": "verified"
     },
     {
-      "table": 4650,
+      "table": 4919,
       "id": 5,
       "slot": 2,
       "expect_sha256": "4f1bac17691a8d4b7ed44ee3c0d4587f770a0cb2deb6920b01add38dd24b5813",

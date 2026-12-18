@@ -9,11 +9,13 @@ import zipfile
 
 import pytest
 
-from pokopia import cli
+from pokopia import bases, cli
 from pokopia.mod import compile_payload as cp
 from pokopia.mod.f21_validate import LineMap, validate_contract
 from pokopia.mod.manifest import parse_mod
 from pokopia.mod.toml_manifest import from_toml, loads
+
+ITEM_TABLE = bases.current().item_table
 
 BASE = """id = "salida"
 version = "0.1.0"
@@ -26,7 +28,7 @@ container_md5 = {{ "LD_C0_R.BIN" = "{md5bin}", "LI_C0_R.IDX" = "{md5idx}" }}
 contract = "1"
 
 [[set]]
-table = 983
+table = {table}
 row = 63
 offset = 34
 type = "u16"
@@ -36,7 +38,7 @@ value = 2998
 
 def mod_toml(destino, *, game="2.0.1", extra="", name="mod.toml"):
     destino.mkdir(parents=True, exist_ok=True)
-    texto = BASE.format(game=game, md5bin="0" * 32, md5idx="1" * 32)
+    texto = BASE.format(game=game, md5bin="0" * 32, md5idx="1" * 32, table=ITEM_TABLE)
     texto = texto.replace('description = "contrato de salida"',
                           'description = "contrato de salida"\nwhy = "prueba del contrato"')
     if extra:
@@ -127,8 +129,9 @@ def _prepara_fuentes(tmp_path, monkeypatch):
     (contenedor / "LD_C0_R.BIN").write_bytes(b"bin-original")
     (contenedor / "LI_C0_R.IDX").write_bytes(b"idx-original")
     fuente = tmp_path / "fuente"
-    mod_toml(fuente, extra='\n[[edits]]\ntable = 983\nrow = 63\noffset = 34\n'
-             'type = "u16"\nexpect = "0"\nvalue = 2\nwhy = "celda sintetica 983/63"\n')
+    mod_toml(fuente, extra='\n[[edits]]\ntable = %d\nrow = 63\noffset = 34\n'
+             'type = "u16"\nexpect = "0"\nvalue = 2\nwhy = "celda sintetica %d/63"\n'
+             % (ITEM_TABLE, ITEM_TABLE))
 
     originales = {"LD_C0_R.BIN": b"bin-original", "LI_C0_R.IDX": b"idx-original"}
 
@@ -136,7 +139,7 @@ def _prepara_fuentes(tmp_path, monkeypatch):
         for nombre, datos in originales.items():
             with open(os.path.join(copia, nombre), "wb") as fh:
                 fh.write(datos + b"-editado")
-        return {"ok": True, "written": True, "tables": [{"table": 983}],
+        return {"ok": True, "written": True, "tables": [{"table": ITEM_TABLE}],
                 "issues": [], "cambios": []}
 
     monkeypatch.setattr(cp, "apply_mod", falso_apply)
@@ -165,7 +168,7 @@ def test_compila_payload_real_es_reproducible(tmp_path, monkeypatch):
                 hashlib.sha256(originales["LD_C0_R.BIN"]).hexdigest()
             assert entradas["LI_C0_R.IDX"]["file"] == "payload/LI_C0_R.IDX"
     assert datos[0]["sha256"] == datos[1]["sha256"]
-    assert datos[0]["tables_changed"] == [983]
+    assert datos[0]["tables_changed"] == [ITEM_TABLE]
     assert datos[0]["game"] == "2.0.1"
 
 

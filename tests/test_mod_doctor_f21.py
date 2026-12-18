@@ -12,8 +12,13 @@ import zipfile
 
 import pytest
 
+from pokopia import bases
 from pokopia.cli import main
 
+_B = bases.current()
+TABLE = _B.item_table
+COUNT = _B.item_count
+STRIDE = _B.item_stride
 DUMP = os.environ.get("PKP_ROMFS")
 
 BASE = """id = "{ident}"
@@ -28,7 +33,7 @@ mod_format = 1
 
 SETS = """
 [[set]]
-table = 983
+table = {table}
 row = {fila}
 offset = {offset}
 type = "u16"
@@ -47,7 +52,7 @@ def paquete(tmp_path, ident, nombre, extra="", md5bin="0" * 32, md5idx="1" * 32)
 
 
 def celda(fila=63, offset=34, valor=2998):
-    return SETS.format(fila=fila, offset=offset, valor=valor)
+    return SETS.format(fila=fila, offset=offset, valor=valor, table=TABLE)
 
 
 @pytest.fixture(autouse=True)
@@ -62,7 +67,7 @@ def test_1_doctor_nombra_mod_y_tabla(tmp_path, capsys):
     salida = capsys.readouterr().out
     assert "FALLO" in salida
     assert "m7-malo" in salida
-    assert "#983 fila 63 +67" in salida, salida
+    assert f"#{TABLE} fila 63 +67" in salida, salida
     assert "cruza el stride" in salida
     assert "resultado: FALLIDO (1 fallo(s)" in salida
 
@@ -79,8 +84,8 @@ def test_3_celda_fuera_de_rango_nombra_la_tabla(tmp_path, capsys):
     paquete(tmp_path, "m7-fuera", "fuera de rango", celda(fila=99999))
     assert main(["mod", "doctor", str(tmp_path / "m7-fuera")]) == 1
     salida = capsys.readouterr().out
-    assert "#983 fila 99999 +34" in salida
-    assert "fuera de rango (0..4599)" in salida
+    assert f"#{TABLE} fila 99999 +34" in salida
+    assert f"fuera de rango (0..{COUNT - 1})" in salida
     assert "m7-fuera" in salida
 
 
@@ -90,7 +95,7 @@ def test_4_conflicto_sin_override_nombra_los_dos_mods(tmp_path, capsys):
     assert main(["mod", "doctor", str(a), str(b)]) == 1
     salida = capsys.readouterr().out
     assert "'m7-conf-a' y 'm7-conf-b'" in salida
-    assert "#983 fila 63 +34" in salida
+    assert f"#{TABLE} fila 63 +34" in salida
     assert "sin override" in salida
 
     # Un `override` en uno de los dos lo deja de ser: no hay falso conflicto.
@@ -129,7 +134,7 @@ def test_7_tambien_lee_un_pkmod(tmp_path, capsys):
         zf.write(destino / "mod.toml", "mod.toml")
     assert main(["mod", "doctor", str(paquete_zip)]) == 1
     salida = capsys.readouterr().out
-    assert "m7-pack" in salida and "#983 fila 63 +67" in salida
+    assert "m7-pack" in salida and f"#{TABLE} fila 63 +67" in salida
 
 
 @pytest.mark.skipif(not DUMP, reason="sin PKP_ROMFS: no se mide la geometría del dump")
@@ -137,7 +142,7 @@ def test_8_geometria_contra_el_dump_real(tmp_path, capsys):
     paquete(tmp_path, "m7-real", "contra dump", celda())
     assert main(["mod", "doctor", str(tmp_path / "m7-real"), "--dump", DUMP]) == 0
     salida = capsys.readouterr().out
-    assert "count 4600, version 3, stride 68 B, payload 312864 B" in salida
+    assert f"count {COUNT}, version 3, stride {STRIDE} B, payload {64 + COUNT * STRIDE} B" in salida
     assert "resultado: sano (0 fallo(s), 0 aviso(s))" in salida
 
 

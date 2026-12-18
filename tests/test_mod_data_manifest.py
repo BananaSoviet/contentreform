@@ -12,6 +12,7 @@ import os
 import tomllib
 import zipfile
 
+from pokopia import bases
 from pokopia.cli import main
 from pokopia.mod import example, load_mod
 from pokopia.mod.manifest import LEGACY_MANIFEST, MANIFEST
@@ -21,6 +22,7 @@ from pokopia.mod.toml_manifest import carpeta_datos, dumps
 from tests import helpers
 
 PAQUETE = ".pkmod"
+ITEM_TABLE = bases.current().item_table
 
 
 def texto_manifiesto(carpeta: str) -> str:
@@ -119,13 +121,13 @@ def test_validate_acepta_data_y_sigue_rechazando_el_stride_de_f21_c2(tmp_path, c
         'authors = ["tests"]\ngame = ["2.0.1"]\ntitle = "pokopia"\n'
         'container_md5 = { "LD_C0_R.BIN" = "%s", "LI_C0_R.IDX" = "%s" }\n'
         'contract = "1"\nmod_format = 1\ndata = "payload"\n\n'
-        '[[set]]\ntable = 983\nrow = 63\noffset = %d\ntype = "u16"\nvalue = 2998\n'
+        '[[set]]\ntable = %d\nrow = 63\noffset = %d\ntype = "u16"\nvalue = 2998\n'
     )
     for nombre, offset, esperado in (("bueno", 34, 0), ("malo", 67, 1)):
         carpeta = tmp_path / nombre
         carpeta.mkdir()
         (carpeta / MANIFEST).write_text(
-            plantilla % ("0" * 32, "1" * 32, offset),
+            plantilla % ("0" * 32, "1" * 32, ITEM_TABLE, offset),
             encoding="utf-8", newline="\n")
         assert main(["mod", "validate", str(carpeta), "--no-container"]) == esperado
         salida = capsys.readouterr().out

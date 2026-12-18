@@ -8,22 +8,22 @@
   "description": "Ejemplo: escribe un texto en un slot vacio de una tabla de textos. El valor es un marcador, no contenido del juego.",
   "game": {
     "title": "pokopia",
-    "version": "2.0.1a",
+    "version": "3.0.0",
     "container_md5": {
-      "LD_C0_R.BIN": "358a672d506ce2b0399149ede64a6760",
-      "LI_C0_R.IDX": "7e056a097f28a62f002ad961a611edf8"
+      "LD_C0_R.BIN": "13b92e73cb22de116762d9a838a7e4a3",
+      "LI_C0_R.IDX": "4b20a3165d10e7eb672d527754a5e328"
     }
   },
   "requires": [],
   "edits": [],
   "text": [
     {
-      "table": 4650,
-      "id": 131,
+      "table": 4919,
+      "id": 161,
       "slot": 0,
       "expect": "",
       "value": "MOD-TEXT-1",
-      "why": "slot 0 (singular) del bloque 6*(id-4); este id tiene el bloque vacio en este build (medido)",
+      "why": "slot 0 (singular) del bloque 6*(id-4); este id (161) tiene el bloque vacio en 3.0.0 (medido)",
       "confidence": "verified"
     }
   ],

@@ -1,7 +1,8 @@
 """M9 · F21 §2: `pkp mod unpack` extrae y `--diff` nombra celdas.
 
-Contenedor sintético: tabla #983 real del registro (count 4600, stride 68),
-con la celda base `0x0e6a` en fila 63 +34. El dump nunca se abre para escribir.
+Contenedor sintético: tabla de items de la base activa (2.0.1a: #983, 4600×68;
+3.0.0: #1097, 6000×56), con la celda base `0x0e6a` en fila 63 +34.
+El dump nunca se abre para escribir.
 """
 
 from __future__ import annotations
@@ -13,13 +14,19 @@ import zipfile
 
 import pytest
 
+from pokopia import bases
 from pokopia.cli import main
 
 from tests import helpers
 
+_B = bases.current()
+TABLE = _B.item_table
+COUNT = _B.item_count
+STRIDE = _B.item_stride
+
 ANTES = 0x0E6A
 DESPUES = 0x0BB6
-LINEA = "#983 fila 63 +34 0x0e6a → 0x0bb6"
+LINEA = f"#{TABLE} fila 63 +34 0x0e6a → 0x0bb6"
 
 BASE = """id = "m9-demo"
 version = "0.1.0"
@@ -34,7 +41,7 @@ container_md5 = { "LD_C0_R.BIN" = "00000000000000000000000000000000", "LI_C0_R.I
 
 SET = """
 [[set]]
-table = 983
+table = {table}
 row = 63
 offset = 34
 type = "u16"
@@ -50,15 +57,17 @@ type = "u16"
 
 @pytest.fixture
 def dump(tmp_path):
-    fila = bytearray(68)
+    fila = bytearray(STRIDE)
     struct.pack_into("<H", fila, 34, ANTES)
-    payload = helpers.records_payload({63: bytes(fila)}, count=4600, stride=68,
+    payload = helpers.records_payload({63: bytes(fila)}, count=COUNT, stride=STRIDE,
                                       version=3)
-    return helpers.make_container(str(tmp_path / "dump"), {983: payload},
-                                  entries=984)
+    return helpers.make_container(str(tmp_path / "dump"), {TABLE: payload},
+                                  entries=TABLE + 1)
 
 
-def paquete(tmp_path, contenido=SET.format(value=DESPUES), extra=None):
+def paquete(tmp_path, contenido=None, extra=None):
+    if contenido is None:
+        contenido = SET.format(value=DESPUES, table=TABLE)
     ruta = tmp_path / "demo.pkmod"
     with zipfile.ZipFile(ruta, "w", zipfile.ZIP_DEFLATED) as zf:
         zf.writestr("mod.toml", BASE + contenido)
@@ -108,7 +117,7 @@ def test_2_diff_usa_el_formato_del_spec(tmp_path, dump, capsys):
 
 def test_3_celda_igual_no_aparece_en_el_diff(tmp_path, dump, capsys):
     destino = tmp_path / "salida-igual"
-    assert main(["mod", "unpack", paquete(tmp_path, SET.format(value=ANTES)),
+    assert main(["mod", "unpack", paquete(tmp_path, SET.format(value=ANTES, table=TABLE)),
                  "-o", str(destino), "--diff", dump.dir]) == 0
     salida = capsys.readouterr().out
     assert "diff: 0 celda(s) cambiada(s) de 1 declarada(s)" in salida
@@ -128,14 +137,14 @@ def test_4_diff_rechaza_destino_dentro_del_dump(tmp_path, dump, capsys):
 def test_5_campo_por_nombre_con_esquema(tmp_path, dump, capsys):
     contenido = """
 [[set]]
-table = 983
+table = %d
 row = 63
 field = "nameIndex"
 type = "u16"
 value = {value}
-""".format(value=DESPUES)
+""".format(value=DESPUES) % TABLE
     assert main(["mod", "unpack", paquete(tmp_path, contenido,
-                 {"tables/983.toml": ESQUEMA}),
+                 {"tables/%d.toml" % TABLE: ESQUEMA}),
                  "-o", str(tmp_path / "salida-campo"), "--diff", dump.dir]) == 0
     assert LINEA in capsys.readouterr().out
 
@@ -143,14 +152,14 @@ value = {value}
 def test_6_legacy_edits_tambien_se_difiere(tmp_path, dump, capsys):
     contenido = """
 [[edits]]
-table = 983
+table = %d
 row = 63
 offset = 34
 type = "u16"
 expect = 3738
 value = 2998
 why = "regresion del formato anterior"
-"""
+""" % TABLE
     assert main(["mod", "unpack", paquete(tmp_path, contenido),
                  "-o", str(tmp_path / "salida-legacy"), "--diff", dump.dir]) == 0
     assert LINEA in capsys.readouterr().out
@@ -158,7 +167,7 @@ why = "regresion del formato anterior"
 
 def test_7_celda_fuera_de_rango_no_escribe(tmp_path, dump, capsys):
     destino = tmp_path / "salida-mala"
-    contenido = SET.format(value=DESPUES).replace("row = 63", "row = 99999")
+    contenido = SET.format(value=DESPUES, table=TABLE).replace("row = 63", "row = 99999")
     assert main(["mod", "unpack", paquete(tmp_path, contenido), "-o", str(destino),
                  "--diff", dump.dir]) == 1
     error = capsys.readouterr().err

@@ -8,16 +8,16 @@
   "description": "Vehiculo de la prueba A2 de docs/PRUEBAS-DE-EDU.md: cambia un u16 de la fila que el objeto del hueco 0 resuelve. Se expresa por tabla, fila y offset; sin contenido del juego.",
   "game": {
     "title": "pokopia",
-    "version": "2.0.1a",
+    "version": "3.0.0",
     "container_md5": {
-      "LD_C0_R.BIN": "358a672d506ce2b0399149ede64a6760",
-      "LI_C0_R.IDX": "7e056a097f28a62f002ad961a611edf8"
+      "LD_C0_R.BIN": "13b92e73cb22de116762d9a838a7e4a3",
+      "LI_C0_R.IDX": "4b20a3165d10e7eb672d527754a5e328"
     }
   },
   "requires": [],
   "edits": [
     {
-      "table": 983,
+      "table": 1097,
       "row": 63,
       "offset": 34,
       "type": "u16",

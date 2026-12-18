@@ -25,7 +25,7 @@ import os
 
 import pytest
 
-from pokopia import paths, tables
+from pokopia import bases, paths, tables
 from pokopia.cli import main
 from pokopia.container import read_container, unpack_entry
 from pokopia.mod import load_mod
@@ -39,6 +39,10 @@ EJEMPLO = os.path.join(RAIZ, "ejemplos", "b3-texto-nuevo")
 #: Fila de `#983` del objeto del hueco 0 del inventario de la partida de
 #: referencia (id de objeto 63, docs/SPEC-NAMES.md 9). Solo el numero.
 FILA_ITEM = 63
+_B = bases.current()
+ITEM_TABLE = _B.item_table
+ITEM_STRIDE = _B.item_stride
+NAMES_TABLE = _B.text_names_start + 5
 #: Mascara de slots no vacios de un id con nombre en `#4650` (SPEC-NAMES.md 6.1).
 MASCARA_ES = (True, False, True, True, False, True)
 
@@ -56,18 +60,18 @@ def _view() -> ContainerView:
 
 
 def _bloque(view: ContainerView, text_id: int):
-    spec = tables.get(4650)
+    spec = tables.get(NAMES_TABLE)
     assert spec is not None
-    payload = view.payload(4650)
+    payload = view.payload(NAMES_TABLE)
     slots, _ = tables.parse_pool(spec, payload)
     return spec, slots, tables.block_slots(spec, slots, text_id)
 
 
 def _id_de_texto_del_objeto(view: ContainerView, fila: int) -> int:
     """`#983 fila i` -> `+34` u16 -> id de texto `+3` (SPEC-NAMES.md 6.3)."""
-    spec = tables.get(983)
+    spec = tables.get(ITEM_TABLE)
     assert spec is not None
-    fila_bytes = tables.read_row(spec, view.payload(983), fila)
+    fila_bytes = tables.read_row(spec, view.payload(ITEM_TABLE), fila)
     return int.from_bytes(fila_bytes[34:36], "little") + 3
 
 
@@ -130,7 +134,7 @@ def test_el_ensayo_cambia_solo_lo_declarado_y_crece_lo_escrito():
     check = verify_plan(plan, view)
     assert check["ok"], check["errors"]
 
-    info = check["tables"][4650]
+    info = check["tables"][NAMES_TABLE]
     text_id = _id_de_texto_del_objeto(view, FILA_ITEM)
     spec, slots, _bloque_bytes = _bloque(view, text_id)
     base = tables.SLOTS_PER_BLOCK * (text_id - tables.TEXT_FIRST_ID)

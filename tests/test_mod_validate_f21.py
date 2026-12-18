@@ -10,10 +10,15 @@ import json
 import os
 import re
 
+from pokopia import bases
 from pokopia.cli import main, print_validate_report
 from pokopia.mod.errors import Report
 from pokopia.mod.f21_validate import LineMap, validate_contract
 from pokopia.mod import load_mod
+
+_B = bases.current()
+TABLE = _B.item_table
+COUNT = _B.item_count
 
 BASE_TOML = """id = "m5"
 version = "0.1.0"
@@ -26,7 +31,7 @@ contract = "1"
 mod_format = 1
 
 [[set]]
-table = 983
+table = {table}
 row = 63
 offset = {offset}
 type = "u16"
@@ -39,7 +44,7 @@ def paquete(tmp_path, nombre, *, offset=34, contract="1", build="2.0.1",
     destino = tmp_path / nombre
     destino.mkdir()
     texto = BASE_TOML.format(offset=offset, contract=contract, build=build,
-                             md5bin=md5bin, md5idx=md5idx)
+                             md5bin=md5bin, md5idx=md5idx, table=TABLE)
     texto = texto.replace('contract = "1"', 'contract = "%s"' % contract)
     texto = texto.replace('game = ["2.0.1"]', 'game = ["%s"]' % build)
     (destino / "mod.toml").write_text(texto, encoding="utf-8", newline="\n")
@@ -110,14 +115,15 @@ def test_5_orden_de_f21_y_un_error_por_tipo(tmp_path):
     (destino / "data").mkdir()
     (destino / "data" / "LD_C0_R.BIN").write_bytes(b"x")
     (destino / "tables").mkdir()
-    (destino / "tables" / "983.toml").write_text(
-        "id = 983\ncount = 4600\nstride = 4\n", encoding="utf-8", newline="\n")
+    (destino / "tables" / ("%d.toml" % TABLE)).write_text(
+        "id = %d\ncount = %d\nstride = 4\n" % (TABLE, COUNT),
+        encoding="utf-8", newline="\n")
     # Dos sets malos, dos adds malos y un texto fuera de rango: solo el
     # primero de cada tipo debe aparecer.
     with (destino / "mod.toml").open("a", encoding="utf-8", newline="\n") as fh:
-        fh.write('[[set]]\ntable = 983\nrow = 63\noffset = 68\ntype = "u16"\nvalue = 1\n')
-        fh.write('[[add]]\ntable = 983\ncopy_from = 9999\nwhy = "x"\n')
-        fh.write('[[add]]\ntable = 983\ncopy_from = 9998\nwhy = "x"\n')
+        fh.write('[[set]]\ntable = %d\nrow = 63\noffset = 68\ntype = "u16"\nvalue = 1\n' % TABLE)
+        fh.write('[[add]]\ntable = %d\ncopy_from = 9999\nwhy = "x"\n' % TABLE)
+        fh.write('[[add]]\ntable = %d\ncopy_from = 9998\nwhy = "x"\n' % TABLE)
         fh.write('[[text]]\nid = 9999\nlangs = ["es"]\n')
 
     mod = load_mod(str(destino))

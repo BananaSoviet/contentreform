@@ -7,6 +7,8 @@ no está configurado, con el mismo criterio que `test_container_roundtrip.py`.
 Fuentes medidas: `wiki/pokopia/TEXTO-LARGO.md` del vault §esquema y
 §nueve idiomas, `especialidades.md` §familia `#5077`–`#5085`, y el criterio
 estricto de `informes/censo-enchufes/probes/t_2097af8d/medir_capas.py`.
+En 3.0.0 el diálogo medido es `#3456`–`#3464` (391 filas, 371 con texto) y la
+familia 64×33 de especialidades no reaparece: se salta declarado, sin inventar.
 """
 
 from __future__ import annotations
@@ -17,7 +19,7 @@ import struct
 
 import pytest
 
-from pokopia import paths
+from pokopia import bases, paths
 from pokopia.container import read_container, unpack_entry
 from pokopia.tables import textpool
 
@@ -27,10 +29,33 @@ BIN = os.path.join(ROM, paths.BIN_NAME)
 HAY_DUMP = os.path.isfile(IDX) and os.path.isfile(BIN)
 necesita_dump = pytest.mark.skipif(not HAY_DUMP, reason="sin dump del juego")
 
-FAMILIA_DIALOGO = tuple(range(3250, 3259))
-DIALOGO_CITADO = (2238, 2400, 4533, 5154, 5172, 5181, 5190, 1910, 1913)
-FAMILIA_ESPECIALIDAD = tuple(range(5077, 5086))
-SHA3255 = "ba78c5d5380187d26e631f70e5b3eaf50141449ac626a6b29aad35ff78cd755f"
+_B = bases.current()
+if _B.name == "3.0.0":
+    FAMILIA_DIALOGO = tuple(range(3456, 3465))
+    DIALOGO_NE = 371
+    DIALOGO_SHA_IDX = 3461
+    SHA_DIALOGO = "0d896dbd5d0c70684aebb229800d07e43d365655a5c8f5aec070d8cd1fe1ad8a"
+    DIALOGO_CITADO = (2238, 2400, 4533, 5154, 5172, 5181, 5190)
+    MACRO_ALL5 = 5436
+    FAMILIA_ESPECIALIDAD = ()
+    ESPERADO_MACROS = {
+        2530: {"$cname(": 36},
+        5454: {"$cname(": 16},
+        5436: {"$cname(": 21, "$hatname(": 5},
+    }
+else:
+    FAMILIA_DIALOGO = tuple(range(3250, 3259))
+    DIALOGO_NE = 370
+    DIALOGO_SHA_IDX = 3255
+    SHA_DIALOGO = "ba78c5d5380187d26e631f70e5b3eaf50141449ac626a6b29aad35ff78cd755f"
+    DIALOGO_CITADO = (2238, 2400, 4533, 5154, 5172, 5181, 5190, 1910, 1913)
+    MACRO_ALL5 = 5154
+    FAMILIA_ESPECIALIDAD = tuple(range(5077, 5086))
+    ESPERADO_MACROS = {
+        5154: {"$cname(": 16},
+        5172: {"$cname(": 15},
+        5190: {"$cname(": 95, "$hatname(": 21},
+    }
 
 
 def tabla_sintetica(textos: list[bytes], cola: int = 0) -> bytes:
@@ -127,9 +152,9 @@ def test_familia_de_dialogo_3250_3258(contenedor):
         assert textpool.validar(tabla, blob) == []
         assert (tabla.count, tabla.version) == (391, 2)
         assert len(tabla.slots(blob)) == 391
-        assert sum(1 for s in tabla.slots(blob) if s) == 370
-    es = unpack_entry(data, entries[3255])
-    assert hashlib.sha256(es).hexdigest() == SHA3255
+        assert sum(1 for s in tabla.slots(blob) if s) == DIALOGO_NE
+    es = unpack_entry(data, entries[DIALOGO_SHA_IDX])
+    assert hashlib.sha256(es).hexdigest() == SHA_DIALOGO
 
 
 @necesita_dump
@@ -140,14 +165,16 @@ def test_dialogo_citado_en_el_vault_tiene_macros(contenedor):
         tabla = textpool.es_tabla(blob, index=indice)
         assert tabla is not None, "entrada #%d no cuadra" % indice
         assert textpool.validar(tabla, blob) == []
-    es5154 = unpack_entry(data, entries[5154])
-    t5154 = textpool.parse(5154, es5154)
+    es5154 = unpack_entry(data, entries[MACRO_ALL5])
+    t5154 = textpool.parse(MACRO_ALL5, es5154)
     conteos = textpool.contar_macros(
         t5154, es5154, ("$spwname(", "$spwfull(", "$hatname(", "$cname(", "$ifull("))
     assert all(conteos[k] > 0 for k in conteos)
 
 
 @necesita_dump
+@pytest.mark.skipif(_B.name != "2.0.1a",
+                    reason="la familia 64×33 de 2.0.1a (#5077–#5085) no reaparece en 3.0.0; sin equivalencia medida")
 def test_familia_de_nombres_de_especialidad(contenedor):
     entries, data = contenedor
     for indice in FAMILIA_ESPECIALIDAD:
@@ -161,14 +188,9 @@ def test_familia_de_nombres_de_especialidad(contenedor):
 
 @necesita_dump
 def test_contar_macros_reproduce_valores_del_informe(contenedor):
-    """Los cuatro recuentos documentados en §3.2 salen del helper del kit."""
+    """Los recuentos medidos en la base activa salen del helper del kit."""
     entries, data = contenedor
-    esperado = {
-        5154: {"$cname(": 16},
-        5172: {"$cname(": 15},
-        5190: {"$cname(": 95, "$hatname(": 21},
-    }
-    for indice, valores in esperado.items():
+    for indice, valores in ESPERADO_MACROS.items():
         blob = unpack_entry(data, entries[indice])
         tabla = textpool.parse(indice, blob)
         assert textpool.contar_macros(tabla, blob, tuple(valores)) == valores

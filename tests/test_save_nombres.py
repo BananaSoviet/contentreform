@@ -38,14 +38,15 @@ if os.path.dirname(os.path.abspath(__file__)) not in sys.path:
 
 import save_fixture as fx  # noqa: E402
 from pokopia import nombres as N  # noqa: E402
-from pokopia import paths, tables  # noqa: E402
+from pokopia import bases, paths, tables  # noqa: E402
 from pokopia.cli import main as cli_main  # noqa: E402
 
 from tests import helpers  # noqa: E402
 
-ITEM_TABLE = 983
-NAME_TABLE_ES = 4650
-NAME_TABLE_EN = 4646
+_B = bases.current()
+ITEM_TABLE = _B.item_table
+NAME_TABLE_ES = _B.text_names_start + 5
+NAME_TABLE_EN = _B.text_names_start + 1
 ROWS = 8
 TEXT_COUNT = 10          # ids de texto 4..13 -> 10 bloques de 6 = 60 slots necesarios
 SLOTS = 30               # solo 5 bloques completos: el resto queda truncado
@@ -377,7 +378,7 @@ def test_vectores_de_la_spec(clave):
 
 
 @necesita_dump
-def test_recorrer_las_4600_filas_no_falla():
+def test_recorrer_todas_las_filas_no_falla():
     """Un indice por ejecucion: 4.600 filas resueltas en memoria, sin excepciones."""
     indice = N.NameIndex.desde_contenedor(None, language="es")
     assert indice.text_spec.index == NAME_TABLE_ES

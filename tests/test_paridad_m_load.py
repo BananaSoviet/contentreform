@@ -9,7 +9,7 @@ from __future__ import annotations
 import os
 import zipfile
 
-from pokopia import paths, tables
+from pokopia import bases, paths, tables
 from pokopia.mod.apply import apply_mod
 from pokopia.mod.errors import Report
 from pokopia.mod.load import (DEFAULT_LEVEL, LEVELS, expansiones_locale,
@@ -22,6 +22,11 @@ from tests import helpers
 
 IDX = 1
 OTRO = 2
+_B = bases.current()
+ITEM = _B.item_table
+ES = _B.text_names_start + 5
+EN = _B.text_names_start + 1
+DE = _B.text_names_start + 4
 
 
 def _doc(**cambios) -> dict:
@@ -119,31 +124,31 @@ def test_target_no_es_ruta_de_maquina():
                  "payload\\..\\dato.bin", "romfs/assets"):
         _, rep = _parse(_doc(Target=malo))
         assert any(i.code == "load.target" for i in rep.errors), malo
-    loads, rep = _parse(_doc(Target="#983"), _doc(Target=0))
-    assert rep.ok and [x.target for x in loads] == [983, 0]
+    loads, rep = _parse(_doc(Target=f"#{ITEM}"), _doc(Target=0))
+    assert rep.ok and [x.target for x in loads] == [ITEM, 0]
 
 
 def test_target_locale_sobre_familias_medidas():
-    assert tables.get(4650).language == "es"
-    assert tables.get(4646).language == "en"
-    es, rep = _parse(_doc(Target="#4650", TargetLocale="es"))
+    assert tables.get(ES).language == "es"
+    assert tables.get(EN).language == "en"
+    es, rep = _parse(_doc(Target=f"#{ES}", TargetLocale="es"))
     assert rep.ok
-    assert expansiones_locale(es[0]) == ((4650, "es"),)
-    todos, rep = _parse(_doc(Target="#4650"))
+    assert expansiones_locale(es[0]) == ((ES, "es"),)
+    todos, rep = _parse(_doc(Target=f"#{ES}"))
     assert rep.ok
     exp = expansiones_locale(todos[0])
-    assert len(exp) == 9 and exp[4] == (4649, "de")
+    assert len(exp) == 9 and exp[4] == (DE, "de")
     assert {code for _, code in exp} == set(tables.NAMES_LANGS)
-    _, rep2 = _parse(_doc(Target="#4650", TargetLocale="fr-FR"))
+    _, rep2 = _parse(_doc(Target=f"#{ES}", TargetLocale="fr-FR"))
     assert any(i.code == "load.locale" for i in rep2.errors)
-    _, rep3 = _parse(_doc(Target="#4650", TargetLocale=""))
+    _, rep3 = _parse(_doc(Target=f"#{ES}", TargetLocale=""))
     assert any(i.code == "load.locale.base" for i in rep3.errors)
-    _, rep4 = _parse(_doc(Target="#4650", TargetLocale="jp"))
+    _, rep4 = _parse(_doc(Target=f"#{ES}", TargetLocale="jp"))
     assert any(i.code == "load.locale.match" for i in rep4.errors)
-    _, rep5 = _parse(_doc(Target="#983", TargetLocale="es"))
+    _, rep5 = _parse(_doc(Target=f"#{ITEM}", TargetLocale="es"))
     assert any(i.code == "load.locale" for i in rep5.errors)
-    carga, rep6 = _parse(_doc(Target="#983", TargetLocale=""))
-    assert rep6.ok and expansiones_locale(carga[0]) == ((983, ""),)
+    carga, rep6 = _parse(_doc(Target=f"#{ITEM}", TargetLocale=""))
+    assert rep6.ok and expansiones_locale(carga[0]) == ((ITEM, ""),)
 
 
 def _mundo(tmp_path):

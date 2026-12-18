@@ -8,7 +8,7 @@ import os
 
 import pytest
 
-from pokopia import paths
+from pokopia import bases, paths
 from pokopia.mod import load_mod, validate
 from pokopia.mod.errors import ModError
 
@@ -18,6 +18,9 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EJEMPLOS = os.path.join(RAIZ, "ejemplos")
 HAY_DUMP = os.path.isfile(os.path.join(paths.configured_romfs(), paths.IDX_NAME))
 necesita_dump = pytest.mark.skipif(not HAY_DUMP, reason="sin dump del juego")
+_B = bases.current()
+ITEM = _B.item_table
+COUNT = _B.item_count
 
 
 # --------------------------------------------------------------------------
@@ -27,9 +30,9 @@ necesita_dump = pytest.mark.skipif(not HAY_DUMP, reason="sin dump del juego")
 def _mod_minimo() -> dict:
     return {
         "mod_format": 1, "name": "m", "version": "0.1.0", "authors": ["t"],
-        "game": {"title": "pokopia", "version": "2.0.1a",
+        "game": {"title": "pokopia", "version": "2.0.1",
                  "container_md5": {"LD_C0_R.BIN": "0" * 32, "LI_C0_R.IDX": "1" * 32}},
-        "edits": [{"table": 983, "row": 1, "offset": 34, "type": "u16",
+        "edits": [{"table": ITEM, "row": 1, "offset": 34, "type": "u16",
                    "expect": "1", "value": "2", "why": "x"}],
     }
 
@@ -83,14 +86,14 @@ def test_tipo_desconocido(tmp_path):
 
 def test_offsetylen_se_sale_del_stride(tmp_path):
     doc = _mod_minimo()
-    doc["edits"][0]["offset"] = 67           # 67 + 2 > 68
+    doc["edits"][0]["offset"] = 67           # 67 + 2 > stride (68 en 2.0.1a, 56 en 3.0.0)
     ok, issues = _validar(doc, tmp_path)
     assert not ok and any("se sale del stride" in i for i in issues)
 
 
 def test_fila_fuera_de_rango(tmp_path):
     doc = _mod_minimo()
-    doc["edits"][0]["row"] = 4600
+    doc["edits"][0]["row"] = COUNT
     ok, issues = _validar(doc, tmp_path)
     assert not ok and any("fuera de rango" in i for i in issues)
 

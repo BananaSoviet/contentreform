@@ -5,13 +5,13 @@
   "authors": [
     "worker (tarjeta t_eb6bb7fd)"
   ],
-  "description": "F19-C3: añade una fila a #983 clonando la fila 4001 y le da texto propio en jp con el id 3001. Texto inventado para la prueba; no contiene texto del juego.",
+  "description": "F19-C3: anade una fila a #1097 (3.0.0, 6000 filas) clonando la fila 4001 y le da texto propio con el id nuevo 4001. Texto inventado para la prueba; no contiene texto del juego.",
   "game": {
     "title": "pokopia",
-    "version": "2.0.1a",
+    "version": "3.0.0",
     "container_md5": {
-      "LD_C0_R.BIN": "358a672d506ce2b0399149ede64a6760",
-      "LI_C0_R.IDX": "7e056a097f28a62f002ad961a611edf8"
+      "LD_C0_R.BIN": "13b92e73cb22de116762d9a838a7e4a3",
+      "LI_C0_R.IDX": "4b20a3165d10e7eb672d527754a5e328"
     }
   },
   "requires": [],
@@ -20,21 +20,24 @@
   "files": [],
   "add": [
     {
-      "table": 983,
+      "table": 1097,
       "copy_from": 4001,
-      "why": "Fila nueva 4600: clon de la fila 4001 para que el motor reciba una fila completa; el nameIndex se reescribe en `copy`."
+      "why": "Fila nueva 6000: clon de la fila 4001 para que el motor reciba una fila completa; el nameIndex se reescribe en `copy`."
     }
   ],
   "copy": [
     {
-      "table": 983,
-      "row": 4600,
+      "table": 1097,
+      "row": 6000,
       "source_id": 4,
-      "new_id": 3001,
-      "langs": ["jp", "es"],
+      "new_id": 4001,
+      "langs": [
+        "jp",
+        "es"
+      ],
       "singular": "BANCO M3 PRUEBA",
       "plural": "BANCOS M3 PRUEBA",
-      "why": "Clona el bloque de 6 slots del id 4 (tiene solo el singular) al id nuevo 3001 en las 9 tablas; escribe jp y es, y apunta el nameIndex de la fila nueva a 3001-3=2998 (SPEC-NAMES 6.3). El es se a\u00f1ade para el banco: Edu juega en espa\u00f1ol y sin \u00e9l el hueco sale sin nombre."
+      "why": "Clona el bloque de 6 slots del id 4 (tiene solo el singular) al id nuevo 4001 en las 9 tablas; escribe jp y es, y apunta el nameIndex de la fila nueva a 4001-3=3998 (SPEC-NAMES 6.3). El es se anade para el banco: Edu juega en espanol y sin el el hueco sale sin nombre."
     }
   ]
 }

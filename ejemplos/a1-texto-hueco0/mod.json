@@ -8,26 +8,26 @@
   "description": "Vehiculo de la prueba A1 de docs/PRUEBAS-DE-EDU.md: escribe un marcador en el texto que pinta el objeto del hueco 0 del inventario. Identifica el bloque por sha256, sin contenido del juego en el manifiesto.",
   "game": {
     "title": "pokopia",
-    "version": "2.0.1a",
+    "version": "3.0.0",
     "container_md5": {
-      "LD_C0_R.BIN": "358a672d506ce2b0399149ede64a6760",
-      "LI_C0_R.IDX": "7e056a097f28a62f002ad961a611edf8"
+      "LD_C0_R.BIN": "13b92e73cb22de116762d9a838a7e4a3",
+      "LI_C0_R.IDX": "4b20a3165d10e7eb672d527754a5e328"
     }
   },
   "requires": [],
   "edits": [],
   "text": [
     {
-      "table": 4650,
+      "table": 4919,
       "id": 2284,
       "slot": 0,
       "expect_sha256": "e300dd4bbc5c2c12b6846e9b5ab1f35caa3e07ba18ea28a6d4b21a2e6980cb29",
       "value": "MOD-PRUEBA",
-      "why": "slot 0 (singular) del bloque 6*(id-4) = 13680..13685. Cadena medida: save hueco 0 -> id 63 -> #983 fila 63 -> +34 = 2281 -> id de texto 2281+3 = 2284. El expect_sha256 identifica el bloque de 46 B de este build sin escribir su contenido (docs/MOD-FORMAT.md 3.1).",
+      "why": "slot 0 (singular) del bloque 6*(id-4) = 13680..13685. Cadena medida: save hueco 0 -> id 63 -> #1097 fila 63 -> +34 = 2281 -> id de texto 2281+3 = 2284. El expect_sha256 identifica el bloque de 46 B de este build sin escribir su contenido (docs/MOD-FORMAT.md 3.1).",
       "confidence": "verified"
     },
     {
-      "table": 4650,
+      "table": 4919,
       "id": 2284,
       "slot": 2,
       "expect_sha256": "e300dd4bbc5c2c12b6846e9b5ab1f35caa3e07ba18ea28a6d4b21a2e6980cb29",
@@ -36,7 +36,7 @@
       "confidence": "verified"
     },
     {
-      "table": 4650,
+      "table": 4919,
       "id": 2284,
       "slot": 3,
       "expect_sha256": "e300dd4bbc5c2c12b6846e9b5ab1f35caa3e07ba18ea28a6d4b21a2e6980cb29",
@@ -45,7 +45,7 @@
       "confidence": "verified"
     },
     {
-      "table": 4650,
+      "table": 4919,
       "id": 2284,
       "slot": 5,
       "expect_sha256": "e300dd4bbc5c2c12b6846e9b5ab1f35caa3e07ba18ea28a6d4b21a2e6980cb29",
