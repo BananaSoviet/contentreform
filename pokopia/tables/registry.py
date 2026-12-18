@@ -165,22 +165,19 @@ SINGULAR_SLOT = 0
 PLURAL_SLOT = 2
 
 
-_identificado = False
-
-
-def activate(name: str, identificado: bool = False) -> None:
+def activate(name: str, identificado: bool | None = None) -> None:
     """Activa una base: sustituye las tablas conocidas y sincroniza lectores.
 
     `TABLES` se muta en sitio para que las referencias ya importadas sigan
     apuntando al mapa vivo. Los modulos que guardan ids de tabla en globals
     (`nombres`, `estructuras`) se re-sincronizan aqui (import diferido para
-    evitar ciclos).
+    evitar ciclos). `identificado` se acepta por compatibilidad: solo los
+    contenedores que se identifican como una base conocida llaman aqui; un
+    contenedor sintetico no identificado conserva la base activa.
     """
     import sys
     from .. import bases
 
-    global _identificado
-    _identificado = _identificado or identificado
     spec = bases.by_name(name)
     if name not in _BY_BASE:
         _BY_BASE[name] = _base_tables(spec)
@@ -206,23 +203,15 @@ def current_base():
 
 
 def get(index: int, base: str | None = None) -> TableSpec | None:
+    """Geometria declarada de `index` en la base activa (o en `base`).
+
+    Sin busqueda entre bases: los ids de tabla se desplazan de una base a otra
+    y el mismo numero puede existir con otra semantica (en 3.0.0, #983 es una
+    tabla de 31×48, no la de items 2.0.1a). El llamante que quiera una base
+    concreta la pide por nombre.
+    """
     if base is None:
-        spec = TABLES.get(index)
-        if spec is not None or _identificado:
-            return spec
-        # Sin contenedor identificado (p. ej. mods sinteticos de test) se
-        # admite el id de cualquier base registrada si es unico.
-        from .. import bases
-        hallado = None
-        for nombre in bases.names():
-            if nombre not in _BY_BASE:
-                _BY_BASE[nombre] = _base_tables(bases.by_name(nombre))
-            otro = _BY_BASE[nombre].get(index)
-            if otro is not None:
-                if hallado is not None:
-                    return None
-                hallado = otro
-        return hallado
+        return TABLES.get(index)
     if base not in _BY_BASE:
         from .. import bases
         _BY_BASE[base] = _base_tables(bases.by_name(base))
