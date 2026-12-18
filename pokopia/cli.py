@@ -8,6 +8,7 @@ Comandos implementados aqui:
     pkp dump <entrada> <salida>
     pkp repack <dir> [--recompress]
     pkp mod new <nombre>
+    pkp mod try <carpeta|.pkmod> [--recompia <ruta>] [--seco]
     pkp mod validate <carpeta> [--img <RomFS.img>]
     pkp mod merge <a> <b> [-o <dir>]
     pkp mod apply <carpeta> [--dry-run | --yes]
@@ -33,7 +34,9 @@ en el dump original.
 from __future__ import annotations
 
 import argparse
+import contextlib
 import hashlib
+import io
 import json
 import os
 import re
@@ -42,6 +45,7 @@ import sys
 import zipfile
 
 from . import audio, paths, tables, fdata, catalog, objdb, texcmd, g1t, anim, snd, srst
+from . import bases
 from . import estado_ahora
 from . import __version__
 from . import kidstask
@@ -73,6 +77,7 @@ from .mod import (
 )
 from .mod.manifest import ContainerView, LEGACY_MANIFEST, MANIFEST, LICENSE_SPDX
 from .mod.aoc import escribir_ini_copia
+from .mod import recompia as recompiamod
 from .mod.errors import Issue, Report
 from .mod.f21_validate import LineMap, annotate, doctor_paquetes, validate_contract
 from .mod.toml_manifest import AUTOR_PLACEHOLDER, dumps, id_problema
@@ -542,6 +547,122 @@ def cmd_mod_validate(args) -> int:
     return _salida_validate(report, args, cabecera)
 
 
+def _celdas_legibles(mod) -> str:
+    """Resumen de una linea de lo que escribe el mod (valores del autor, no del juego)."""
+    partes = []
+    for e in mod.edits:
+        partes.append("#%d fila %d +%d %s %s -> %s" % (e.table, e.row, e.offset,
+                                                       e.type, e.expect, e.value))
+    bloques: dict[tuple[int, int], list[tuple[int, str]]] = {}
+    for t in mod.texts:
+        bloques.setdefault((t.table, t.id), []).append((t.slot, t.value))
+    for (tabla, tid), pares in sorted(bloques.items()):
+        pares = sorted(pares)
+        valores = " / ".join('"%s"' % v for v in sorted({v for _, v in pares}))
+        partes.append("#%d id %d slots %s -> %s"
+                      % (tabla, tid, ",".join(str(s) for s, _ in pares), valores))
+    for h in mod.high_texts:
+        valores = " / ".join('"%s"' % v for v in (h.singular, h.plural) if v)
+        partes.append("nombres id %d langs %s -> %s"
+                      % (h.id, ",".join(h.langs), valores))
+    return "; ".join(partes) if partes else "sin celdas declaradas"
+
+
+def _validar_para_try(ruta: str, container: str) -> tuple[int, str]:
+    """Pasa `pkp mod validate` y devuelve su codigo y su salida tal cual."""
+    ns = argparse.Namespace(mod=ruta, no_expect=False, no_container=False, img=None,
+                            container=container, json=False)
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        codigo = cmd_mod_validate(ns)
+    return codigo, buf.getvalue()
+
+
+def cmd_mod_try(args) -> int:
+    """`pkp mod try`: valida, compila y deja el mod en la instalacion de Recompia."""
+    ruta = args.mod
+    recompia = recompiamod.resolver_recompia(args.recompia)
+    romfs = recompiamod.romfs_de(recompia)
+    es_paquete = os.path.isfile(ruta) and zipfile.is_zipfile(ruta)
+    if not es_paquete and not os.path.isdir(ruta):
+        raise UsageError("try necesita una carpeta con mod.toml/mod.json o un .pkmod: %s"
+                         % ruta, code="usage")
+
+    codigo, salida = _validar_para_try(ruta, romfs)
+    if codigo != 0:
+        sys.stdout.write(salida)
+        out(sys.stderr, "try: el mod no valida contra %s; no se instala nada" % romfs)
+        return EXIT_INVALID
+
+    with Origen(ruta) as origen:
+        mod = origen.leer_manifest()
+    base = bases.current().name
+    celdas = _celdas_legibles(mod)
+    seco = bool(args.seco)
+    etiqueta = "[seco] " if seco else ""
+    descripcion = " ".join((mod.description or "").split()) or "(sin descripcion)"
+    revertir = "pkp mod uninstall %s --recompia %s" % (mod.name, recompia)
+
+    if seco:
+        if es_paquete:
+            paquete = os.path.abspath(ruta)
+            linea_paquete = "%susaria el paquete: %s" % (etiqueta, paquete)
+        else:
+            salida_dir = os.path.abspath(args.out or os.path.join("build", "pkmod"))
+            paquete = os.path.join(salida_dir, "%s-%s.pkmod" % (mod.name, mod.version or "0"))
+            linea_paquete = "%scompilaria: %s" % (etiqueta, paquete)
+        plan = recompiamod.instalar_en_recompia(paquete, recompia, mod_id=mod.name, seco=True)
+        out(sys.stdout, "%svalidado: %s@%s base %s contra %s"
+            % (etiqueta, mod.name, mod.version, base, romfs))
+        out(sys.stdout, "%sceldas: %s" % (etiqueta, celdas))
+        out(sys.stdout, linea_paquete)
+        out(sys.stdout, "%sinstalaria: %s  (%s; mods/ %s)"
+            % (etiqueta, plan["destino"], plan["accion"],
+               "existe" if os.path.isdir(plan["mods_dir"]) else "no existe, se crearia"))
+        if plan["modtopia_cambia"]:
+            cambia = "order += \"%s\"; disabled -= \"%s\"" % (mod.name, mod.name)
+        else:
+            cambia = "sin cambios"
+        out(sys.stdout, "%smodtopia.toml: %s  (no se escribe nada)" % (etiqueta, cambia))
+        out(sys.stdout, "%smira en pantalla: %s" % (etiqueta, descripcion))
+        return EXIT_OK
+
+    if es_paquete:
+        paquete = os.path.abspath(ruta)
+    else:
+        compilado = compilar(ruta, salida=args.out, container_dir=romfs, work=args.work)
+        paquete = compilado["package"]
+    informe = doctor_paquetes([paquete], dump=romfs)
+    if not informe.get("ok", False):
+        for chk in informe.get("checks", []):
+            if not chk.get("ok", True) and chk.get("fatal", True):
+                out(sys.stderr, "doctor: %s: %s" % (chk.get("check"), chk.get("detail")))
+        out(sys.stderr, "try: el paquete no pasa doctor; no se instala nada")
+        return EXIT_INVALID
+    inst = recompiamod.instalar_en_recompia(paquete, recompia, mod_id=mod.name)
+    if args.json:
+        json.dump({"ok": True, "mod": mod.name, "version": mod.version, "base": base,
+                   "paquete": paquete, "revertir": revertir, **inst}, sys.stdout,
+                  indent=2, ensure_ascii=False)
+        out(sys.stdout)
+        return EXIT_OK
+    detalles = inst["accion"]
+    if inst["retirados"]:
+        detalles += "; retirados a _retirados/: %s" % ", ".join(
+            os.path.basename(x) for x in inst["retirados"])
+    out(sys.stdout, "mod: %s@%s  base %s  validado OK" % (mod.name, mod.version, base))
+    out(sys.stdout, "celdas: %s" % celdas)
+    out(sys.stdout, "instalado: %s  %d B  sha256 %s  (%s)"
+        % (inst["destino"], inst["bytes"], inst["sha256"][:12], detalles))
+    out(sys.stdout, "modtopia.toml: order = %s; disabled = %s  (%s)"
+        % (json.dumps(inst["order"], ensure_ascii=False),
+           json.dumps(inst["disabled"], ensure_ascii=False),
+           "escrito" if inst["modtopia_cambia"] else "sin cambios"))
+    out(sys.stdout, "mira en pantalla: %s" % descripcion)
+    out(sys.stdout, "revertir: %s" % revertir)
+    return EXIT_OK
+
+
 def cmd_mod_merge(args) -> int:
     result = merge_mods(args.a, args.b, args.out, name=args.name, version=args.version,
                         container_dir=args.container)
@@ -759,6 +880,24 @@ def cmd_mod_install(args) -> int:
 
 
 def cmd_mod_uninstall(args) -> int:
+    if getattr(args, "recompia", None):
+        rec = recompiamod.resolver_recompia(args.recompia)
+        res = recompiamod.desinstalar_en_recompia(args.mod, rec, dry_run=args.dry_run)
+        if args.json:
+            json.dump(res, sys.stdout, indent=2, ensure_ascii=False)
+            out(sys.stdout)
+            return EXIT_OK if res["ok"] else EXIT_INVALID
+        if not res["ok"]:
+            out(sys.stdout, "mod: %s  %s" % (res["mod"], res["motivo"]))
+            out(sys.stdout, "resultado: FALLIDO")
+            return EXIT_INVALID
+        for ret in res["retirados"]:
+            out(sys.stdout, "retirado%s: %s" % ("   [dry-run]" if res["dry_run"] else "", ret))
+        out(sys.stdout, "modtopia.toml: order = %s; disabled = %s"
+            % (json.dumps(res["order"], ensure_ascii=False),
+               json.dumps(res["disabled"], ensure_ascii=False)))
+        out(sys.stdout, "resultado: OK")
+        return EXIT_OK
     result = desinstalar(args.mod, _overlay(args), img=args.img or img_por_defecto(),
                          dry_run=args.dry_run, forzar=args.forzar,
                          permitir_sin_verificar=args.sin_verificar)
@@ -2524,6 +2663,19 @@ def build_parser() -> argparse.ArgumentParser:
                    help="RomFS.img para anotar el sha256 del original (o PKP_ROMFS_IMG)")
     p.set_defaults(func=cmd_mod_pack)
 
+    p = msub.add_parser("try", help="validar, compilar e instalar en la instalacion de Recompia",
+                        parents=[common])
+    p.add_argument("mod", help="carpeta con mod.toml/mod.json o paquete .pkmod")
+    p.add_argument("--recompia", default=None,
+                   help="carpeta de la instalacion de Recompia (o PKP_RECOMPIA)")
+    p.add_argument("--seco", "--dry-run", dest="seco", action="store_true",
+                   help="no escribe nada: dice que validaria, compilaria e instalaria")
+    p.add_argument("-o", "--out", default=None,
+                   help="carpeta del .pkmod compilado (por defecto build/pkmod)")
+    p.add_argument("--work", default=None,
+                   help="raiz de las copias temporales (por defecto build/compilados)")
+    p.set_defaults(func=cmd_mod_try)
+
     p = msub.add_parser("compile", help="ediciones declarativas -> .pkmod con payload real",
                         parents=[common])
     p.add_argument("mod", help="carpeta con mod.toml (o mod.json legado) y sus ediciones")
@@ -2568,6 +2720,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("mod", help="nombre del mod instalado")
     p.add_argument("--overlay", default=None,
                    help="carpeta del almacen de mods (o PKP_OVERLAY)")
+    p.add_argument("--recompia", default=None,
+                   help="carpeta de Recompia: quita el .pkmod de su mods/ (en vez de --overlay)")
     p.add_argument("--img", default=None,
                    help="RomFS.img con el que se verifica el original (o PKP_ROMFS_IMG)")
     p.add_argument("--dry-run", action="store_true", help="cuenta sin borrar nada")

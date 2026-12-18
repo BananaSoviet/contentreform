@@ -38,6 +38,10 @@ from .overlay import empaquetar
 #: Cadena que el backend de Recompia pasa a Modtopia (`pkp.log`: `2.0.1`).
 #: La etiqueta del dump (`2.0.1a`) deja el mod `off`; ver docs/RECOMPIA-GAME-VERSION.md.
 GAME_VERSION = "2.0.1"
+#: Version que declara el paquete segun la base del contenedor compilado. 2.0.1a
+#: se publica como `2.0.1` (es lo que Recompia informa de ese dump); 3.0.0 es la
+#: base nueva de Recompia 0.25.5 y se declara tal cual.
+GAME_VERSION_POR_BASE = {"2.0.1a": GAME_VERSION, "3.0.0": "3.0.0"}
 #: Marca del contrato de salida: distingue paquete compilado de mod declarativo.
 COMPILED_KEY = "compiled_payload"
 #: Los dos ficheros del contenedor, en el orden en que se declaran siempre.
@@ -64,6 +68,15 @@ def _ruta_segura(base: str, rel: str) -> str:
     if destino != raiz and not destino.startswith(raiz + os.sep):
         raise ModError("romfs[].file sale de la carpeta del mod: %r" % rel, code="io")
     return destino
+
+
+def _game_version_de(container_dir: str) -> str:
+    """Version que declara el `.pkmod` segun la base del contenedor (por tamano)."""
+    from .. import bases
+    encontrada = bases.detect_romfs(container_dir)
+    if encontrada is not None:
+        return GAME_VERSION_POR_BASE.get(encontrada.name, GAME_VERSION)
+    return GAME_VERSION
 
 
 def compilar(mod_dir: str, salida: str | None = None, *, container_dir: str | None = None,
@@ -122,8 +135,9 @@ def compilar(mod_dir: str, salida: str | None = None, *, container_dir: str | No
         doc = copy.deepcopy(mod.doc)
         doc[COMPILED_KEY] = True
         juego = doc.get("game")
+        juego_version = _game_version_de(contenedor.dir)
         if isinstance(juego, dict):
-            juego["version"] = GAME_VERSION
+            juego["version"] = juego_version
 
         # Los ficheros de overlay declarados por el autor viajan tal cual; los
         # dos del contenedor se regeneran siempre desde el plan aplicado.
@@ -162,7 +176,7 @@ def compilar(mod_dir: str, salida: str | None = None, *, container_dir: str | No
             "container_source": contenedor.dir,
             "container_copy": copia if keep_work else "(retirada)",
             "compiled_payload": True,
-            "game": GAME_VERSION,
+            "game": juego_version,
             "tables_changed": sorted({w["table"] for w in
                                       _tablas_de(aplicado)}),
             "edits": len(declaradas),

@@ -211,8 +211,8 @@ def test_ejemplos_del_repo_validan(carpeta):
     ruta = os.path.join(EJEMPLOS, carpeta)
     if not os.path.isdir(ruta):
         pytest.skip("no es una carpeta de mod")
-    if not os.path.isfile(os.path.join(ruta, "mod.json")):
-        pytest.skip("no lleva mod.json: no es un mod declarativo")
+    if not any(os.path.isfile(os.path.join(ruta, n)) for n in ("mod.toml", "mod.json")):
+        pytest.skip("no lleva mod.toml ni mod.json: no es un mod declarativo")
     mod = load_mod(ruta)
     cont = paths.resolve_container(None)
     rep = validate(mod, cont)
