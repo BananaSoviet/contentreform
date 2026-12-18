@@ -34,7 +34,9 @@ CONTRACT = "1"
 #: Cadena que el backend de Recompia pasa a Modtopia. Banco U1 (21-nov): con
 #: `2.0.1a` el mod sale `off`; con `2.0.1` carga. Ver RECOMPIA-GAME-VERSION.md.
 GAME_VERSION = "2.0.1"
-KNOWN_BUILDS = (GAME_VERSION,)
+#: 3.0.0 es la base nueva (Recompia 0.25.5, dump `nup_dump/base/romfs`): se
+#: acepta ademas del contrato historico `2.0.1`, que Recompia seguia leyendo.
+KNOWN_BUILDS = (GAME_VERSION, "3.0.0")
 #: Un mod declarativo NO trae el contenedor (F19-C1); un paquete compilado con
 #: `compiled_payload = true` sí: es el resultado de aplicar los edits a una
 #: copia, no una declaración que se compone al instalar (contrato de salida).

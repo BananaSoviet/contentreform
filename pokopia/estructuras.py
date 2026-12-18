@@ -25,7 +25,12 @@ from __future__ import annotations
 from typing import cast
 
 from pokopia import bases, tables
-from pokopia.mod import types as mt
+
+
+def _mt():
+    """`pokopia.mod.types` diferido: `pokopia.mod` importa este modulo."""
+    from pokopia.mod import types
+    return types
 
 #: Conjunto de tablas de la base activa (2.0.1a: #40/#41/#43/#44; 3.0.0:
 #: #44/#45/#47/#48). `tables.activate` re-sincroniza estos globals.
@@ -76,7 +81,7 @@ def _position(spec: tables.TableSpec, row: int, offset: int, size: int) -> int:
 
 
 def _size(typ: str) -> int:
-    size = mt.type_size(typ)
+    size = _mt().type_size(typ)
     if size is None:
         raise StructureError("el tipo %r no tiene tamaño fijo" % typ)
     return size
@@ -89,7 +94,7 @@ def read_property(blob: bytes, table: int, row: int, offset: int,
     _checked(spec, blob)
     size = _size(typ)
     start = _position(spec, row, offset, size)
-    return cast(int, mt.decode(typ, blob[start:start + size]))
+    return cast(int, _mt().decode(typ, blob[start:start + size]))
 
 
 def write_property(blob: bytes, table: int, row: int, offset: int, value,
@@ -102,7 +107,7 @@ def write_property(blob: bytes, table: int, row: int, offset: int, value,
     """
     spec = _spec(table)
     _checked(spec, blob)
-    data = mt.encode(typ, value)
+    data = _mt().encode(typ, value)
     start = _position(spec, row, offset, len(data))
     out = bytearray(blob)
     out[start:start + len(data)] = data
@@ -128,9 +133,9 @@ def variation_chain(item_blob: bytes, item_row: int, variations_blob: bytes,
     _checked(piece_spec, pieces_blob)
 
     start = _position(item_spec, item_row, ITEM_VARIATION_OFFSET, 2)
-    variation = cast(int, mt.decode("u16", item_blob[start:start + 2]))
+    variation = cast(int, _mt().decode("u16", item_blob[start:start + 2]))
     vstart = _position(var_spec, variation, VARIATION_PART_OFFSET, 2)
-    part = cast(int, mt.decode("u16", variations_blob[vstart:vstart + 2]))
+    part = cast(int, _mt().decode("u16", variations_blob[vstart:vstart + 2]))
     if part >= piece_spec.count:
         raise StructureError("partId %d fuera de las %d filas de #40"
                              % (part, piece_spec.count))
