@@ -189,13 +189,13 @@ def activate(name: str, identificado: bool = False) -> None:
     TABLES.update(_BY_BASE[name])
 
     nombres = sys.modules.get("pokopia.nombres")
-    if nombres is not None:
+    if nombres is not None and hasattr(nombres, "TEXT_TABLES"):
         nombres.ITEM_TABLE = spec.item_table
         nombres.TEXT_TABLES.clear()
         nombres.TEXT_TABLES.update({lang: spec.text_names_start + i
                                     for i, lang in enumerate(NAMES_LANGS)})
     estructuras = sys.modules.get("pokopia.estructuras")
-    if estructuras is not None:
+    if estructuras is not None and hasattr(estructuras, "LOTE_TABLES"):
         estructuras.ITEM_TABLE = spec.item_table
         estructuras.LOTE_TABLES = spec.lote_tables
 
