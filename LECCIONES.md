@@ -15,5 +15,9 @@ cada sesión en la que algo haya salido caro. Máximo 15 líneas: si pasa, se fu
   Lo que no se ve en el juego no está hecho.
 - 2026-12-18 · Un objeto nuevo con nombre propio rompió los nombres de los demás · Un objeto nuevo se
   añade entero (todas las propiedades de su equivalente vanilla) o no se añade.
-- 2026-12-18 · Los ejemplos de mod propuestos por el asistente no son del autor y no cuentan como
-  avance · El contenido lo elige el autor; los ejemplos son tests de aceptación.
+- 2026-12-18 · Los ejemplos de mod que no elige el autor no cuentan como avance · El contenido lo elige
+  el autor; los ejemplos son tests de aceptación.
+- 2026-12-18 · El kit estaba calibrado a 2.0.1a y la base que usa la gente pasó a 3.0.0: cambian nº de
+  entradas (12.298 → 12.897), los índices y la geometría de las tablas (`#983` 4600×68 → `#1097` 6000×56) ·
+  Confirma contra el dump que usa la gente antes de construir encima; una base nueva es un frente de
+  medición, no un detalle.
