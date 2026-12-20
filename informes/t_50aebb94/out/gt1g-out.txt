@@ -1,0 +1,83 @@
+entradas GT1G en el contenedor: 70
+parse ok: 70 rebuild identico: 70 texturas: 1245
+versiones: {'0600': 69, '4600': 1}
+header_size: [(32, 32), (64, 5), (488, 4), (328, 4), (104, 4)] platform: [('0x18', 70)] extra_size: [(0, 69), (48, 1)]
+n_tex por entrada: [(1, 32), (9, 5), (115, 4), (75, 4), (19, 4), (29, 4), (8, 4), (4, 4)] min 1 max 115 total 1245
+formatos: [('0x60 dxt1', 477), ('0x0b r32f', 283), ('0x66 bc7', 180), ('0x10 dxt1', 129), ('0x0d rgba32f', 123), ('0x0a bgra8', 20), ('0x12 dxt5', 15), ('0x63 bc4', 13), ('0x5f bc7', 5)]
+dimensiones: [('1024x512', 670), ('1x1', 426), ('512x256', 100), ('256x256', 13), ('4x4', 9), ('128x128', 7), ('512x512', 5), ('1280x720', 5), ('1024x1024', 3), ('32x32', 2), ('256x128', 2), ('16x16', 1), ('64x64', 1), ('256x512', 1)] distintas 14
+mips: [(4, 675), (1, 455), (3, 100), (7, 7), (6, 7), (8, 1)] frames: [(1, 1245)]
+truncadas: 0
+== top 10 por tamano ==
+#6182 0600 48768688 B  hdr=0x1e8 plat=0x18 extra=0  n_tex=115  md5=2175a853623e5845c61276d601c9ebb9
+#6179 0600 34480304 B  hdr=0x1e8 plat=0x18 extra=0  n_tex=115  md5=370295ea854198bfd6a9cf8914379f4c
+#6180 0600 32393392 B  hdr=0x1e8 plat=0x18 extra=0  n_tex=115  md5=96ff06f97ee711db28e43e3bb142ee35
+#6190 0600 32047696 B  hdr=0x148 plat=0x18 extra=0  n_tex=75  md5=90e373154aa6566da77157612c41813c
+#6187 0600 26114128 B  hdr=0x148 plat=0x18 extra=0  n_tex=75  md5=19c664eec18a54fc1c2e2724b9583149
+#6188 0600 25071184 B  hdr=0x148 plat=0x18 extra=0  n_tex=75  md5=baeff4241d48671650c1952fc26e66e1
+#6186 0600 12535344 B  hdr=0x68 plat=0x18 extra=0  n_tex=19  md5=8104097aede4988f1d3baa4e92b8c1ce
+#6225 0600 11844424 B  hdr=0x90 plat=0x18 extra=0  n_tex=29  md5=ddbd41993e351473a36bfbdca63097d6
+#6222 0600 10097480 B  hdr=0x90 plat=0x18 extra=0  n_tex=29  md5=3e9521792257a8eaf9817432c01436a8
+#6223 0600 9054536 B  hdr=0x90 plat=0x18 extra=0  n_tex=29  md5=ce886db163dc9602d0a9871f982a3b09
+== ejemplos de texturas de #6179 ==
+#6182 0600 48768688B n_tex=115 dims=[('1024x512', 70), ('1x1', 45)]
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+#6179 0600 34480304B n_tex=115 dims=[('1024x512', 97), ('1x1', 18)]
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+    {'fmt': '0x60', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 348160, 'data': 348160, 'padding': 0, 'trunc': False}
+    {'fmt': '0x60', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 348160, 'data': 348160, 'padding': 0, 'trunc': False}
+    {'fmt': '0x60', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 348160, 'data': 348160, 'padding': 0, 'trunc': False}
+    {'fmt': '0x60', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 348160, 'data': 348160, 'padding': 0, 'trunc': False}
+#6190 0600 32047696B n_tex=75 dims=[('1024x512', 46), ('1x1', 29)]
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+    {'fmt': '0x66', 'dim': '1024x512', 'mips': 4, 'frames': 1, 'chain': 696320, 'data': 696320, 'padding': 0, 'trunc': False}
+#6212 4600 5536428B n_tex=22 dims=[('1280x720', 5), ('128x128', 5), ('256x256', 4), ('512x512', 3), ('256x128', 2)]
+    {'fmt': '0x5f', 'dim': '1280x720', 'mips': 1, 'frames': 1, 'chain': 921600, 'data': 921600, 'padding': 0, 'trunc': False}
+    {'fmt': '0x5f', 'dim': '1280x720', 'mips': 1, 'frames': 1, 'chain': 921600, 'data': 921600, 'padding': 0, 'trunc': False}
+    {'fmt': '0x5f', 'dim': '1280x720', 'mips': 1, 'frames': 1, 'chain': 921600, 'data': 921600, 'padding': 0, 'trunc': False}
+    {'fmt': '0x5f', 'dim': '1280x720', 'mips': 1, 'frames': 1, 'chain': 921600, 'data': 921600, 'padding': 0, 'trunc': False}
+    {'fmt': '0x5f', 'dim': '1280x720', 'mips': 1, 'frames': 1, 'chain': 921600, 'data': 921600, 'padding': 0, 'trunc': False}
+    {'fmt': '0x10', 'dim': '512x512', 'mips': 8, 'frames': 1, 'chain': 174760, 'data': 176128, 'padding': 1368, 'trunc': False}
+== los menores de 10 KB ==
+#6193 4888B n_tex=9 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}, {'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6248 4348B n_tex=8 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}, {'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6249 4348B n_tex=8 tex=[{'fmt': '0x0d', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 16, 'data': 512, 'padding': 496, 'trunc': False}, {'fmt': '0x0d', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 16, 'data': 512, 'padding': 496, 'trunc': False}]
+#6245 2728B n_tex=5 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}, {'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6198 2188B n_tex=4 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}, {'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6218 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6219 568B n_tex=1 tex=[{'fmt': '0x0d', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 16, 'data': 512, 'padding': 496, 'trunc': False}]
+#6226 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6227 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6228 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6229 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6230 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6231 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6232 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6233 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6235 568B n_tex=1 tex=[{'fmt': '0x0d', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 16, 'data': 512, 'padding': 496, 'trunc': False}]
+#6236 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6239 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6240 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6241 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6242 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6244 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6250 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6251 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6252 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6253 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6254 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6255 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6256 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6257 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6258 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+#6260 568B n_tex=1 tex=[{'fmt': '0x0b', 'dim': '1x1', 'mips': 1, 'frames': 1, 'chain': 4, 'data': 512, 'padding': 508, 'trunc': False}]
+elapsed 3.1

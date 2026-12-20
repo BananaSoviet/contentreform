@@ -21,3 +21,4 @@ cada sesión en la que algo haya salido caro. Máximo 15 líneas: si pasa, se fu
   entradas (12.298 → 12.897), los índices y la geometría de las tablas (`#983` 4600×68 → `#1097` 6000×56) ·
   Confirma contra el dump que usa la gente antes de construir encima; una base nueva es un frente de
   medición, no un detalle.
+- 2026-12-19 · Un `.pkmod` de Shinydex llegó APTO (validate, diff, revisor) y a Edu le colgó el juego antes del título: `.fdata` reempaquetado con g1t en crudo que el loader no acepta · Ningún banco llega a Edu sin prueba de arranque real, y un banco no es una sola capacidad.

@@ -1,0 +1,24 @@
+fichero              : 2864251727 B (2.668 GiB)
+EOCD                 : entradas=8 cd_off=2864251000 cd_size=705 comentario=0
+
+entradas             : 8
+  mod.toml                                                   off=          0 cs=       4001 us=      23800 vneed=20 extra=0B  OK
+      sha256=c59efb3c425592076660340691c87a85b63537bc3465b7d0a199b5feb1bd8d38
+  payload/LD_C0_R.BIN                                        off=       4039 cs=  150221385 us=  281570560 vneed=20 extra=0B  OK
+      sha256=8b794ae5471873e65101e2ec0bb0af8b1dd3e02a6b4587ba996ed2acce89de05
+  payload/LI_C0_R.IDX                                        off=  150225473 cs=      47635 us=     412704 vneed=20 extra=0B  OK
+      sha256=554ca277a53c5156f537d66b78b3bcb350c1ef72c625be8d5d6233e279c70512
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata off=  150273157 cs=  138211365 us=  142246378 vneed=20 extra=0B  OK
+      sha256=352787a43c34a6f0926b0af0215cd7ffb4aa163132d7fe0c4056f5c918652b3d
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata off=  288484611 cs=  914434491 us=  918225824 vneed=20 extra=0B  OK
+      sha256=60dca3389427de10689e37dd4fb1ac668b4c0e8d03a6a1f7692620569755c7e4
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata off= 1202919191 cs=  712259314 us=  719767549 vneed=20 extra=0B  OK
+      sha256=5f0a8d08e8a76f794577b690ac941b46a68a5dd3f1d5059b5d6956f0225e8838
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file off= 1915178594 cs=  947982496 us=  954356408 vneed=20 extra=0B  OK
+      sha256=74719646cebf07756baaf8329a06ac488fb3f3e8d3cc468f4a6805bb9513e5be
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb        off= 2863161183 cs=    1089736 us=    6156592 vneed=20 extra=0B  OK
+      sha256=8431a50a850779e80253da16d68e2a6ec596e851954e59f64155c3a9edc0dbd3
+
+RESULTADO: OK (ZIP clasico sin ZIP64; todas las entradas leidas, CRC32 y
+           tamanos correctos, offsets 32 bits y cabeceras locales coherentes)
+EXIT=0 DURACION=21s

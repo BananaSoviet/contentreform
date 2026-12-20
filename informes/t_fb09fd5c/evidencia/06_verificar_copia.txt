@@ -1,0 +1,13 @@
+OK   save real intacto: md5 90d86e8bfbeb4f0c8cc5d7069772cc1f (esperado 90d86e8bfbeb4f0c8cc5d7069772cc1f)
+OK   copia con el disco: md5 6131104cf881174b323f2966f2d9ab9b (esperado 6131104cf881174b323f2966f2d9ab9b)
+OK   backup del escritor = copia sin tocar (md5 90d86e8bfbeb4f0c8cc5d7069772cc1f)
+OK   version de save 0x02000258 en copia y backup (3.0.0)
+OK   cuerpo crudo de 4700837 B = payload_size del layout 3.0.0
+OK   hueco 117 en 0x479CEB: bytes 3600000001 = Item.Set(54, 1) (id=54, variante=0, cantidad=1)
+OK   el hueco 117 estaba vacio antes (5 bytes a cero)
+OK   diferencias del cuerpo crudo copia vs backup: [4693227, 4693231] (esperadas [4693227, 4693231])
+OK   cabecera: magic/version/+8 (0x40001) intactos
+OK   longitud declarada +0x10 = 80794 (fichero 80900 B)
+OK   cola tras la longitud declarada identica a la del backup (106 B)
+OK   tamano del fichero: backup 80894 B -> copia 80900 B (solo recompresion zlib)
+fallos: 0

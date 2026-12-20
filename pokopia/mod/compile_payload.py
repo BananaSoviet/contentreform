@@ -10,8 +10,10 @@ Este módulo es el puente, no un formato nuevo:
 
 1. aplica los edits con `apply_mod()` a una **copia** del contenedor (nunca al
    dump; el original solo se lee);
-2. deja los dos ficheros resultantes en `payload/` y declara cada uno en
-   `romfs[]`, que es lo que el loader entiende;
+2. deja en `payload/` el contenedor resultante y los `[[romfs]]` de overlay
+   del autor (con la ruta RomFS de cada uno), declara cada fichero en
+   `romfs[]` y fija `data = "payload"`: es lo que el loader sirve
+   (`mt_manifest.c:145`, `mt_loader.c:398-400`);
 3. marca el paquete con `compiled_payload = true` para que `validate` sepa que
    este contenedor es el resultado compilado, no una declaración compuesta;
 4. reutiliza `empaquetar()` (`pkp mod pack`) para el ZIP reproducible.
@@ -94,8 +96,16 @@ def compilar(mod_dir: str, salida: str | None = None, *, container_dir: str | No
         raise ModError("el mod no es válido: %s"
                        % "; ".join(str(i) for i in mod.report.errors[:5]),
                        code="mod.invalid", where=mod_dir)
+    #: Mismas secciones que `apply_mod` considera parche activo sobre el
+    #: contenedor (`apply.py:842-846`): `edits`, `text`, texto de alto nivel,
+    #: `add`, `copy`, `text_ops`, `edit_image`, `edit_map` y `load`. Un mod que
+    #: solo traiga una de ellas se puede empaquetar igual que uno con `edits`.
     declaradas = (list(mod.edits) + list(mod.texts) + list(mod.high_texts)
-                  + list(mod.adds) + list(mod.copies))
+                  + list(mod.adds) + list(mod.copies)
+                  + list(getattr(mod, "text_ops", []))
+                  + list(getattr(mod, "images", []))
+                  + list(getattr(mod, "maps", []))
+                  + list(getattr(mod, "loads", [])))
     if not declaradas:
         raise ModError("%s no declara ediciones: no hay nada que compilar "
                        "(para un overlay sin edits usa `pkp mod pack`)"
@@ -134,13 +144,20 @@ def compilar(mod_dir: str, salida: str | None = None, *, container_dir: str | No
 
         doc = copy.deepcopy(mod.doc)
         doc[COMPILED_KEY] = True
+        # El compilado manda sus ficheros a `payload/`: declararlo evita que
+        # Modtopia busque en `assets` (mt_manifest.c:145).
+        doc["data"] = PAYLOAD
         juego = doc.get("game")
         juego_version = _game_version_de(contenedor.dir)
         if isinstance(juego, dict):
             juego["version"] = juego_version
 
-        # Los ficheros de overlay declarados por el autor viajan tal cual; los
-        # dos del contenedor se regeneran siempre desde el plan aplicado.
+        # Los ficheros de overlay declarados por el autor se copian al arbol
+        # que Modtopia sirve (`data = payload`), con su ruta RomFS: el loader
+        # monta `data_root = mod_dir/<data>` y superpone cada fichero relativo
+        # a esa raiz (mt_loader.c:398-400,942). Si se copiaran con el `file`
+        # del autor (p. ej. `audio/...`), quedarian fuera de `payload/` y no
+        # se servirian; ademas `data` no se podria deducir (dos raices).
         otras: list[dict] = []
         for item in (mod.doc.get("romfs") or []):
             if not isinstance(item, dict):
@@ -148,13 +165,30 @@ def compilar(mod_dir: str, salida: str | None = None, *, container_dir: str | No
             if item.get("path") in CONTAINER_FILES:
                 continue
             rel = item.get("file")
+            romfs_path = item.get("path")
+            if not rel or not romfs_path:
+                continue
+            src = _ruta_segura(mod.path, rel)
+            destino_rel = PAYLOAD + "/" + romfs_path
+            dst = _ruta_segura(empaque, destino_rel)
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.copyfile(src, dst)
+            movida = copy.deepcopy(item)
+            movida["file"] = destino_rel
+            otras.append(movida)
+
+        # Lote K: el PNG fuente de `[[edit_image]]` viaja en el paquete en su
+        # ruta relativa `from_file` (`overlay.py:645-658`); `empaquetar` lo lee
+        # del arbol de empaque, asi que hay que copiarlo aqui desde la carpeta
+        # del mod o el compilado de un mod con imagen no se puede empaquetar.
+        for patch in (getattr(mod, "images", []) or []):
+            rel = patch.from_file
             if not rel:
                 continue
             src = _ruta_segura(mod.path, rel)
             dst = _ruta_segura(empaque, rel)
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             shutil.copyfile(src, dst)
-            otras.append(copy.deepcopy(item))
 
         nuevas = [{
             "path": nombre,

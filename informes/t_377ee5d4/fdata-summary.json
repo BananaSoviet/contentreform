@@ -1,0 +1,1495 @@
+{
+  "summary": {
+    "fdata_files": 31,
+    "total_entradas": 85189,
+    "total_bytes_ficheros": 5314164133,
+    "total_bytes_comprimidos": 5307279582,
+    "total_bytes_sin_comprimir": 17278584661,
+    "total_comprimidas": 85046,
+    "total_sin_comprimir": 143,
+    "flags": {
+      "4194304": 85189
+    },
+    "entry_types": {
+      "0": 40532,
+      "8": 34446,
+      "20": 3633,
+      "4": 1684,
+      "1": 4894
+    },
+    "cabeceras_distintas": [
+      [
+        "b'PDRK0000'",
+        16,
+        0
+      ]
+    ],
+    "tipos": 25,
+    "nombres": [
+      "efpl",
+      "g1a",
+      "g1co",
+      "g1e",
+      "g1em",
+      "g1m",
+      "g1n",
+      "g1s",
+      "g1t",
+      "grp",
+      "kidsobjdb",
+      "kidsrender",
+      "kidstask",
+      "kscl",
+      "ktid",
+      "kts",
+      "mit",
+      "mtl",
+      "oid",
+      "rigbin",
+      "sgcbin",
+      "sid",
+      "srsa",
+      "swg",
+      "texinfo"
+    ],
+    "nuevos_respecto_2.0.1a": [],
+    "faltan_vs_2.0.1a": [],
+    "cinco": {
+      "g1m": {
+        "type_ktid": "0x563bdef1",
+        "nombre": "g1m",
+        "entradas": 3633,
+        "bytes_sin_comprimir": 359024436,
+        "comprimidas": 3633,
+        "bytes_comprimidos": 196849792,
+        "sin_comprimir": 0,
+        "ficheros": 10,
+        "lista_ficheros": [
+          "0x03a38715.fdata",
+          "0x05d525ae.fdata",
+          "0x38f972af.fdata",
+          "0x738d2a35.fdata",
+          "0x79c5b922.fdata",
+          "0x939e81a6.fdata",
+          "0x99d71093.fdata",
+          "0xc884bce7.fdata",
+          "0xcebd4bd4.fdata",
+          "0xfd6af828.fdata"
+        ]
+      },
+      "g1t": {
+        "type_ktid": "0xafbec60c",
+        "nombre": "g1t",
+        "entradas": 16332,
+        "bytes_sin_comprimir": 7020638060,
+        "comprimidas": 16332,
+        "bytes_comprimidos": 1728646711,
+        "sin_comprimir": 0,
+        "ficheros": 17,
+        "lista_ficheros": [
+          "0x00011c54.fdata",
+          "0x00176283.fdata",
+          "0x0017d6e2.fdata",
+          "0x00184b41.fdata",
+          "0x03a38715.fdata",
+          "0x05d525ae.fdata",
+          "0x38f972af.fdata",
+          "0x57e5b452.fdata",
+          "0x738d2a35.fdata",
+          "0x79c5b922.fdata",
+          "0x939e81a6.fdata",
+          "0x99d71093.fdata",
+          "0xb6a6f383.fdata",
+          "0xc884bce7.fdata",
+          "0xcebd4bd4.fdata",
+          "0xe8fc91c2.fdata",
+          "0xfd6af828.fdata"
+        ]
+      },
+      "mtl": {
+        "type_ktid": "0xb340861a",
+        "nombre": "mtl",
+        "entradas": 1777,
+        "bytes_sin_comprimir": 78176,
+        "comprimidas": 1749,
+        "bytes_comprimidos": 77024,
+        "sin_comprimir": 28,
+        "ficheros": 8,
+        "lista_ficheros": [
+          "0x03a38715.fdata",
+          "0x738d2a35.fdata",
+          "0x79c5b922.fdata",
+          "0x939e81a6.fdata",
+          "0x99d71093.fdata",
+          "0xc884bce7.fdata",
+          "0xcebd4bd4.fdata",
+          "0xfd6af828.fdata"
+        ]
+      },
+      "ktid": {
+        "type_ktid": "0x8e39aa37",
+        "nombre": "ktid",
+        "entradas": 6297,
+        "bytes_sin_comprimir": 394400,
+        "comprimidas": 6257,
+        "bytes_comprimidos": 462765,
+        "sin_comprimir": 40,
+        "ficheros": 13,
+        "lista_ficheros": [
+          "0x03a38715.fdata",
+          "0x05d525ae.fdata",
+          "0x38f972af.fdata",
+          "0x57e5b452.fdata",
+          "0x738d2a35.fdata",
+          "0x79c5b922.fdata",
+          "0x939e81a6.fdata",
+          "0x99d71093.fdata",
+          "0xb6a6f383.fdata",
+          "0xc884bce7.fdata",
+          "0xcebd4bd4.fdata",
+          "0xe8fc91c2.fdata",
+          "0xfd6af828.fdata"
+        ]
+      },
+      "texinfo": {
+        "type_ktid": "0xf20de437",
+        "nombre": "texinfo",
+        "entradas": 4751,
+        "bytes_sin_comprimir": 1071692,
+        "comprimidas": 4751,
+        "bytes_comprimidos": 329101,
+        "sin_comprimir": 0,
+        "ficheros": 5,
+        "lista_ficheros": [
+          "0x00011c54.fdata",
+          "0x00176283.fdata",
+          "0x0017d6e2.fdata",
+          "0x00184b41.fdata",
+          "0x05d525ae.fdata"
+        ]
+      }
+    },
+    "sin_comprimir_ejemplos": [
+      [
+        "0x05d525ae.fdata",
+        19566,
+        "ktid",
+        "0x11f17041",
+        144
+      ],
+      [
+        "0x05d525ae.fdata",
+        19653,
+        "ktid",
+        "0x2b6e26b6",
+        136
+      ],
+      [
+        "0x05d525ae.fdata",
+        19803,
+        "ktid",
+        "0xd215cb5c",
+        144
+      ],
+      [
+        "0x05d525ae.fdata",
+        19806,
+        "ktid",
+        "0xa610ddf7",
+        144
+      ],
+      [
+        "0x05d525ae.fdata",
+        19815,
+        "ktid",
+        "0xd61c63b6",
+        128
+      ],
+      [
+        "0x05d525ae.fdata",
+        19818,
+        "ktid",
+        "0x4929b34e",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        2,
+        "grp",
+        "0x13c8d76f",
+        32
+      ],
+      [
+        "0x738d2a35.fdata",
+        155,
+        "grp",
+        "0xdf892238",
+        32
+      ],
+      [
+        "0x738d2a35.fdata",
+        278,
+        "grp",
+        "0x3b06c00d",
+        32
+      ],
+      [
+        "0x738d2a35.fdata",
+        300,
+        "grp",
+        "0x248639e3",
+        32
+      ],
+      [
+        "0x738d2a35.fdata",
+        337,
+        "grp",
+        "0x12db06ee",
+        32
+      ],
+      [
+        "0x738d2a35.fdata",
+        355,
+        "ktid",
+        "0xe4920f5b",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        429,
+        "ktid",
+        "0x69f3603a",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        510,
+        "ktid",
+        "0xeb197124",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        537,
+        "ktid",
+        "0x5505f8fa",
+        136
+      ],
+      [
+        "0x738d2a35.fdata",
+        611,
+        "ktid",
+        "0x5ca165df",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        631,
+        "ktid",
+        "0xd36bfb96",
+        136
+      ],
+      [
+        "0x738d2a35.fdata",
+        763,
+        "ktid",
+        "0x84b583b2",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        787,
+        "ktid",
+        "0xf602c45f",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        791,
+        "ktid",
+        "0xb448ca6d",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        804,
+        "ktid",
+        "0x88d9ad99",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        812,
+        "ktid",
+        "0x48d3fd0a",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        855,
+        "ktid",
+        "0x57c13ee7",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        864,
+        "ktid",
+        "0xd0f2940c",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        868,
+        "ktid",
+        "0x67415d0c",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        914,
+        "grp",
+        "0xd29cc6ed",
+        32
+      ],
+      [
+        "0x738d2a35.fdata",
+        945,
+        "ktid",
+        "0x360659d7",
+        136
+      ],
+      [
+        "0x738d2a35.fdata",
+        953,
+        "ktid",
+        "0xa6896a92",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        957,
+        "ktid",
+        "0x50f93e8b",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        1004,
+        "ktid",
+        "0x2f6d8770",
+        136
+      ],
+      [
+        "0x738d2a35.fdata",
+        1048,
+        "ktid",
+        "0x3aad2250",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        1057,
+        "ktid",
+        "0xe6283cf9",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        1122,
+        "ktid",
+        "0x60a447dd",
+        136
+      ],
+      [
+        "0x738d2a35.fdata",
+        1136,
+        "ktid",
+        "0x4dc4a534",
+        136
+      ],
+      [
+        "0x738d2a35.fdata",
+        1154,
+        "ktid",
+        "0x197c7056",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        1216,
+        "ktid",
+        "0x2c5e65be",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        1244,
+        "ktid",
+        "0x7d878058",
+        136
+      ],
+      [
+        "0x738d2a35.fdata",
+        1256,
+        "ktid",
+        "0xff14260f",
+        144
+      ],
+      [
+        "0x738d2a35.fdata",
+        1516,
+        "grp",
+        "0x69f1b8f4",
+        32
+      ],
+      [
+        "0x79c5b922.fdata",
+        260,
+        "grp",
+        "0x1fe6fe91",
+        32
+      ],
+      [
+        "0x79c5b922.fdata",
+        514,
+        "mtl",
+        "0xb6ecd10e",
+        44
+      ],
+      [
+        "0x79c5b922.fdata",
+        622,
+        "mtl",
+        "0x0e956815",
+        44
+      ],
+      [
+        "0x79c5b922.fdata",
+        884,
+        "grp",
+        "0xdb834dad",
+        32
+      ],
+      [
+        "0x79c5b922.fdata",
+        889,
+        "grp",
+        "0x32a13e8c",
+        32
+      ],
+      [
+        "0x79c5b922.fdata",
+        894,
+        "grp",
+        "0x89bf2f6b",
+        32
+      ],
+      [
+        "0x79c5b922.fdata",
+        987,
+        "oid",
+        "0x97c26891",
+        64
+      ],
+      [
+        "0x79c5b922.fdata",
+        1086,
+        "grp",
+        "0x9c20698b",
+        32
+      ],
+      [
+        "0x79c5b922.fdata",
+        1091,
+        "grp",
+        "0x105fa1ea",
+        32
+      ],
+      [
+        "0x79c5b922.fdata",
+        1110,
+        "grp",
+        "0xebf2e369",
+        32
+      ],
+      [
+        "0x79c5b922.fdata",
+        1204,
+        "grp",
+        "0x574ed1a1",
+        32
+      ]
+    ]
+  },
+  "files": [
+    {
+      "fichero": "0x00011c54.fdata",
+      "bytes_fichero": 142246378,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 7872,
+      "bytes_comprimidos": 141617464,
+      "bytes_sin_comprimir": 934756638,
+      "comprimidas": 7872,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kscl": 351,
+        "g1t": 3919,
+        "texinfo": 3602
+      }
+    },
+    {
+      "fichero": "0x05d525ae.fdata",
+      "bytes_fichero": 918225824,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 21930,
+      "bytes_comprimidos": 916218470,
+      "bytes_sin_comprimir": 2055440908,
+      "comprimidas": 21924,
+      "sin_comprimir": 6,
+      "tipos": {
+        "kidsrender": 5,
+        "g1m": 13,
+        "g1t": 420,
+        "efpl": 4,
+        "texinfo": 1,
+        "sid": 11,
+        "g1s": 1204,
+        "g1em": 2,
+        "g1a": 18114,
+        "ktid": 424,
+        "g1e": 1294,
+        "srsa": 430,
+        "mit": 1,
+        "g1n": 6,
+        "sgcbin": 1
+      }
+    },
+    {
+      "fichero": "0x2943e4da.fdata",
+      "bytes_fichero": 21073638,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 86,
+      "bytes_comprimidos": 21066967,
+      "bytes_sin_comprimir": 104866624,
+      "comprimidas": 86,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 86
+      }
+    },
+    {
+      "fichero": "0x38f972af.fdata",
+      "bytes_fichero": 2560389883,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 25023,
+      "bytes_comprimidos": 2558797061,
+      "bytes_sin_comprimir": 8249345880,
+      "comprimidas": 25023,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidstask": 1,
+        "kidsrender": 13,
+        "sid": 6,
+        "g1s": 24957,
+        "ktid": 3,
+        "g1t": 4,
+        "efpl": 1,
+        "g1m": 38
+      }
+    },
+    {
+      "fichero": "0x4b13d561.fdata",
+      "bytes_fichero": 264309,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 520,
+      "bytes_comprimidos": 226270,
+      "bytes_sin_comprimir": 564620,
+      "comprimidas": 520,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 520
+      }
+    },
+    {
+      "fichero": "0x514c644e.fdata",
+      "bytes_fichero": 871981,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 1939,
+      "bytes_comprimidos": 730557,
+      "bytes_sin_comprimir": 1596652,
+      "comprimidas": 1939,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 1939
+      }
+    },
+    {
+      "fichero": "0x52482d03.fdata",
+      "bytes_fichero": 13065894,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 36,
+      "bytes_comprimidos": 13063118,
+      "bytes_sin_comprimir": 65176392,
+      "comprimidas": 36,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 36
+      }
+    },
+    {
+      "fichero": "0x57e5b452.fdata",
+      "bytes_fichero": 94821447,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 1322,
+      "bytes_comprimidos": 94705312,
+      "bytes_sin_comprimir": 405632276,
+      "comprimidas": 1322,
+      "sin_comprimir": 0,
+      "tipos": {
+        "ktid": 291,
+        "g1t": 1028,
+        "kts": 3
+      }
+    },
+    {
+      "fichero": "0x738d2a35.fdata",
+      "bytes_fichero": 719767549,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 7711,
+      "bytes_comprimidos": 719096810,
+      "bytes_sin_comprimir": 2850774064,
+      "comprimidas": 7678,
+      "sin_comprimir": 33,
+      "tipos": {
+        "oid": 339,
+        "g1m": 394,
+        "grp": 115,
+        "ktid": 1955,
+        "mtl": 384,
+        "rigbin": 3,
+        "swg": 2,
+        "g1t": 4510,
+        "kts": 9
+      }
+    },
+    {
+      "fichero": "0x79c5b922.fdata",
+      "bytes_fichero": 378391244,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 7784,
+      "bytes_comprimidos": 377643919,
+      "bytes_sin_comprimir": 853453260,
+      "comprimidas": 7731,
+      "sin_comprimir": 53,
+      "tipos": {
+        "oid": 108,
+        "g1m": 2222,
+        "grp": 125,
+        "ktid": 2099,
+        "mtl": 885,
+        "g1co": 2,
+        "g1t": 2340,
+        "kts": 3
+      }
+    },
+    {
+      "fichero": "0xacd220a8.fdata",
+      "bytes_fichero": 3143826,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 713,
+      "bytes_comprimidos": 3090941,
+      "bytes_sin_comprimir": 23997860,
+      "comprimidas": 713,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 713
+      }
+    },
+    {
+      "fichero": "0xe634eeb2.fdata",
+      "bytes_fichero": 1863307,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 3,
+      "bytes_comprimidos": 1863057,
+      "bytes_sin_comprimir": 14798696,
+      "comprimidas": 3,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 3
+      }
+    },
+    {
+      "fichero": "0x00176283.fdata",
+      "bytes_fichero": 2690742,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 91,
+      "bytes_comprimidos": 2683240,
+      "bytes_sin_comprimir": 16034645,
+      "comprimidas": 91,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kscl": 5,
+        "g1t": 51,
+        "texinfo": 35
+      }
+    },
+    {
+      "fichero": "0x939e81a6.fdata",
+      "bytes_fichero": 1909114,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 31,
+      "bytes_comprimidos": 1906408,
+      "bytes_sin_comprimir": 11770168,
+      "comprimidas": 31,
+      "sin_comprimir": 0,
+      "tipos": {
+        "oid": 1,
+        "g1m": 1,
+        "grp": 1,
+        "ktid": 7,
+        "mtl": 1,
+        "g1t": 19,
+        "kts": 1
+      }
+    },
+    {
+      "fichero": "0x99d71093.fdata",
+      "bytes_fichero": 6055460,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 146,
+      "bytes_comprimidos": 6042193,
+      "bytes_sin_comprimir": 17181604,
+      "comprimidas": 142,
+      "sin_comprimir": 4,
+      "tipos": {
+        "oid": 8,
+        "g1m": 26,
+        "grp": 5,
+        "ktid": 28,
+        "mtl": 13,
+        "g1t": 61,
+        "kts": 5
+      }
+    },
+    {
+      "fichero": "0xaced3bfa.fdata",
+      "bytes_fichero": 1213,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 3,
+      "bytes_comprimidos": 981,
+      "bytes_sin_comprimir": 2344,
+      "comprimidas": 3,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 3
+      }
+    },
+    {
+      "fichero": "0xed66e8af.fdata",
+      "bytes_fichero": 67517,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 21,
+      "bytes_comprimidos": 65924,
+      "bytes_sin_comprimir": 540016,
+      "comprimidas": 21,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 21
+      }
+    },
+    {
+      "fichero": "0x0017d6e2.fdata",
+      "bytes_fichero": 21929104,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 1434,
+      "bytes_comprimidos": 21813947,
+      "bytes_sin_comprimir": 132562234,
+      "comprimidas": 1434,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kscl": 5,
+        "g1t": 726,
+        "texinfo": 703
+      }
+    },
+    {
+      "fichero": "0xc884bce7.fdata",
+      "bytes_fichero": 146708582,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 1515,
+      "bytes_comprimidos": 146576677,
+      "bytes_sin_comprimir": 620450392,
+      "comprimidas": 1504,
+      "sin_comprimir": 11,
+      "tipos": {
+        "oid": 68,
+        "g1m": 77,
+        "grp": 44,
+        "ktid": 366,
+        "mtl": 77,
+        "g1t": 878,
+        "kts": 5
+      }
+    },
+    {
+      "fichero": "0xcebd4bd4.fdata",
+      "bytes_fichero": 65861627,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 1575,
+      "bytes_comprimidos": 65711220,
+      "bytes_sin_comprimir": 150737980,
+      "comprimidas": 1559,
+      "sin_comprimir": 16,
+      "tipos": {
+        "oid": 56,
+        "g1m": 433,
+        "grp": 33,
+        "ktid": 395,
+        "mtl": 167,
+        "g1t": 486,
+        "kts": 5
+      }
+    },
+    {
+      "fichero": "0xe1d3773b.fdata",
+      "bytes_fichero": 78989,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 165,
+      "bytes_comprimidos": 66953,
+      "bytes_sin_comprimir": 154052,
+      "comprimidas": 165,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 165
+      }
+    },
+    {
+      "fichero": "0xe80c0628.fdata",
+      "bytes_fichero": 288524,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 639,
+      "bytes_comprimidos": 241872,
+      "bytes_sin_comprimir": 528064,
+      "comprimidas": 639,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 639
+      }
+    },
+    {
+      "fichero": "0xe8fc91c2.fdata",
+      "bytes_fichero": 17463577,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 149,
+      "bytes_comprimidos": 17450429,
+      "bytes_sin_comprimir": 44396192,
+      "comprimidas": 149,
+      "sin_comprimir": 0,
+      "tipos": {
+        "ktid": 33,
+        "g1t": 116
+      }
+    },
+    {
+      "fichero": "0xed675d0e.fdata",
+      "bytes_fichero": 64576,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 21,
+      "bytes_comprimidos": 63005,
+      "bytes_sin_comprimir": 417520,
+      "comprimidas": 21,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 21
+      }
+    },
+    {
+      "fichero": "0x00184b41.fdata",
+      "bytes_fichero": 24950895,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 913,
+      "bytes_comprimidos": 24876487,
+      "bytes_sin_comprimir": 163049864,
+      "comprimidas": 913,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kscl": 13,
+        "g1t": 490,
+        "texinfo": 410
+      }
+    },
+    {
+      "fichero": "0x03a38715.fdata",
+      "bytes_fichero": 48252083,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 924,
+      "bytes_comprimidos": 48164723,
+      "bytes_sin_comprimir": 129430872,
+      "comprimidas": 917,
+      "sin_comprimir": 7,
+      "tipos": {
+        "g1m": 235,
+        "ktid": 237,
+        "mtl": 84,
+        "oid": 32,
+        "grp": 24,
+        "g1t": 307,
+        "kts": 5
+      }
+    },
+    {
+      "fichero": "0x16b9b27c.fdata",
+      "bytes_fichero": 150637,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 318,
+      "bytes_comprimidos": 127387,
+      "bytes_sin_comprimir": 304936,
+      "comprimidas": 318,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 318
+      }
+    },
+    {
+      "fichero": "0x1cf24169.fdata",
+      "bytes_fichero": 189997,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 393,
+      "bytes_comprimidos": 161333,
+      "bytes_sin_comprimir": 358636,
+      "comprimidas": 393,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 393
+      }
+    },
+    {
+      "fichero": "0xb6a6f383.fdata",
+      "bytes_fichero": 28355527,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 475,
+      "bytes_comprimidos": 28313000,
+      "bytes_sin_comprimir": 89721840,
+      "comprimidas": 475,
+      "sin_comprimir": 0,
+      "tipos": {
+        "ktid": 85,
+        "g1t": 387,
+        "kts": 3
+      }
+    },
+    {
+      "fichero": "0xed67d16d.fdata",
+      "bytes_fichero": 167627,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 37,
+      "bytes_comprimidos": 164857,
+      "bytes_sin_comprimir": 1286188,
+      "comprimidas": 37,
+      "sin_comprimir": 0,
+      "tipos": {
+        "kidsobjdb": 37
+      }
+    },
+    {
+      "fichero": "0xfd6af828.fdata",
+      "bytes_fichero": 94853062,
+      "magic": "b'PDRK0000'",
+      "header_size": 16,
+      "header_u32_12": 0,
+      "entradas": 1400,
+      "bytes_comprimidos": 94729000,
+      "bytes_sin_comprimir": 339253244,
+      "comprimidas": 1387,
+      "sin_comprimir": 13,
+      "tipos": {
+        "oid": 30,
+        "g1m": 194,
+        "grp": 43,
+        "ktid": 374,
+        "mtl": 166,
+        "g1t": 590,
+        "kts": 3
+      }
+    }
+  ],
+  "types": [
+    {
+      "type_ktid": "0x7bcd279f",
+      "nombre": "g1s",
+      "entradas": 26161,
+      "bytes_sin_comprimir": 8486878136,
+      "comprimidas": 26161,
+      "bytes_comprimidos": 2623572344,
+      "sin_comprimir": 0,
+      "ficheros": 2,
+      "lista_ficheros": [
+        "0x05d525ae.fdata",
+        "0x38f972af.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0xafbec60c",
+      "nombre": "g1t",
+      "entradas": 16332,
+      "bytes_sin_comprimir": 7020638060,
+      "comprimidas": 16332,
+      "bytes_comprimidos": 1728646711,
+      "sin_comprimir": 0,
+      "ficheros": 17,
+      "lista_ficheros": [
+        "0x00011c54.fdata",
+        "0x00176283.fdata",
+        "0x0017d6e2.fdata",
+        "0x00184b41.fdata",
+        "0x03a38715.fdata",
+        "0x05d525ae.fdata",
+        "0x38f972af.fdata",
+        "0x57e5b452.fdata",
+        "0x738d2a35.fdata",
+        "0x79c5b922.fdata",
+        "0x939e81a6.fdata",
+        "0x99d71093.fdata",
+        "0xb6a6f383.fdata",
+        "0xc884bce7.fdata",
+        "0xcebd4bd4.fdata",
+        "0xe8fc91c2.fdata",
+        "0xfd6af828.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x6fa91671",
+      "nombre": "g1a",
+      "entradas": 18114,
+      "bytes_sin_comprimir": 726269472,
+      "comprimidas": 18114,
+      "bytes_comprimidos": 467052785,
+      "sin_comprimir": 0,
+      "ficheros": 1,
+      "lista_ficheros": [
+        "0x05d525ae.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x563bdef1",
+      "nombre": "g1m",
+      "entradas": 3633,
+      "bytes_sin_comprimir": 359024436,
+      "comprimidas": 3633,
+      "bytes_comprimidos": 196849792,
+      "sin_comprimir": 0,
+      "ficheros": 10,
+      "lista_ficheros": [
+        "0x03a38715.fdata",
+        "0x05d525ae.fdata",
+        "0x38f972af.fdata",
+        "0x738d2a35.fdata",
+        "0x79c5b922.fdata",
+        "0x939e81a6.fdata",
+        "0x99d71093.fdata",
+        "0xc884bce7.fdata",
+        "0xcebd4bd4.fdata",
+        "0xfd6af828.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0xbbd39f2d",
+      "nombre": "srsa",
+      "entradas": 430,
+      "bytes_sin_comprimir": 221387920,
+      "comprimidas": 430,
+      "bytes_comprimidos": 201497662,
+      "sin_comprimir": 0,
+      "ficheros": 1,
+      "lista_ficheros": [
+        "0x05d525ae.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x20a6a0bb",
+      "nombre": "kidsobjdb",
+      "entradas": 4894,
+      "bytes_sin_comprimir": 214592600,
+      "comprimidas": 4894,
+      "bytes_comprimidos": 40933222,
+      "sin_comprimir": 0,
+      "ficheros": 14,
+      "lista_ficheros": [
+        "0x16b9b27c.fdata",
+        "0x1cf24169.fdata",
+        "0x2943e4da.fdata",
+        "0x4b13d561.fdata",
+        "0x514c644e.fdata",
+        "0x52482d03.fdata",
+        "0xacd220a8.fdata",
+        "0xaced3bfa.fdata",
+        "0xe1d3773b.fdata",
+        "0xe634eeb2.fdata",
+        "0xe80c0628.fdata",
+        "0xed66e8af.fdata",
+        "0xed675d0e.fdata",
+        "0xed67d16d.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x786dcd84",
+      "nombre": "g1n",
+      "entradas": 6,
+      "bytes_sin_comprimir": 211365748,
+      "comprimidas": 6,
+      "bytes_comprimidos": 39031595,
+      "sin_comprimir": 0,
+      "ficheros": 1,
+      "lista_ficheros": [
+        "0x05d525ae.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0xb097d41f",
+      "nombre": "g1e",
+      "entradas": 1294,
+      "bytes_sin_comprimir": 22859700,
+      "comprimidas": 1294,
+      "bytes_comprimidos": 2901374,
+      "sin_comprimir": 0,
+      "ficheros": 1,
+      "lista_ficheros": [
+        "0x05d525ae.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x4d0102ac",
+      "nombre": "g1em",
+      "entradas": 2,
+      "bytes_sin_comprimir": 4584632,
+      "comprimidas": 2,
+      "bytes_comprimidos": 2181000,
+      "sin_comprimir": 0,
+      "ficheros": 1,
+      "lista_ficheros": [
+        "0x05d525ae.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x5599aa51",
+      "nombre": "kscl",
+      "entradas": 374,
+      "bytes_sin_comprimir": 3909973,
+      "comprimidas": 374,
+      "bytes_comprimidos": 804236,
+      "sin_comprimir": 0,
+      "ficheros": 4,
+      "lista_ficheros": [
+        "0x00011c54.fdata",
+        "0x00176283.fdata",
+        "0x0017d6e2.fdata",
+        "0x00184b41.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x133d2c3b",
+      "nombre": "sid",
+      "entradas": 17,
+      "bytes_sin_comprimir": 3559668,
+      "comprimidas": 17,
+      "bytes_comprimidos": 2063079,
+      "sin_comprimir": 0,
+      "ficheros": 2,
+      "lista_ficheros": [
+        "0x05d525ae.fdata",
+        "0x38f972af.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0xf20de437",
+      "nombre": "texinfo",
+      "entradas": 4751,
+      "bytes_sin_comprimir": 1071692,
+      "comprimidas": 4751,
+      "bytes_comprimidos": 329101,
+      "sin_comprimir": 0,
+      "ficheros": 5,
+      "lista_ficheros": [
+        "0x00011c54.fdata",
+        "0x00176283.fdata",
+        "0x0017d6e2.fdata",
+        "0x00184b41.fdata",
+        "0x05d525ae.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0xb1630f51",
+      "nombre": "kidsrender",
+      "entradas": 18,
+      "bytes_sin_comprimir": 896140,
+      "comprimidas": 18,
+      "bytes_comprimidos": 145290,
+      "sin_comprimir": 0,
+      "ficheros": 2,
+      "lista_ficheros": [
+        "0x05d525ae.fdata",
+        "0x38f972af.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x1ab40ae8",
+      "nombre": "oid",
+      "entradas": 642,
+      "bytes_sin_comprimir": 542508,
+      "comprimidas": 635,
+      "bytes_comprimidos": 354412,
+      "sin_comprimir": 7,
+      "ficheros": 8,
+      "lista_ficheros": [
+        "0x03a38715.fdata",
+        "0x738d2a35.fdata",
+        "0x79c5b922.fdata",
+        "0x939e81a6.fdata",
+        "0x99d71093.fdata",
+        "0xc884bce7.fdata",
+        "0xcebd4bd4.fdata",
+        "0xfd6af828.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x8e39aa37",
+      "nombre": "ktid",
+      "entradas": 6297,
+      "bytes_sin_comprimir": 394400,
+      "comprimidas": 6257,
+      "bytes_comprimidos": 462765,
+      "sin_comprimir": 40,
+      "ficheros": 13,
+      "lista_ficheros": [
+        "0x03a38715.fdata",
+        "0x05d525ae.fdata",
+        "0x38f972af.fdata",
+        "0x57e5b452.fdata",
+        "0x738d2a35.fdata",
+        "0x79c5b922.fdata",
+        "0x939e81a6.fdata",
+        "0x99d71093.fdata",
+        "0xb6a6f383.fdata",
+        "0xc884bce7.fdata",
+        "0xcebd4bd4.fdata",
+        "0xe8fc91c2.fdata",
+        "0xfd6af828.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0xd7f47fb1",
+      "nombre": "efpl",
+      "entradas": 5,
+      "bytes_sin_comprimir": 379688,
+      "comprimidas": 5,
+      "bytes_comprimidos": 293338,
+      "sin_comprimir": 0,
+      "ficheros": 2,
+      "lista_ficheros": [
+        "0x05d525ae.fdata",
+        "0x38f972af.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x54738c76",
+      "nombre": "g1co",
+      "entradas": 2,
+      "bytes_sin_comprimir": 78672,
+      "comprimidas": 2,
+      "bytes_comprimidos": 46980,
+      "sin_comprimir": 0,
+      "ficheros": 1,
+      "lista_ficheros": [
+        "0x79c5b922.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0xb340861a",
+      "nombre": "mtl",
+      "entradas": 1777,
+      "bytes_sin_comprimir": 78176,
+      "comprimidas": 1749,
+      "bytes_comprimidos": 77024,
+      "sin_comprimir": 28,
+      "ficheros": 8,
+      "lista_ficheros": [
+        "0x03a38715.fdata",
+        "0x738d2a35.fdata",
+        "0x79c5b922.fdata",
+        "0x939e81a6.fdata",
+        "0x99d71093.fdata",
+        "0xc884bce7.fdata",
+        "0xcebd4bd4.fdata",
+        "0xfd6af828.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x56efe45c",
+      "nombre": "grp",
+      "entradas": 390,
+      "bytes_sin_comprimir": 45248,
+      "comprimidas": 322,
+      "bytes_comprimidos": 17793,
+      "sin_comprimir": 68,
+      "ficheros": 8,
+      "lista_ficheros": [
+        "0x03a38715.fdata",
+        "0x738d2a35.fdata",
+        "0x79c5b922.fdata",
+        "0x939e81a6.fdata",
+        "0x99d71093.fdata",
+        "0xc884bce7.fdata",
+        "0xcebd4bd4.fdata",
+        "0xfd6af828.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0xb0a14534",
+      "nombre": "sgcbin",
+      "entradas": 1,
+      "bytes_sin_comprimir": 17248,
+      "comprimidas": 1,
+      "bytes_comprimidos": 4461,
+      "sin_comprimir": 0,
+      "ficheros": 1,
+      "lista_ficheros": [
+        "0x05d525ae.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0xed410290",
+      "nombre": "kts",
+      "entradas": 42,
+      "bytes_sin_comprimir": 4056,
+      "comprimidas": 42,
+      "bytes_comprimidos": 3033,
+      "sin_comprimir": 0,
+      "ficheros": 10,
+      "lista_ficheros": [
+        "0x03a38715.fdata",
+        "0x57e5b452.fdata",
+        "0x738d2a35.fdata",
+        "0x79c5b922.fdata",
+        "0x939e81a6.fdata",
+        "0x99d71093.fdata",
+        "0xb6a6f383.fdata",
+        "0xc884bce7.fdata",
+        "0xcebd4bd4.fdata",
+        "0xfd6af828.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x1fdcaa40",
+      "nombre": "kidstask",
+      "entradas": 1,
+      "bytes_sin_comprimir": 3868,
+      "comprimidas": 1,
+      "bytes_comprimidos": 1280,
+      "sin_comprimir": 0,
+      "ficheros": 1,
+      "lista_ficheros": [
+        "0x38f972af.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x5c3e543c",
+      "nombre": "swg",
+      "entradas": 2,
+      "bytes_sin_comprimir": 1624,
+      "comprimidas": 2,
+      "bytes_comprimidos": 193,
+      "sin_comprimir": 0,
+      "ficheros": 1,
+      "lista_ficheros": [
+        "0x738d2a35.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x6dbd6ea6",
+      "nombre": "mit",
+      "entradas": 1,
+      "bytes_sin_comprimir": 916,
+      "comprimidas": 1,
+      "bytes_comprimidos": 491,
+      "sin_comprimir": 0,
+      "ficheros": 1,
+      "lista_ficheros": [
+        "0x05d525ae.fdata"
+      ]
+    },
+    {
+      "type_ktid": "0x27bc54b7",
+      "nombre": "rigbin",
+      "entradas": 3,
+      "bytes_sin_comprimir": 80,
+      "comprimidas": 3,
+      "bytes_comprimidos": 129,
+      "sin_comprimir": 0,
+      "ficheros": 1,
+      "lista_ficheros": [
+        "0x738d2a35.fdata"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+A) contenedor entrada 6222: 10097480 B, primeros 16 = b'GT1G0600H\x13\x9a\x00\x90\x00\x00\x00'
+   -> cabecera GT1G00 = textura g1t; el u32 0x3b6a4a42 cae en los bytes de la textura en offset 0x1a4435 (coincidencia)
+B) ids de escena 0x63336873: 374 ; presentes en 0x6d011726: 374
+   rango de offsets en 0x6d011726: 34660..36152
+   cabecera 0x6d011726: (b'_DOK0000', 28, 24, 82) len=85880
+C) cadenas con forma de nombre en 0x6d011726: 381
+   itemcolor  1: ['parts_itemcolor_base']
+   talk       7: ['parts_talk', 'parts_talk_cursor', 'parts_talk_network', 'parts_talk_network_speaker', 'parts_talk_zukan', 'parts_talk_zukan_base', 'screen_talk']
+   skilllist  5: ['parts_base_skilllist_L', 'parts_base_skilllist_R', 'parts_btn_skilllist', 'parts_dex_skilllist', 'screen_skilllist']
+   chip_color 4: ['parts_chip_color_m', 'parts_chip_color_s', 'parts_chip_color_ss', 'screen_chip_color_pattern_m_s_ss']

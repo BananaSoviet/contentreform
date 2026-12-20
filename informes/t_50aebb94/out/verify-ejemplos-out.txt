@@ -1,0 +1,16 @@
+#6182 len=48768688 ver=b'0600' hdr=488 ntex=115 md5=2175a853623e5845c61276d601c9ebb9
+    [((1024, 512, '0x66'), 70), ((1, 1, '0x0d'), 45)]
+   mips: [((1024, 512, 4), 70), ((1, 1, 1), 45)]
+   campos: ['extra_size', 'global_extra', 'header_size', 'payload', 'platform', 'platform_name', 'pre_table', 'rebuild', 'source', 'textures', 'total_size', 'trailing', 'version', 'with_payload']
+#6179 len=34480304 ver=b'0600' hdr=488 ntex=115 md5=370295ea854198bfd6a9cf8914379f4c
+    [((1024, 512, '0x60'), 95), ((1, 1, '0x0a'), 18), ((1024, 512, '0x66'), 2)]
+   mips: [((1024, 512, 4), 97), ((1, 1, 1), 18)]
+   campos: ['extra_size', 'global_extra', 'header_size', 'payload', 'platform', 'platform_name', 'pre_table', 'rebuild', 'source', 'textures', 'total_size', 'trailing', 'version', 'with_payload']
+#6190 len=32047696 ver=b'0600' hdr=328 ntex=75 md5=90e373154aa6566da77157612c41813c
+    [((1024, 512, '0x66'), 46), ((1, 1, '0x0d'), 29)]
+   mips: [((1024, 512, 4), 46), ((1, 1, 1), 29)]
+   campos: ['extra_size', 'global_extra', 'header_size', 'payload', 'platform', 'platform_name', 'pre_table', 'rebuild', 'source', 'textures', 'total_size', 'trailing', 'version', 'with_payload']
+#6212 len=5536428 ver=b'4600' hdr=116 ntex=22 md5=5ac9c8c261acbfc66e6a5575dc8759ef
+    [((1280, 720, '0x5f'), 5), ((256, 256, '0x10'), 4), ((128, 128, '0x12'), 3), ((512, 512, '0x10'), 3), ((128, 128, '0x10'), 2), ((256, 128, '0x10'), 2), ((64, 64, '0x12'), 1), ((32, 32, '0x10'), 1), ((256, 512, '0x12'), 1)]
+   mips: [((1280, 720, 1), 5), ((128, 128, 6), 5), ((256, 256, 7), 3), ((512, 512, 1), 2), ((256, 128, 6), 2), ((64, 64, 1), 1)]
+   campos: ['extra_size', 'global_extra', 'header_size', 'payload', 'platform', 'platform_name', 'pre_table', 'rebuild', 'source', 'textures', 'total_size', 'trailing', 'version', 'with_payload']

@@ -1,0 +1,11 @@
+small #12880 N=1874 dist_b=14 prefijo=[(0, '0x17d90577'), (4, '0x17d90577'), (8, '0x17d90577'), (12, '0x17d90577')] pasos_a=[(1, 1122), (8, 375), (4, 374), (47872008, 1)]
+small #12881 N=798 dist_b=33 prefijo=[(0, '0x20c4100d'), (33, '0x9824183d'), (49, '0x76138099'), (51, '0x61c6bfb6')] pasos_a=[(1, 777), (2, 12), (4, 4), (33, 1)]
+small #12887 N=1566 dist_b=33 prefijo=[(0, '0x20c4100d'), (33, '0x9824183d'), (49, '0x76138099'), (51, '0x61c6bfb6')] pasos_a=[(1, 1545), (2, 12), (4, 4), (33, 1)]
+small #12890 N=1568 dist_b=35 prefijo=[(0, '0x20c4100d'), (33, '0x9824183d'), (49, '0x76138099'), (51, '0x61c6bfb6')] pasos_a=[(1, 1546), (2, 12), (4, 5), (33, 1)]
+small #12893 N=3547 dist_b=27 prefijo=[(0, '0x17d90577'), (4, '0x17d90577'), (8, '0x17d90577'), (12, '0x17d90577')] pasos_a=[(1, 1933), (8, 645), (4, 644), (208, 322)]
+small #12894 N=1573 dist_b=40 prefijo=[(0, '0x20c4100d'), (33, '0x9824183d'), (49, '0x76138099'), (51, '0x61c6bfb6')] pasos_a=[(1, 1551), (2, 12), (4, 5), (33, 1)]
+b distintos union 17: 1408
+fdata name_hash 85189 type_ktid 25 cruce b: 0 0
+GT1G de 568 B: 27
+grupos duplicados entre los GT1G >1MB: []
+1x1 de #6182: fmt 0x0d mips 1 mip0=16 chain=16 pad=496 campos=['as_dict', 'chain_size', 'chain_size_aligned', 'cubemap', 'data_offset', 'data_size', 'dxdy', 'extended', 'extra', 'extra_height', 'extra_size_field', 'extra_width', 'flags', 'flags_raw', 'format', 'format_code', 'frames_size', 'has_flag', 'header_size', 'height', 'index', 'mip0_size', 'mip_count', 'mip_layout', 'mip_sizes', 'mip_sys', 'nb_frames', 'offset', 'padding', 'tile_system', 'truncated', 'width']

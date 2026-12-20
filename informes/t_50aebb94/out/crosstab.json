@@ -1,0 +1,10608 @@
+{
+ "familias": {
+  "hex:c9000000": {
+   "n": 212,
+   "bytes": 1105160,
+   "esquemas": {
+    "records64": 13,
+    "otro": 10,
+    "textpool": 189
+   },
+   "esquemas_bytes": {
+    "records64": 178536,
+    "otro": 20704,
+    "textpool": 905920
+   }
+  },
+  "hex:64000000": {
+   "n": 62,
+   "bytes": 531104,
+   "esquemas": {
+    "records64": 16,
+    "otro": 1,
+    "textpool": 45
+   },
+   "esquemas_bytes": {
+    "records64": 26224,
+    "otro": 5952,
+    "textpool": 498928
+   }
+  },
+  "hex:1e000000": {
+   "n": 48,
+   "bytes": 24864,
+   "esquemas": {
+    "records64": 12,
+    "textpool": 36
+   },
+   "esquemas_bytes": {
+    "records64": 6288,
+    "textpool": 18576
+   }
+  },
+  "hex:14000000": {
+   "n": 16,
+   "bytes": 27798,
+   "esquemas": {
+    "records64": 14,
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "records64": 2496,
+    "otro": 25302
+   }
+  },
+  "hex:d1070000": {
+   "n": 2,
+   "bytes": 48152,
+   "esquemas": {
+    "records64": 2
+   },
+   "esquemas_bytes": {
+    "records64": 48152
+   }
+  },
+  "hex:40000000": {
+   "n": 178,
+   "bytes": 407536,
+   "esquemas": {
+    "records64": 25,
+    "textpool": 153
+   },
+   "esquemas_bytes": {
+    "records64": 22912,
+    "textpool": 384624
+   }
+  },
+  "hex:80000000": {
+   "n": 67,
+   "bytes": 462832,
+   "esquemas": {
+    "records64": 31,
+    "otro": 9,
+    "textpool": 27
+   },
+   "esquemas_bytes": {
+    "records64": 91584,
+    "otro": 35656,
+    "textpool": 335592
+   }
+  },
+  "hex:20000000": {
+   "n": 117,
+   "bytes": 67700,
+   "esquemas": {
+    "records64": 52,
+    "otro": 20,
+    "textpool": 45
+   },
+   "esquemas_bytes": {
+    "records64": 23872,
+    "otro": 19508,
+    "textpool": 24320
+   }
+  },
+  "hex:07000000": {
+   "n": 77,
+   "bytes": 58546,
+   "esquemas": {
+    "records64": 41,
+    "otro": 36
+   },
+   "esquemas_bytes": {
+    "records64": 5352,
+    "otro": 53194
+   }
+  },
+  "hex:15000000": {
+   "n": 50,
+   "bytes": 128064,
+   "esquemas": {
+    "records64": 16,
+    "otro": 7,
+    "textpool": 27
+   },
+   "esquemas_bytes": {
+    "records64": 5432,
+    "otro": 110088,
+    "textpool": 12544
+   }
+  },
+  "hex:1f000000": {
+   "n": 511,
+   "bytes": 776656,
+   "esquemas": {
+    "records64": 452,
+    "otro": 32,
+    "textpool": 27
+   },
+   "esquemas_bytes": {
+    "records64": 685056,
+    "otro": 52896,
+    "textpool": 38704
+   }
+  },
+  "hex:65000000": {
+   "n": 157,
+   "bytes": 405904,
+   "esquemas": {
+    "records64": 38,
+    "otro": 47,
+    "textpool": 72
+   },
+   "esquemas_bytes": {
+    "records64": 54624,
+    "otro": 64160,
+    "textpool": 287120
+   }
+  },
+  "hex:00020000": {
+   "n": 19,
+   "bytes": 166176,
+   "esquemas": {
+    "records64": 17,
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "records64": 160832,
+    "otro": 5344
+   }
+  },
+  "hex:00010000": {
+   "n": 58,
+   "bytes": 205216,
+   "esquemas": {
+    "records64": 39,
+    "textpool": 19
+   },
+   "esquemas_bytes": {
+    "records64": 142784,
+    "textpool": 62432
+   }
+  },
+  "hex:10000000": {
+   "n": 119,
+   "bytes": 67874,
+   "esquemas": {
+    "records64": 32,
+    "textpool": 72,
+    "otro": 15
+   },
+   "esquemas_bytes": {
+    "records64": 7424,
+    "textpool": 28720,
+    "otro": 31730
+   }
+  },
+  "hex:33000000": {
+   "n": 774,
+   "bytes": 1764146,
+   "esquemas": {
+    "records64": 20,
+    "otro": 457,
+    "textpool": 297
+   },
+   "esquemas_bytes": {
+    "records64": 18248,
+    "otro": 1404986,
+    "textpool": 340912
+   }
+  },
+  "hex:f5010000": {
+   "n": 48,
+   "bytes": 916776,
+   "esquemas": {
+    "records64": 12,
+    "otro": 9,
+    "textpool": 27
+   },
+   "esquemas_bytes": {
+    "records64": 90968,
+    "otro": 172728,
+    "textpool": 653080
+   }
+  },
+  "hex:e9030000": {
+   "n": 10,
+   "bytes": 518264,
+   "esquemas": {
+    "records64": 4,
+    "otro": 6
+   },
+   "esquemas_bytes": {
+    "records64": 72336,
+    "otro": 445928
+   }
+  },
+  "hex:97000000": {
+   "n": 5,
+   "bytes": 33562,
+   "esquemas": {
+    "records64": 4,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 29256,
+    "otro": 4306
+   }
+  },
+  "hex:6f000000": {
+   "n": 13,
+   "bytes": 133078,
+   "esquemas": {
+    "otro": 3,
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "otro": 24214,
+    "records64": 1840,
+    "textpool": 107024
+   }
+  },
+  "hex:03000000": {
+   "n": 154,
+   "bytes": 287052,
+   "esquemas": {
+    "records64": 78,
+    "otro": 76
+   },
+   "esquemas_bytes": {
+    "records64": 6344,
+    "otro": 280708
+   }
+  },
+  "hex:2e000000": {
+   "n": 22,
+   "bytes": 56416,
+   "esquemas": {
+    "records64": 4,
+    "textpool": 18
+   },
+   "esquemas_bytes": {
+    "records64": 2464,
+    "textpool": 53952
+   }
+  },
+  "hex:00080000": {
+   "n": 12,
+   "bytes": 551912,
+   "esquemas": {
+    "records64": 8,
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "records64": 418304,
+    "otro": 133608
+   }
+  },
+  "hex:ff0f0000": {
+   "n": 1,
+   "bytes": 98344,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 98344
+   }
+  },
+  "hex:c8000000": {
+   "n": 3,
+   "bytes": 6592,
+   "esquemas": {
+    "records64": 3
+   },
+   "esquemas_bytes": {
+    "records64": 6592
+   }
+  },
+  "hex:b80b0000": {
+   "n": 4,
+   "bytes": 268120,
+   "esquemas": {
+    "records64": 3,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 144192,
+    "otro": 123928
+   }
+  },
+  "hex:b6000000": {
+   "n": 1,
+   "bytes": 2976,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 2976
+   }
+  },
+  "hex:02010000": {
+   "n": 2,
+   "bytes": 15958,
+   "esquemas": {
+    "records64": 1,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 2128,
+    "otro": 13830
+   }
+  },
+  "hex:01020000": {
+   "n": 1,
+   "bytes": 39056,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 39056
+   }
+  },
+  "hex:05010000": {
+   "n": 1,
+   "bytes": 2152,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 2152
+   }
+  },
+  "hex:b1040000": {
+   "n": 24,
+   "bytes": 1079656,
+   "esquemas": {
+    "records64": 5,
+    "otro": 1,
+    "textpool": 18
+   },
+   "esquemas_bytes": {
+    "records64": 125240,
+    "otro": 144240,
+    "textpool": 810176
+   }
+  },
+  "hex:50000000": {
+   "n": 22,
+   "bytes": 172958,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 18,
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "records64": 1728,
+    "textpool": 158872,
+    "otro": 12358
+   }
+  },
+  "hex:2d010000": {
+   "n": 8,
+   "bytes": 45816,
+   "esquemas": {
+    "records64": 7,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 41392,
+    "otro": 4424
+   }
+  },
+  "hex:fb000000": {
+   "n": 29,
+   "bytes": 431808,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 27
+   },
+   "esquemas_bytes": {
+    "records64": 2144,
+    "textpool": 429664
+   }
+  },
+  "hex:1a000000": {
+   "n": 24,
+   "bytes": 154870,
+   "esquemas": {
+    "records64": 9,
+    "textpool": 9,
+    "otro": 6
+   },
+   "esquemas_bytes": {
+    "records64": 1928,
+    "textpool": 29112,
+    "otro": 123830
+   }
+  },
+  "hex:0a000000": {
+   "n": 64,
+   "bytes": 90122,
+   "esquemas": {
+    "records64": 42,
+    "otro": 22
+   },
+   "esquemas_bytes": {
+    "records64": 7216,
+    "otro": 82906
+   }
+  },
+  "hex:00040000": {
+   "n": 73,
+   "bytes": 1326936,
+   "esquemas": {
+    "records64": 17,
+    "otro": 2,
+    "textpool": 54
+   },
+   "esquemas_bytes": {
+    "records64": 607296,
+    "otro": 52256,
+    "textpool": 667384
+   }
+  },
+  "hex:05000000": {
+   "n": 116,
+   "bytes": 63446,
+   "esquemas": {
+    "records64": 66,
+    "textpool": 9,
+    "otro": 41
+   },
+   "esquemas_bytes": {
+    "records64": 5984,
+    "textpool": 1296,
+    "otro": 56166
+   }
+  },
+  "hex:0b000000": {
+   "n": 131,
+   "bytes": 211434,
+   "esquemas": {
+    "records64": 50,
+    "otro": 18,
+    "textpool": 63
+   },
+   "esquemas_bytes": {
+    "records64": 6552,
+    "otro": 185698,
+    "textpool": 19184
+   }
+  },
+  "hex:47000000": {
+   "n": 4,
+   "bytes": 1968,
+   "esquemas": {
+    "records64": 4
+   },
+   "esquemas_bytes": {
+    "records64": 1968
+   }
+  },
+  "hex:e8030000": {
+   "n": 375,
+   "bytes": 18434064,
+   "esquemas": {
+    "records64": 12,
+    "textpool": 225,
+    "otro": 138
+   },
+   "esquemas_bytes": {
+    "records64": 197768,
+    "textpool": 15275072,
+    "otro": 2961224
+   }
+  },
+  "hex:08000000": {
+   "n": 89,
+   "bytes": 81684,
+   "esquemas": {
+    "records64": 52,
+    "textpool": 9,
+    "otro": 28
+   },
+   "esquemas_bytes": {
+    "records64": 5336,
+    "textpool": 2016,
+    "otro": 74332
+   }
+  },
+  "hex:06000000": {
+   "n": 560,
+   "bytes": 23445404,
+   "esquemas": {
+    "records64": 63,
+    "textpool": 18,
+    "otro": 479
+   },
+   "esquemas_bytes": {
+    "records64": 5808,
+    "textpool": 3008,
+    "otro": 23436588
+   }
+  },
+  "hex:0d000000": {
+   "n": 63,
+   "bytes": 776166,
+   "esquemas": {
+    "records64": 26,
+    "textpool": 27,
+    "otro": 10
+   },
+   "esquemas_bytes": {
+    "records64": 3688,
+    "textpool": 7864,
+    "otro": 764614
+   }
+  },
+  "hex:dc050000": {
+   "n": 11,
+   "bytes": 275792,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 72128,
+    "textpool": 203664
+   }
+  },
+  "hex:31000000": {
+   "n": 23,
+   "bytes": 73672,
+   "esquemas": {
+    "records64": 5,
+    "textpool": 18
+   },
+   "esquemas_bytes": {
+    "records64": 2688,
+    "textpool": 70984
+   }
+  },
+  "hex:ad0d0000": {
+   "n": 1,
+   "bytes": 42080,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 42080
+   }
+  },
+  "hex:32000000": {
+   "n": 7,
+   "bytes": 4640,
+   "esquemas": {
+    "records64": 5,
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "records64": 1720,
+    "otro": 2920
+   }
+  },
+  "hex:59020000": {
+   "n": 3,
+   "bytes": 36256,
+   "esquemas": {
+    "records64": 3
+   },
+   "esquemas_bytes": {
+    "records64": 36256
+   }
+  },
+  "hex:8d000000": {
+   "n": 1,
+   "bytes": 1192,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 1192
+   }
+  },
+  "hex:d4070000": {
+   "n": 1,
+   "bytes": 19800,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 19800
+   }
+  },
+  "hex:04000000": {
+   "n": 112,
+   "bytes": 252572,
+   "esquemas": {
+    "records64": 61,
+    "otro": 51
+   },
+   "esquemas_bytes": {
+    "records64": 5040,
+    "otro": 247532
+   }
+  },
+  "hex:09000000": {
+   "n": 61,
+   "bytes": 435640,
+   "esquemas": {
+    "records64": 40,
+    "otro": 21
+   },
+   "esquemas_bytes": {
+    "records64": 4160,
+    "otro": 431480
+   }
+  },
+  "hex:60000000": {
+   "n": 3,
+   "bytes": 5074,
+   "esquemas": {
+    "records64": 2,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 896,
+    "otro": 4178
+   }
+  },
+  "hex:fe000000": {
+   "n": 11,
+   "bytes": 48736,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 20448,
+    "textpool": 28288
+   }
+  },
+  "hex:11000000": {
+   "n": 24,
+   "bytes": 52512,
+   "esquemas": {
+    "records64": 19,
+    "otro": 5
+   },
+   "esquemas_bytes": {
+    "records64": 5568,
+    "otro": 46944
+   }
+  },
+  "hex:29000000": {
+   "n": 6,
+   "bytes": 108902,
+   "esquemas": {
+    "records64": 4,
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "records64": 6992,
+    "otro": 101910
+   }
+  },
+  "hex:0f000000": {
+   "n": 37,
+   "bytes": 53236,
+   "esquemas": {
+    "records64": 23,
+    "textpool": 9,
+    "otro": 5
+   },
+   "esquemas_bytes": {
+    "records64": 4008,
+    "textpool": 4944,
+    "otro": 44284
+   }
+  },
+  "hex:fa000000": {
+   "n": 3,
+   "bytes": 48342,
+   "esquemas": {
+    "records64": 1,
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "records64": 1064,
+    "otro": 47278
+   }
+  },
+  "hex:81000000": {
+   "n": 32,
+   "bytes": 363216,
+   "esquemas": {
+    "records64": 5,
+    "textpool": 27
+   },
+   "esquemas_bytes": {
+    "records64": 28704,
+    "textpool": 334512
+   }
+  },
+  "hex:90010000": {
+   "n": 21,
+   "bytes": 732224,
+   "esquemas": {
+    "records64": 3,
+    "textpool": 18
+   },
+   "esquemas_bytes": {
+    "records64": 20992,
+    "textpool": 711232
+   }
+  },
+  "hex:d0070000": {
+   "n": 1,
+   "bytes": 8064,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 8064
+   }
+  },
+  "hex:e2040000": {
+   "n": 1,
+   "bytes": 30064,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 30064
+   }
+  },
+  "hex:27000000": {
+   "n": 15,
+   "bytes": 38568,
+   "esquemas": {
+    "records64": 6,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 3208,
+    "textpool": 35360
+   }
+  },
+  "hex:0c000000": {
+   "n": 21,
+   "bytes": 17292,
+   "esquemas": {
+    "records64": 17,
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "records64": 2048,
+    "otro": 15244
+   }
+  },
+  "hex:ee020000": {
+   "n": 2,
+   "bytes": 30128,
+   "esquemas": {
+    "records64": 2
+   },
+   "esquemas_bytes": {
+    "records64": 30128
+   }
+  },
+  "hex:46000000": {
+   "n": 15,
+   "bytes": 139234,
+   "esquemas": {
+    "records64": 3,
+    "textpool": 9,
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "records64": 1872,
+    "textpool": 73872,
+    "otro": 63490
+   }
+  },
+  "hex:2c010000": {
+   "n": 17,
+   "bytes": 123152,
+   "esquemas": {
+    "records64": 6,
+    "otro": 11
+   },
+   "esquemas_bytes": {
+    "records64": 54088,
+    "otro": 69064
+   }
+  },
+  "hex:24000000": {
+   "n": 25,
+   "bytes": 70352,
+   "esquemas": {
+    "records64": 13,
+    "textpool": 9,
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "records64": 5224,
+    "textpool": 61984,
+    "otro": 3144
+   }
+  },
+  "hex:3f000000": {
+   "n": 6,
+   "bytes": 7370,
+   "esquemas": {
+    "records64": 5,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 6384,
+    "otro": 986
+   }
+  },
+  "hex:13000000": {
+   "n": 13,
+   "bytes": 29388,
+   "esquemas": {
+    "records64": 8,
+    "otro": 5
+   },
+   "esquemas_bytes": {
+    "records64": 1152,
+    "otro": 28236
+   }
+  },
+  "hex:4c040000": {
+   "n": 1,
+   "bytes": 39664,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 39664
+   }
+  },
+  "hex:3d000000": {
+   "n": 39,
+   "bytes": 75176,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 36,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 4032,
+    "textpool": 66440,
+    "otro": 4704
+   }
+  },
+  "hex:19000000": {
+   "n": 10,
+   "bytes": 1680,
+   "esquemas": {
+    "records64": 10
+   },
+   "esquemas_bytes": {
+    "records64": 1680
+   }
+  },
+  "hex:51000000": {
+   "n": 21,
+   "bytes": 280312,
+   "esquemas": {
+    "records64": 3,
+    "textpool": 18
+   },
+   "esquemas_bytes": {
+    "records64": 3760,
+    "textpool": 276552
+   }
+  },
+  "hex:28000000": {
+   "n": 5,
+   "bytes": 56022,
+   "esquemas": {
+    "records64": 3,
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "records64": 672,
+    "otro": 55350
+   }
+  },
+  "hex:7c150000": {
+   "n": 1,
+   "bytes": 154064,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 154064
+   }
+  },
+  "hex:00190000": {
+   "n": 1,
+   "bytes": 256064,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 256064
+   }
+  },
+  "hex:a00f0000": {
+   "n": 10,
+   "bytes": 723304,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 80064,
+    "textpool": 643240
+   }
+  },
+  "hex:01040000": {
+   "n": 1,
+   "bytes": 20568,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 20568
+   }
+  },
+  "hex:84030000": {
+   "n": 1,
+   "bytes": 12560,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 12560
+   }
+  },
+  "hex:41000000": {
+   "n": 2,
+   "bytes": 47504,
+   "esquemas": {
+    "records64": 1,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 2408,
+    "otro": 45096
+   }
+  },
+  "hex:19010000": {
+   "n": 1,
+   "bytes": 4560,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 4560
+   }
+  },
+  "hex:ff000000": {
+   "n": 1,
+   "bytes": 1088,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 1088
+   }
+  },
+  "hex:a1000000": {
+   "n": 16,
+   "bytes": 188092,
+   "esquemas": {
+    "records64": 6,
+    "otro": 10
+   },
+   "esquemas_bytes": {
+    "records64": 151080,
+    "otro": 37012
+   }
+  },
+  "hex:fd000000": {
+   "n": 12,
+   "bytes": 237726,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 10248,
+    "textpool": 138384,
+    "otro": 89094
+   }
+  },
+  "hex:01010000": {
+   "n": 2,
+   "bytes": 135824,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 135824
+   }
+  },
+  "hex:2a000000": {
+   "n": 24,
+   "bytes": 277058,
+   "esquemas": {
+    "records64": 4,
+    "textpool": 18,
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "records64": 1936,
+    "textpool": 267896,
+    "otro": 7226
+   }
+  },
+  "hex:00100000": {
+   "n": 2,
+   "bytes": 92920,
+   "esquemas": {
+    "otro": 1,
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "otro": 60088,
+    "records64": 32832
+   }
+  },
+  "hex:bd020000": {
+   "n": 10,
+   "bytes": 490872,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 2872,
+    "textpool": 488000
+   }
+  },
+  "hex:91010000": {
+   "n": 125,
+   "bytes": 1803440,
+   "esquemas": {
+    "records64": 53,
+    "otro": 27,
+    "textpool": 45
+   },
+   "esquemas_bytes": {
+    "records64": 341840,
+    "otro": 99360,
+    "textpool": 1362240
+   }
+  },
+  "hex:f8000000": {
+   "n": 10,
+   "bytes": 108752,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 4032,
+    "textpool": 104720
+   }
+  },
+  "hex:49000000": {
+   "n": 20,
+   "bytes": 163448,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 18
+   },
+   "esquemas_bytes": {
+    "records64": 2464,
+    "textpool": 160984
+   }
+  },
+  "hex:5f000000": {
+   "n": 20,
+   "bytes": 176352,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 18
+   },
+   "esquemas_bytes": {
+    "records64": 3168,
+    "textpool": 173184
+   }
+  },
+  "hex:70000000": {
+   "n": 12,
+   "bytes": 129668,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 3712,
+    "textpool": 121936,
+    "otro": 4020
+   }
+  },
+  "hex:be000000": {
+   "n": 11,
+   "bytes": 252106,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 3104,
+    "textpool": 221264,
+    "otro": 27738
+   }
+  },
+  "hex:e1000000": {
+   "n": 10,
+   "bytes": 242008,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 3664,
+    "textpool": 238344
+   }
+  },
+  "hex:43000000": {
+   "n": 10,
+   "bytes": 69664,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 1136,
+    "textpool": 68528
+   }
+  },
+  "hex:2f000000": {
+   "n": 13,
+   "bytes": 140264,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9,
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "records64": 816,
+    "textpool": 46928,
+    "otro": 92520
+   }
+  },
+  "hex:67000000": {
+   "n": 21,
+   "bytes": 228796,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 18,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 3424,
+    "textpool": 196680,
+    "otro": 28692
+   }
+  },
+  "hex:73000000": {
+   "n": 20,
+   "bytes": 274840,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 18
+   },
+   "esquemas_bytes": {
+    "records64": 3808,
+    "textpool": 271032
+   }
+  },
+  "hex:39000000": {
+   "n": 10,
+   "bytes": 32840,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 976,
+    "textpool": 31864
+   }
+  },
+  "hex:90000000": {
+   "n": 21,
+   "bytes": 321192,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 18,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 4736,
+    "textpool": 250368,
+    "otro": 66088
+   }
+  },
+  "hex:66000000": {
+   "n": 14,
+   "bytes": 113216,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 9,
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "records64": 3392,
+    "textpool": 88440,
+    "otro": 21384
+   }
+  },
+  "hex:3b000000": {
+   "n": 13,
+   "bytes": 98624,
+   "esquemas": {
+    "records64": 3,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 1616,
+    "textpool": 87664,
+    "otro": 9344
+   }
+  },
+  "hex:a5000000": {
+   "n": 11,
+   "bytes": 230628,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 2704,
+    "textpool": 222304,
+    "otro": 5620
+   }
+  },
+  "hex:4c000000": {
+   "n": 11,
+   "bytes": 61392,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 2560,
+    "textpool": 58832
+   }
+  },
+  "hex:57000000": {
+   "n": 10,
+   "bytes": 72304,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 1456,
+    "textpool": 70848
+   }
+  },
+  "hex:8b000000": {
+   "n": 11,
+   "bytes": 120128,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 2288,
+    "textpool": 93184,
+    "otro": 24656
+   }
+  },
+  "hex:a6000000": {
+   "n": 10,
+   "bytes": 125520,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 2720,
+    "textpool": 122800
+   }
+  },
+  "hex:b7000000": {
+   "n": 10,
+   "bytes": 98280,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 2992,
+    "textpool": 95288
+   }
+  },
+  "hex:94000000": {
+   "n": 23,
+   "bytes": 575592,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 18,
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "records64": 4864,
+    "textpool": 239096,
+    "otro": 331632
+   }
+  },
+  "hex:69000000": {
+   "n": 23,
+   "bytes": 261260,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 18,
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "records64": 1744,
+    "textpool": 173864,
+    "otro": 85652
+   }
+  },
+  "hex:68000000": {
+   "n": 10,
+   "bytes": 97376,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 1728,
+    "textpool": 95648
+   }
+  },
+  "hex:de000000": {
+   "n": 10,
+   "bytes": 138912,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 3616,
+    "textpool": 135296
+   }
+  },
+  "hex:6a000000": {
+   "n": 10,
+   "bytes": 44792,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 1760,
+    "textpool": 43032
+   }
+  },
+  "hex:74000000": {
+   "n": 11,
+   "bytes": 110950,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 1920,
+    "textpool": 103896,
+    "otro": 5134
+   }
+  },
+  "hex:79000000": {
+   "n": 10,
+   "bytes": 91464,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 2000,
+    "textpool": 89464
+   }
+  },
+  "hex:7f000000": {
+   "n": 13,
+   "bytes": 162046,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 9,
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "records64": 4192,
+    "textpool": 126664,
+    "otro": 31190
+   }
+  },
+  "hex:37000000": {
+   "n": 11,
+   "bytes": 77862,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 944,
+    "textpool": 72496,
+    "otro": 4422
+   }
+  },
+  "hex:91000000": {
+   "n": 31,
+   "bytes": 429904,
+   "esquemas": {
+    "records64": 4,
+    "textpool": 27
+   },
+   "esquemas_bytes": {
+    "records64": 7800,
+    "textpool": 422104
+   }
+  },
+  "hex:4d000000": {
+   "n": 21,
+   "bytes": 150788,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 18,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 2592,
+    "textpool": 114304,
+    "otro": 33892
+   }
+  },
+  "hex:71000000": {
+   "n": 1,
+   "bytes": 1872,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 1872
+   }
+  },
+  "hex:59000000": {
+   "n": 20,
+   "bytes": 218760,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 18
+   },
+   "esquemas_bytes": {
+    "records64": 2976,
+    "textpool": 215784
+   }
+  },
+  "hex:35000000": {
+   "n": 22,
+   "bytes": 96976,
+   "esquemas": {
+    "records64": 3,
+    "textpool": 18,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 1472,
+    "textpool": 86064,
+    "otro": 9440
+   }
+  },
+  "hex:01000000": {
+   "n": 678,
+   "bytes": 161325742,
+   "esquemas": {
+    "records64": 576,
+    "otro": 85,
+    "pares_01000000": 17
+   },
+   "esquemas_bytes": {
+    "records64": 42480,
+    "otro": 96870,
+    "pares_01000000": 161186392
+   }
+  },
+  "hex:7a000000": {
+   "n": 10,
+   "bytes": 117128,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 2016,
+    "textpool": 115112
+   }
+  },
+  "hex:36000000": {
+   "n": 20,
+   "bytes": 88200,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 18
+   },
+   "esquemas_bytes": {
+    "records64": 1856,
+    "textpool": 86344
+   }
+  },
+  "hex:45000000": {
+   "n": 23,
+   "bytes": 184698,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 18,
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "records64": 2336,
+    "textpool": 161104,
+    "otro": 21258
+   }
+  },
+  "hex:44000000": {
+   "n": 14,
+   "bytes": 92830,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 9,
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "records64": 1488,
+    "textpool": 56928,
+    "otro": 34414
+   }
+  },
+  "hex:5c000000": {
+   "n": 11,
+   "bytes": 130698,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 1536,
+    "textpool": 92448,
+    "otro": 36714
+   }
+  },
+  "hex:38000000": {
+   "n": 10,
+   "bytes": 50864,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 960,
+    "textpool": 49904
+   }
+  },
+  "hex:6d000000": {
+   "n": 12,
+   "bytes": 191210,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9,
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "records64": 1808,
+    "textpool": 98864,
+    "otro": 90538
+   }
+  },
+  "hex:21000000": {
+   "n": 856,
+   "bytes": 1834644,
+   "esquemas": {
+    "records64": 6,
+    "textpool": 9,
+    "otro": 841
+   },
+   "esquemas_bytes": {
+    "records64": 1592,
+    "textpool": 32112,
+    "otro": 1800940
+   }
+  },
+  "hex:4b000000": {
+   "n": 26,
+   "bytes": 397174,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 18,
+    "otro": 6
+   },
+   "esquemas_bytes": {
+    "records64": 2528,
+    "textpool": 122256,
+    "otro": 272390
+   }
+  },
+  "hex:4a000000": {
+   "n": 11,
+   "bytes": 82070,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 1248,
+    "textpool": 56504,
+    "otro": 24318
+   }
+  },
+  "hex:2b000000": {
+   "n": 2,
+   "bytes": 992,
+   "esquemas": {
+    "records64": 2
+   },
+   "esquemas_bytes": {
+    "records64": 992
+   }
+  },
+  "hex:e3000000": {
+   "n": 10,
+   "bytes": 143656,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 3696,
+    "textpool": 139960
+   }
+  },
+  "hex:4f000000": {
+   "n": 10,
+   "bytes": 55208,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 1328,
+    "textpool": 53880
+   }
+  },
+  "hex:30000000": {
+   "n": 3,
+   "bytes": 11910,
+   "esquemas": {
+    "records64": 1,
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "records64": 832,
+    "otro": 11078
+   }
+  },
+  "hex:ce000000": {
+   "n": 10,
+   "bytes": 165392,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 3360,
+    "textpool": 162032
+   }
+  },
+  "hex:34000000": {
+   "n": 12,
+   "bytes": 45424,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 1168,
+    "textpool": 42336,
+    "otro": 1920
+   }
+  },
+  "hex:2d000000": {
+   "n": 11,
+   "bytes": 30416,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 784,
+    "textpool": 28568,
+    "otro": 1064
+   }
+  },
+  "hex:87010000": {
+   "n": 32,
+   "bytes": 2552464,
+   "esquemas": {
+    "records64": 5,
+    "textpool": 27
+   },
+   "esquemas_bytes": {
+    "records64": 31600,
+    "textpool": 2520864
+   }
+  },
+  "hex:06010000": {
+   "n": 10,
+   "bytes": 340400,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 4256,
+    "textpool": 336144
+   }
+  },
+  "hex:8f010000": {
+   "n": 10,
+   "bytes": 639168,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 6448,
+    "textpool": 632720
+   }
+  },
+  "hex:0e000000": {
+   "n": 51,
+   "bytes": 111508,
+   "esquemas": {
+    "records64": 33,
+    "otro": 9,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 4688,
+    "otro": 78532,
+    "textpool": 28288
+   }
+  },
+  "hex:9f000000": {
+   "n": 10,
+   "bytes": 16072,
+   "esquemas": {
+    "records64": 1,
+    "otro": 9
+   },
+   "esquemas_bytes": {
+    "records64": 2608,
+    "otro": 13464
+   }
+  },
+  "hex:10010000": {
+   "n": 1,
+   "bytes": 4416,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 4416
+   }
+  },
+  "hex:a8000000": {
+   "n": 1,
+   "bytes": 2752,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 2752
+   }
+  },
+  "hex:77000000": {
+   "n": 11,
+   "bytes": 119814,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 1968,
+    "textpool": 113320,
+    "otro": 4526
+   }
+  },
+  "hex:1b000000": {
+   "n": 21,
+   "bytes": 27474,
+   "esquemas": {
+    "records64": 6,
+    "textpool": 9,
+    "otro": 6
+   },
+   "esquemas_bytes": {
+    "records64": 1376,
+    "textpool": 9896,
+    "otro": 16202
+   }
+  },
+  "hex:16000000": {
+   "n": 32,
+   "bytes": 73430,
+   "esquemas": {
+    "records64": 10,
+    "textpool": 18,
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "records64": 1784,
+    "textpool": 14120,
+    "otro": 57526
+   }
+  },
+  "hex:b2000000": {
+   "n": 10,
+   "bytes": 132480,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 2912,
+    "textpool": 129568
+   }
+  },
+  "hex:7e000000": {
+   "n": 22,
+   "bytes": 90622,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 9,
+    "otro": 11
+   },
+   "esquemas_bytes": {
+    "records64": 4160,
+    "textpool": 68024,
+    "otro": 18438
+   }
+  },
+  "hex:17000000": {
+   "n": 31,
+   "bytes": 1223498,
+   "esquemas": {
+    "records64": 4,
+    "textpool": 18,
+    "otro": 9
+   },
+   "esquemas_bytes": {
+    "records64": 1552,
+    "textpool": 44200,
+    "otro": 1177746
+   }
+  },
+  "hex:d0000000": {
+   "n": 11,
+   "bytes": 368340,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 3392,
+    "textpool": 210832,
+    "otro": 154116
+   }
+  },
+  "hex:9c000000": {
+   "n": 11,
+   "bytes": 270736,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 2560,
+    "textpool": 228320,
+    "otro": 39856
+   }
+  },
+  "hex:98000000": {
+   "n": 10,
+   "bytes": 166944,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 2496,
+    "textpool": 164448
+   }
+  },
+  "hex:b5000000": {
+   "n": 10,
+   "bytes": 187912,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 2960,
+    "textpool": 184952
+   }
+  },
+  "hex:18010000": {
+   "n": 10,
+   "bytes": 313360,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 4544,
+    "textpool": 308816
+   }
+  },
+  "hex:85010000": {
+   "n": 21,
+   "bytes": 596888,
+   "esquemas": {
+    "records64": 3,
+    "textpool": 18
+   },
+   "esquemas_bytes": {
+    "records64": 18864,
+    "textpool": 578024
+   }
+  },
+  "hex:88010000": {
+   "n": 20,
+   "bytes": 499304,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 18
+   },
+   "esquemas_bytes": {
+    "records64": 12672,
+    "textpool": 486632
+   }
+  },
+  "hex:4a010000": {
+   "n": 1,
+   "bytes": 5344,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 5344
+   }
+  },
+  "hex:4b010000": {
+   "n": 11,
+   "bytes": 339904,
+   "esquemas": {
+    "records64": 2,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 10720,
+    "textpool": 329184
+   }
+  },
+  "hex:96000000": {
+   "n": 10,
+   "bytes": 284904,
+   "esquemas": {
+    "records64": 1,
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "records64": 2464,
+    "textpool": 282440
+   }
+  },
+  "hex:68010000": {
+   "n": 1,
+   "bytes": 5824,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 5824
+   }
+  },
+  "hex:bf000000": {
+   "n": 1,
+   "bytes": 3120,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 3120
+   }
+  },
+  "hex:8e000000": {
+   "n": 10,
+   "bytes": 14432,
+   "esquemas": {
+    "records64": 1,
+    "otro": 9
+   },
+   "esquemas_bytes": {
+    "records64": 2336,
+    "otro": 12096
+   }
+  },
+  "hex:5b000000": {
+   "n": 11,
+   "bytes": 9944,
+   "esquemas": {
+    "records64": 2,
+    "otro": 9
+   },
+   "esquemas_bytes": {
+    "records64": 1952,
+    "otro": 7992
+   }
+  },
+  "hex:32010000": {
+   "n": 4,
+   "bytes": 38202,
+   "esquemas": {
+    "textpool": 1,
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "textpool": 5008,
+    "otro": 33194
+   }
+  },
+  "hex:09070000": {
+   "n": 1,
+   "bytes": 93720,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 93720
+   }
+  },
+  "hex:800c0000": {
+   "n": 1,
+   "bytes": 102464,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 102464
+   }
+  },
+  "hex:eb000000": {
+   "n": 1,
+   "bytes": 1944,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 1944
+   }
+  },
+  "hex:bc020000": {
+   "n": 1,
+   "bytes": 5664,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 5664
+   }
+  },
+  "hex:f6010000": {
+   "n": 2,
+   "bytes": 65554,
+   "esquemas": {
+    "records64": 1,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 6088,
+    "otro": 59466
+   }
+  },
+  "hex:f10a0000": {
+   "n": 1,
+   "bytes": 33680,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 33680
+   }
+  },
+  "hex:e12e0000": {
+   "n": 1,
+   "bytes": 96072,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 96072
+   }
+  },
+  "hex:71170000": {
+   "n": 4,
+   "bytes": 192288,
+   "esquemas": {
+    "records64": 4
+   },
+   "esquemas_bytes": {
+    "records64": 192288
+   }
+  },
+  "hex:b7170000": {
+   "n": 1,
+   "bytes": 48632,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 48632
+   }
+  },
+  "hex:57430000": {
+   "n": 1,
+   "bytes": 137976,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 137976
+   }
+  },
+  "hex:e4000000": {
+   "n": 1,
+   "bytes": 1888,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 1888
+   }
+  },
+  "hex:dd050000": {
+   "n": 1,
+   "bytes": 12072,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 12072
+   }
+  },
+  "hex:69100000": {
+   "n": 1,
+   "bytes": 33672,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 33672
+   }
+  },
+  "hex:0f010000": {
+   "n": 1,
+   "bytes": 4400,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 4400
+   }
+  },
+  "hex:02000000": {
+   "n": 138,
+   "bytes": 183226,
+   "esquemas": {
+    "records64": 22,
+    "otro": 116
+   },
+   "esquemas_bytes": {
+    "records64": 1584,
+    "otro": 181642
+   }
+  },
+  "hex:18000000": {
+   "n": 11,
+   "bytes": 37480,
+   "esquemas": {
+    "records64": 7,
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "records64": 1120,
+    "otro": 36360
+   }
+  },
+  "hex:12000000": {
+   "n": 11,
+   "bytes": 193050,
+   "esquemas": {
+    "records64": 9,
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "records64": 1728,
+    "otro": 191322
+   }
+  },
+  "hex:02020000": {
+   "n": 9,
+   "bytes": 42264,
+   "esquemas": {
+    "otro": 9
+   },
+   "esquemas_bytes": {
+    "otro": 42264
+   }
+  },
+  "hex:78000000": {
+   "n": 9,
+   "bytes": 41016,
+   "esquemas": {
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "textpool": 41016
+   }
+  },
+  "hex:52000000": {
+   "n": 12,
+   "bytes": 85042,
+   "esquemas": {
+    "textpool": 9,
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "textpool": 66648,
+    "otro": 18394
+   }
+  },
+  "hex:c4000000": {
+   "n": 9,
+   "bytes": 27216,
+   "esquemas": {
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "textpool": 27216
+   }
+  },
+  "hex:12010000": {
+   "n": 9,
+   "bytes": 481144,
+   "esquemas": {
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "textpool": 481144
+   }
+  },
+  "hex:aa000000": {
+   "n": 10,
+   "bytes": 167904,
+   "esquemas": {
+    "textpool": 9,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "textpool": 162904,
+    "otro": 5000
+   }
+  },
+  "hex:54010000": {
+   "n": 9,
+   "bytes": 286720,
+   "esquemas": {
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "textpool": 286720
+   }
+  },
+  "hex:c0000000": {
+   "n": 9,
+   "bytes": 17208,
+   "esquemas": {
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "textpool": 17208
+   }
+  },
+  "hex:09010000": {
+   "n": 11,
+   "bytes": 113220,
+   "esquemas": {
+    "otro": 11
+   },
+   "esquemas_bytes": {
+    "otro": 113220
+   }
+  },
+  "hex:21030000": {
+   "n": 9,
+   "bytes": 254320,
+   "esquemas": {
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "textpool": 254320
+   }
+  },
+  "hex:62010000": {
+   "n": 9,
+   "bytes": 153536,
+   "esquemas": {
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "textpool": 153536
+   }
+  },
+  "hex:a5060000": {
+   "n": 9,
+   "bytes": 763736,
+   "esquemas": {
+    "textpool": 9
+   },
+   "esquemas_bytes": {
+    "textpool": 763736
+   }
+  },
+  "hex:6c000000": {
+   "n": 1,
+   "bytes": 496,
+   "esquemas": {
+    "records64": 1
+   },
+   "esquemas_bytes": {
+    "records64": 496
+   }
+  },
+  "hex:1d000000": {
+   "n": 5,
+   "bytes": 920,
+   "esquemas": {
+    "records64": 5
+   },
+   "esquemas_bytes": {
+    "records64": 920
+   }
+  },
+  "hex:26000000": {
+   "n": 9,
+   "bytes": 12790,
+   "esquemas": {
+    "records64": 5,
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "records64": 1080,
+    "otro": 11710
+   }
+  },
+  "hex:25000000": {
+   "n": 3,
+   "bytes": 648,
+   "esquemas": {
+    "records64": 3
+   },
+   "esquemas_bytes": {
+    "records64": 648
+   }
+  },
+  "hex:a3000000": {
+   "n": 2,
+   "bytes": 23580,
+   "esquemas": {
+    "records64": 1,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 720,
+    "otro": 22860
+   }
+  },
+  "hex:48000000": {
+   "n": 2,
+   "bytes": 19572,
+   "esquemas": {
+    "records64": 1,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 352,
+    "otro": 19220
+   }
+  },
+  "hex:23000000": {
+   "n": 8,
+   "bytes": 100844,
+   "esquemas": {
+    "records64": 3,
+    "otro": 5
+   },
+   "esquemas_bytes": {
+    "records64": 624,
+    "otro": 100220
+   }
+  },
+  "hex:3a000000": {
+   "n": 5,
+   "bytes": 58938,
+   "esquemas": {
+    "records64": 2,
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "records64": 592,
+    "otro": 58346
+   }
+  },
+  "hex:3e000000": {
+   "n": 2,
+   "bytes": 127958,
+   "esquemas": {
+    "records64": 1,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 312,
+    "otro": 127646
+   }
+  },
+  "hex:3c000000": {
+   "n": 2,
+   "bytes": 11934,
+   "esquemas": {
+    "records64": 1,
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "records64": 304,
+    "otro": 11630
+   }
+  },
+  "hex:22000000": {
+   "n": 6,
+   "bytes": 56112,
+   "esquemas": {
+    "records64": 2,
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "records64": 400,
+    "otro": 55712
+   }
+  },
+  "GT1G0600": {
+   "n": 69,
+   "bytes": 309176692,
+   "esquemas": {
+    "g1t": 69
+   },
+   "esquemas_bytes": {
+    "g1t": 309176692
+   }
+  },
+  "hex:5a000000": {
+   "n": 1,
+   "bytes": 1869324,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 1869324
+   }
+  },
+  "3SPK1000": {
+   "n": 1,
+   "bytes": 2050432,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 2050432
+   }
+  },
+  "GT1G4600": {
+   "n": 1,
+   "bytes": 5536428,
+   "esquemas": {
+    "g1t": 1
+   },
+   "esquemas_bytes": {
+    "g1t": 5536428
+   }
+  },
+  "_DVS1000": {
+   "n": 1,
+   "bytes": 181636,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 181636
+   }
+  },
+  "hex:0000803e": {
+   "n": 1,
+   "bytes": 527360,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 527360
+   }
+  },
+  "hex:ae47e13d": {
+   "n": 1,
+   "bytes": 188416,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 188416
+   }
+  },
+  "hex:00000000": {
+   "n": 1132,
+   "bytes": 3044326,
+   "esquemas": {
+    "otro": 1132
+   },
+   "esquemas_bytes": {
+    "otro": 3044326
+   }
+  },
+  "hex:61000000": {
+   "n": 1,
+   "bytes": 69760,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 69760
+   }
+  },
+  "hex:34010000": {
+   "n": 1,
+   "bytes": 46336,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 46336
+   }
+  },
+  "hex:bb000000": {
+   "n": 2,
+   "bytes": 75454,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 75454
+   }
+  },
+  "hex:1c000000": {
+   "n": 3,
+   "bytes": 33142,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 33142
+   }
+  },
+  "hex:0f0f2307": {
+   "n": 2,
+   "bytes": 26,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 26
+   }
+  },
+  "hex:0d0e2306": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:110d2108": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:170c250b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1e0c250f": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:47190f23": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:350b0e1a": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:210b1a10": {
+   "n": 1,
+   "bytes": 49,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49
+   }
+  },
+  "hex:250b1912": {
+   "n": 1,
+   "bytes": 49,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49
+   }
+  },
+  "hex:210c1410": {
+   "n": 1,
+   "bytes": 129,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 129
+   }
+  },
+  "hex:1f0b150f": {
+   "n": 1,
+   "bytes": 41,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 41
+   }
+  },
+  "hex:21031410": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:100b1908": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:110b0e08": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:110c1608": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:0d0f1206": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0d0f1706": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:1f080a0f": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:120d1209": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:12100c09": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:160e170b": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:120f1509": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:0a0c2105": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:0d0e1806": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:150e190a": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:04020202": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:070a0a03": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:2d183116": {
+   "n": 1,
+   "bytes": 121,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 121
+   }
+  },
+  "hex:1a1c210d": {
+   "n": 1,
+   "bytes": 49,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49
+   }
+  },
+  "hex:3619261b": {
+   "n": 1,
+   "bytes": 73,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 73
+   }
+  },
+  "hex:2d281616": {
+   "n": 1,
+   "bytes": 49,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49
+   }
+  },
+  "ascii4:@'2 ": {
+   "n": 1,
+   "bytes": 81,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 81
+   }
+  },
+  "hex:2d1c3616": {
+   "n": 1,
+   "bytes": 369,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 369
+   }
+  },
+  "hex:1a13360d": {
+   "n": 1,
+   "bytes": 329,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 329
+   }
+  },
+  "hex:13070409": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2d0f1916": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:3610481b": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:1818360c": {
+   "n": 1,
+   "bytes": 73,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 73
+   }
+  },
+  "hex:22143611": {
+   "n": 1,
+   "bytes": 65,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 65
+   }
+  },
+  "hex:3a12211d": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:5a11362d": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:221d2911": {
+   "n": 1,
+   "bytes": 177,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 177
+   }
+  },
+  "hex:1822290c": {
+   "n": 1,
+   "bytes": 81,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 81
+   }
+  },
+  "hex:1913360c": {
+   "n": 1,
+   "bytes": 89,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 89
+   }
+  },
+  "hex:12193609": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:2b190915": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "ascii4:@*  ": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:2d282916": {
+   "n": 1,
+   "bytes": 57,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 57
+   }
+  },
+  "hex:1a28290d": {
+   "n": 1,
+   "bytes": 41,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 41
+   }
+  },
+  "hex:472c1823": {
+   "n": 1,
+   "bytes": 41,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 41
+   }
+  },
+  "hex:222b3911": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:691f0a34": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:01010100": {
+   "n": 18,
+   "bytes": 306,
+   "esquemas": {
+    "otro": 18
+   },
+   "esquemas_bytes": {
+    "otro": 306
+   }
+  },
+  "hex:0a080b05": {
+   "n": 5,
+   "bytes": 213,
+   "esquemas": {
+    "otro": 5
+   },
+   "esquemas_bytes": {
+    "otro": 213
+   }
+  },
+  "hex:11081408": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1d111e0e": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:220f2911": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:21232110": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:311e3818": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:31194818": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0f131807": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:030d0501": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:3f121c1f": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:3f12261f": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:22122f11": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:22122511": {
+   "n": 1,
+   "bytes": 137,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 137
+   }
+  },
+  "hex:3f0b1e1f": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:271d2413": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:1d15240e": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:310f2118": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:31092118": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:23081611": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:25072612": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:1509240a": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:3b13231d": {
+   "n": 1,
+   "bytes": 65,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 65
+   }
+  },
+  "hex:3b0e221d": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:15090b0a": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0f180d07": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:3f131e1f": {
+   "n": 2,
+   "bytes": 82,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 82
+   }
+  },
+  "hex:090d1304": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1e142e0f": {
+   "n": 2,
+   "bytes": 162,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 162
+   }
+  },
+  "hex:2f142e17": {
+   "n": 2,
+   "bytes": 498,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 498
+   }
+  },
+  "hex:1e15260f": {
+   "n": 1,
+   "bytes": 129,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 129
+   }
+  },
+  "hex:0d142e06": {
+   "n": 2,
+   "bytes": 114,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 114
+   }
+  },
+  "hex:1e140a0f": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:25152612": {
+   "n": 1,
+   "bytes": 105,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 105
+   }
+  },
+  "hex:07142e03": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:250f1c12": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2b311215": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:16312e0b": {
+   "n": 1,
+   "bytes": 73,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 73
+   }
+  },
+  "hex:1a32260d": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:16310a0b": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:12324109": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:45141722": {
+   "n": 1,
+   "bytes": 65,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 65
+   }
+  },
+  "hex:2d143816": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:1832100c": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:29143814": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1a152a0d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:360d551b": {
+   "n": 1,
+   "bytes": 89,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 89
+   }
+  },
+  "hex:0d144d06": {
+   "n": 2,
+   "bytes": 162,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 162
+   }
+  },
+  "hex:36140a1b": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:43053d21": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:6d301e36": {
+   "n": 1,
+   "bytes": 153,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 153
+   }
+  },
+  "hex:6d061e36": {
+   "n": 2,
+   "bytes": 90,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 90
+   }
+  },
+  "hex:6d1c1e36": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:1f32190f": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:48321b24": {
+   "n": 1,
+   "bytes": 49,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49
+   }
+  },
+  "hex:48321d24": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:33321d19": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:1a320b0d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:381b0d1c": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:351b111a": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:351b0a1a": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:351b0c1a": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:0b080a05": {
+   "n": 2,
+   "bytes": 74,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 74
+   }
+  },
+  "hex:3b0b0b1d": {
+   "n": 2,
+   "bytes": 66,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 66
+   }
+  },
+  "hex:140c310a": {
+   "n": 2,
+   "bytes": 50,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 50
+   }
+  },
+  "hex:26093a13": {
+   "n": 1,
+   "bytes": 105,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 105
+   }
+  },
+  "hex:1d092e0e": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:230b1411": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:12101e09": {
+   "n": 2,
+   "bytes": 26,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 26
+   }
+  },
+  "hex:0f112107": {
+   "n": 2,
+   "bytes": 50,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 50
+   }
+  },
+  "hex:20132210": {
+   "n": 2,
+   "bytes": 138,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 138
+   }
+  },
+  "hex:10112508": {
+   "n": 2,
+   "bytes": 122,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 122
+   }
+  },
+  "hex:1e0d240f": {
+   "n": 2,
+   "bytes": 58,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 58
+   }
+  },
+  "hex:210d1e10": {
+   "n": 2,
+   "bytes": 58,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 58
+   }
+  },
+  "hex:1e0a0f0f": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:230b1c11": {
+   "n": 2,
+   "bytes": 58,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 58
+   }
+  },
+  "hex:20111110": {
+   "n": 2,
+   "bytes": 26,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 26
+   }
+  },
+  "hex:1b131b0d": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:21131710": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:1d13240e": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:1b0a1d0d": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:23091311": {
+   "n": 2,
+   "bytes": 26,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 26
+   }
+  },
+  "hex:320e0f19": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:3d10151e": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:12150e09": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:160e0b0b": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:571c222b": {
+   "n": 1,
+   "bytes": 65,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 65
+   }
+  },
+  "hex:3825171c": {
+   "n": 2,
+   "bytes": 266,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 266
+   }
+  },
+  "hex:3825121c": {
+   "n": 2,
+   "bytes": 114,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 114
+   }
+  },
+  "hex:41251320": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:3825131c": {
+   "n": 1,
+   "bytes": 233,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 233
+   }
+  },
+  "hex:441c1122": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:44091122": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2f282917": {
+   "n": 1,
+   "bytes": 113,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 113
+   }
+  },
+  "hex:2f242417": {
+   "n": 1,
+   "bytes": 65,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 65
+   }
+  },
+  "hex:1e28330f": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:222e2011": {
+   "n": 1,
+   "bytes": 41,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 41
+   }
+  },
+  "hex:2f312017": {
+   "n": 1,
+   "bytes": 89,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 89
+   }
+  },
+  "hex:28242414": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:221a0d11": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:142a3c0a": {
+   "n": 2,
+   "bytes": 66,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 66
+   }
+  },
+  "hex:212a3c10": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:23234111": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:221a2f11": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:1d1f3c0e": {
+   "n": 1,
+   "bytes": 49,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49
+   }
+  },
+  "hex:0f1f3c07": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:25234112": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:161f400b": {
+   "n": 1,
+   "bytes": 49,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49
+   }
+  },
+  "hex:3819221c": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:211b2210": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:4c1a3026": {
+   "n": 1,
+   "bytes": 161,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 161
+   }
+  },
+  "hex:4c133026": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:43161321": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:1b2e160d": {
+   "n": 2,
+   "bytes": 130,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 130
+   }
+  },
+  "hex:1b08160d": {
+   "n": 15,
+   "bytes": 135,
+   "esquemas": {
+    "otro": 15
+   },
+   "esquemas_bytes": {
+    "otro": 135
+   }
+  },
+  "hex:1b15160d": {
+   "n": 6,
+   "bytes": 54,
+   "esquemas": {
+    "otro": 6
+   },
+   "esquemas_bytes": {
+    "otro": 54
+   }
+  },
+  "hex:0f280707": {
+   "n": 1,
+   "bytes": 225,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 225
+   }
+  },
+  "hex:44104722": {
+   "n": 1,
+   "bytes": 153,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 153
+   }
+  },
+  "ascii4:D&G\"": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:2a194415": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:30193918": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:5a0c482d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:49162424": {
+   "n": 2,
+   "bytes": 50,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 50
+   }
+  },
+  "hex:490c4824": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:3e183f1f": {
+   "n": 1,
+   "bytes": 177,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 177
+   }
+  },
+  "hex:24183f12": {
+   "n": 1,
+   "bytes": 81,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 81
+   }
+  },
+  "hex:3e16411f": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:24163f12": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:32154619": {
+   "n": 1,
+   "bytes": 73,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 73
+   }
+  },
+  "hex:25164612": {
+   "n": 1,
+   "bytes": 41,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 41
+   }
+  },
+  "hex:570e462b": {
+   "n": 1,
+   "bytes": 41,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 41
+   }
+  },
+  "hex:5713462b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:16301b0b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "ascii4:i6E4": {
+   "n": 1,
+   "bytes": 137,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 137
+   }
+  },
+  "hex:69114534": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:31263518": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:1726350b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1626350b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:48113524": {
+   "n": 1,
+   "bytes": 57,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 57
+   }
+  },
+  "hex:1611350b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2b3b3f15": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:3c3b3f1e": {
+   "n": 1,
+   "bytes": 105,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 105
+   }
+  },
+  "ascii4:g;+3": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:25372812": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:16372f0b": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:23332811": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0f071107": {
+   "n": 1,
+   "bytes": 57,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 57
+   }
+  },
+  "hex:0b183005": {
+   "n": 1,
+   "bytes": 57,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 57
+   }
+  },
+  "hex:12150a09": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:11142308": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:17191b0b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:140d1d0a": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:151d290a": {
+   "n": 1,
+   "bytes": 73,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 73
+   }
+  },
+  "hex:0a070d05": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1b16300d": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:22163011": {
+   "n": 1,
+   "bytes": 41,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 41
+   }
+  },
+  "hex:18151a0c": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1f13180f": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:43151d21": {
+   "n": 1,
+   "bytes": 57,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 57
+   }
+  },
+  "hex:3d0e111e": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:0a0e0b05": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:1b18160d": {
+   "n": 1,
+   "bytes": 49,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49
+   }
+  },
+  "hex:09141804": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2c100f16": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2c0e1d16": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0c172a06": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1a071d0d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:321e4619": {
+   "n": 1,
+   "bytes": 57,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 57
+   }
+  },
+  "hex:25224512": {
+   "n": 1,
+   "bytes": 81,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 81
+   }
+  },
+  "hex:2e0e1117": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:2b151015": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:12172c09": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1d0f170e": {
+   "n": 1,
+   "bytes": 73,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 73
+   }
+  },
+  "hex:1d0b0f0e": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:24130f12": {
+   "n": 1,
+   "bytes": 89,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 89
+   }
+  },
+  "hex:0b0e0d05": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1910180c": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:211c1510": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:2c0f1d16": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1e10120f": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:1b07160d": {
+   "n": 4,
+   "bytes": 36,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 36
+   }
+  },
+  "hex:1b17160d": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:0c270806": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2c060e16": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:55291b2a": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2d324016": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:28324014": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:110f0b08": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:120b2009": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:170f120b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1b1a200d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:092e0904": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1e101f0f": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0f101f07": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:10111f08": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:240d1f12": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1f11120f": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:100b1208": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:130f2009": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:210f2010": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:200c2010": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:110f2108": {
+   "n": 1,
+   "bytes": 41,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 41
+   }
+  },
+  "hex:20122110": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:1512170a": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:281b2414": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:770f2e3b": {
+   "n": 1,
+   "bytes": 49,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49
+   }
+  },
+  "hex:06060903": {
+   "n": 2,
+   "bytes": 26,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 26
+   }
+  },
+  "hex:10051008": {
+   "n": 5,
+   "bytes": 157,
+   "esquemas": {
+    "otro": 5
+   },
+   "esquemas_bytes": {
+    "otro": 157
+   }
+  },
+  "hex:330d2c19": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:2c0a3616": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:4a081c25": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:37111f1b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:3a11311d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1414130a": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:3f0e181f": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:4c241c26": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:4c241826": {
+   "n": 1,
+   "bytes": 41,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 41
+   }
+  },
+  "hex:5624182b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:211b2410": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:1e1d1d0f": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:1d112c0e": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:280d1514": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1e101c0f": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:21241410": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:23102611": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:1b23380d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:07040f03": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1b0c140d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:450c4422": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2c0d4116": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:42043121": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:40051a20": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0b060705": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:0a050a05": {
+   "n": 2,
+   "bytes": 26,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 26
+   }
+  },
+  "hex:0a080a05": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:0a060a05": {
+   "n": 5,
+   "bytes": 69,
+   "esquemas": {
+    "otro": 5
+   },
+   "esquemas_bytes": {
+    "otro": 69
+   }
+  },
+  "hex:0a090a05": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:23152a11": {
+   "n": 2,
+   "bytes": 42,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 42
+   }
+  },
+  "hex:1f111d0f": {
+   "n": 2,
+   "bytes": 42,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 42
+   }
+  },
+  "hex:2a0e1a15": {
+   "n": 2,
+   "bytes": 42,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 42
+   }
+  },
+  "hex:0a0a0a05": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:0a070a05": {
+   "n": 6,
+   "bytes": 62,
+   "esquemas": {
+    "otro": 6
+   },
+   "esquemas_bytes": {
+    "otro": 62
+   }
+  },
+  "hex:0a0b0b05": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:09060a04": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:06060603": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:08070604": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:06070603": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:160c1b0b": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:352b2f1a": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0c070a06": {
+   "n": 2,
+   "bytes": 26,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 26
+   }
+  },
+  "hex:0e060b07": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:0f080307": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:08050704": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:0c0b0d06": {
+   "n": 8,
+   "bytes": 136,
+   "esquemas": {
+    "otro": 8
+   },
+   "esquemas_bytes": {
+    "otro": 136
+   }
+  },
+  "hex:05030502": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:0d090c06": {
+   "n": 3,
+   "bytes": 99,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 99
+   }
+  },
+  "hex:06040903": {
+   "n": 3,
+   "bytes": 51,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 51
+   }
+  },
+  "hex:04030302": {
+   "n": 6,
+   "bytes": 102,
+   "esquemas": {
+    "otro": 6
+   },
+   "esquemas_bytes": {
+    "otro": 102
+   }
+  },
+  "hex:03030301": {
+   "n": 9,
+   "bytes": 153,
+   "esquemas": {
+    "otro": 9
+   },
+   "esquemas_bytes": {
+    "otro": 153
+   }
+  },
+  "hex:04030402": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:0c040906": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:08010804": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:05040502": {
+   "n": 4,
+   "bytes": 60,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 60
+   }
+  },
+  "hex:0d090e06": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:08080b04": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:09020804": {
+   "n": 2,
+   "bytes": 26,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 26
+   }
+  },
+  "hex:040b0402": {
+   "n": 3,
+   "bytes": 35,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 35
+   }
+  },
+  "hex:09080604": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:0a030705": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:080d0904": {
+   "n": 4,
+   "bytes": 60,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 60
+   }
+  },
+  "hex:070b0a03": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:07070a03": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:08030b04": {
+   "n": 3,
+   "bytes": 35,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 35
+   }
+  },
+  "hex:07060803": {
+   "n": 6,
+   "bytes": 54,
+   "esquemas": {
+    "otro": 6
+   },
+   "esquemas_bytes": {
+    "otro": 54
+   }
+  },
+  "hex:0b110b05": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:0b0c0705": {
+   "n": 3,
+   "bytes": 51,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 51
+   }
+  },
+  "hex:090f0704": {
+   "n": 3,
+   "bytes": 43,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 43
+   }
+  },
+  "hex:0c0b0a06": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:08050904": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:05070802": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:07040703": {
+   "n": 4,
+   "bytes": 68,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 68
+   }
+  },
+  "hex:0f090407": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:040c0402": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:09090604": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:050a0502": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0c070806": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:0f0b1007": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:0f0c0f07": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:08190804": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:07050603": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:08080904": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:01080c00": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0d0a0e06": {
+   "n": 1,
+   "bytes": 33,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33
+   }
+  },
+  "hex:0a060905": {
+   "n": 2,
+   "bytes": 26,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 26
+   }
+  },
+  "hex:0e070a07": {
+   "n": 2,
+   "bytes": 26,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 26
+   }
+  },
+  "hex:541b372a": {
+   "n": 1,
+   "bytes": 41,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 41
+   }
+  },
+  "hex:0d0d2006": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:2d1a2f16": {
+   "n": 1,
+   "bytes": 49,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49
+   }
+  },
+  "ascii4:@#@ ": {
+   "n": 2,
+   "bytes": 266,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 266
+   }
+  },
+  "ascii4:` @0": {
+   "n": 4,
+   "bytes": 116,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 116
+   }
+  },
+  "hex:202d6010": {
+   "n": 4,
+   "bytes": 76,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 76
+   }
+  },
+  "ascii4:`4 0": {
+   "n": 2,
+   "bytes": 66,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 66
+   }
+  },
+  "ascii4:`4@0": {
+   "n": 2,
+   "bytes": 330,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 330
+   }
+  },
+  "hex:2f2d6017": {
+   "n": 2,
+   "bytes": 194,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 194
+   }
+  },
+  "hex:202a4410": {
+   "n": 2,
+   "bytes": 42,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 42
+   }
+  },
+  "ascii4:@4D ": {
+   "n": 2,
+   "bytes": 146,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 146
+   }
+  },
+  "hex:401e4420": {
+   "n": 2,
+   "bytes": 50,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 50
+   }
+  },
+  "hex:1a0d4c0d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1a0d380d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1a0d5b0d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:201a2a10": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "ascii4:@4  ": {
+   "n": 3,
+   "bytes": 27,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 27
+   }
+  },
+  "ascii4:@-  ": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "ascii4:@A4 ": {
+   "n": 1,
+   "bytes": 49,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49
+   }
+  },
+  "hex:400d2020": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "ascii4:@+  ": {
+   "n": 4,
+   "bytes": 76,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 76
+   }
+  },
+  "hex:40192020": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "ascii4:@\"@ ": {
+   "n": 4,
+   "bytes": 52,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 52
+   }
+  },
+  "hex:40194020": {
+   "n": 10,
+   "bytes": 90,
+   "esquemas": {
+    "otro": 10
+   },
+   "esquemas_bytes": {
+    "otro": 90
+   }
+  },
+  "ascii4:A\"@ ": {
+   "n": 2,
+   "bytes": 50,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 50
+   }
+  },
+  "ascii4:`\" 0": {
+   "n": 4,
+   "bytes": 36,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 36
+   }
+  },
+  "ascii4:@+@ ": {
+   "n": 4,
+   "bytes": 36,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 36
+   }
+  },
+  "hex:20192010": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:40201020": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "ascii4:@EM ": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "ascii4:@+M ": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:201a4d10": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:2c162d16": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:28162b14": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:29173914": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2c163b16": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:21112010": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2c162f16": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:3619331b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:60184030": {
+   "n": 3,
+   "bytes": 27,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 27
+   }
+  },
+  "hex:5f18402f": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:09030c04": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:05060502": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:0d060c06": {
+   "n": 4,
+   "bytes": 68,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 68
+   }
+  },
+  "hex:04010302": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:03010301": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:03020301": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:09030804": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:09040604": {
+   "n": 2,
+   "bytes": 34,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34
+   }
+  },
+  "hex:0c020906": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:080d0804": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:07060a03": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:07050803": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0a0a0c05": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:05050502": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:66051533": {
+   "n": 4,
+   "bytes": 36,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 36
+   }
+  },
+  "hex:66051633": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:66051233": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:66052533": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0e030e07": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0a040905": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:3f090c1f": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:12085809": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:26072413": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:48072424": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:23074d11": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:26071713": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:26076413": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:27076413": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:6c071d36": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:70072c38": {
+   "n": 4,
+   "bytes": 36,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 36
+   }
+  },
+  "hex:65073732": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:4f071d27": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1e26080f": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:641e6432": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1b321c0d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:60033b30": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:5e033b2f": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:30033b18": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:60033c30": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:5d033c2e": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:5e033c2f": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:67072c33": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:5d07252e": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:5d08252e": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:5d071e2e": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:3b04141d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:02020401": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:06060803": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:09020c04": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:05050802": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0c070706": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:06070303": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0f090207": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:06040603": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:06050503": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:24222d12": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:28142d14": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:321a2d19": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:48191724": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:310c4f18": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:28033814": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1b081d0d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2d072716": {
+   "n": 1,
+   "bytes": 25,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25
+   }
+  },
+  "hex:1e0a370f": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:3c192f1e": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0d081806": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:33103c19": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:11080808": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "ascii4:C$M!": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:210c2a10": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:25071f12": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:200b2210": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:120a2409": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2c0d2316": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1a111e0d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:3622341b": {
+   "n": 14,
+   "bytes": 126,
+   "esquemas": {
+    "otro": 14
+   },
+   "esquemas_bytes": {
+    "otro": 126
+   }
+  },
+  "hex:06030c03": {
+   "n": 11,
+   "bytes": 99,
+   "esquemas": {
+    "otro": 11
+   },
+   "esquemas_bytes": {
+    "otro": 99
+   }
+  },
+  "hex:1603040b": {
+   "n": 22,
+   "bytes": 198,
+   "esquemas": {
+    "otro": 22
+   },
+   "esquemas_bytes": {
+    "otro": 198
+   }
+  },
+  "hex:06031203": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:0e080907": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0e040907": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1b17520d": {
+   "n": 15,
+   "bytes": 135,
+   "esquemas": {
+    "otro": 15
+   },
+   "esquemas_bytes": {
+    "otro": 135
+   }
+  },
+  "hex:0f081e07": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:50191e28": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1b09160d": {
+   "n": 1,
+   "bytes": 49,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49
+   }
+  },
+  "hex:2e191717": {
+   "n": 1,
+   "bytes": 49,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49
+   }
+  },
+  "hex:1a19170d": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:2e192e17": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:69073b34": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:6c073b36": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:4c073b26": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:34073b1a": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0c061306": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:06010503": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0b040c05": {
+   "n": 1,
+   "bytes": 17,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17
+   }
+  },
+  "hex:1605140b": {
+   "n": 3,
+   "bytes": 27,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 27
+   }
+  },
+  "hex:16031c0b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1603140b": {
+   "n": 6,
+   "bytes": 54,
+   "esquemas": {
+    "otro": 6
+   },
+   "esquemas_bytes": {
+    "otro": 54
+   }
+  },
+  "hex:0a071105": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:02010401": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:06031803": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:27102213": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:160a240b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1603240b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:06010603": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1603100b": {
+   "n": 3,
+   "bytes": 27,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 27
+   }
+  },
+  "hex:1603180b": {
+   "n": 2,
+   "bytes": 18,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 18
+   }
+  },
+  "hex:7603203b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:32010d19": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:26053f13": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:13061209": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0d061006": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:07030a03": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:09010c04": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0c060f06": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0f060f07": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:17081a0b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0c050d06": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:240b3412": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:230b1011": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:230b1711": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0e040b07": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0b040e05": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:1e06070f": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:0c0e0906": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:16020a0b": {
+   "n": 1,
+   "bytes": 9,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9
+   }
+  },
+  "hex:8a000100": {
+   "n": 1,
+   "bytes": 17814,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17814
+   }
+  },
+  "hex:ae000000": {
+   "n": 1,
+   "bytes": 23492,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 23492
+   }
+  },
+  "hex:04010100": {
+   "n": 1,
+   "bytes": 24968,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 24968
+   }
+  },
+  "hex:42000000": {
+   "n": 2,
+   "bytes": 73842,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 73842
+   }
+  },
+  "hex:23000100": {
+   "n": 2,
+   "bytes": 38792,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 38792
+   }
+  },
+  "hex:49000100": {
+   "n": 1,
+   "bytes": 8306,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 8306
+   }
+  },
+  "hex:14000100": {
+   "n": 2,
+   "bytes": 41790,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 41790
+   }
+  },
+  "hex:16000100": {
+   "n": 4,
+   "bytes": 121864,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 121864
+   }
+  },
+  "hex:32000100": {
+   "n": 3,
+   "bytes": 136248,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 136248
+   }
+  },
+  "hex:55000100": {
+   "n": 1,
+   "bytes": 7788,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 7788
+   }
+  },
+  "hex:27000100": {
+   "n": 4,
+   "bytes": 119538,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 119538
+   }
+  },
+  "hex:01000100": {
+   "n": 6,
+   "bytes": 212098,
+   "esquemas": {
+    "otro": 6
+   },
+   "esquemas_bytes": {
+    "otro": 212098
+   }
+  },
+  "hex:22010100": {
+   "n": 1,
+   "bytes": 61486,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 61486
+   }
+  },
+  "hex:7c000100": {
+   "n": 1,
+   "bytes": 33900,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 33900
+   }
+  },
+  "hex:a0000100": {
+   "n": 2,
+   "bytes": 184260,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 184260
+   }
+  },
+  "hex:66000100": {
+   "n": 1,
+   "bytes": 43058,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 43058
+   }
+  },
+  "hex:d8000100": {
+   "n": 2,
+   "bytes": 184366,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 184366
+   }
+  },
+  "hex:ab010100": {
+   "n": 1,
+   "bytes": 88464,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 88464
+   }
+  },
+  "hex:42010000": {
+   "n": 1,
+   "bytes": 37350,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 37350
+   }
+  },
+  "hex:02000100": {
+   "n": 10,
+   "bytes": 106970,
+   "esquemas": {
+    "otro": 10
+   },
+   "esquemas_bytes": {
+    "otro": 106970
+   }
+  },
+  "hex:00000100": {
+   "n": 16,
+   "bytes": 142574,
+   "esquemas": {
+    "otro": 16
+   },
+   "esquemas_bytes": {
+    "otro": 142574
+   }
+  },
+  "hex:e3000100": {
+   "n": 2,
+   "bytes": 81708,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 81708
+   }
+  },
+  "hex:73000100": {
+   "n": 2,
+   "bytes": 91548,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 91548
+   }
+  },
+  "hex:48000100": {
+   "n": 2,
+   "bytes": 158714,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 158714
+   }
+  },
+  "hex:39000100": {
+   "n": 1,
+   "bytes": 119534,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 119534
+   }
+  },
+  "hex:53000100": {
+   "n": 3,
+   "bytes": 88450,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 88450
+   }
+  },
+  "hex:9a000100": {
+   "n": 1,
+   "bytes": 52632,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 52632
+   }
+  },
+  "hex:e2000100": {
+   "n": 1,
+   "bytes": 41106,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 41106
+   }
+  },
+  "hex:17000100": {
+   "n": 4,
+   "bytes": 105600,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 105600
+   }
+  },
+  "hex:ff000100": {
+   "n": 1,
+   "bytes": 89938,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 89938
+   }
+  },
+  "hex:f1010000": {
+   "n": 2,
+   "bytes": 128990,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 128990
+   }
+  },
+  "hex:de000100": {
+   "n": 1,
+   "bytes": 63354,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 63354
+   }
+  },
+  "hex:c2000000": {
+   "n": 1,
+   "bytes": 93652,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 93652
+   }
+  },
+  "hex:da000000": {
+   "n": 1,
+   "bytes": 99862,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 99862
+   }
+  },
+  "hex:2e000100": {
+   "n": 2,
+   "bytes": 139602,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 139602
+   }
+  },
+  "hex:5a000100": {
+   "n": 2,
+   "bytes": 58404,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 58404
+   }
+  },
+  "hex:22000100": {
+   "n": 1,
+   "bytes": 49806,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49806
+   }
+  },
+  "hex:37000100": {
+   "n": 2,
+   "bytes": 57018,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 57018
+   }
+  },
+  "hex:42000100": {
+   "n": 2,
+   "bytes": 66998,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 66998
+   }
+  },
+  "hex:34000100": {
+   "n": 2,
+   "bytes": 84678,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 84678
+   }
+  },
+  "hex:08000100": {
+   "n": 3,
+   "bytes": 35696,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 35696
+   }
+  },
+  "hex:11000100": {
+   "n": 3,
+   "bytes": 51122,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 51122
+   }
+  },
+  "hex:04000100": {
+   "n": 3,
+   "bytes": 38010,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 38010
+   }
+  },
+  "hex:38000100": {
+   "n": 2,
+   "bytes": 90366,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 90366
+   }
+  },
+  "hex:46010100": {
+   "n": 1,
+   "bytes": 9112,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9112
+   }
+  },
+  "hex:f3000100": {
+   "n": 1,
+   "bytes": 57116,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 57116
+   }
+  },
+  "hex:51010100": {
+   "n": 2,
+   "bytes": 87036,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 87036
+   }
+  },
+  "hex:cb020100": {
+   "n": 1,
+   "bytes": 84020,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 84020
+   }
+  },
+  "hex:b8000100": {
+   "n": 1,
+   "bytes": 37974,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 37974
+   }
+  },
+  "hex:18010100": {
+   "n": 1,
+   "bytes": 50042,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 50042
+   }
+  },
+  "hex:0f000100": {
+   "n": 2,
+   "bytes": 62686,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 62686
+   }
+  },
+  "hex:99000100": {
+   "n": 4,
+   "bytes": 231686,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 231686
+   }
+  },
+  "hex:24000100": {
+   "n": 7,
+   "bytes": 165366,
+   "esquemas": {
+    "otro": 7
+   },
+   "esquemas_bytes": {
+    "otro": 165366
+   }
+  },
+  "hex:1f000100": {
+   "n": 2,
+   "bytes": 59060,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 59060
+   }
+  },
+  "hex:eb000100": {
+   "n": 1,
+   "bytes": 50832,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 50832
+   }
+  },
+  "hex:80000100": {
+   "n": 2,
+   "bytes": 139982,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 139982
+   }
+  },
+  "hex:1a000100": {
+   "n": 3,
+   "bytes": 135926,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 135926
+   }
+  },
+  "hex:44010100": {
+   "n": 1,
+   "bytes": 85004,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 85004
+   }
+  },
+  "hex:13000100": {
+   "n": 5,
+   "bytes": 97074,
+   "esquemas": {
+    "otro": 5
+   },
+   "esquemas_bytes": {
+    "otro": 97074
+   }
+  },
+  "hex:4d050100": {
+   "n": 1,
+   "bytes": 225930,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 225930
+   }
+  },
+  "hex:f9000000": {
+   "n": 1,
+   "bytes": 68504,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 68504
+   }
+  },
+  "hex:e2000000": {
+   "n": 1,
+   "bytes": 64704,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 64704
+   }
+  },
+  "hex:6a000100": {
+   "n": 1,
+   "bytes": 29386,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 29386
+   }
+  },
+  "hex:ca010100": {
+   "n": 1,
+   "bytes": 95332,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 95332
+   }
+  },
+  "hex:3d010100": {
+   "n": 1,
+   "bytes": 105628,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 105628
+   }
+  },
+  "hex:39010100": {
+   "n": 1,
+   "bytes": 84978,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 84978
+   }
+  },
+  "hex:08020100": {
+   "n": 1,
+   "bytes": 26918,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 26918
+   }
+  },
+  "hex:5e000100": {
+   "n": 1,
+   "bytes": 21172,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 21172
+   }
+  },
+  "hex:4a000100": {
+   "n": 1,
+   "bytes": 17604,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17604
+   }
+  },
+  "hex:5f000100": {
+   "n": 1,
+   "bytes": 20068,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 20068
+   }
+  },
+  "hex:f2000100": {
+   "n": 1,
+   "bytes": 57106,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 57106
+   }
+  },
+  "hex:c7020100": {
+   "n": 1,
+   "bytes": 83572,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 83572
+   }
+  },
+  "hex:2a000100": {
+   "n": 1,
+   "bytes": 9074,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9074
+   }
+  },
+  "hex:7c000000": {
+   "n": 2,
+   "bytes": 88036,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 88036
+   }
+  },
+  "hex:ac000000": {
+   "n": 7,
+   "bytes": 130550,
+   "esquemas": {
+    "otro": 7
+   },
+   "esquemas_bytes": {
+    "otro": 130550
+   }
+  },
+  "hex:07000100": {
+   "n": 5,
+   "bytes": 148160,
+   "esquemas": {
+    "otro": 5
+   },
+   "esquemas_bytes": {
+    "otro": 148160
+   }
+  },
+  "hex:0c000100": {
+   "n": 2,
+   "bytes": 22750,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 22750
+   }
+  },
+  "hex:b4000000": {
+   "n": 2,
+   "bytes": 111538,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 111538
+   }
+  },
+  "hex:25010000": {
+   "n": 1,
+   "bytes": 59010,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 59010
+   }
+  },
+  "hex:a0000000": {
+   "n": 1,
+   "bytes": 40828,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 40828
+   }
+  },
+  "hex:4b000100": {
+   "n": 1,
+   "bytes": 34130,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 34130
+   }
+  },
+  "hex:f6000100": {
+   "n": 1,
+   "bytes": 69744,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 69744
+   }
+  },
+  "hex:87000000": {
+   "n": 2,
+   "bytes": 218978,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 218978
+   }
+  },
+  "hex:4e000000": {
+   "n": 1,
+   "bytes": 50342,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 50342
+   }
+  },
+  "hex:4e000100": {
+   "n": 1,
+   "bytes": 32212,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 32212
+   }
+  },
+  "hex:7d000000": {
+   "n": 1,
+   "bytes": 49718,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49718
+   }
+  },
+  "hex:79000100": {
+   "n": 1,
+   "bytes": 56712,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 56712
+   }
+  },
+  "hex:76000100": {
+   "n": 4,
+   "bytes": 321156,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 321156
+   }
+  },
+  "hex:9c000100": {
+   "n": 2,
+   "bytes": 127224,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 127224
+   }
+  },
+  "hex:6f000100": {
+   "n": 3,
+   "bytes": 139766,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 139766
+   }
+  },
+  "hex:b0000100": {
+   "n": 2,
+   "bytes": 123028,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 123028
+   }
+  },
+  "hex:ec000000": {
+   "n": 1,
+   "bytes": 46034,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 46034
+   }
+  },
+  "hex:db000100": {
+   "n": 1,
+   "bytes": 63148,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 63148
+   }
+  },
+  "hex:5c000100": {
+   "n": 1,
+   "bytes": 39034,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 39034
+   }
+  },
+  "hex:7c040000": {
+   "n": 1,
+   "bytes": 184900,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 184900
+   }
+  },
+  "hex:b1000000": {
+   "n": 2,
+   "bytes": 61360,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 61360
+   }
+  },
+  "hex:06000100": {
+   "n": 4,
+   "bytes": 70004,
+   "esquemas": {
+    "otro": 4
+   },
+   "esquemas_bytes": {
+    "otro": 70004
+   }
+  },
+  "hex:5b020100": {
+   "n": 1,
+   "bytes": 53102,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 53102
+   }
+  },
+  "hex:b8000000": {
+   "n": 3,
+   "bytes": 65516,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 65516
+   }
+  },
+  "hex:f1000000": {
+   "n": 2,
+   "bytes": 40824,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 40824
+   }
+  },
+  "hex:4e010000": {
+   "n": 1,
+   "bytes": 17736,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17736
+   }
+  },
+  "hex:49020000": {
+   "n": 1,
+   "bytes": 21554,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 21554
+   }
+  },
+  "hex:70020000": {
+   "n": 2,
+   "bytes": 60874,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 60874
+   }
+  },
+  "hex:6c030100": {
+   "n": 1,
+   "bytes": 170976,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 170976
+   }
+  },
+  "hex:ea010100": {
+   "n": 1,
+   "bytes": 138196,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 138196
+   }
+  },
+  "hex:8c000000": {
+   "n": 2,
+   "bytes": 85620,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 85620
+   }
+  },
+  "hex:9b000100": {
+   "n": 2,
+   "bytes": 129794,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 129794
+   }
+  },
+  "hex:5e000000": {
+   "n": 1,
+   "bytes": 56694,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 56694
+   }
+  },
+  "hex:15000100": {
+   "n": 2,
+   "bytes": 114094,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 114094
+   }
+  },
+  "hex:67010100": {
+   "n": 1,
+   "bytes": 86938,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 86938
+   }
+  },
+  "hex:fe000100": {
+   "n": 1,
+   "bytes": 49018,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49018
+   }
+  },
+  "hex:28000100": {
+   "n": 2,
+   "bytes": 162678,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 162678
+   }
+  },
+  "hex:c5010000": {
+   "n": 1,
+   "bytes": 73750,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 73750
+   }
+  },
+  "hex:0c010100": {
+   "n": 1,
+   "bytes": 48382,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 48382
+   }
+  },
+  "hex:f4000100": {
+   "n": 1,
+   "bytes": 129336,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 129336
+   }
+  },
+  "hex:ca020100": {
+   "n": 1,
+   "bytes": 191018,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 191018
+   }
+  },
+  "hex:3a000100": {
+   "n": 2,
+   "bytes": 96518,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 96518
+   }
+  },
+  "hex:20000100": {
+   "n": 2,
+   "bytes": 97466,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 97466
+   }
+  },
+  "hex:9e010000": {
+   "n": 1,
+   "bytes": 134492,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 134492
+   }
+  },
+  "hex:4a010100": {
+   "n": 1,
+   "bytes": 120474,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 120474
+   }
+  },
+  "hex:03000100": {
+   "n": 2,
+   "bytes": 50624,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 50624
+   }
+  },
+  "hex:94000100": {
+   "n": 1,
+   "bytes": 35694,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 35694
+   }
+  },
+  "hex:91010100": {
+   "n": 1,
+   "bytes": 50758,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 50758
+   }
+  },
+  "hex:05000100": {
+   "n": 3,
+   "bytes": 5702,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 5702
+   }
+  },
+  "hex:12000100": {
+   "n": 2,
+   "bytes": 45016,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 45016
+   }
+  },
+  "hex:35000100": {
+   "n": 2,
+   "bytes": 45900,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 45900
+   }
+  },
+  "hex:dd040100": {
+   "n": 1,
+   "bytes": 130384,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 130384
+   }
+  },
+  "hex:d7010100": {
+   "n": 1,
+   "bytes": 77282,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 77282
+   }
+  },
+  "hex:0d000100": {
+   "n": 2,
+   "bytes": 72748,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 72748
+   }
+  },
+  "hex:0b000100": {
+   "n": 2,
+   "bytes": 28650,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 28650
+   }
+  },
+  "hex:d1000000": {
+   "n": 2,
+   "bytes": 12266,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 12266
+   }
+  },
+  "hex:d6070100": {
+   "n": 1,
+   "bytes": 143238,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 143238
+   }
+  },
+  "hex:d5000100": {
+   "n": 1,
+   "bytes": 56138,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 56138
+   }
+  },
+  "hex:25000100": {
+   "n": 1,
+   "bytes": 42830,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 42830
+   }
+  },
+  "hex:4d000100": {
+   "n": 3,
+   "bytes": 172848,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 172848
+   }
+  },
+  "hex:54000000": {
+   "n": 2,
+   "bytes": 74072,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 74072
+   }
+  },
+  "hex:4f000100": {
+   "n": 1,
+   "bytes": 55402,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 55402
+   }
+  },
+  "hex:40000100": {
+   "n": 1,
+   "bytes": 49188,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49188
+   }
+  },
+  "hex:30000100": {
+   "n": 1,
+   "bytes": 34500,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 34500
+   }
+  },
+  "hex:31000100": {
+   "n": 1,
+   "bytes": 18726,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 18726
+   }
+  },
+  "hex:21000100": {
+   "n": 2,
+   "bytes": 143844,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 143844
+   }
+  },
+  "hex:76000000": {
+   "n": 3,
+   "bytes": 10474,
+   "esquemas": {
+    "otro": 3
+   },
+   "esquemas_bytes": {
+    "otro": 10474
+   }
+  },
+  "hex:4c010000": {
+   "n": 1,
+   "bytes": 17680,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17680
+   }
+  },
+  "hex:48020000": {
+   "n": 1,
+   "bytes": 21544,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 21544
+   }
+  },
+  "hex:5a010000": {
+   "n": 1,
+   "bytes": 34982,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 34982
+   }
+  },
+  "hex:18000100": {
+   "n": 2,
+   "bytes": 36898,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 36898
+   }
+  },
+  "hex:55000000": {
+   "n": 2,
+   "bytes": 6346,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 6346
+   }
+  },
+  "hex:81010000": {
+   "n": 1,
+   "bytes": 6454,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 6454
+   }
+  },
+  "hex:1e000100": {
+   "n": 1,
+   "bytes": 1970,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 1970
+   }
+  },
+  "hex:77020000": {
+   "n": 1,
+   "bytes": 26634,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 26634
+   }
+  },
+  "hex:ab000000": {
+   "n": 1,
+   "bytes": 4782,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 4782
+   }
+  },
+  "hex:7b000000": {
+   "n": 1,
+   "bytes": 4032,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 4032
+   }
+  },
+  "hex:330a0100": {
+   "n": 1,
+   "bytes": 185824,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 185824
+   }
+  },
+  "hex:82000000": {
+   "n": 1,
+   "bytes": 4686,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 4686
+   }
+  },
+  "hex:83000000": {
+   "n": 2,
+   "bytes": 9046,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 9046
+   }
+  },
+  "hex:29000100": {
+   "n": 1,
+   "bytes": 1564,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 1564
+   }
+  },
+  "hex:f0000000": {
+   "n": 2,
+   "bytes": 33052,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 33052
+   }
+  },
+  "hex:53000000": {
+   "n": 2,
+   "bytes": 6016,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 6016
+   }
+  },
+  "hex:bd000000": {
+   "n": 2,
+   "bytes": 13200,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 13200
+   }
+  },
+  "hex:f6000000": {
+   "n": 1,
+   "bytes": 4814,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 4814
+   }
+  },
+  "hex:cb000000": {
+   "n": 2,
+   "bytes": 8848,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 8848
+   }
+  },
+  "hex:56000000": {
+   "n": 1,
+   "bytes": 3230,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 3230
+   }
+  },
+  "hex:ad000000": {
+   "n": 2,
+   "bytes": 16400,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 16400
+   }
+  },
+  "hex:a2000000": {
+   "n": 1,
+   "bytes": 8084,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 8084
+   }
+  },
+  "hex:ad020100": {
+   "n": 1,
+   "bytes": 235582,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 235582
+   }
+  },
+  "hex:06030100": {
+   "n": 1,
+   "bytes": 310352,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 310352
+   }
+  },
+  "hex:da000100": {
+   "n": 1,
+   "bytes": 176986,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 176986
+   }
+  },
+  "hex:ad000100": {
+   "n": 1,
+   "bytes": 209878,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 209878
+   }
+  },
+  "hex:00050100": {
+   "n": 1,
+   "bytes": 488656,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 488656
+   }
+  },
+  "hex:8b010100": {
+   "n": 1,
+   "bytes": 279730,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 279730
+   }
+  },
+  "hex:6d000100": {
+   "n": 1,
+   "bytes": 205626,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 205626
+   }
+  },
+  "hex:17010100": {
+   "n": 1,
+   "bytes": 141336,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 141336
+   }
+  },
+  "hex:ea020100": {
+   "n": 1,
+   "bytes": 337848,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 337848
+   }
+  },
+  "hex:40010100": {
+   "n": 1,
+   "bytes": 224640,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 224640
+   }
+  },
+  "hex:c8010000": {
+   "n": 1,
+   "bytes": 165416,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 165416
+   }
+  },
+  "hex:49010000": {
+   "n": 1,
+   "bytes": 116394,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 116394
+   }
+  },
+  "hex:86000100": {
+   "n": 1,
+   "bytes": 63528,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 63528
+   }
+  },
+  "hex:e6030000": {
+   "n": 1,
+   "bytes": 147438,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 147438
+   }
+  },
+  "hex:e0000000": {
+   "n": 2,
+   "bytes": 244138,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 244138
+   }
+  },
+  "hex:25050000": {
+   "n": 1,
+   "bytes": 146700,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 146700
+   }
+  },
+  "hex:bd030100": {
+   "n": 1,
+   "bytes": 78798,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 78798
+   }
+  },
+  "hex:05020000": {
+   "n": 1,
+   "bytes": 113052,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 113052
+   }
+  },
+  "hex:4c000100": {
+   "n": 1,
+   "bytes": 90490,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 90490
+   }
+  },
+  "hex:19000100": {
+   "n": 1,
+   "bytes": 53534,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 53534
+   }
+  },
+  "hex:9e000000": {
+   "n": 1,
+   "bytes": 123998,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 123998
+   }
+  },
+  "hex:41010100": {
+   "n": 1,
+   "bytes": 284842,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 284842
+   }
+  },
+  "hex:81010100": {
+   "n": 1,
+   "bytes": 73574,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 73574
+   }
+  },
+  "hex:9e000100": {
+   "n": 1,
+   "bytes": 49338,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49338
+   }
+  },
+  "hex:6e000100": {
+   "n": 1,
+   "bytes": 119456,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 119456
+   }
+  },
+  "hex:5e060000": {
+   "n": 1,
+   "bytes": 162152,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 162152
+   }
+  },
+  "hex:c7010000": {
+   "n": 1,
+   "bytes": 74642,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 74642
+   }
+  },
+  "hex:f0000100": {
+   "n": 1,
+   "bytes": 113846,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 113846
+   }
+  },
+  "hex:a3060100": {
+   "n": 1,
+   "bytes": 153838,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 153838
+   }
+  },
+  "hex:84010100": {
+   "n": 1,
+   "bytes": 71734,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 71734
+   }
+  },
+  "hex:05030100": {
+   "n": 1,
+   "bytes": 115828,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 115828
+   }
+  },
+  "hex:8f020100": {
+   "n": 1,
+   "bytes": 113422,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 113422
+   }
+  },
+  "hex:1e010100": {
+   "n": 1,
+   "bytes": 133774,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 133774
+   }
+  },
+  "hex:74000100": {
+   "n": 2,
+   "bytes": 233946,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 233946
+   }
+  },
+  "hex:07010000": {
+   "n": 1,
+   "bytes": 127790,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 127790
+   }
+  },
+  "hex:b2000100": {
+   "n": 1,
+   "bytes": 116632,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 116632
+   }
+  },
+  "hex:72000000": {
+   "n": 2,
+   "bytes": 20992,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 20992
+   }
+  },
+  "hex:ad030100": {
+   "n": 1,
+   "bytes": 71470,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 71470
+   }
+  },
+  "hex:67030100": {
+   "n": 1,
+   "bytes": 55708,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 55708
+   }
+  },
+  "hex:7b020000": {
+   "n": 1,
+   "bytes": 35050,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 35050
+   }
+  },
+  "hex:e8000000": {
+   "n": 1,
+   "bytes": 24400,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 24400
+   }
+  },
+  "hex:75010100": {
+   "n": 1,
+   "bytes": 163302,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 163302
+   }
+  },
+  "hex:f8010100": {
+   "n": 1,
+   "bytes": 152702,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 152702
+   }
+  },
+  "hex:6c000100": {
+   "n": 1,
+   "bytes": 126308,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 126308
+   }
+  },
+  "hex:62000100": {
+   "n": 2,
+   "bytes": 5492,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 5492
+   }
+  },
+  "hex:a4000000": {
+   "n": 1,
+   "bytes": 3290,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 3290
+   }
+  },
+  "hex:84000000": {
+   "n": 1,
+   "bytes": 4360,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 4360
+   }
+  },
+  "hex:6b000000": {
+   "n": 1,
+   "bytes": 4096,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 4096
+   }
+  },
+  "hex:b3000000": {
+   "n": 1,
+   "bytes": 4090,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 4090
+   }
+  },
+  "hex:a4000100": {
+   "n": 1,
+   "bytes": 37264,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 37264
+   }
+  },
+  "hex:b4000100": {
+   "n": 2,
+   "bytes": 100102,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 100102
+   }
+  },
+  "hex:81000100": {
+   "n": 1,
+   "bytes": 36650,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 36650
+   }
+  },
+  "hex:c6000100": {
+   "n": 1,
+   "bytes": 64418,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 64418
+   }
+  },
+  "hex:ad010100": {
+   "n": 1,
+   "bytes": 25274,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25274
+   }
+  },
+  "hex:4e020000": {
+   "n": 1,
+   "bytes": 25186,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 25186
+   }
+  },
+  "hex:a4010100": {
+   "n": 1,
+   "bytes": 42050,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 42050
+   }
+  },
+  "hex:8f000100": {
+   "n": 1,
+   "bytes": 46382,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 46382
+   }
+  },
+  "hex:96010000": {
+   "n": 2,
+   "bytes": 77872,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 77872
+   }
+  },
+  "hex:b5010100": {
+   "n": 1,
+   "bytes": 56406,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 56406
+   }
+  },
+  "hex:f3010100": {
+   "n": 1,
+   "bytes": 52926,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 52926
+   }
+  },
+  "hex:1d010000": {
+   "n": 1,
+   "bytes": 52580,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 52580
+   }
+  },
+  "hex:dc030000": {
+   "n": 1,
+   "bytes": 67946,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 67946
+   }
+  },
+  "hex:8b030000": {
+   "n": 1,
+   "bytes": 66038,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 66038
+   }
+  },
+  "hex:9b060100": {
+   "n": 1,
+   "bytes": 74746,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 74746
+   }
+  },
+  "hex:27010000": {
+   "n": 1,
+   "bytes": 9930,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 9930
+   }
+  },
+  "hex:25050100": {
+   "n": 1,
+   "bytes": 301434,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 301434
+   }
+  },
+  "hex:ce070100": {
+   "n": 1,
+   "bytes": 83450,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 83450
+   }
+  },
+  "hex:57030000": {
+   "n": 1,
+   "bytes": 71240,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 71240
+   }
+  },
+  "hex:60030000": {
+   "n": 1,
+   "bytes": 70204,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 70204
+   }
+  },
+  "hex:c7020000": {
+   "n": 1,
+   "bytes": 72974,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 72974
+   }
+  },
+  "hex:b5010000": {
+   "n": 1,
+   "bytes": 36688,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 36688
+   }
+  },
+  "hex:bf020000": {
+   "n": 1,
+   "bytes": 67070,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 67070
+   }
+  },
+  "hex:d2020000": {
+   "n": 1,
+   "bytes": 73150,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 73150
+   }
+  },
+  "hex:60020000": {
+   "n": 1,
+   "bytes": 68956,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 68956
+   }
+  },
+  "hex:e6010000": {
+   "n": 1,
+   "bytes": 66530,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 66530
+   }
+  },
+  "hex:69010000": {
+   "n": 1,
+   "bytes": 56204,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 56204
+   }
+  },
+  "hex:3d000100": {
+   "n": 1,
+   "bytes": 2706,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 2706
+   }
+  },
+  "hex:70000100": {
+   "n": 1,
+   "bytes": 60066,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 60066
+   }
+  },
+  "hex:45020100": {
+   "n": 1,
+   "bytes": 44398,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 44398
+   }
+  },
+  "hex:12040100": {
+   "n": 1,
+   "bytes": 83842,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 83842
+   }
+  },
+  "hex:a7010100": {
+   "n": 1,
+   "bytes": 35060,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 35060
+   }
+  },
+  "hex:21020100": {
+   "n": 1,
+   "bytes": 61264,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 61264
+   }
+  },
+  "hex:b4010100": {
+   "n": 1,
+   "bytes": 48156,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 48156
+   }
+  },
+  "hex:09000100": {
+   "n": 1,
+   "bytes": 90136,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 90136
+   }
+  },
+  "hex:60010100": {
+   "n": 1,
+   "bytes": 31864,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 31864
+   }
+  },
+  "hex:28010100": {
+   "n": 1,
+   "bytes": 35724,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 35724
+   }
+  },
+  "hex:7d010000": {
+   "n": 1,
+   "bytes": 34680,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 34680
+   }
+  },
+  "hex:ac000100": {
+   "n": 1,
+   "bytes": 70584,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 70584
+   }
+  },
+  "hex:87000100": {
+   "n": 1,
+   "bytes": 16028,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 16028
+   }
+  },
+  "hex:de040000": {
+   "n": 1,
+   "bytes": 75456,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 75456
+   }
+  },
+  "hex:06010100": {
+   "n": 1,
+   "bytes": 53934,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 53934
+   }
+  },
+  "hex:a3020100": {
+   "n": 1,
+   "bytes": 76484,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 76484
+   }
+  },
+  "hex:31010000": {
+   "n": 2,
+   "bytes": 72314,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 72314
+   }
+  },
+  "hex:31020100": {
+   "n": 1,
+   "bytes": 67628,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 67628
+   }
+  },
+  "hex:b9000000": {
+   "n": 2,
+   "bytes": 114626,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 114626
+   }
+  },
+  "hex:8c040100": {
+   "n": 1,
+   "bytes": 101060,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 101060
+   }
+  },
+  "hex:24030000": {
+   "n": 1,
+   "bytes": 64850,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 64850
+   }
+  },
+  "hex:09030000": {
+   "n": 1,
+   "bytes": 59144,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 59144
+   }
+  },
+  "hex:5c020000": {
+   "n": 1,
+   "bytes": 57066,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 57066
+   }
+  },
+  "hex:ed020000": {
+   "n": 1,
+   "bytes": 61618,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 61618
+   }
+  },
+  "hex:a7020000": {
+   "n": 1,
+   "bytes": 55986,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 55986
+   }
+  },
+  "hex:e3010100": {
+   "n": 1,
+   "bytes": 48872,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 48872
+   }
+  },
+  "hex:36010000": {
+   "n": 1,
+   "bytes": 49590,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49590
+   }
+  },
+  "hex:70010000": {
+   "n": 1,
+   "bytes": 55852,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 55852
+   }
+  },
+  "hex:55010000": {
+   "n": 1,
+   "bytes": 45238,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 45238
+   }
+  },
+  "hex:c8000100": {
+   "n": 1,
+   "bytes": 49516,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 49516
+   }
+  },
+  "hex:a2010100": {
+   "n": 1,
+   "bytes": 29564,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 29564
+   }
+  },
+  "hex:1c010000": {
+   "n": 1,
+   "bytes": 17738,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 17738
+   }
+  },
+  "hex:b1010000": {
+   "n": 1,
+   "bytes": 10890,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 10890
+   }
+  },
+  "hex:d4020100": {
+   "n": 1,
+   "bytes": 51004,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 51004
+   }
+  },
+  "hex:29020100": {
+   "n": 1,
+   "bytes": 68988,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 68988
+   }
+  },
+  "hex:2c000100": {
+   "n": 1,
+   "bytes": 5398,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 5398
+   }
+  },
+  "hex:80800100": {
+   "n": 12,
+   "bytes": 4915224,
+   "esquemas": {
+    "otro": 12
+   },
+   "esquemas_bytes": {
+    "otro": 4915224
+   }
+  },
+  "ascii4:ALGB": {
+   "n": 2,
+   "bytes": 34888,
+   "esquemas": {
+    "otro": 2
+   },
+   "esquemas_bytes": {
+    "otro": 34888
+   }
+  },
+  "hex:70170000": {
+   "n": 1,
+   "bytes": 2800,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 2800
+   }
+  },
+  "hex:10270000": {
+   "n": 1,
+   "bytes": 2756,
+   "esquemas": {
+    "otro": 1
+   },
+   "esquemas_bytes": {
+    "otro": 2756
+   }
+  }
+ }
+}

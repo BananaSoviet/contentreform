@@ -1,0 +1,12 @@
+== pristino  #4919 len=356232  nameIndex fila63=2281 fila64=2282 fila61=2279
+   hueco fila 63 -> registro 2281 -> [<texto del juego: 11 B, sha256 64aafca717d6>, '', <texto del juego: 12 B, sha256 f49d29cca914>, <texto del juego: 11 B, sha256 64aafca717d6>, '', <texto del juego: 12 B, sha256 f49d29cca914>]
+   hueco fila 64 -> registro 2282 -> [<texto del juego: 10 B, sha256 ef8244dfe872>, '', <texto del juego: 11 B, sha256 f95ae2aa1c8b>, <texto del juego: 10 B, sha256 ef8244dfe872>, '', <texto del juego: 11 B, sha256 f95ae2aa1c8b>]
+   hueco 2 fila 61 -> registro 2279 -> [<texto del juego: 10 B, sha256 7f4bc843940a>, '', <texto del juego: 11 B, sha256 c8cb9bb17fab>, <texto del juego: 10 B, sha256 7f4bc843940a>, '', <texto del juego: 11 B, sha256 c8cb9bb17fab>]
+== apply ANTIGUO (bug) build/t_f07c376f/copia  #4919 len=356428  nameIndex fila63=2963 fila64=2962 fila61=2279
+   hueco fila 63 -> registro 2963 -> [<texto del juego: 10 B, sha256 faa62f6f034f>, <texto del juego: 9 B, sha256 bf1e9b3b5c9b>, <texto del juego: 8 B, sha256 cd19313ec1ad>, <texto del juego: 7 B, sha256 62844a9b7708>, <texto del juego: 6 B, sha256 f451ec6088b0>, <texto del juego: 5 B, sha256 c816f26c6def>]
+   hueco fila 64 -> registro 2962 -> ['Baya de prueba 2', <texto del juego: 15 B, sha256 16415c6cb536>, <texto del juego: 14 B, sha256 bf3a96520ea2>, <texto del juego: 13 B, sha256 7817ec05b6df>, <texto del juego: 12 B, sha256 5c54dede7181>, <texto del juego: 11 B, sha256 6c35a34a2588>]
+   hueco 2 fila 61 -> registro 2279 -> [<texto del juego: 14 B, sha256 004925bbe7d9>, <texto del juego: 3 B, sha256 1dabba21cdad>, <texto del juego: 2 B, sha256 2b3866a116f0>, <texto del juego: 7 B, sha256 95f852f03ff3>, <texto del juego: 11 B, sha256 fb4f04e5424a>, <texto del juego: 10 B, sha256 26f803dd8887>]
+== apply ARREGLADO build/t_f07c376f/copia3  #4919 len=356372  nameIndex fila63=2963 fila64=2962 fila61=2279
+   hueco fila 63 -> registro 2963 -> ['Baya de prueba', '', 'Bayas de prueba', 'Baya de prueba', '', 'Bayas de prueba']
+   hueco fila 64 -> registro 2962 -> ['Baya de prueba 2', '', 'Bayas de prueba 2', 'Baya de prueba 2', '', 'Bayas de prueba 2']
+   hueco 2 fila 61 -> registro 2279 -> [<texto del juego: 14 B, sha256 f00b4c7a9e9d>, '', <texto del juego: 15 B, sha256 195460f929f5>, <texto del juego: 14 B, sha256 f00b4c7a9e9d>, '', <texto del juego: 15 B, sha256 195460f929f5>]

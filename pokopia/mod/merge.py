@@ -104,6 +104,45 @@ def _default_name(a: Mod, b: Mod) -> str:
     return slug if not id_problema(slug) else "merge"
 
 
+#: Secciones que `compose()` no copia al manifiesto compuesto (hallazgo C del
+#: informe t_b5319072 §2.7). Si cualquiera de los dos mods declara una, `merge`
+#: para con `merge.<seccion>`: componerlas de verdad pide detectar solapes
+#: propios de cada una (mismo `target` en `text_ops`, precedencia de `load`,
+#: tokens/alias/esquema de config) y eso es M8; descartarlas en silencio con
+#: `ok=True` es peor que negarse. `romfs` (merge.romfs), `add`/`copy`
+#: (merge.c3) y las celdas de F19 (merge.f19) ya paran antes, con su codigo.
+#: Cada entrada lleva las claves de `mod.doc` que ya cubre, para que la guarda
+#: por claves de mas abajo no duplique el mismo error.
+SECCIONES_NO_COMPONIBLES = (
+    ("text_ops", lambda m: bool(getattr(m, "text_ops", [])), ("text_ops",)),
+    ("high_texts", lambda m: bool(getattr(m, "high_texts", [])), ()),
+    ("images", lambda m: bool(getattr(m, "images", [])), ("edit_image",)),
+    ("maps", lambda m: bool(getattr(m, "maps", [])), ("edit_map",)),
+    ("loads", lambda m: bool(getattr(m, "loads", [])), ("load",)),
+    ("includes", lambda m: bool(getattr(m, "includes", [])), ("include",)),
+    ("aoc", lambda m: bool(getattr(m, "aoc", [])), ("aoc",)),
+    ("migrate_ids", lambda m: bool(getattr(m, "migrate_ids", [])), ("migrate_ids",)),
+    ("config_schema", lambda m: bool(getattr(m, "config_schema", {})),
+     ("ConfigSchema", "config")),
+    ("tokens", lambda m: bool(getattr(m, "tokens", [])), ("tokens",)),
+    ("token_context", lambda m: bool(getattr(m, "token_context", [])),
+     ("token_context",)),
+    ("aliases", lambda m: bool(getattr(m, "aliases", {})), ("alias_token_names",)),
+    ("settings", lambda m: bool(getattr(getattr(m, "settings", None), "files", [])),
+     ()),
+)
+
+#: Claves de `mod.doc` que `compose()` escribe en el manifiesto compuesto.
+#: Cualquier otra clave presente en `a.doc` o `b.doc` (incluidas las que el kit
+#: no conoce, que viajan segun docs/MOD-FORMAT.md §1 regla 6: `data`,
+#: `compiled_payload`, `settings`, `hooks`...) se perderia al componer, asi que
+#: `merge` para con `merge.<clave>`.
+CLAVES_COMPUESTAS = frozenset((
+    "mod_format", "name", "display_name", "version", "authors", "description",
+    "license", "game", "requires", "edits", "text", "files", "merged_from",
+))
+
+
 def compose(a: Mod, b: Mod, *, name: str | None = None, version: str = "0.1.0") -> dict:
     """Documento del mod compuesto (sin escribir), en el esquema del kit."""
     authors: list[str] = []
@@ -134,6 +173,9 @@ def compose(a: Mod, b: Mod, *, name: str | None = None, version: str = "0.1.0") 
         "merged_from": [{"name": a.name, "version": a.version},
                         {"name": b.name, "version": b.version}],
     }
+    licencia = a.license or b.license
+    if licencia:
+        doc["license"] = licencia
     return doc
 
 
@@ -182,6 +224,44 @@ def merge_mods(path_a: str, path_b: str, out_dir: str | None = None, *,
                   "%s declara celdas (F19): componerlas entre mods es M8, por "
                   "ahora merge no puede escribirlas sin dejar unas fuera"
                   % " y ".join(con_celdas))
+        return MergeResult(None, rep)
+
+    # Hallazgo C (t_b5319072 §2.7): `compose()` solo escribe `edits`, `text` y
+    # `files`. Cualquier otra seccion se perdia en silencio con `ok=True`; se
+    # para aqui, despues de las guardas de arriba para que los mods actuales
+    # sigan recibiendo su codigo (merge.romfs / merge.c3 / merge.f19).
+    por_clave: dict[str, list[str]] = {}
+    claves_cubiertas: set[str] = set()
+    for clave, tiene, claves_doc in SECCIONES_NO_COMPONIBLES:
+        quien = [mod.label for mod in (a, b) if tiene(mod)]
+        if quien:
+            por_clave[clave] = quien
+            claves_cubiertas.update(claves_doc)
+    # Guarda por claves del documento: `load_mod` avisa (o calla) de claves que
+    # no parsea, pero `compose()` construye el doc desde cero y las borraria
+    # con `ok=True`. `data`, `compiled_payload`, `hooks`, `settings` y cualquier
+    # clave desconocida paran aqui con `merge.<clave>`.
+    for mod in (a, b):
+        for clave, valor in mod.doc.items():
+            if clave in CLAVES_COMPUESTAS or clave in claves_cubiertas:
+                continue
+            if valor is None or valor == [] or valor == {} or valor == "":
+                continue
+            quien = por_clave.setdefault(clave, [])
+            if mod.label not in quien:
+                quien.append(mod.label)
+    for clave, quien in por_clave.items():
+        rep.error("merge.%s" % clave,
+                  "%s declara `%s`: merge no compone esa seccion y no la "
+                  "descarta en silencio (componerla es M8)"
+                  % (" y ".join(quien), clave))
+    if por_clave:
+        return MergeResult(None, rep)
+
+    if a.license and b.license and a.license != b.license:
+        rep.error("merge.license",
+                  "los dos mods declaran licencias distintas (%s y %s): el "
+                  "compuesto no puede llevar las dos" % (a.license, b.license))
         return MergeResult(None, rep)
 
     if a.container_md5 and b.container_md5 and a.container_md5 != b.container_md5:

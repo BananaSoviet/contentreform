@@ -1,0 +1,63 @@
+# 29_arranque_r2b — prueba de arranque ronda 2b (asistente, 20-dic 05:21-05:22), verificada en frio
+# El worker NO instala ni lanza el juego: esto es la lectura (solo lectura) de lo que dejo el asistente.
+# Fecha de lectura: 2026-12-20
+
+== 1. Paquete instalado en mods/ y su sha256
+$ ls -la C:/games/switch2/Recompia-0.25.5/mods
+total 2797422
+drwxr-xr-x 1 eduar 197609        0 dic. 20 05:21 .
+drwxr-xr-x 1 eduar 197609        0 dic. 20 05:21 ..
+drwxr-xr-x 1 eduar 197609        0 dic. 20 05:21 .modtopia
+drwxr-xr-x 1 eduar 197609        0 dic. 19 22:04 _retirados
+-rw-r--r-- 1 eduar 197609 2864251727 dic. 20 05:21 banco-unico-3-0-0-0.1.0.pkmod
+-rw-r--r-- 1 eduar 197609     271839 dic. 19 07:17 community_achievements-0.4.3.pkmod
+-rw-r--r-- 1 eduar 197609         86 dic. 20 05:02 modtopia.toml
+-rw-r--r-- 1 eduar 197609        370 dic. 19 07:17 README.txt
+
+$ sha256sum C:/games/switch2/Recompia-0.25.5/mods/banco-unico-3-0-0-0.1.0.pkmod
+60a4994bb4ac7f4c688d135a93400b68f6c9efac34d8a8ee8495611172d8cd08 *C:/games/switch2/Recompia-0.25.5/mods/banco-unico-3-0-0-0.1.0.pkmod
+   (identico al build/pkmod/banco-unico-3-0-0-0.1.0.pkmod entregado, r2b)
+
+== 2. modtopia.toml y payload desempaquetado
+$ cat C:/games/switch2/Recompia-0.25.5/mods/modtopia.toml
+order = ["community_achievements", "fs-retirados", "banco-unico-3-0-0"]
+disabled = []
+
+$ ls -la C:/games/switch2/Recompia-0.25.5/mods/.modtopia
+drwxr-xr-x ... banco-unico-3-0-0-0.1.0-60a4994bb4ac
+drwxr-xr-x ... community_achievements-0.4.3-ade35a58ae21
+-rw-r--r-- ... known-code.toml
+
+== 3. pkp.log (mtime 20-dic 05:22, 591311 B) — lineas literales
+141:[  1.965113 I t15096 -] mods: mods: using downloaded Modtopia 0.12.3 (versions/v0.12.3/modtopia.dll)
+171:[ 39.004985 I t15096 -] mods: [modtopia] banco-unico-3-0-0: 7 files over the game's, 0 new
+172:[ 39.004989 W t15096 -] mods: [modtopia] banco-unico-3-0-0: LD_C0_R.BIN holds shaders: the ones this mod changes are translated after the game closes, so its first run may miss some graphics
+174:[ 39.005003 I t15096 -] mods: mods: on    banco-unico-3-0-0 0.1.0 [data] [gameplay] [gameplay]: LD_C0_R.BIN holds shaders: ...
+175:[ 39.005005 I t15096 -] mods: mods: off   community_achievements 0.4.3 [code] [visual]: made for game version 2.0.1, not 3.0.0
+176:[ 39.005009 I t15096 -] mods: mods: mods: Link Play: every player in a session needs these gameplay mods: banco-unico-3-0-0@0.1.0, fs-retirados@0.0.0
+177:[ 39.005023 I t15096 -] mods: mods: 3 found, 2 on, 0 code; hooks built: 0
+209:[ 39.215244 I t15096 main] fs: RomFS: 7 of the 53 files come from the mods' folder C:\games\switch2\Recompia-0.25.5\mods\.modtopia\banco-unico-3-0-0-0.1.0-60a4994bb4ac\payload, 7 of them replace a game file
+757:[ 42.156787 I t12560 guest-139] j.quest: solo quest-table | in: the quest table filled (a save loaded); save root moved=no | ...
+958:[ 64.094005 I t14508 guest-140] j.travel: solo past the title 0xa88214 | in: x0=0x78d8a8a6b0 x1=0x7100261c40; stage=4 session=0x00 ...
+
+$ grep -c "mods: error" pkp.log           -> 0
+$ grep -ci "damaged\|cannot unpack" pkp.log -> 0
+$ grep -c "solo past the title" pkp.log     -> 1602
+$ grep -n -i "freeze" pkp.log
+17:[  0.003211 I t15096 -] watchdog: started: threshold 10.0 s, poll 250 ms, report file ...\pkp_freeze.txt
+142:[ 10.051635 E t20508 watchdog] watchdog: FREEZE: no frame tick for 10.0 s (frame count 0)   <- carga inicial, no cuelga; el juego llega al titulo a 64,09 s
+
+== 4. Copia del guardado (variable NXRT_FS_SAVE_DIR) — linea 8 del log
+8:[  0.002694 I t15096 -] fs: fsp-srv: RomFS from 'nup_dump/base/romfs', save data in 'C:/Proyectos/dev/contentreform-kit/build/h0-banco-3.0.0/save-copia'
+
+== 5. Save real intacto tras el arranque
+$ md5sum C:/games/switch2/Recompia-0.25.5/save/account/020000000000000070636552484e4341/G00/CMNDAT.BIN
+90d86e8bfbeb4f0c8cc5d7069772cc1f   (= valor de partida; no cambia)
+$ md5sum C:/Proyectos/dev/contentreform-kit/build/h0-banco-3.0.0/save-copia/account/020000000000000070636552484e4341/G00/CMNDAT.BIN
+6131104cf881174b323f2966f2d9ab9b   (= copia inyectada hueco 117 = Item.Set(54,1))
+
+== RESULTADO: PASA (ronda 2b)
+- Modtopia 0.12.3 desempaqueta y activa banco-unico-3-0-0 0.1.0 (sin ZIP64, offsets de 32 bits).
+- RomFS sirve los 7 overlays desde ...-60a4994bb4ac\payload (7 reemplazos de fichero del juego).
+- Partida cargada de save-copia (`a save loaded` 42,16 s) y `j.travel: solo past the title` a 64,09 s.
+- Nada cambiado por el worker en Recompia/saves: solo lectura de log, toml y md5.

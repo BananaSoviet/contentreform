@@ -1,0 +1,45 @@
+base 3.0.0 bases.py desc_start 4905 names_start 4914 count 4000 pool_desc_declarado 128064 pool_names_declarado 128070
+es index en NAMES_LANGS = 5
+
+== desc [4905, 4906, 4907, 4908, 4909, 4910, 4911, 4912, 4913] ==
+#4905 jp    payload=282728 count=4000 ver=2 stride=8 pool@32064 pool=250664 slots=4000 nonempty=1746 bytes_sin_nul=246658 bytes_con_nul=248404 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'ascii': 29896, 'cjk': 10032, 'hiragana': 45366, 'latin_nonascii': 6787, 'katakana': 10069} chars 102150 bad_utf8 0
+#4906 en    payload=184880 count=4000 ver=2 stride=8 pool@32064 pool=152816 slots=4000 nonempty=1746 bytes_sin_nul=148809 bytes_con_nul=150555 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'ascii': 147147, 'latin_nonascii': 634} chars 147781 bad_utf8 0
+#4907 fr    payload=200392 count=4000 ver=2 stride=8 pool@32064 pool=168328 slots=4000 nonempty=1746 bytes_sin_nul=164322 bytes_con_nul=166068 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'ascii': 155518, 'latin_nonascii': 4402, 'de_marca': 1, 'fr_marca': 44} chars 159920 bad_utf8 0
+#4908 it    payload=190920 count=4000 ver=2 stride=8 pool@32064 pool=158856 slots=4000 nonempty=1746 bytes_sin_nul=154850 bytes_con_nul=156596 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'ascii': 152790, 'latin_nonascii': 1030} chars 153820 bad_utf8 0
+#4909 de    payload=198128 count=4000 ver=2 stride=8 pool@32064 pool=166064 slots=4000 nonempty=1746 bytes_sin_nul=162062 bytes_con_nul=163808 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'ascii': 156069, 'latin_nonascii': 2986, 'de_marca': 2731} chars 159055 bad_utf8 0
+#4910 es    payload=193248 count=4000 ver=2 stride=8 pool@32064 pool=161184 slots=4000 nonempty=1746 bytes_sin_nul=157179 bytes_con_nul=158925 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'ascii': 151667, 'latin_nonascii': 2756, 'es_marca': 497, 'de_marca': 1} chars 154423 bad_utf8 0
+#4911 zh-TW payload=168960 count=4000 ver=2 stride=8 pool@32064 pool=136896 slots=4000 nonempty=1746 bytes_sin_nul=132889 bytes_con_nul=134635 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'cjk': 37445, 'latin_nonascii': 4422, 'ascii': 7288} chars 49155 bad_utf8 0
+#4912 kr    payload=189088 count=4000 ver=2 stride=8 pool@32064 pool=157024 slots=4000 nonempty=1746 bytes_sin_nul=153024 bytes_con_nul=154770 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'hangul': 43060, 'ascii': 23829, 'latin_nonascii': 5} chars 66894 bad_utf8 0
+#4913 zh-CN payload=163536 count=4000 ver=2 stride=8 pool@32064 pool=131472 slots=4000 nonempty=1746 bytes_sin_nul=127466 bytes_con_nul=129212 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'cjk': 35615, 'latin_nonascii': 4445, 'ascii': 7286} chars 47346 bad_utf8 0
+RESUMEN desc {'start': 4905, 'ids': [4905, 4906, 4907, 4908, 4909, 4910, 4911, 4912, 4913], 'tables': 9, 'records': 36000, 'slots': 36000, 'nonempty': 15714, 'bytes_nonempty_no_nul': 1447259, 'bytes_nonempty_with_nul': 1462973, 'pool_bytes': 1483304, 'pool_starts': [32064]}
+
+== names [4914, 4915, 4916, 4917, 4918, 4919, 4920, 4921, 4922] ==
+#4914 jp    payload=219848 count=4000 ver=2 stride=32 pool@128070 pool=91778 slots=23994 nonempty=2515 bytes_sin_nul=67784 bytes_con_nul=70299 okNUL=True contiguas=- b=-
+    scripts {'katakana': 9703, 'hiragana': 11433, 'latin_nonascii': 294, 'ascii': 1490, 'cjk': 668} chars 23588 bad_utf8 0
+#4915 en    payload=354104 count=4000 ver=2 stride=32 pool@128070 pool=226034 slots=24000 nonempty=10060 bytes_sin_nul=202034 bytes_con_nul=212094 okNUL=True contiguas=- b=-
+    scripts {'ascii': 193090, 'latin_nonascii': 3080} chars 196170 bad_utf8 0
+#4916 fr    payload=358336 count=4000 ver=2 stride=32 pool@128070 pool=230266 slots=23999 nonempty=10060 bytes_sin_nul=206267 bytes_con_nul=216327 okNUL=True contiguas=- b=-
+    scripts {'ascii': 194627, 'latin_nonascii': 5704, 'fr_marca': 68} chars 200331 bad_utf8 0
+#4917 it    payload=359920 count=4000 ver=2 stride=32 pool@128070 pool=231850 slots=23995 nonempty=10060 bytes_sin_nul=207855 bytes_con_nul=217915 okNUL=True contiguas=- b=-
+    scripts {'ascii': 205223, 'latin_nonascii': 1076} chars 206299 bad_utf8 0
+#4918 de    payload=456136 count=4000 ver=2 stride=32 pool@128070 pool=328066 slots=23999 nonempty=15090 bytes_sin_nul=304067 bytes_con_nul=319157 okNUL=True contiguas=- b=-
+    scripts {'ascii': 292549, 'latin_nonascii': 5399, 'de_marca': 4259} chars 297948 bad_utf8 0
+#4919 es    payload=356232 count=4000 ver=2 stride=32 pool@128070 pool=228162 slots=23995 nonempty=10060 bytes_sin_nul=204167 bytes_con_nul=214227 okNUL=True contiguas=- b=-
+    scripts {'ascii': 196731, 'latin_nonascii': 3486, 'es_marca': 460} chars 200217 bad_utf8 0
+#4920 zh-TW payload=308160 count=4000 ver=2 stride=32 pool@128070 pool=180090 slots=24001 nonempty=10060 bytes_sin_nul=156089 bytes_con_nul=166149 okNUL=True contiguas=- b=-
+    scripts {'cjk': 48899, 'latin_nonascii': 2792, 'ascii': 1016} chars 52707 bad_utf8 0
+#4921 kr    payload=339296 count=4000 ver=2 stride=32 pool@128070 pool=211226 slots=23998 nonempty=10060 bytes_sin_nul=187228 bytes_con_nul=197288 okNUL=True contiguas=- b=-
+    scripts {'hangul': 57528, 'ascii': 13948, 'latin_nonascii': 232} chars 71708 bad_utf8 0
+#4922 zh-CN payload=306584 count=4000 ver=2 stride=32 pool@128070 pool=178514 slots=23998 nonempty=10060 bytes_sin_nul=154516 bytes_con_nul=164576 okNUL=True contiguas=- b=-
+    scripts {'cjk': 48388, 'latin_nonascii': 2768, 'ascii': 1012, 'katakana': 12} chars 52180 bad_utf8 0
+RESUMEN names {'start': 4914, 'ids': [4914, 4915, 4916, 4917, 4918, 4919, 4920, 4921, 4922], 'tables': 9, 'records': 36000, 'slots': 215979, 'nonempty': 88025, 'bytes_nonempty_no_nul': 1690007, 'bytes_nonempty_with_nul': 1778032, 'pool_bytes': 1905986, 'pool_starts': [128070]}
+elapsed 1.09

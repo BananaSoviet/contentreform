@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import contextlib
 import hashlib
 import json
 import os
@@ -9,11 +10,13 @@ import zipfile
 
 import pytest
 
-from pokopia import bases, cli
+from pokopia import bases, cli, paths, tables
+from pokopia.container import read_container, unpack_entry
 from pokopia.mod import compile_payload as cp
 from pokopia.mod.f21_validate import LineMap, validate_contract
 from pokopia.mod.manifest import parse_mod
 from pokopia.mod.toml_manifest import from_toml, loads
+from tests import helpers
 
 ITEM_TABLE = bases.current().item_table
 
@@ -172,6 +175,44 @@ def test_compila_payload_real_es_reproducible(tmp_path, monkeypatch):
     assert datos[0]["game"] == "2.0.1"
 
 
+def test_compila_overlay_fuera_de_payload_lo_mueve_y_declara_data(tmp_path, monkeypatch):
+    """Un [[romfs]] con `file` en otra carpeta (p. ej. audio/) se sirve desde
+    el arbol de datos de Modtopia: el compilado lo copia a payload/<path> y
+    declara data = "payload" (mt_manifest.c:145; mt_loader.c:398-400,942)."""
+    fuente, contenedor, _ = _prepara_fuentes(tmp_path, monkeypatch)
+    (fuente / "audio").mkdir()
+    (fuente / "audio" / "0x9d464c3c.file").write_bytes(b"pista-propia")
+    ruta = fuente / "mod.toml"
+    extra = (
+        "\r\n"
+        "[[romfs]]\r\n"
+        "path = \"motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x9d464c3c.file\"\r\n"
+        "file = \"audio/0x9d464c3c.file\"\r\n"
+        "why = \"overlay fuera de payload\"\r\n")
+    texto = ruta.read_text(encoding="utf-8")
+    assert "\n[[" in texto
+    ruta.write_text(texto.replace("\n[[", "\n" + extra + "\n[[", 1),
+                    encoding="utf-8", newline="\n")
+
+    resultado = cp.compilar(str(fuente), salida=str(tmp_path / "paquetes"),
+                            container_dir=str(contenedor),
+                            work=str(tmp_path / "trabajo"))
+    with zipfile.ZipFile(resultado["package"]) as zf:
+        nombres = zf.namelist()
+        doc = from_toml(loads(zf.read("mod.toml").decode("utf-8")))
+        assert doc["data"] == "payload"
+        entradas = {e["path"]: e for e in doc["romfs"]}
+        overlay = entradas["motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x9d464c3c.file"]
+        assert overlay["file"] == (
+            "payload/motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x9d464c3c.file")
+        assert overlay["file"] in nombres
+        assert "audio/0x9d464c3c.file" not in nombres
+        assert zf.read(overlay["file"]) == b"pista-propia"
+        for entrada in doc["romfs"]:
+            assert entrada["file"].startswith("payload/")
+            assert entrada["file"] in nombres
+
+
 def test_compilar_rechaza_mod_sin_ediciones(tmp_path):
     fuente = tmp_path / "vacio"
     ruta = mod_toml(fuente)
@@ -181,3 +222,134 @@ def test_compilar_rechaza_mod_sin_ediciones(tmp_path):
                     encoding="utf-8", newline="\n")
     with pytest.raises(Exception, match="no declara ediciones"):
         cp.compilar(str(fuente))
+
+
+# ---------------------------------------------------------------------------
+# Hallazgo A (informe t_b5319072 §2.7): `compile` reconoce como ediciones las
+# mismas secciones que `apply_mod` (text_ops, edit_image, edit_map, load), no
+# solo edits/text/high_texts/add/copy.
+# ---------------------------------------------------------------------------
+
+def _desempaqueta_payload(paquete, destino):
+    """Escribe `payload/LD_C0_R.BIN` e `LI_C0_R.IDX` del .pkmod y los devuelve."""
+    destino.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(paquete) as zf:
+        (destino / paths.BIN_NAME).write_bytes(zf.read("payload/" + paths.BIN_NAME))
+        (destino / paths.IDX_NAME).write_bytes(zf.read("payload/" + paths.IDX_NAME))
+    return read_container(str(destino / paths.IDX_NAME), str(destino / paths.BIN_NAME))
+
+
+def test_compila_mod_de_solo_text_ops(tmp_path):
+    """Un mod con solo `[[text_ops]]` se empaqueta y el payload cambia."""
+    with contextlib.ExitStack() as stack:
+        spec = stack.enter_context(helpers.text_spec(helpers.TEXT_TABLE))
+        slots = [b"MARK-%02d" % i for i in range(60)]
+        slot = tables.slot_ordinal(spec, 4, tables.SINGULAR_SLOT)
+        slots[slot] = b"BASE-A"
+        cont = helpers.make_container(
+            str(tmp_path / "cont"),
+            {helpers.TEXT_TABLE: helpers.text_payload(slots, count=10)})
+        doc = helpers.base_doc(cont, "solo-textops")
+        doc["text_ops"] = [{
+            "operation": "Append", "target": "%d.4.singular" % helpers.TEXT_TABLE,
+            "value": "ADD-B", "delimiter": "|",
+            "expect_sha256": tables.block_sha256(spec, slots, 4),
+            "why": "hallazgo A: mod de solo text_ops",
+        }]
+        fuente = tmp_path / "mod"
+        helpers.write_mod(str(fuente), doc)
+
+        resultado = cp.compilar(str(fuente), salida=str(tmp_path / "paquetes"),
+                                container_dir=cont.dir,
+                                work=str(tmp_path / "trabajo"))
+        assert resultado["edits"] == 1
+        assert resultado["tables_changed"] == [helpers.TEXT_TABLE]
+        assert (resultado["payload_sha256"]["LD_C0_R.BIN"]
+                != resultado["original_sha256"]["LD_C0_R.BIN"])
+
+        entries, data = _desempaqueta_payload(resultado["package"],
+                                              tmp_path / "extraido")
+        finales, terminado = tables.parse_pool(
+            spec, unpack_entry(data, entries[helpers.TEXT_TABLE],
+                               index=helpers.TEXT_TABLE))
+        assert terminado
+        assert finales[slot] == b"BASE-A|ADD-B"
+
+
+def test_compila_mod_de_solo_edit_map(tmp_path):
+    """Un mod con solo `[[edit_map]]` se empaqueta y escribe la propiedad."""
+    lote = bases.current().lote_tables[0]
+    with helpers.temp_spec(lote, kind="records", header=64, stride=68, count=8,
+                           version=0, confidence="verified", source="tests"):
+        payload = helpers.records_payload({1: b"\x00" * 8})
+        cont = helpers.make_container(str(tmp_path / "cont"), {lote: payload})
+        doc = helpers.base_doc(cont, "solo-editmap")
+        doc["edit_map"] = [{
+            "target": lote, "why": "hallazgo A: mod de solo edit_map",
+            "properties": [{"row": 1, "offset": 0, "type": "u32",
+                            "expect": "0", "value": "9",
+                            "why": "propiedad medida de la fila 1"}],
+        }]
+        fuente = tmp_path / "mod"
+        helpers.write_mod(str(fuente), doc)
+
+        resultado = cp.compilar(str(fuente), salida=str(tmp_path / "paquetes"),
+                                container_dir=cont.dir,
+                                work=str(tmp_path / "trabajo"))
+        assert resultado["edits"] == 1
+        assert resultado["tables_changed"] == [lote]
+
+        entries, data = _desempaqueta_payload(resultado["package"],
+                                              tmp_path / "extraido")
+        nuevo = unpack_entry(data, entries[lote], index=lote)
+        assert helpers.u32(nuevo, 64 + 1 * 68) == 9
+
+
+def test_compila_mod_de_solo_edit_image(tmp_path, monkeypatch):
+    """Un mod con solo `[[edit_image]]` pasa la guarda y llega a `apply_mod`.
+
+    `apply_mod` se sustituye por uno falso (como en `_prepara_fuentes`) porque
+    componer pixeles pide numpy/PIL; lo que se mide aqui es que `compilar` ya
+    no rechaza el mod por «no declara ediciones».
+    """
+    contenedor = tmp_path / "contenedor"
+    contenedor.mkdir()
+    (contenedor / paths.BIN_NAME).write_bytes(b"bin-original")
+    (contenedor / paths.IDX_NAME).write_bytes(b"idx-original")
+    fuente = tmp_path / "mod"
+    (fuente / "assets").mkdir(parents=True)
+    (fuente / "assets" / "x.png").write_bytes(b"PNG-falso")
+    helpers.write_mod(str(fuente), {
+        "mod_format": 1, "name": "solo-editimage", "version": "0.1.0",
+        "authors": ["tests"], "description": "",
+        "game": {"title": "pokopia", "version": "2.0.1",
+                 "container_md5": {"LD_C0_R.BIN": "0" * 32,
+                                   "LI_C0_R.IDX": "1" * 32}},
+        "requires": [], "edits": [], "text": [], "files": [],
+        "edit_image": [{
+            "target": 7, "texture": 0, "from_file": "assets/x.png",
+            "patch_mode": "Replace", "why": "hallazgo A: solo edit_image",
+        }],
+    })
+
+    llamadas = []
+
+    def falso_apply(mod, copia, *, write=True, keep_backup=False):
+        llamadas.append(len(mod.images))
+        for nombre, datos in (("LD_C0_R.BIN", b"bin-original"),
+                              ("LI_C0_R.IDX", b"idx-original")):
+            with open(os.path.join(copia, nombre), "wb") as fh:
+                fh.write(datos + b"-editado")
+        return {"ok": True, "written": True, "tables": [{"table": 7}],
+                "issues": [], "cambios": []}
+
+    monkeypatch.setattr(cp, "apply_mod", falso_apply)
+    resultado = cp.compilar(str(fuente), salida=str(tmp_path / "paquetes"),
+                            container_dir=str(contenedor),
+                            work=str(tmp_path / "trabajo"))
+    assert llamadas == [1]
+    assert resultado["edits"] == 1
+    assert resultado["tables_changed"] == [7]
+    with zipfile.ZipFile(resultado["package"]) as zf:
+        assert "assets/x.png" in zf.namelist()
+        assert zf.read("assets/x.png") == b"PNG-falso"

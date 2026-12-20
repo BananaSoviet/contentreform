@@ -1,0 +1,53 @@
+{
+  "tarjeta": "t_e9df3c44",
+  "fecha": "2026-12-19",
+  "ronda": 2,
+  "dump": "3.0.0 (romfs)",
+  "md5": {
+    "LD_C0_R.BIN": "13b92e73cb22de116762d9a838a7e4a3",
+    "LI_C0_R.IDX": "4b20a3165d10e7eb672d527754a5e328",
+    "exefs/main": "daa7f2edaf33ff5a064f20d9cf151dd4"
+  },
+  "contenedor": {"entradas": 12897, "textpool": 2693, "tablas_registros": 1968},
+  "movimientos": {
+    "tablas_nombres": [5220, 5228],
+    "tablas_descripciones": [5229, 5237],
+    "es_nombres": 5225,
+    "es_descripciones": 5234,
+    "count": 61,
+    "nonempty_nombres": 11,
+    "nonempty_descripciones": 8,
+    "filas_con_nombre": [1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13],
+    "camuflaje_fila": 6
+  },
+  "registro_1187": {"count": 61, "stride": 48, "version": 0,
+                    "filas_con_cuerpo": [1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13, 20, 21, 22, 23, 24, 32],
+                    "max_u16": 5129, "porta_hash_o_efecto": false},
+  "tabla_1453": {"count": 61, "stride": 16, "version": 0, "filas_con_cuerpo": 61},
+  "especialidades": {"tablas_nombres": [5355, 5363], "es": 5360, "count": 64,
+                     "nonempty": 34, "pintar_id": 21, "es_texto": "pintar",
+                     "en_texto": "paint"},
+  "pintura": {"mensajes_sistema": 5414,
+              "filas_pintura": [179, 180, 210, 211, 212],
+              "filas_camuflaje": [60, 183]},
+  "kscl": {"entradas": 374, "layout_ok": 374, "con_codigo": 0,
+           "tipos_seccion": ["TextureStage", "Pane", "Group", "ViewInfo",
+                             "TextureStageDict", "Unknown5", "AnimTag"],
+           "itemcolor": {"0x63fbda46": "0x00184b41.fdata 26408 B",
+                         "0xbaa3f21b": "0x00184b41.fdata 6049 B",
+                         "0xd0dd82e1": "0x00176283.fdata 8776 B"}},
+  "bytecode": {"scripts": 36, "instrucciones": 85898, "nombres_host": 359,
+               "menciona_paint_skill_ui_dialogo": false},
+  "enlaces_datos": {
+    "contenedor_12897_hashes_kscl": 0,
+    "contenedor_itemcolor": 0,
+    "fdata_85189_hash_kscl": "solo registro 0x208be13a (kidsobjdb)",
+    "registro_escenas": {"base": "0x208be13a", "type": "0x63336873", "n": 374,
+                         "par_hash": "0x15be61ad", "uno_por_kscl": true},
+    "ids_escena_itemcolor": {"0x3b6a4a42": "0x63fbda46", "0x8e97a64d": "0xbaa3f21b",
+                             "0xe38e17c7": "0xd0dd82e1"},
+    "indice_ui": {"base": "0x6d011726", "ids_escena": 374, "offsets": [34660, 36152]},
+    "main": {"hashes_kscl": 0, "itemcolor": 0}
+  },
+  "veredicto": "No es un cambio de datos: la ruta dato<->codigo esta agotada y el enlace es codigo/runtime (main); no hay .pkmod"
+}

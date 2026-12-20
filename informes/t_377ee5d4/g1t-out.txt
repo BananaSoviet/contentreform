@@ -1,0 +1,73 @@
+g1t entradas 16332 ilegibles 0 texturas 16660
+versiones {'0600': 15595, '0500': 10, '1600': 725, '2600': 2} plataformas {'0x18': 16332}
+formatos:
+  {'code': '0x60', 'nombre': 'dxt1', 'texturas': 4808, 'pct': 28.86, 'decodable': True, 'writable_encodable': True, 'writable_bc': True}
+  {'code': '0x62', 'nombre': 'dxt5', 'texturas': 3928, 'pct': 23.58, 'decodable': True, 'writable_encodable': True, 'writable_bc': True}
+  {'code': '0x66', 'nombre': 'bc7', 'texturas': 3581, 'pct': 21.49, 'decodable': True, 'writable_encodable': True, 'writable_bc': True}
+  {'code': '0x64', 'nombre': 'bc5', 'texturas': 2704, 'pct': 16.23, 'decodable': True, 'writable_encodable': True, 'writable_bc': True}
+  {'code': '0x63', 'nombre': 'bc4', 'texturas': 1101, 'pct': 6.61, 'decodable': True, 'writable_encodable': True, 'writable_bc': True}
+  {'code': '0x0d', 'nombre': 'rgba32f', 'texturas': 277, 'pct': 1.66, 'decodable': True, 'writable_encodable': True, 'writable_bc': False}
+  {'code': '0x0a', 'nombre': 'bgra8', 'texturas': 188, 'pct': 1.13, 'decodable': True, 'writable_encodable': True, 'writable_bc': False}
+  {'code': '0x0c', 'nombre': 'rg8', 'texturas': 35, 'pct': 0.21, 'decodable': True, 'writable_encodable': True, 'writable_bc': False}
+  {'code': '0x65', 'nombre': 'bc6h', 'texturas': 23, 'pct': 0.14, 'decodable': True, 'writable_encodable': False, 'writable_bc': False}
+  {'code': '0x0b', 'nombre': 'r32f', 'texturas': 10, 'pct': 0.06, 'decodable': True, 'writable_encodable': True, 'writable_bc': False}
+  {'code': '0x10', 'nombre': 'dxt1', 'texturas': 2, 'pct': 0.01, 'decodable': True, 'writable_encodable': True, 'writable_bc': True}
+  {'code': '0x01', 'nombre': 'rgba8', 'texturas': 2, 'pct': 0.01, 'decodable': True, 'writable_encodable': True, 'writable_bc': False}
+  {'code': '0x12', 'nombre': 'dxt5', 'texturas': 1, 'pct': 0.01, 'decodable': True, 'writable_encodable': True, 'writable_bc': True}
+dimensiones:
+  256x256          6214  37.30%
+  1024x1024        3854  23.13%
+  512x512          3253  19.53%
+  1024x512          817   4.90%
+  512x256           795   4.77%
+  64x64             428   2.57%
+  128x128           393   2.36%
+  1x1               348   2.09%
+  256x512           140   0.84%
+  2048x2048          98   0.59%
+  512x1024           42   0.25%
+  128x256            36   0.22%
+  2048x1024          33   0.20%
+  32x64              28   0.17%
+  256x128            24   0.14%
+  128x64             19   0.11%
+  1024x128           16   0.10%
+  512x128            14   0.08%
+  2048x256           13   0.08%
+  1024x256           12   0.07%
+  4096x2048           9   0.05%
+  4x4                 8   0.05%
+  16x16               8   0.05%
+  128x512             6   0.04%
+  256x64              5   0.03%
+  4096x1024           4   0.02%
+  4x128               4   0.02%
+  32x32               4   0.02%
+  64x512              4   0.02%
+  256x1               4   0.02%
+  2048x512            3   0.02%
+  4x16                2   0.01%
+  1024x2048           2   0.01%
+  2x256               2   0.01%
+  8x8                 2   0.01%
+  16x128              1   0.01%
+  256x4               1   0.01%
+  256x16              1   0.01%
+  4x256               1   0.01%
+  2048x4096           1   0.01%
+  8x128               1   0.01%
+  128x32              1   0.01%
+  16x64               1   0.01%
+  4x64                1   0.01%
+  4096x4096           1   0.01%
+  16x4096             1   0.01%
+  256x32              1   0.01%
+  8x64                1   0.01%
+  128x1024            1   0.01%
+  256x1024            1   0.01%
+  512x4096            1   0.01%
+escribible textures.encodable: 16637 / 16660 = 99.86 %
+escribible ENCODABLE_BC: 16125 / 16660 = 96.79 %
+ENCODABLE_BC: ['0x10', '0x12', '0x59', '0x5b', '0x5f', '0x60', '0x62', '0x63', '0x64', '0x66']
+errores 0 []
+elapsed 23.8

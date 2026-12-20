@@ -1,0 +1,81 @@
+familia hex:01000000: 678 entradas
+c0 distintos: [(1, 678)]
+eq 8+8*c1==size: 17 de 678
+grandes (>100 KB): 11 bytes 161098936   pequenas: 667 bytes 226806
+== grandes: eq8: 11 de 11  eq64: 0
+== top 40 grandes ==
+#12892  size=15134496   c0=1   c1=1891811    eq8=True eq64=False
+#12889  size=14931584   c0=1   c1=1866447    eq8=True eq64=False
+#12886  size=14800736   c0=1   c1=1850091    eq8=True eq64=False
+#12884  size=14740984   c0=1   c1=1842622    eq8=True eq64=False
+#12883  size=14726648   c0=1   c1=1840830    eq8=True eq64=False
+#12888  size=14513040   c0=1   c1=1814129    eq8=True eq64=False
+#12879  size=14502648   c0=1   c1=1812830    eq8=True eq64=False
+#12882  size=14502648   c0=1   c1=1812830    eq8=True eq64=False
+#12885  size=14492976   c0=1   c1=1811621    eq8=True eq64=False
+#12878  size=14484512   c0=1   c1=1810563    eq8=True eq64=False
+#12891  size=14268664   c0=1   c1=1783582    eq8=True eq64=False
+#6295   size=46100      c0=1   c1=12         eq8=False eq64=False
+#12893  size=28384      c0=1   c1=3547       eq8=True eq64=False
+#12880  size=15000      c0=1   c1=1874       eq8=True eq64=False
+#10955  size=12958      c0=1   c1=50462778   eq8=False eq64=False
+#12894  size=12592      c0=1   c1=1573       eq8=True eq64=False
+#12890  size=12552      c0=1   c1=1568       eq8=True eq64=False
+#12887  size=12536      c0=1   c1=1566       eq8=True eq64=False
+#11064  size=7716       c0=1   c1=17630225   eq8=False eq64=False
+#12881  size=6392       c0=1   c1=798        eq8=True eq64=False
+#11300  size=6274       c0=1   c1=393220     eq8=False eq64=False
+#6206   size=3252       c0=1   c1=12         eq8=False eq64=False
+#6204   size=3120       c0=1   c1=12         eq8=False eq64=False
+#6205   size=2832       c0=1   c1=12         eq8=False eq64=False
+#11358  size=2128       c0=1   c1=17301512   eq8=False eq64=False
+#11024  size=2066       c0=1   c1=393473     eq8=False eq64=False
+#7513   size=964        c0=1   c1=8          eq8=False eq64=False
+#7512   size=832        c0=1   c1=8          eq8=False eq64=False
+#12222  size=574        c0=1   c1=33816834   eq8=False eq64=False
+#12441  size=574        c0=1   c1=258        eq8=False eq64=False
+#11355  size=448        c0=1   c1=33751045   eq8=False eq64=False
+#8059   size=372        c0=1   c1=8          eq8=False eq64=False
+#7571   size=148        c0=1   c1=8          eq8=False eq64=False
+#7573   size=148        c0=1   c1=8          eq8=False eq64=False
+#7624   size=148        c0=1   c1=8          eq8=False eq64=False
+#7574   size=132        c0=1   c1=8          eq8=False eq64=False
+#7599   size=132        c0=1   c1=8          eq8=False eq64=False
+#8007   size=124        c0=1   c1=8          eq8=False eq64=False
+#8027   size=124        c0=1   c1=8          eq8=False eq64=False
+#8021   size=116        c0=1   c1=8          eq8=False eq64=False
+== contenido de los 5 mayores ==
+#12892 size=15134496 n=1891811
+   primeros 8 regs: [('0x0', '0xcd331589'), ('0x8', '0x18c49a26'), ('0x10', '0x7111a1a9'), ('0x14', '0x36439308'), ('0x18', '0xfb758467'), ('0x1c', '0xabdfb04a'), ('0x20', '0xbf4b9001'), ('0x24', '0xd8fad4c2')]
+   a: distintos 200000 rango 0..539264  creciente=True  delta_top=[(1, 84734), (4, 62880), (2, 50065)]
+   b: distintos 140 rango 30478289..4254033426  b0=cnt 0
+   a < size (1000 primeros): 1000
+#12889 size=14931584 n=1866447
+   primeros 8 regs: [('0x0', '0xcd331589'), ('0x8', '0x18c49a26'), ('0x10', '0x7111a1a9'), ('0x14', '0x36439308'), ('0x18', '0xfb758467'), ('0x1c', '0xabdfb04a'), ('0x20', '0xbf4b9001'), ('0x24', '0xd8fad4c2')]
+   a: distintos 200000 rango 0..544262  creciente=True  delta_top=[(1, 83482), (4, 63511), (2, 50632)]
+   b: distintos 138 rango 30478289..4254033426  b0=cnt 0
+   a < size (1000 primeros): 1000
+#12886 size=14800736 n=1850091
+   primeros 8 regs: [('0x0', '0xcd331589'), ('0x8', '0x18c49a26'), ('0x10', '0x7111a1a9'), ('0x14', '0x36439308'), ('0x18', '0xfb758467'), ('0x1c', '0xabdfb04a'), ('0x20', '0xbf4b9001'), ('0x24', '0xd8fad4c2')]
+   a: distintos 200000 rango 0..544262  creciente=True  delta_top=[(1, 83482), (4, 63511), (2, 50632)]
+   b: distintos 138 rango 30478289..4254033426  b0=cnt 0
+   a < size (1000 primeros): 1000
+#12884 size=14740984 n=1842622
+   primeros 8 regs: [('0x0', '0xcd331589'), ('0x8', '0x18c49a26'), ('0x10', '0x7111a1a9'), ('0x14', '0x36439308'), ('0x18', '0xfb758467'), ('0x1c', '0xabdfb04a'), ('0x20', '0xbf4b9001'), ('0x24', '0xd8fad4c2')]
+   a: distintos 200000 rango 0..544262  creciente=True  delta_top=[(1, 83482), (4, 63511), (2, 50632)]
+   b: distintos 138 rango 30478289..4254033426  b0=cnt 0
+   a < size (1000 primeros): 1000
+#12883 size=14726648 n=1840830
+   primeros 8 regs: [('0x0', '0xcd331589'), ('0x8', '0x18c49a26'), ('0x10', '0x7111a1a9'), ('0x14', '0x36439308'), ('0x18', '0xfb758467'), ('0x1c', '0xabdfb04a'), ('0x20', '0xbf4b9001'), ('0x24', '0xd8fad4c2')]
+   a: distintos 200000 rango 0..544262  creciente=True  delta_top=[(1, 83482), (4, 63511), (2, 50632)]
+   b: distintos 138 rango 30478289..4254033426  b0=cnt 0
+   a < size (1000 primeros): 1000
+== pequenas: (c0,c1) y tamanos ==
+[((1, 0), 495), ((1, 2), 81), ((1, 8), 73), ((1, 12), 4), ((1, 3547), 1), ((1, 1874), 1), ((1, 50462778), 1), ((1, 1573), 1), ((1, 1568), 1), ((1, 1566), 1)]
+tamanos: [(72, 474), (80, 101), (96, 18), (76, 12), (104, 7), (92, 6), (116, 5), (100, 5), (88, 4), (148, 3)]
+#6295 size=46100 hex=010000000c00000008b400005f5332473730303008b400000300100050423244532d436c6c456d4972613131497269624f636c4f6650706c536d0000313030305900000059000100010000000000000008000000010000000000000000000000000000000000000000000000010000007400000001000000
+#12893 size=28384 hex=01000000db0d0000000000007705d917040000007705d917080000007705d9170c0000007705d917100000007705d917140000007705d917180000007705d9171c0000007705d917200000007705d917240000007705d917280000007705d9172c0000007705d917300000007705d917340000007705d917
+#12880 size=15000 hex=0100000052070000000000007705d917040000007705d917080000007705d9170c0000007705d917100000007705d917140000007705d917180000007705d9171c0000007705d917200000007705d917240000007705d917280000007705d9172c0000007705d917300000007705d917340000007705d917
+#10955 size=12958 hex=010000003a000203f303000000000000000003000000070000000b0000000c0000000d0000001000000015000000190000001c0000001f0000002300000026000000290000002c0000002f0000003200000035000000380000003b0000003f0000004300000045000000470000004a0000004d0000005000
+#12894 size=12592 hex=0100000025060000000000000d10c420210000003d182498310000009980137633000000b6bfc66135000000d2bfc95d37000000d284559d39000000226470413b000000821a816e3d000000f4c8a6ff3e000000f4c8a6ff3f000000f4c8a6ff40000000f4c8a6ff41000000f4c8a6ff42000000f4c8a6ff
+elapsed 1.7

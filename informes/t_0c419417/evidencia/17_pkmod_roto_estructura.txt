@@ -1,0 +1,11 @@
+fichero (instalado por el asistente = r2 roto): C:/games/switch2/Recompia-0.25.5/mods/banco-unico-3-0-0-0.1.0.pkmod 2864251815 sha256 se comprueba aparte
+EOCD: n=8 cd_off=2864251000 cd_size=717 ; hueco antes del EOCD=76 B
+hueco hex: 504b06062c000000000000002d002d00000000000000000008000000000000000800000000000000cd020000000000007800b9aa00000000504b0607 | PK dentro: True
+mod.toml                                                   vneed=20 off=0x00000000 extra=-
+payload/LD_C0_R.BIN                                        vneed=20 off=0x00000fc7 extra=-
+payload/LI_C0_R.IDX                                        vneed=20 off=0x08f44241 extra=-
+payload/motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata vneed=20 off=0x08f4fc85 extra=-
+payload/motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata vneed=20 off=0x1131ed03 extra=-
+payload/motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata vneed=20 off=0x47b31717 extra=-
+payload/motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file vneed=20 off=0x72274e62 extra=-
+payload/motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb        vneed=45 off=0xffffffff extra=010008005f5fa8aa00000000

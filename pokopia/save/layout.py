@@ -31,6 +31,9 @@ HEADER_SIZE = 0x130
 #: Version de save del juego 2.0.1 (medida en el save real, 2026-11-04).
 VERSION_2_0_1 = 0x0200017D
 
+#: Version de save del juego 3.0.0 (medida en el save real migrado, 2026-12-19).
+VERSION_3_0_0 = 0x02000258
+
 
 @dataclass(frozen=True)
 class Region:
@@ -237,9 +240,60 @@ LAYOUT_2_0_1 = Layout(
          "congelada) y contrastados con el save vivo; ver docs/SPEC-SAVE.md",
 )
 
+# ---------------------------------------------------------------------------
+# Region medida en el save 3.0.0
+# ---------------------------------------------------------------------------
+
+_INVENTORY_3_0_0 = Region(
+    "inventory", 0x479AA2, 130, 5, confidence="measured",
+    evidence="130 registros de 5 B con la MISMA forma que en 2.0.1 (id = u32 & 0x1FFF, "
+             "0 = vacio; +4 = cantidad u8). Medido en el G00 real de 3.0.0 (md5 "
+             "90d86e8b..., 19-dic 22:45, version 0x02000258): el juego migro ahi el save "
+             "0x0200017D de las 18:34 (md5 c746b80d...) y los 130 registros de la bolsa "
+             "del cuerpo viejo (base 0x46ECEA) reaparecen identicos byte a byte en la "
+             "base 0x479AA2 = 0x46ECEA + 44472, que es exactamente lo que crece el "
+             "cuerpo crudo (4656365 -> 4700837 B). Los huecos 102..119 siguen a cero y "
+             "detras del 129 hay ceros",
+    id_offset=0, id_size=4, role="inventory")
+
+LAYOUT_3_0_0 = Layout(
+    version=VERSION_3_0_0,
+    game="3.0.0",
+    payload_size=4700837,
+    header_size=HEADER_SIZE,
+    regions=(_INVENTORY_3_0_0,),
+    progress=(
+        ProgressSpec(
+            "bolsa", "inventory", "occupied", arg=0, arg2=3, total=130,
+            confidence="measured",
+            evidence="registros con id != 0 (id = u32 & 0x1FFF)"),
+        ProgressSpec(
+            "bolsa_ids", "inventory", "distinct_ids", arg=0x1FFF, arg2=0,
+            confidence="measured",
+            evidence="ids distintos del mismo campo, mascara 0x1FFF"),
+    ),
+    discarded=(
+        Discarded(
+            "aldeanos",
+            "region de aldeanos SIN localizar en el cuerpo 3.0.0: el cuerpo crece 44472 B "
+            "respecto a 2.0.1 y no se ha mapeado donde caen sus regiones; falta medirla"),
+        Discarded(
+            "casas",
+            "region de casas SIN localizar en el cuerpo 3.0.0 (depende de la de aldeanos)"),
+        Discarded(
+            "catalogo",
+            "array de catalogo (4600 B) SIN localizar en el cuerpo 3.0.0; en 2.0.1 estaba "
+            "en 0x402ED9 y aqui no se ha medido el offset nuevo"),
+    ),
+    note="solo la bolsa esta medida en 3.0.0 (G00 real migrado md5 90d86e8b...). Las "
+         "demas regiones se declaran sin mapear en `discarded`; no se copian offsets de "
+         "2.0.1. Ver docs/SPEC-SAVE.md para la geometria de 2.0.1",
+)
+
 #: Version -> layout. Añadir una version es añadir una entrada aqui.
 LAYOUTS: dict[int, Layout] = {
     LAYOUT_2_0_1.version: LAYOUT_2_0_1,
+    LAYOUT_3_0_0.version: LAYOUT_3_0_0,
 }
 
 

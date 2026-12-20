@@ -1,0 +1,32 @@
+A) contenedor KTGL: 12897 entradas
+   u32 0x63fbda46 (kscl 0200_prt_itemcolor_base (0x184b41)): 0 acierto(s) []
+   u32 0xbaa3f21b (kscl Win_0200_prt_itemcolor_base (0x184b41)): 0 acierto(s) []
+   u32 0xd0dd82e1 (kscl 0200_prt_itemcolor_base (0x176283)): 0 acierto(s) []
+   cadena 'itemcolor': 0 entrada(s) []
+   tablas de registros (no textpool) count=61: [(1187, 48, 2992), (1453, 16, 1040)]
+   tablas de registros (no textpool) count=64: 26
+     [(6, 4, 320), (18, 4, 320), (43, 4, 320), (65, 4, 320), (66, 16, 1088), (67, 12, 832), (541, 4, 320), (545, 20, 1344), (590, 28, 1856), (1047, 16, 1088), (1070, 56, 3648), (1075, 8, 576), (1132, 4, 320), (1169, 12, 832), (1229, 29, 1920), (1320, 16, 1088), (1329, 8, 576), (1332, 16, 1088), (1340, 24, 1600), (1620, 4, 320), (1639, 12, 832), (1645, 4, 320), (1672, 8, 576), (1711, 16, 1088), (1712, 4, 320), (5784, 4, 320)]
+
+B) registro de escenas kidsobjdb 0x208be13a (0x2943e4da.fdata)
+   registros=762 pares=4899
+   tipos: [('0x63336873', 374), ('0xa1a84f2c', 374), ('0x9c1ced03', 7), ('0x8361f814', 2), ('0x1081c881', 1), ('0x215594c2', 1), ('0x79991e79', 1), ('0x8d034d41', 1), ('0xf3ddb690', 1)]
+   kscl en el dump: 374 ; name_hash en el registro (par 0x15be61ad): 374
+   todos los kscl tienen registro: True
+   valores distintos de (par 0xc6e534d4, par 0xf3d15462) en los 374: [((2873505534,), (0,)), ((2873505534,), (1,))]
+   itemcolor -> rec id=0x3b6a4a42 type=0x63336873 par0x15be61ad=0x63fbda46 par0xc6e534d4=0xab4636fe par0xf3d15462=1 n_pares=11
+   itemcolor -> rec id=0x8e97a64d type=0x63336873 par0x15be61ad=0xbaa3f21b par0xc6e534d4=0xab4636fe par0xf3d15462=0 n_pares=11
+   itemcolor -> rec id=0xe38e17c7 type=0x63336873 par0x15be61ad=0xd0dd82e1 par0xc6e534d4=0xab4636fe par0xf3d15462=0 n_pares=11
+
+C) main 3.0.0 (C:/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-mods/workspaces/t_e9df3c44/build/t_e9df3c44/nso)
+   u32 0x63fbda46: {'text': -1, 'rodata': -1, 'data': -1}
+   u32 0xbaa3f21b: {'text': -1, 'rodata': -1, 'data': -1}
+   u32 0xd0dd82e1: {'text': -1, 'rodata': -1, 'data': -1}
+   'itemcolor': {'text': -1, 'rodata': -1, 'data': -1}
+   rodata speciality 'speciality'
+   rodata speciality 'speciality_id'
+   rodata speciality 'speciality_stain_parts'
+   rodata speciality 'speciality_stain_cube'
+   rodata Specialty  'm_sTownNpcForceSpecialtyWork'
+   rodata Specialty  'm_sSpecialtyWorkFlag'
+   rodata Specialty  'm_sSpecialtyWorkFlagVer2'
+   rodata skill      'is_hold_skill_wheel'

@@ -51,17 +51,26 @@ def make_payload(*, items: dict[int, tuple[int, int]] | None = None,
     """Payload con los registros indicados. `items` = {hueco: (id, cantidad)}."""
     lay = lay or layouts.LAYOUT_2_0_1
     payload = blank_payload(lay)
+    inv = lay.region_opt("inventory")
     for slot, (item_id, count) in (items or {}).items():
-        write_record(payload, lay, "inventory", slot, item_record(item_id, count))
-    for k in range(villagers):
-        write_record(payload, lay, "villagers", k, villager_record(k + 1))
-    home = bytearray(lay.region("homes").stride)
-    home[0] = 1
-    for k in range(homes):
-        write_record(payload, lay, "homes", k, bytes(home))
-    for item_id, value in (catalogue or {}).items():
-        reg = lay.region("catalogue")
-        payload[reg.offset + item_id] = value
+        if inv is None:
+            raise KeyError("el layout no declara region de bolsa")
+        start, _ = inv.record(slot)
+        payload[start:start + 5] = item_record(item_id, count)
+    reg_v = lay.region_opt("villagers")
+    if villagers and reg_v is not None:
+        for k in range(villagers):
+            write_record(payload, lay, "villagers", k, villager_record(k + 1))
+    reg_h = lay.region_opt("homes")
+    if homes and reg_h is not None:
+        home = bytearray(reg_h.stride)
+        home[0] = 1
+        for k in range(homes):
+            write_record(payload, lay, "homes", k, bytes(home))
+    reg_c = lay.region_opt("catalogue")
+    if catalogue and reg_c is not None:
+        for item_id, value in catalogue.items():
+            payload[reg_c.offset + item_id] = value
     return bytes(payload)
 
 

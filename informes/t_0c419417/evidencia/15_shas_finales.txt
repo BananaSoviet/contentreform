@@ -1,0 +1,3 @@
+fd001edf3514aeb87ce9267e9cbd9eaba6471b382fcbc6ca3a92def4b7f21ddc *docs/GUION-BANCO-UNICO-3.0.0.md
+7b4c16e39d0944fa137484df3141467eb1125a960758fc6749b7044e66b2cd89 *build/banco-unico-3.0.0/mod.toml
+81cb3496f3a80a09b695c56c012c9f478313fc0c6112dca41cda7cfdd573d599 *build/pkmod/banco-unico-3-0-0-0.1.0.pkmod

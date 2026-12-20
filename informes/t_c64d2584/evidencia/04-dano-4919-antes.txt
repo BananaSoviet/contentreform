@@ -1,0 +1,28 @@
+tabla #4919 kind=text count=4000 stride=32 pool_start=128070
+payload: 356232 -> 356372 B (delta +140)
+slots: 23995 (term=True) -> 23995 (term=True)
+ids con bloque de texto distinto: 3 -> [2282, 2965, 2966]
+  id 2282: slots cambiados (slot, len_old, len_new) = [(0, 10, 14), (2, 11, 15), (3, 10, 14), (5, 11, 15)]
+  id 2965: slots cambiados (slot, len_old, len_new) = [(0, 0, 16), (2, 0, 17), (3, 0, 16), (5, 0, 17)]
+  id 2966: slots cambiados (slot, len_old, len_new) = [(0, 0, 14), (2, 0, 15), (3, 0, 14), (5, 0, 15)]
+registros con int32 distintos: 0 de 4000
+deltas distintos por registro: 0
+primeros 12 registros tocados:
+  registro r=2282: delta=[0, 0, 0, 0, 0, 0]
+  registro r=2965: delta=[0, 0, 0, 0, 0, 0]
+  registro r=2966: delta=[0, 0, 0, 0, 0, 0]
+  registro r=2967: delta=[0, 0, 0, 0, 0, 0]
+  registro r=2968: delta=[0, 0, 0, 0, 0, 0]
+pares (registro, campo) cuyo delta no cuadra con el delta del pool hasta el fin de su slot: 10308
+   r=2282 j=0 medido=0 esperado=4
+   r=2282 j=1 medido=0 esperado=4
+   r=2282 j=2 medido=0 esperado=8
+   r=2282 j=3 medido=0 esperado=12
+   r=2282 j=4 medido=0 esperado=12
+   r=2282 j=5 medido=0 esperado=16
+   r=2283 j=0 medido=0 esperado=16
+   r=2283 j=1 medido=0 esperado=16
+   r=2283 j=2 medido=0 esperado=16
+   r=2283 j=3 medido=0 esperado=16
+   r=2283 j=4 medido=0 esperado=16
+   r=2283 j=5 medido=0 esperado=16

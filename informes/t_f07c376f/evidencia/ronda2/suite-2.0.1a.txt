@@ -1,0 +1,509 @@
+# cmd: PKP_ROMFS=C:/Proyectos/dev/contentreform-kit/build/dump-2.0.1a/romfs python3.11 -m pytest -q (suite completa 2.0.1a sobre copia build/dump-2.0.1a/romfs)
+# inicio UTC: 2026-12-19T22:47:46Z
+..............................ss........................sssss........... [  6%]
+.......................................................sss.............. [ 13%]
+...............................s.............s.................ssssss... [ 19%]
+.......s...................ss........................................... [ 26%]
+................sssssssssssssssssssssssss...........s........sss........ [ 32%]
+.................................ss.........s....ss..................... [ 39%]
+........................................................................ [ 46%]
+...............s........................................................ [ 52%]
+............s........................................................... [ 59%]
+....FFF...........................sssssssssss........................... [ 65%]
+........................................................ss.............. [ 72%]
+..........s....s...ssss................................................. [ 78%]
+........................sssss........................FFEEEEE............ [ 85%]
+............................................................ssssss...... [ 92%]
+.....................F......................s.......s................... [ 98%]
+...............                                                          [100%]
+=================================== ERRORS ====================================
+_________ ERROR at setup of test_los_tres_items_resuelven_sin_fallos __________
+
+    @pytest.fixture(scope="module")
+    def resultados():
+        romfs = os.environ.get("PKP_ROMFS")
+        if not romfs:
+            pytest.skip("sin PKP_ROMFS (dump no disponible)")
+        if not os.path.isfile(os.path.join(romfs, "LI_C0_R.IDX")):
+            pytest.skip("PKP_ROMFS no es un contenedor KTGL")
+        from pokopia import bases
+    
+        base = bases.detect_env()
+        if base is not None and not base.catalog_names:
+            pytest.skip("sin catalogo de objetos identificado en la base %s" % base.name)
+>       r = r_item.Resolvedor(romfs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_resolver_item_asset.py:38: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tools\resolver_item_asset.py:70: in __init__
+    self.cat = catalog.load(romfs)
+               ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+romfs = 'C:/Proyectos/dev/contentreform-kit/build/dump-2.0.1a/romfs'
+
+    def load(romfs: str | None = None) -> Catalog:
+        """Catalogo completo (con procedencia) del romfs indicado. Se cachea.
+    
+        Base 3.0.0: el diccionario de objetos (2.043 nombres) NO esta identificado:
+        el registro `IDOK` mayor de `0x2943e4da.fdata` trae 63 nombres `PC*` que no
+        llevan sus hashes en el registro y son disjuntos del catalogo 2.0.1a; un
+        barrido de las entradas `.fdata`/`.file` de `motor_asset_re` (10 kB..3 MB)
+        no encuentra ningun tramo de >= 30 nombres del formato. Se falla claro en
+        vez de devolver esa tabla como catalogo.
+        """
+        ruta = catalog_path(romfs)
+        cacheado = _CACHE.get(ruta)
+        if cacheado is not None:
+            return cacheado
+        from . import bases, paths
+    
+        base = bases.detect_romfs(os.path.abspath(romfs or paths.configured_romfs()))
+        if base is not None and not base.catalog_names:
+            raise CatalogError(
+                "catalogo de objetos no identificado en la base %s: el registro IDOK "
+                "de %s no es el diccionario de 2.043 nombres (no se inventa)"
+                % (base.name, os.path.basename(ruta)))
+        if not os.path.isfile(ruta):
+>           raise CatalogError(
+                "no encuentro el .fdata del catalogo: %s\n"
+                "  el kit no incluye el romfs: apunta a la carpeta del juego con\n"
+                "  PKP_ROMFS=<carpeta> (o pasa --container <carpeta>)"
+                % ruta)
+E           pokopia.catalog.CatalogError: no encuentro el .fdata del catalogo: C:\Proyectos\dev\contentreform-kit\build\dump-2.0.1a\romfs\motor_asset_re\KIDS_PLATFORM_OUNCE\0x2943e4da.fdata
+E             el kit no incluye el romfs: apunta a la carpeta del juego con
+E             PKP_ROMFS=<carpeta> (o pasa --container <carpeta>)
+
+pokopia\catalog.py:392: CatalogError
+____________ ERROR at setup of test_salto_por_indice_ref_a_partid _____________
+
+    @pytest.fixture(scope="module")
+    def resultados():
+        romfs = os.environ.get("PKP_ROMFS")
+        if not romfs:
+            pytest.skip("sin PKP_ROMFS (dump no disponible)")
+        if not os.path.isfile(os.path.join(romfs, "LI_C0_R.IDX")):
+            pytest.skip("PKP_ROMFS no es un contenedor KTGL")
+        from pokopia import bases
+    
+        base = bases.detect_env()
+        if base is not None and not base.catalog_names:
+            pytest.skip("sin catalogo de objetos identificado en la base %s" % base.name)
+>       r = r_item.Resolvedor(romfs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_resolver_item_asset.py:38: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tools\resolver_item_asset.py:70: in __init__
+    self.cat = catalog.load(romfs)
+               ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+romfs = 'C:/Proyectos/dev/contentreform-kit/build/dump-2.0.1a/romfs'
+
+    def load(romfs: str | None = None) -> Catalog:
+        """Catalogo completo (con procedencia) del romfs indicado. Se cachea.
+    
+        Base 3.0.0: el diccionario de objetos (2.043 nombres) NO esta identificado:
+        el registro `IDOK` mayor de `0x2943e4da.fdata` trae 63 nombres `PC*` que no
+        llevan sus hashes en el registro y son disjuntos del catalogo 2.0.1a; un
+        barrido de las entradas `.fdata`/`.file` de `motor_asset_re` (10 kB..3 MB)
+        no encuentra ningun tramo de >= 30 nombres del formato. Se falla claro en
+        vez de devolver esa tabla como catalogo.
+        """
+        ruta = catalog_path(romfs)
+        cacheado = _CACHE.get(ruta)
+        if cacheado is not None:
+            return cacheado
+        from . import bases, paths
+    
+        base = bases.detect_romfs(os.path.abspath(romfs or paths.configured_romfs()))
+        if base is not None and not base.catalog_names:
+            raise CatalogError(
+                "catalogo de objetos no identificado en la base %s: el registro IDOK "
+                "de %s no es el diccionario de 2.043 nombres (no se inventa)"
+                % (base.name, os.path.basename(ruta)))
+        if not os.path.isfile(ruta):
+>           raise CatalogError(
+                "no encuentro el .fdata del catalogo: %s\n"
+                "  el kit no incluye el romfs: apunta a la carpeta del juego con\n"
+                "  PKP_ROMFS=<carpeta> (o pasa --container <carpeta>)"
+                % ruta)
+E           pokopia.catalog.CatalogError: no encuentro el .fdata del catalogo: C:\Proyectos\dev\contentreform-kit\build\dump-2.0.1a\romfs\motor_asset_re\KIDS_PLATFORM_OUNCE\0x2943e4da.fdata
+E             el kit no incluye el romfs: apunta a la carpeta del juego con
+E             PKP_ROMFS=<carpeta> (o pasa --container <carpeta>)
+
+pokopia\catalog.py:392: CatalogError
+_____________ ERROR at setup of test_hash_de_entidad_y_de_fichero _____________
+
+    @pytest.fixture(scope="module")
+    def resultados():
+        romfs = os.environ.get("PKP_ROMFS")
+        if not romfs:
+            pytest.skip("sin PKP_ROMFS (dump no disponible)")
+        if not os.path.isfile(os.path.join(romfs, "LI_C0_R.IDX")):
+            pytest.skip("PKP_ROMFS no es un contenedor KTGL")
+        from pokopia import bases
+    
+        base = bases.detect_env()
+        if base is not None and not base.catalog_names:
+            pytest.skip("sin catalogo de objetos identificado en la base %s" % base.name)
+>       r = r_item.Resolvedor(romfs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_resolver_item_asset.py:38: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tools\resolver_item_asset.py:70: in __init__
+    self.cat = catalog.load(romfs)
+               ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+romfs = 'C:/Proyectos/dev/contentreform-kit/build/dump-2.0.1a/romfs'
+
+    def load(romfs: str | None = None) -> Catalog:
+        """Catalogo completo (con procedencia) del romfs indicado. Se cachea.
+    
+        Base 3.0.0: el diccionario de objetos (2.043 nombres) NO esta identificado:
+        el registro `IDOK` mayor de `0x2943e4da.fdata` trae 63 nombres `PC*` que no
+        llevan sus hashes en el registro y son disjuntos del catalogo 2.0.1a; un
+        barrido de las entradas `.fdata`/`.file` de `motor_asset_re` (10 kB..3 MB)
+        no encuentra ningun tramo de >= 30 nombres del formato. Se falla claro en
+        vez de devolver esa tabla como catalogo.
+        """
+        ruta = catalog_path(romfs)
+        cacheado = _CACHE.get(ruta)
+        if cacheado is not None:
+            return cacheado
+        from . import bases, paths
+    
+        base = bases.detect_romfs(os.path.abspath(romfs or paths.configured_romfs()))
+        if base is not None and not base.catalog_names:
+            raise CatalogError(
+                "catalogo de objetos no identificado en la base %s: el registro IDOK "
+                "de %s no es el diccionario de 2.043 nombres (no se inventa)"
+                % (base.name, os.path.basename(ruta)))
+        if not os.path.isfile(ruta):
+>           raise CatalogError(
+                "no encuentro el .fdata del catalogo: %s\n"
+                "  el kit no incluye el romfs: apunta a la carpeta del juego con\n"
+                "  PKP_ROMFS=<carpeta> (o pasa --container <carpeta>)"
+                % ruta)
+E           pokopia.catalog.CatalogError: no encuentro el .fdata del catalogo: C:\Proyectos\dev\contentreform-kit\build\dump-2.0.1a\romfs\motor_asset_re\KIDS_PLATFORM_OUNCE\0x2943e4da.fdata
+E             el kit no incluye el romfs: apunta a la carpeta del juego con
+E             PKP_ROMFS=<carpeta> (o pasa --container <carpeta>)
+
+pokopia\catalog.py:392: CatalogError
+__________ ERROR at setup of test_cada_slot_da_una_entrada_g1t_real ___________
+
+    @pytest.fixture(scope="module")
+    def resultados():
+        romfs = os.environ.get("PKP_ROMFS")
+        if not romfs:
+            pytest.skip("sin PKP_ROMFS (dump no disponible)")
+        if not os.path.isfile(os.path.join(romfs, "LI_C0_R.IDX")):
+            pytest.skip("PKP_ROMFS no es un contenedor KTGL")
+        from pokopia import bases
+    
+        base = bases.detect_env()
+        if base is not None and not base.catalog_names:
+            pytest.skip("sin catalogo de objetos identificado en la base %s" % base.name)
+>       r = r_item.Resolvedor(romfs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_resolver_item_asset.py:38: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tools\resolver_item_asset.py:70: in __init__
+    self.cat = catalog.load(romfs)
+               ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+romfs = 'C:/Proyectos/dev/contentreform-kit/build/dump-2.0.1a/romfs'
+
+    def load(romfs: str | None = None) -> Catalog:
+        """Catalogo completo (con procedencia) del romfs indicado. Se cachea.
+    
+        Base 3.0.0: el diccionario de objetos (2.043 nombres) NO esta identificado:
+        el registro `IDOK` mayor de `0x2943e4da.fdata` trae 63 nombres `PC*` que no
+        llevan sus hashes en el registro y son disjuntos del catalogo 2.0.1a; un
+        barrido de las entradas `.fdata`/`.file` de `motor_asset_re` (10 kB..3 MB)
+        no encuentra ningun tramo de >= 30 nombres del formato. Se falla claro en
+        vez de devolver esa tabla como catalogo.
+        """
+        ruta = catalog_path(romfs)
+        cacheado = _CACHE.get(ruta)
+        if cacheado is not None:
+            return cacheado
+        from . import bases, paths
+    
+        base = bases.detect_romfs(os.path.abspath(romfs or paths.configured_romfs()))
+        if base is not None and not base.catalog_names:
+            raise CatalogError(
+                "catalogo de objetos no identificado en la base %s: el registro IDOK "
+                "de %s no es el diccionario de 2.043 nombres (no se inventa)"
+                % (base.name, os.path.basename(ruta)))
+        if not os.path.isfile(ruta):
+>           raise CatalogError(
+                "no encuentro el .fdata del catalogo: %s\n"
+                "  el kit no incluye el romfs: apunta a la carpeta del juego con\n"
+                "  PKP_ROMFS=<carpeta> (o pasa --container <carpeta>)"
+                % ruta)
+E           pokopia.catalog.CatalogError: no encuentro el .fdata del catalogo: C:\Proyectos\dev\contentreform-kit\build\dump-2.0.1a\romfs\motor_asset_re\KIDS_PLATFORM_OUNCE\0x2943e4da.fdata
+E             el kit no incluye el romfs: apunta a la carpeta del juego con
+E             PKP_ROMFS=<carpeta> (o pasa --container <carpeta>)
+
+pokopia\catalog.py:392: CatalogError
+_____________ ERROR at setup of test_cadenas_literales_y_contador _____________
+
+    @pytest.fixture(scope="module")
+    def resultados():
+        romfs = os.environ.get("PKP_ROMFS")
+        if not romfs:
+            pytest.skip("sin PKP_ROMFS (dump no disponible)")
+        if not os.path.isfile(os.path.join(romfs, "LI_C0_R.IDX")):
+            pytest.skip("PKP_ROMFS no es un contenedor KTGL")
+        from pokopia import bases
+    
+        base = bases.detect_env()
+        if base is not None and not base.catalog_names:
+            pytest.skip("sin catalogo de objetos identificado en la base %s" % base.name)
+>       r = r_item.Resolvedor(romfs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_resolver_item_asset.py:38: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tools\resolver_item_asset.py:70: in __init__
+    self.cat = catalog.load(romfs)
+               ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+romfs = 'C:/Proyectos/dev/contentreform-kit/build/dump-2.0.1a/romfs'
+
+    def load(romfs: str | None = None) -> Catalog:
+        """Catalogo completo (con procedencia) del romfs indicado. Se cachea.
+    
+        Base 3.0.0: el diccionario de objetos (2.043 nombres) NO esta identificado:
+        el registro `IDOK` mayor de `0x2943e4da.fdata` trae 63 nombres `PC*` que no
+        llevan sus hashes en el registro y son disjuntos del catalogo 2.0.1a; un
+        barrido de las entradas `.fdata`/`.file` de `motor_asset_re` (10 kB..3 MB)
+        no encuentra ningun tramo de >= 30 nombres del formato. Se falla claro en
+        vez de devolver esa tabla como catalogo.
+        """
+        ruta = catalog_path(romfs)
+        cacheado = _CACHE.get(ruta)
+        if cacheado is not None:
+            return cacheado
+        from . import bases, paths
+    
+        base = bases.detect_romfs(os.path.abspath(romfs or paths.configured_romfs()))
+        if base is not None and not base.catalog_names:
+            raise CatalogError(
+                "catalogo de objetos no identificado en la base %s: el registro IDOK "
+                "de %s no es el diccionario de 2.043 nombres (no se inventa)"
+                % (base.name, os.path.basename(ruta)))
+        if not os.path.isfile(ruta):
+>           raise CatalogError(
+                "no encuentro el .fdata del catalogo: %s\n"
+                "  el kit no incluye el romfs: apunta a la carpeta del juego con\n"
+                "  PKP_ROMFS=<carpeta> (o pasa --container <carpeta>)"
+                % ruta)
+E           pokopia.catalog.CatalogError: no encuentro el .fdata del catalogo: C:\Proyectos\dev\contentreform-kit\build\dump-2.0.1a\romfs\motor_asset_re\KIDS_PLATFORM_OUNCE\0x2943e4da.fdata
+E             el kit no incluye el romfs: apunta a la carpeta del juego con
+E             PKP_ROMFS=<carpeta> (o pasa --container <carpeta>)
+
+pokopia\catalog.py:392: CatalogError
+================================== FAILURES ===================================
+__________________ test_try_instala_en_mods_y_es_idempotente __________________
+
+tmp_path = WindowsPath('C:/Users/eduar/AppData/Local/hermes/profiles/worker/cache/scratch/t_f07_round2/bt201/test_try_instala_en_mods_y_es_0')
+
+    def test_try_instala_en_mods_y_es_idempotente(tmp_path):
+        with _montaje(tmp_path) as (recompia, mod):
+            paquetes = str(tmp_path / "pkgs")
+            trabajo = str(tmp_path / "work")
+            argv = ["mod", "try", mod, "--recompia", recompia, "-o", paquetes, "--work", trabajo]
+    
+            codigo, salida = _correr(argv)
+>           assert codigo == 0, salida
+E           AssertionError: 
+E           assert 2 == 0
+
+tests\test_mod_try.py:108: AssertionError
+---------------------------- Captured stderr call -----------------------------
+ERROR: Recompia o el juego estan en marcha (recompia.exe): cierra el juego antes de tocar mods/ (se lee al arrancar; con el juego abierto no se aplica)
+___________________ test_uninstall_recompia_dry_run_no_toca ___________________
+
+tmp_path = WindowsPath('C:/Users/eduar/AppData/Local/hermes/profiles/worker/cache/scratch/t_f07_round2/bt201/test_uninstall_recompia_dry_ru0')
+
+    def test_uninstall_recompia_dry_run_no_toca(tmp_path):
+        """--recompia con dry-run dice que moveria y no toca mods/."""
+        with _montaje(tmp_path) as (recompia, mod):
+            _correr(["mod", "try", mod, "--recompia", recompia,
+                     "-o", str(tmp_path / "pkgs"), "--work", str(tmp_path / "work")])
+            mods = os.path.join(recompia, "mods")
+            antes = _ficheros(mods)
+            codigo, salida = _correr(["mod", "uninstall", "prueba-try", "--recompia", recompia,
+                                      "--dry-run"])
+>           assert codigo == 0 and "[dry-run]" in salida
+E           assert (1 == 0)
+
+tests\test_mod_try.py:152: AssertionError
+---------------------------- Captured stderr call -----------------------------
+ERROR: Recompia o el juego estan en marcha (recompia.exe): cierra el juego antes de tocar mods/ (se lee al arrancar; con el juego abierto no se aplica)
+____________________ test_try_paquete_existente_se_instala ____________________
+
+tmp_path = WindowsPath('C:/Users/eduar/AppData/Local/hermes/profiles/worker/cache/scratch/t_f07_round2/bt201/test_try_paquete_existente_se_0')
+
+    def test_try_paquete_existente_se_instala(tmp_path):
+        """Un .pkmod dado a `try` se valida contra Recompia y se instala tal cual."""
+        with _montaje(tmp_path) as (recompia, mod):
+            _correr(["mod", "try", mod, "--recompia", recompia,
+                     "-o", str(tmp_path / "pkgs"), "--work", str(tmp_path / "work")])
+            origen = os.path.join(recompia, "mods", "prueba-try-0.1.0.pkmod")
+            copia = str(tmp_path / "prueba-try-0.1.0.pkmod")
+>           with open(origen, "rb") as src, open(copia, "wb") as dst:
+                 ^^^^^^^^^^^^^^^^^^
+E           FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\eduar\\AppData\\Local\\hermes\\profiles\\worker\\cache\\scratch\\t_f07_round2\\bt201\\test_try_paquete_existente_se_0\\recompia-falsa\\mods\\prueba-try-0.1.0.pkmod'
+
+tests\test_mod_try.py:163: FileNotFoundError
+---------------------------- Captured stderr call -----------------------------
+ERROR: Recompia o el juego estan en marcha (recompia.exe): cierra el juego antes de tocar mods/ (se lee al arrancar; con el juego abierto no se aplica)
+_______ test_el_diccionario_real_da_los_2043_nombres_y_todos_los_hashes _______
+
+    @pytest.mark.skipif(_romfs_real() is None, reason="sin romfs real (PKP_ROMFS)")
+    @pytest.mark.skipif(_sin_catalogo(),
+                        reason="catalogo de objetos no identificado en esta base")
+    def test_el_diccionario_real_da_los_2043_nombres_y_todos_los_hashes():
+        root = _romfs_real()
+>       tabla = recetas.read_entities(root)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_recetas.py:427: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tools\recetas.py:281: in read_entities
+    for path, entry, payload in iter_typed(root, KIDSOBJDB):
+tools\recetas.py:246: in iter_typed
+    for path in fdata.find_fdata(root):
+                ^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = 'C:/Proyectos/dev/contentreform-kit/build/dump-2.0.1a/romfs'
+
+    def find_fdata(root: str) -> list[str]:
+        """Todos los `.fdata` bajo `root` (recursivo), ordenados y sin duplicados."""
+        if os.path.isfile(root):
+            if not root.lower().endswith(FDATA_SUFFIX):
+                raise FdataError("no es un .fdata: %s" % root)
+            return [root]
+        if not os.path.isdir(root):
+            raise FdataError("no existe la carpeta: %s" % root)
+        hallados: list[str] = []
+        for carpeta, _, ficheros in os.walk(root):
+            for nombre in ficheros:
+                if nombre.lower().endswith(FDATA_SUFFIX):
+                    hallados.append(os.path.join(carpeta, nombre))
+        if not hallados:
+>           raise FdataError(
+                "no hay ningun %s bajo %s\n"
+                "  apunta a la carpeta romfs del juego (contiene motor_asset_re/...)"
+                % (FDATA_SUFFIX, root))
+E           pokopia.fdata.FdataError: no hay ningun .fdata bajo C:/Proyectos/dev/contentreform-kit/build/dump-2.0.1a/romfs
+E             apunta a la carpeta romfs del juego (contiene motor_asset_re/...)
+
+pokopia\fdata.py:351: FdataError
+________ test_el_control_positivo_ve_lo_que_inyecta_sobre_el_dump_real ________
+
+    @pytest.mark.skipif(_romfs_real() is None, reason="sin romfs real (PKP_ROMFS)")
+    @pytest.mark.skipif(_sin_catalogo(),
+                        reason="catalogo de objetos no identificado en esta base")
+    def test_el_control_positivo_ve_lo_que_inyecta_sobre_el_dump_real():
+        root = _romfs_real()
+>       hashes = recetas.read_entities(root)["hashes"]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_recetas.py:438: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tools\recetas.py:281: in read_entities
+    for path, entry, payload in iter_typed(root, KIDSOBJDB):
+tools\recetas.py:246: in iter_typed
+    for path in fdata.find_fdata(root):
+                ^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = 'C:/Proyectos/dev/contentreform-kit/build/dump-2.0.1a/romfs'
+
+    def find_fdata(root: str) -> list[str]:
+        """Todos los `.fdata` bajo `root` (recursivo), ordenados y sin duplicados."""
+        if os.path.isfile(root):
+            if not root.lower().endswith(FDATA_SUFFIX):
+                raise FdataError("no es un .fdata: %s" % root)
+            return [root]
+        if not os.path.isdir(root):
+            raise FdataError("no existe la carpeta: %s" % root)
+        hallados: list[str] = []
+        for carpeta, _, ficheros in os.walk(root):
+            for nombre in ficheros:
+                if nombre.lower().endswith(FDATA_SUFFIX):
+                    hallados.append(os.path.join(carpeta, nombre))
+        if not hallados:
+>           raise FdataError(
+                "no hay ningun %s bajo %s\n"
+                "  apunta a la carpeta romfs del juego (contiene motor_asset_re/...)"
+                % (FDATA_SUFFIX, root))
+E           pokopia.fdata.FdataError: no hay ningun .fdata bajo C:/Proyectos/dev/contentreform-kit/build/dump-2.0.1a/romfs
+E             apunta a la carpeta romfs del juego (contiene motor_asset_re/...)
+
+pokopia\fdata.py:351: FdataError
+_______________________ test_lee_un_banco_del_dump_real _______________________
+
+    @necesita_dump
+    def test_lee_un_banco_del_dump_real():
+        """El `.fdata` de sonidos: primera entrada `srsa`, analizada en memoria."""
+        from pokopia import fdata
+    
+        objetivo = None
+>       for ruta in fdata.find_fdata(ROMFS):
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_snd.py:481: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = 'C:/Proyectos/dev/contentreform-kit/build/dump-2.0.1a/romfs'
+
+    def find_fdata(root: str) -> list[str]:
+        """Todos los `.fdata` bajo `root` (recursivo), ordenados y sin duplicados."""
+        if os.path.isfile(root):
+            if not root.lower().endswith(FDATA_SUFFIX):
+                raise FdataError("no es un .fdata: %s" % root)
+            return [root]
+        if not os.path.isdir(root):
+            raise FdataError("no existe la carpeta: %s" % root)
+        hallados: list[str] = []
+        for carpeta, _, ficheros in os.walk(root):
+            for nombre in ficheros:
+                if nombre.lower().endswith(FDATA_SUFFIX):
+                    hallados.append(os.path.join(carpeta, nombre))
+        if not hallados:
+>           raise FdataError(
+                "no hay ningun %s bajo %s\n"
+                "  apunta a la carpeta romfs del juego (contiene motor_asset_re/...)"
+                % (FDATA_SUFFIX, root))
+E           pokopia.fdata.FdataError: no hay ningun .fdata bajo C:/Proyectos/dev/contentreform-kit/build/dump-2.0.1a/romfs
+E             apunta a la carpeta romfs del juego (contiene motor_asset_re/...)
+
+pokopia\fdata.py:351: FdataError
+=========================== short test summary info ===========================
+FAILED tests/test_mod_try.py::test_try_instala_en_mods_y_es_idempotente - Ass...
+FAILED tests/test_mod_try.py::test_uninstall_recompia_dry_run_no_toca - asser...
+FAILED tests/test_mod_try.py::test_try_paquete_existente_se_instala - FileNot...
+FAILED tests/test_recetas.py::test_el_diccionario_real_da_los_2043_nombres_y_todos_los_hashes
+FAILED tests/test_recetas.py::test_el_control_positivo_ve_lo_que_inyecta_sobre_el_dump_real
+FAILED tests/test_snd.py::test_lee_un_banco_del_dump_real - pokopia.fdata.Fda...
+ERROR tests/test_resolver_item_asset.py::test_los_tres_items_resuelven_sin_fallos
+ERROR tests/test_resolver_item_asset.py::test_salto_por_indice_ref_a_partid
+ERROR tests/test_resolver_item_asset.py::test_hash_de_entidad_y_de_fichero - ...
+ERROR tests/test_resolver_item_asset.py::test_cada_slot_da_una_entrada_g1t_real
+ERROR tests/test_resolver_item_asset.py::test_cadenas_literales_y_contador - ...
+6 failed, 995 passed, 90 skipped, 5 errors in 86.95s (0:01:26)
+EXIT=1
+# fin UTC: 2026-12-19T22:49:14Z

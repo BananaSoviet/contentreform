@@ -489,9 +489,31 @@ def resolver(path: str, dirs: list[tuple[str, str]], img: RomFSImage | None = No
 # `pack`
 # --------------------------------------------------------------------------
 
+class _ZipClasico:
+    """Escribe ZIP clasico de 32 bits aunque el paquete pase de 2 GiB.
+
+    `zipfile` usa un tope conservador (`ZIP64_LIMIT` = 2**31-1): pasada esa
+    posicion marca la entrada con el extra ZIP64 y pone `0xFFFFFFFF` en el
+    offset de 32 bits. Modtopia 0.12.3 no lee ZIP64 (dice `a zip64 file (over
+    4 GB or 65,535 files): not supported`) y rechaza la entrada afectada como
+    `a damaged entry`, pero si lee el ZIP clasico hasta 4 GiB, que es lo que
+    admite el formato. Se sube el tope a 2**32-1 mientras se escribe.
+    """
+
+    def __enter__(self) -> "_ZipClasico":
+        self._viejo = zipfile.ZIP64_LIMIT
+        zipfile.ZIP64_LIMIT = (1 << 32) - 1
+        return self
+
+    def __exit__(self, *exc) -> bool:
+        zipfile.ZIP64_LIMIT = self._viejo
+        return False
+
+
 def _zip_determinista(destino: str, ficheros: list[tuple[str, str]]) -> None:
     """ZIP con horas fijas y orden dado: el mismo contenido da el mismo sha256."""
-    with zipfile.ZipFile(destino, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+    with _ZipClasico(), zipfile.ZipFile(destino, "w", zipfile.ZIP_DEFLATED,
+                                         compresslevel=9) as zf:
         for rel, origen in ficheros:
             info = zipfile.ZipInfo(rel, date_time=(1980, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED

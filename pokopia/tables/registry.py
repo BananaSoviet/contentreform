@@ -29,7 +29,7 @@ class FieldSpec:
 @dataclass(frozen=True)
 class TableSpec:
     index: int
-    kind: str                     # "records" | "text"
+    kind: str                     # "records" | "text" | "textpool"
     header: int
     stride: int
     count: int
@@ -93,6 +93,28 @@ def _base_tables(base) -> dict[int, TableSpec]:
         add(_records(43, 4, 64, confidence="inference",
                      note="3.0.0: 64 + 64*4 = 320 B; count en +0=64 (medido); "
                           "tabla nueva, semántica desconocida"))
+        # Discos (H0, medido 19-dic-2026): #1097:+39 (ordinal) -> #537 fila ->
+        # #23 fila -> cue_id en el banco/srst. En 3.0.0 las dos viven en otros
+        # numeros que en 2.0.1a (#486 era la de cues).
+        add(_records(537, 24, 201, confidence="inference",
+                     note="3.0.0: 64 + 201*24 = 4888 B; fila <12H: 3 tripletes de "
+                          "3 u16 (fila de #23) + cola (2,0,0) de los discos de 1 "
+                          "version; 58 filas no nulas (medido 19-dic-2026)"))
+        add(_records(23, 12, 1001, version=2, confidence="inference",
+                     fields=(FieldSpec(0, "u32", "cue_id",
+                                       note="sound_id del stream en el banco "
+                                            "(externo) o del .srst",
+                                       confidence="inference"),
+                             FieldSpec(4, "u16", "duracion_s",
+                                       confidence="inference"),
+                             FieldSpec(6, "u16", "bucle_s",
+                                       confidence="inference"),
+                             FieldSpec(8, "u32", "flags",
+                                       note="0xA00/0xB00/0x100 segun banco",
+                                       confidence="inference")),
+                     note="3.0.0: 64 + 1001*12 = 12076 B en payload de 12080 "
+                          "(4 B de cola); 428 filas con cue_id != 0 (medido "
+                          "19-dic-2026)"))
 
     add(_records(base.pieces_table,
                  (84 if base.name == "3.0.0" else 80), 4096, confidence="inference",
@@ -140,14 +162,23 @@ def _base_tables(base) -> dict[int, TableSpec]:
               "2.0.1a: 64 + 4600*68 = 312.864 B; count=4600 y version=3 en +0/+4 "
               "(medido). El resto de la ficha no esta demostrado: ver SPEC-ITEM-ROW.")))
 
+    # Descripciones: textpool medido el 19-dic-2026 en las dos bases. No es el
+    # bloque de 6 slots de los nombres: `count` filas de 8 B (u32 a, u32 b) y
+    # un pool contiguo con UNA cadena NUL-por-fila desde 64 + 8*count
+    # (`inicio(fila) = a - 8*(count-fila)`). `textpool.validar` da 0 problemas
+    # en las 9 tablas de cada base; el id de descripcion de un objeto es su
+    # `nameIndex` (fila), no `nameIndex + 3` (docs/CENSO-3.0.0.md; H0).
     for i, lang in enumerate(NAMES_LANGS):
-        add(TableSpec(index=base.text_desc_start + i, kind="text", header=64,
-                      stride=32, count=base.text_count, version=base.text_version,
+        add(TableSpec(index=base.text_desc_start + i, kind="textpool", header=64,
+                      stride=8, count=base.text_count, version=base.text_version,
                       pool_start=base.text_pool_desc, language=lang,
-                      confidence="verified", source="docs/SPEC-NAMES.md §3.2",
-                      note=("3.0.0: 4000 filas; pool en 64+4000*32=128.064 (medido)"
+                      confidence="verified",
+                      source="docs/SPEC-NAMES.md §3.2; textpool medido 19-dic-2026",
+                      note=("3.0.0: 4000 filas de 8 B; pool en 64+4000*8=32.064 "
+                            "(medido, textpool.validar=0)"
                             if base.name == "3.0.0" else
-                            "2.0.1a: 3001 filas; pool en 96.096 (medido)")))
+                            "2.0.1a: 3001 filas de 8 B; pool en 64+3001*8=24.072 "
+                            "(medido, textpool.validar=0)")))
     for i, lang in enumerate(NAMES_LANGS):
         add(TableSpec(index=base.text_names_start + i, kind="text", header=64,
                       stride=32, count=base.text_count, version=base.text_version,
@@ -233,7 +264,7 @@ def table_name(index: int, base: str | None = None) -> str:
     spec = get(index, base)
     if spec is None:
         return "#%d (sin geometria declarada)" % index
-    if spec.kind == "text":
+    if spec.kind in ("text", "textpool"):
         return "#%d textos %s" % (index, spec.language)
     return "#%d registros de %d B" % (index, spec.stride)
 
@@ -298,14 +329,90 @@ def read_row(spec: TableSpec, blob: bytes, row: int) -> bytes:
     return blob[start:start + spec.stride]
 
 
+def parse_textpool(spec: TableSpec, blob: bytes) -> tuple[list[bytes], bool]:
+    """Trocea un textpool (descripciones): una cadena por fila, contigua.
+
+    Geometria medida: 64 B de cabecera, `count` registros de 8 B (`u32 a`,
+    `u32 b`) y pool desde `pool_start` (64 + 8*count). `inicio(fila) =
+    a - 8*(count - fila)`. Devuelve `count` slots (uno por fila) y
+    `terminado=True` si cada cadena acaba en NUL y empieza donde acabo la
+    anterior.
+    """
+    if spec.pool_start is None:
+        raise TableError("#%d: no es una tabla de texto" % spec.index)
+    if len(blob) < spec.pool_start:
+        raise TableError("#%d: payload de %d B y el pool empieza en %d"
+                         % (spec.index, len(blob), spec.pool_start))
+    pool = blob[spec.pool_start:]
+    slots: list[bytes] = []
+    anterior_fin = -1
+    for fila in range(spec.count):
+        a = struct.unpack_from("<I", blob, spec.header + fila * spec.stride)[0]
+        ini = a - spec.stride * (spec.count - fila)
+        if not 0 <= ini < len(pool):
+            raise TableError("#%d fila %d: inicio %d fuera del pool de %d B"
+                             % (spec.index, fila, ini, len(pool)))
+        if ini != anterior_fin + 1:
+            raise TableError("#%d fila %d: inicio %d no es contiguo con %d"
+                             % (spec.index, fila, ini, anterior_fin))
+        fin = pool.find(b"\x00", ini)
+        if fin < 0:
+            raise TableError("#%d fila %d: cadena sin NUL de cierre"
+                             % (spec.index, fila))
+        slots.append(pool[ini:fin])
+        anterior_fin = fin
+    return slots, True
+
+
+def rebuild_textpool(spec: TableSpec, blob: bytes, slots: list[bytes],
+                     changed: tuple[int, ...] | list[int] = ()) -> bytes:
+    """Reconstruye un payload textpool a partir de sus cadenas por fila.
+
+    Conserva la cabecera, el flag `b` de cada fila no escrita y la cola de
+    relleno que va tras el ultimo NUL; las filas de `changed` pasan a `b = 1`
+    si su texto es no vacio (o `b = 0` si queda vacio), que es lo medido en las
+    filas con texto del dump (`H0`: sin `b = 1` el Detalle sale en blanco).
+    Recalcula los `a`: `a = stride*(count - fila) + inicio`.
+    """
+    if spec.pool_start is None:
+        raise TableError("#%d: no es una tabla de texto" % spec.index)
+    if len(slots) != spec.count:
+        raise TableError("#%d: %d cadenas para %d filas"
+                         % (spec.index, len(slots), spec.count))
+    if len(blob) < spec.pool_start:
+        raise TableError("#%d: payload de %d B y el pool empieza en %d"
+                         % (spec.index, len(blob), spec.pool_start))
+    viejos, _ = parse_textpool(spec, blob)
+    cola = blob[spec.pool_start + sum(len(s) + 1 for s in viejos):]
+    flags = [struct.unpack_from("<I", blob, spec.header + r * spec.stride + 4)[0]
+             for r in range(spec.count)]
+    for r in changed:
+        if not 0 <= r < spec.count:
+            raise TableError("#%d: fila %d fuera de rango (0..%d)"
+                             % (spec.index, r, spec.count - 1))
+        flags[r] = 1 if slots[r] else 0
+    out = bytearray(blob[:spec.pool_start])
+    pool = bytearray()
+    for r, texto in enumerate(slots):
+        inicio = len(pool)
+        struct.pack_into("<II", out, spec.header + r * spec.stride,
+                         spec.stride * (spec.count - r) + inicio, flags[r])
+        pool += texto + b"\x00"
+    return bytes(out) + bytes(pool) + cola
+
+
 def parse_pool(spec: TableSpec, blob: bytes) -> tuple[list[bytes], bool]:
     """Trocea la zona de texto en slots NUL-delimitados.
 
     Devuelve (slots, terminado). `terminado` dice si el ultimo slot acaba en NUL
-    (si no, hay una cola sin terminador que se conserva al reserializar).
+    (si no, hay una cola sin terminador que se conserva al reserializar). En un
+    textpool (`kind = "textpool"`) hay un slot por fila y se lee con los
+    registros `a`, no partiendo el pool por NUL.
     """
     if spec.pool_start is None:
         raise TableError("#%d: no es una tabla de texto" % spec.index)
+    if spec.kind == "textpool":
+        return parse_textpool(spec, blob)
     if len(blob) < spec.pool_start:
         raise TableError("#%d: payload de %d B y el pool empieza en %d"
                          % (spec.index, len(blob), spec.pool_start))
@@ -329,8 +436,105 @@ def build_pool(slots: list[bytes], terminated: bool = True) -> bytes:
     return out
 
 
+def shift_text_records(spec: TableSpec, blob: bytes, old_slots: list[bytes],
+                       new_slots: list[bytes], count: int | None = None,
+                       old_pool_start: int | None = None) -> bytes:
+    """Reapunta los seis int32 de cada registro al mover los textos del pool.
+
+    Modelo medido (PokoHex `GameItemDumper.cs` para 2.0.1a, `berichan/PokoHex`
+    GPL-3.0; misma formula comprobada en 3.0.0 `#4919`): la fila `r` del
+    payload (32 B en `64 + 32*r`) guarda seis int32 **relativos a su propio
+    campo**: el texto del slot `j` empieza en `(64 + 32*r + 4*j) + int32_j`.
+    El pool esta en orden de fila: el slot `j` de la fila `r >= 1` ocupa el
+    chunk `6*(r-1)+j` (chunks NUL-delimitados desde `pool_start`); la fila 0
+    apunta a los 6 B de separacion anteriores al pool. El bloque de un
+    `text_id` del kit (`ordinal = 6*(text_id-4)+j`) es justo el de la fila
+    `r = text_id - 3` (de ahi el `id = nameIndex + 3`).
+
+    Regla de desplazamiento: si un chunk cambia de largo, el int32 `j` de la
+    fila `r` suma el delta acumulado de los chunks **anteriores** al suyo
+    (exclusivo: el puntero cae en el inicio del chunk, no en su fin; canon 18
+    §2). Se traduce por direccion —inicio de chunk viejo -> inicio del mismo
+    chunk nuevo— y no por ordinal, de modo que un pool con chunks en otro orden
+    o un cambio de base del pool (`old_pool_start` != `spec.pool_start`, p. ej.
+    al insertar una fila de 32 B antes del pool) salen igual de bien. Los
+    punteros que no caen en un inicio de chunk (la fila 0, o contenedores
+    sinteticos con registros a cero) se dejan como estan.
+
+    `blob` trae los registros correspondientes a `old_slots`; devuelve una copia
+    con los registros nuevos. El pool no se toca aqui.
+    """
+    if spec.kind != "text" or spec.stride != 32:
+        raise TableError("#%d: no es una tabla de nombres de 32 B" % spec.index)
+    if len(new_slots) < len(old_slots):
+        raise TableError("#%d: %d slots -> %d (se pierden slots)"
+                         % (spec.index, len(old_slots), len(new_slots)))
+    n = len(old_slots)
+    viejo_base = spec.pool_start if old_pool_start is None else old_pool_start
+    nuevo_base = spec.pool_start
+    if viejo_base is None or nuevo_base is None:
+        raise TableError("#%d: tabla de texto sin pool_start" % spec.index)
+    old_start: dict[int, int] = {}
+    pos = viejo_base
+    for o in range(n):
+        old_start[pos] = o
+        pos += len(old_slots[o]) + 1
+    new_pos: list[int] = []
+    pos = nuevo_base
+    for o in range(n):
+        new_pos.append(pos)
+        pos += len(new_slots[o]) + 1
+    if count is None:
+        count = spec.count
+    out = bytearray(blob)
+    for r in range(1, count):
+        rec = spec.header + spec.stride * r
+        if rec + spec.stride > len(out):
+            break
+        ints = struct.unpack_from("<6i", out, rec)
+        nuevos = []
+        cambio = False
+        for j in range(SLOTS_PER_BLOCK):
+            campo = rec + 4 * j
+            o = old_start.get(campo + ints[j])
+            if o is None:
+                nuevos.append(ints[j])
+                continue
+            valor = new_pos[o] - campo
+            if valor != ints[j]:
+                cambio = True
+            nuevos.append(valor)
+        if cambio:
+            struct.pack_into("<6i", out, rec, *nuevos)
+    return bytes(out)
+
+
+def text_records_ok(spec: TableSpec, blob_old: bytes, blob_new: bytes,
+                    old_slots: list[bytes], new_slots: list[bytes],
+                    count: int | None = None) -> bool:
+    """True si los registros de `blob_new` son `blob_old` + delta del pool."""
+    esperado = shift_text_records(spec, blob_old, old_slots, new_slots, count=count)
+    if count is None:
+        count = spec.count
+    fin = spec.header + spec.stride * count
+    return blob_new[spec.header:fin] == esperado[spec.header:fin]
+
+
+def _textpool_fila(spec: TableSpec, text_id: int, slot: int = SINGULAR_SLOT) -> int:
+    """El textpool tiene UNA cadena por fila: el id es la fila y el slot es 0."""
+    if slot != SINGULAR_SLOT:
+        raise TableError("slot %d: el textpool #%d tiene un solo texto por fila "
+                         "(slot 0)" % (slot, spec.index))
+    if not 0 <= text_id < spec.count:
+        raise TableError("fila de texto %d fuera de rango (0..%d) de #%d"
+                         % (text_id, spec.count - 1, spec.index))
+    return text_id
+
+
 def slot_ordinal(spec: TableSpec, text_id: int, slot: int = SINGULAR_SLOT) -> int:
     """Ordinal del slot de `(id, slot)` segun docs/SPEC-NAMES.md §6."""
+    if spec.kind == "textpool":
+        return _textpool_fila(spec, text_id, slot)
     if not TEXT_FIRST_ID <= text_id <= spec.count + 3:
         raise TableError("id de texto %d fuera de rango (%d..%d) de #%d"
                          % (text_id, TEXT_FIRST_ID, spec.count + 3, spec.index))
@@ -340,12 +544,16 @@ def slot_ordinal(spec: TableSpec, text_id: int, slot: int = SINGULAR_SLOT) -> in
 
 
 def block_slots(spec: TableSpec, slots: list[bytes], text_id: int) -> list[bytes]:
-    """Los slots del bloque de 6 de `text_id`, en orden `+0` -> `+5`.
+    """Los slots del bloque de `text_id`, en orden `+0` -> `+5`.
 
     Devuelve los que existan: el ultimo bloque del pool puede estar truncado (en
     `#4650` hay 18.003 slots para 18.006 huecos, docs/SPEC-NAMES.md §6), y el
     criterio de `expect_sha256` hashea lo que hay, no huecos vacios inventados.
+    En un textpool el bloque es la unica cadena de la fila `text_id`.
     """
+    if spec.kind == "textpool":
+        fila = _textpool_fila(spec, text_id, SINGULAR_SLOT)
+        return slots[fila:fila + 1]
     if not TEXT_FIRST_ID <= text_id <= spec.count + 3:
         raise TableError("id de texto %d fuera de rango (%d..%d) de #%d"
                          % (text_id, TEXT_FIRST_ID, spec.count + 3, spec.index))

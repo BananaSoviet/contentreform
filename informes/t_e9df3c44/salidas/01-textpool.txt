@@ -1,0 +1,64 @@
+entradas con payload: 10507
+tablas textpool (esquema pool 8 B): 2693
+  registros totales: 694912
+  cadenas no vacias: 298668
+tablas de registros (cabecera 64 B, count<=5000): 1968
+tablas de registros con count=61:
+  #1187 count=61 version=0 stride=48 payload=2992
+  #1453 count=61 version=0 stride=16 payload=1040
+tablas textpool con count=61:
+  #3222 count=61 version=2 payload=5224 nonempty=18
+  #3223 count=61 version=2 payload=3992 nonempty=18
+  #3224 count=61 version=2 payload=4320 nonempty=18
+  #3225 count=61 version=2 payload=4208 nonempty=18
+  #3226 count=61 version=2 payload=4536 nonempty=18
+  #3227 count=61 version=2 payload=4104 nonempty=18
+  #3228 count=61 version=2 payload=3600 nonempty=18
+  #3229 count=61 version=2 payload=3800 nonempty=18
+  #3230 count=61 version=2 payload=3544 nonempty=18
+  #5076 count=61 version=2 payload=816 nonempty=1
+  #5077 count=61 version=2 payload=760 nonempty=1
+  #5078 count=61 version=2 payload=800 nonempty=1
+  #5079 count=61 version=2 payload=784 nonempty=1
+  #5080 count=61 version=2 payload=760 nonempty=1
+  #5081 count=61 version=2 payload=760 nonempty=1
+  #5082 count=61 version=2 payload=744 nonempty=1
+  #5083 count=61 version=2 payload=736 nonempty=1
+  #5084 count=61 version=2 payload=728 nonempty=1
+  #5220 count=61 version=2 payload=760 nonempty=11
+  #5221 count=61 version=2 payload=704 nonempty=11
+  #5222 count=61 version=2 payload=712 nonempty=11
+  #5223 count=61 version=2 payload=712 nonempty=11
+  #5224 count=61 version=2 payload=712 nonempty=11
+  #5225 count=61 version=2 payload=688 nonempty=11
+  #5226 count=61 version=2 payload=688 nonempty=11
+  #5227 count=61 version=2 payload=728 nonempty=11
+  #5228 count=61 version=2 payload=688 nonempty=11
+  #5229 count=61 version=2 payload=1904 nonempty=8
+  #5230 count=61 version=2 payload=1776 nonempty=8
+  #5231 count=61 version=2 payload=1808 nonempty=8
+  #5232 count=61 version=2 payload=1768 nonempty=8
+  #5233 count=61 version=2 payload=1800 nonempty=8
+  #5234 count=61 version=2 payload=1792 nonempty=8
+  #5235 count=61 version=2 payload=1616 nonempty=8
+  #5236 count=61 version=2 payload=1816 nonempty=8
+  #5237 count=61 version=2 payload=1552 nonempty=8
+tablas textpool con count=64 (familia de 9 = id..id+8):
+  #2493 count=64 version=2 payload=1392 nonempty=34
+  #2494 count=64 version=2 payload=1016 nonempty=34
+  #2495 count=64 version=2 payload=1296 nonempty=34
+  #2496 count=64 version=2 payload=1160 nonempty=34
+  #2497 count=64 version=2 payload=1176 nonempty=34
+  #2498 count=64 version=2 payload=1200 nonempty=34
+  #2499 count=64 version=2 payload=992 nonempty=34
+  #2500 count=64 version=2 payload=1136 nonempty=34
+  #2501 count=64 version=2 payload=992 nonempty=34
+  #5355 count=64 version=2 payload=1064 nonempty=34
+  #5356 count=64 version=2 payload=864 nonempty=34
+  #5357 count=64 version=2 payload=976 nonempty=34
+  #5358 count=64 version=2 payload=976 nonempty=34
+  #5359 count=64 version=2 payload=936 nonempty=34
+  #5360 count=64 version=2 payload=960 nonempty=34
+  #5361 count=64 version=2 payload=880 nonempty=34
+  #5362 count=64 version=2 payload=912 nonempty=34
+  #5363 count=64 version=2 payload=880 nonempty=34

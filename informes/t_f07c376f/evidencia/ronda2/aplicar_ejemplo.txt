@@ -1,0 +1,8 @@
+apply ok=True issues=[]
+md5_after={'LD_C0_R.BIN': 'f8bac9048787524c09e7f860bc540530', 'LI_C0_R.IDX': '1962fd0757ba06a7b8e41b2d19068d90'}
+registros con nombre distinto: 3 -> [2279, 2962, 2963]
+fila 61 -> nameIndex 2279 -> [<texto del juego: 14 B, sha256 f00b4c7a9e9d>, '', <texto del juego: 15 B, sha256 195460f929f5>, <texto del juego: 14 B, sha256 f00b4c7a9e9d>, '', <texto del juego: 15 B, sha256 195460f929f5>]
+fila 63 -> nameIndex 2963 -> ['Baya de prueba', '', 'Bayas de prueba', 'Baya de prueba', '', 'Bayas de prueba']
+fila 64 -> nameIndex 2962 -> ['Baya de prueba 2', '', 'Bayas de prueba 2', 'Baya de prueba 2', '', 'Bayas de prueba 2']
+hueco2: sufijo ' \u266a' anexado en 0/2/3/5=True, slots 1/4 intactos=True, delta=16 B
+punteros fuera de inicio de chunk (r>=1): 0

@@ -1,0 +1,524 @@
+{
+  "romfs": "C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs",
+  "fdata_files": 31,
+  "g1t_entries": 16332,
+  "unreadable": 0,
+  "readable": 16332,
+  "textures": 16660,
+  "versions": {
+    "0600": 15595,
+    "0500": 10,
+    "1600": 725,
+    "2600": 2
+  },
+  "platforms": {
+    "0x18": 16332
+  },
+  "formats": [
+    {
+      "code": "0x60",
+      "nombre": "dxt1",
+      "texturas": 4808,
+      "pct": 28.86,
+      "decodable": true,
+      "writable_encodable": true,
+      "writable_bc": true
+    },
+    {
+      "code": "0x62",
+      "nombre": "dxt5",
+      "texturas": 3928,
+      "pct": 23.58,
+      "decodable": true,
+      "writable_encodable": true,
+      "writable_bc": true
+    },
+    {
+      "code": "0x66",
+      "nombre": "bc7",
+      "texturas": 3581,
+      "pct": 21.49,
+      "decodable": true,
+      "writable_encodable": true,
+      "writable_bc": true
+    },
+    {
+      "code": "0x64",
+      "nombre": "bc5",
+      "texturas": 2704,
+      "pct": 16.23,
+      "decodable": true,
+      "writable_encodable": true,
+      "writable_bc": true
+    },
+    {
+      "code": "0x63",
+      "nombre": "bc4",
+      "texturas": 1101,
+      "pct": 6.61,
+      "decodable": true,
+      "writable_encodable": true,
+      "writable_bc": true
+    },
+    {
+      "code": "0x0d",
+      "nombre": "rgba32f",
+      "texturas": 277,
+      "pct": 1.66,
+      "decodable": true,
+      "writable_encodable": true,
+      "writable_bc": false
+    },
+    {
+      "code": "0x0a",
+      "nombre": "bgra8",
+      "texturas": 188,
+      "pct": 1.13,
+      "decodable": true,
+      "writable_encodable": true,
+      "writable_bc": false
+    },
+    {
+      "code": "0x0c",
+      "nombre": "rg8",
+      "texturas": 35,
+      "pct": 0.21,
+      "decodable": true,
+      "writable_encodable": true,
+      "writable_bc": false
+    },
+    {
+      "code": "0x65",
+      "nombre": "bc6h",
+      "texturas": 23,
+      "pct": 0.14,
+      "decodable": true,
+      "writable_encodable": false,
+      "writable_bc": false
+    },
+    {
+      "code": "0x0b",
+      "nombre": "r32f",
+      "texturas": 10,
+      "pct": 0.06,
+      "decodable": true,
+      "writable_encodable": true,
+      "writable_bc": false
+    },
+    {
+      "code": "0x10",
+      "nombre": "dxt1",
+      "texturas": 2,
+      "pct": 0.01,
+      "decodable": true,
+      "writable_encodable": true,
+      "writable_bc": true
+    },
+    {
+      "code": "0x01",
+      "nombre": "rgba8",
+      "texturas": 2,
+      "pct": 0.01,
+      "decodable": true,
+      "writable_encodable": true,
+      "writable_bc": false
+    },
+    {
+      "code": "0x12",
+      "nombre": "dxt5",
+      "texturas": 1,
+      "pct": 0.01,
+      "decodable": true,
+      "writable_encodable": true,
+      "writable_bc": true
+    }
+  ],
+  "dimensions": {
+    "256x256": 6214,
+    "1024x1024": 3854,
+    "512x512": 3253,
+    "1024x512": 817,
+    "512x256": 795,
+    "64x64": 428,
+    "128x128": 393,
+    "1x1": 348,
+    "256x512": 140,
+    "2048x2048": 98,
+    "512x1024": 42,
+    "128x256": 36,
+    "2048x1024": 33,
+    "32x64": 28,
+    "256x128": 24,
+    "128x64": 19,
+    "1024x128": 16,
+    "512x128": 14,
+    "2048x256": 13,
+    "1024x256": 12,
+    "4096x2048": 9,
+    "4x4": 8,
+    "16x16": 8,
+    "128x512": 6,
+    "256x64": 5,
+    "4096x1024": 4,
+    "4x128": 4,
+    "32x32": 4,
+    "64x512": 4,
+    "256x1": 4,
+    "2048x512": 3,
+    "4x16": 2,
+    "1024x2048": 2,
+    "2x256": 2,
+    "8x8": 2,
+    "16x128": 1,
+    "256x4": 1,
+    "256x16": 1,
+    "4x256": 1,
+    "2048x4096": 1,
+    "8x128": 1,
+    "128x32": 1,
+    "16x64": 1,
+    "4x64": 1,
+    "4096x4096": 1,
+    "16x4096": 1,
+    "256x32": 1,
+    "8x64": 1,
+    "128x1024": 1,
+    "256x1024": 1,
+    "512x4096": 1
+  },
+  "dimensions_by_format": {
+    "0x01": {
+      "1x1": 2
+    },
+    "0x0a": {
+      "1x1": 64,
+      "128x128": 20,
+      "256x256": 15,
+      "512x256": 15,
+      "512x512": 14,
+      "1024x1024": 13,
+      "2048x256": 11,
+      "32x64": 7,
+      "16x16": 7,
+      "128x64": 6,
+      "2048x2048": 4,
+      "32x32": 3,
+      "256x64": 2,
+      "512x128": 2,
+      "1024x512": 2,
+      "256x32": 1,
+      "64x512": 1,
+      "2x256": 1
+    },
+    "0x0b": {
+      "1x1": 10
+    },
+    "0x0c": {
+      "32x64": 20,
+      "512x512": 10,
+      "256x256": 4,
+      "1024x1024": 1
+    },
+    "0x0d": {
+      "1x1": 272,
+      "256x1": 4,
+      "2x256": 1
+    },
+    "0x10": {
+      "256x256": 1,
+      "1024x1024": 1
+    },
+    "0x12": {
+      "512x512": 1
+    },
+    "0x60": {
+      "1024x1024": 1697,
+      "256x256": 1406,
+      "512x512": 1400,
+      "128x128": 126,
+      "512x256": 48,
+      "1024x512": 32,
+      "256x512": 29,
+      "512x1024": 18,
+      "2048x2048": 12,
+      "128x256": 11,
+      "64x64": 10,
+      "2048x1024": 10,
+      "256x128": 5,
+      "256x64": 2,
+      "512x128": 2
+    },
+    "0x62": {
+      "256x256": 2158,
+      "1024x512": 710,
+      "512x256": 634,
+      "512x512": 236,
+      "128x128": 69,
+      "256x512": 44,
+      "2048x2048": 39,
+      "1024x1024": 11,
+      "1024x256": 9,
+      "1024x128": 8,
+      "256x128": 3,
+      "16x64": 1,
+      "512x1024": 1,
+      "128x256": 1,
+      "8x64": 1,
+      "64x64": 1,
+      "128x512": 1,
+      "4x4": 1
+    },
+    "0x63": {
+      "1024x1024": 658,
+      "512x512": 233,
+      "256x256": 186,
+      "1024x512": 7,
+      "512x256": 7,
+      "128x128": 6,
+      "256x512": 3,
+      "64x64": 1
+    },
+    "0x64": {
+      "256x256": 1023,
+      "1024x1024": 834,
+      "512x512": 666,
+      "128x128": 65,
+      "512x256": 29,
+      "1024x512": 23,
+      "256x512": 21,
+      "512x1024": 10,
+      "128x256": 8,
+      "64x64": 8,
+      "2048x2048": 8,
+      "2048x1024": 5,
+      "256x128": 3,
+      "1024x128": 1
+    },
+    "0x65": {
+      "512x512": 16,
+      "1024x1024": 4,
+      "256x256": 3
+    },
+    "0x66": {
+      "256x256": 1418,
+      "512x512": 677,
+      "1024x1024": 635,
+      "64x64": 408,
+      "128x128": 107,
+      "512x256": 62,
+      "1024x512": 43,
+      "256x512": 43,
+      "2048x2048": 35,
+      "2048x1024": 18,
+      "128x256": 16,
+      "128x64": 13,
+      "256x128": 13,
+      "512x1024": 13,
+      "512x128": 10,
+      "4096x2048": 9,
+      "4x4": 7,
+      "1024x128": 7,
+      "128x512": 5,
+      "4096x1024": 4,
+      "4x128": 4,
+      "2048x512": 3,
+      "1024x256": 3,
+      "64x512": 3,
+      "4x16": 2,
+      "1024x2048": 2,
+      "2048x256": 2,
+      "8x8": 2,
+      "16x128": 1,
+      "256x4": 1,
+      "256x16": 1,
+      "4x256": 1,
+      "32x64": 1,
+      "2048x4096": 1,
+      "8x128": 1,
+      "128x32": 1,
+      "4x64": 1,
+      "32x32": 1,
+      "4096x4096": 1,
+      "256x64": 1,
+      "16x4096": 1,
+      "16x16": 1,
+      "128x1024": 1,
+      "256x1024": 1,
+      "512x4096": 1
+    }
+  },
+  "writable_encodable": 16637,
+  "writable_encodable_pct": 99.86,
+  "writable_bc": 16125,
+  "writable_bc_pct": 96.79,
+  "ENCODABLE_BC": [
+    "0x10",
+    "0x12",
+    "0x59",
+    "0x5b",
+    "0x5f",
+    "0x60",
+    "0x62",
+    "0x63",
+    "0x64",
+    "0x66"
+  ],
+  "errors": [],
+  "file_rows": [
+    {
+      "fichero": "0x00011c54.fdata",
+      "g1t_legibles": 3919,
+      "texturas": 4147
+    },
+    {
+      "fichero": "0x05d525ae.fdata",
+      "g1t_legibles": 420,
+      "texturas": 480
+    },
+    {
+      "fichero": "0x2943e4da.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0x38f972af.fdata",
+      "g1t_legibles": 4,
+      "texturas": 5
+    },
+    {
+      "fichero": "0x4b13d561.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0x514c644e.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0x52482d03.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0x57e5b452.fdata",
+      "g1t_legibles": 1028,
+      "texturas": 1028
+    },
+    {
+      "fichero": "0x738d2a35.fdata",
+      "g1t_legibles": 4510,
+      "texturas": 4510
+    },
+    {
+      "fichero": "0x79c5b922.fdata",
+      "g1t_legibles": 2340,
+      "texturas": 2340
+    },
+    {
+      "fichero": "0xacd220a8.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0xe634eeb2.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0x00176283.fdata",
+      "g1t_legibles": 51,
+      "texturas": 54
+    },
+    {
+      "fichero": "0x939e81a6.fdata",
+      "g1t_legibles": 19,
+      "texturas": 19
+    },
+    {
+      "fichero": "0x99d71093.fdata",
+      "g1t_legibles": 61,
+      "texturas": 61
+    },
+    {
+      "fichero": "0xaced3bfa.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0xed66e8af.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0x0017d6e2.fdata",
+      "g1t_legibles": 726,
+      "texturas": 735
+    },
+    {
+      "fichero": "0xc884bce7.fdata",
+      "g1t_legibles": 878,
+      "texturas": 878
+    },
+    {
+      "fichero": "0xcebd4bd4.fdata",
+      "g1t_legibles": 486,
+      "texturas": 486
+    },
+    {
+      "fichero": "0xe1d3773b.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0xe80c0628.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0xe8fc91c2.fdata",
+      "g1t_legibles": 116,
+      "texturas": 116
+    },
+    {
+      "fichero": "0xed675d0e.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0x00184b41.fdata",
+      "g1t_legibles": 490,
+      "texturas": 517
+    },
+    {
+      "fichero": "0x03a38715.fdata",
+      "g1t_legibles": 307,
+      "texturas": 307
+    },
+    {
+      "fichero": "0x16b9b27c.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0x1cf24169.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0xb6a6f383.fdata",
+      "g1t_legibles": 387,
+      "texturas": 387
+    },
+    {
+      "fichero": "0xed67d16d.fdata",
+      "g1t_legibles": 0,
+      "texturas": 0
+    },
+    {
+      "fichero": "0xfd6af828.fdata",
+      "g1t_legibles": 590,
+      "texturas": 590
+    }
+  ]
+}

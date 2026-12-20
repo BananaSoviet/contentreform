@@ -1,0 +1,44 @@
+old base 4648170  0x46ECEA ; new base 4692642 0x479AA2
+delta 44472 len delta 44472
+bytes antes de la region nueva (16): 00000000000000000000000000000000
+bytes despues de 130 records (32): 0000000000000000000000000000000000000000000000000000000000000000
+slot  95 raw b40e000001 id  3764 var      0 cnt   1 | old b40e000001
+slot  96 raw 7107000001 id  1905 var      0 cnt   1 | old 7107000001
+slot  97 raw b006000001 id  1712 var      0 cnt   1 | old b006000001
+slot  98 raw a70e000001 id  3751 var      0 cnt   1 | old a70e000001
+slot  99 raw c300000003 id   195 var      0 cnt   3 | old c300000003
+slot 100 raw 5f00000001 id    95 var      0 cnt   1 | old 5f00000001
+slot 101 raw a100000003 id   161 var      0 cnt   3 | old a100000003
+slot 102 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 103 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 104 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 105 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 106 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 107 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 108 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 109 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 110 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 111 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 112 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 113 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 114 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 115 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 116 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 117 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 118 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 119 raw 0000000000 id     0 var      0 cnt   0 | old 0000000000
+slot 120 raw 240900001d id  2340 var      0 cnt  29 | old 240900001d
+slot 121 raw 1600000008 id    22 var      0 cnt   8 | old 1600000008
+slot 122 raw 1b00000009 id    27 var      0 cnt   9 | old 1b00000009
+slot 123 raw 9a0f00006c id  3994 var      0 cnt 108 | old 9a0f00006c
+slot 124 raw 2700000005 id    39 var      0 cnt   5 | old 2700000005
+slot 125 raw 2500000004 id    37 var      0 cnt   4 | old 2500000004
+slot 126 raw 8c0100000a id   396 var      0 cnt  10 | old 8c0100000a
+slot 127 raw 3402000024 id   564 var      0 cnt  36 | old 3402000024
+slot 128 raw 2807000005 id  1832 var      0 cnt   5 | old 2807000005
+slot 129 raw 820700000c id  1922 var      0 cnt  12 | old 820700000c
+slot 130 raw 0000000000 id     0 var      0 cnt   0 | old 
+slot 131 raw 0000000000 id     0 var      0 cnt   0 | old 
+slot 132 raw 0000000000 id     0 var      0 cnt   0 | old 
+slot 133 raw 0000000000 id     0 var      0 cnt   0 | old 
+slot 134 raw 0000000000 id     0 var      0 cnt   0 | old 

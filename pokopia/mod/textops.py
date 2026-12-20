@@ -293,7 +293,7 @@ def validate_text_ops(mod, view, rep) -> None:
         tabla, id_texto, slot = key
         where = ops[0].where()
         spec = tables.get(tabla)
-        if spec is None or spec.kind != "text" or spec.pool_start is None:
+        if spec is None or spec.kind not in ("text", "textpool") or spec.pool_start is None:
             rep.error("mod.text_ops.table",
                       "la tabla #%d no tiene geometria de texto declarada" % tabla,
                       where)

@@ -1,0 +1,65 @@
+contenedor : C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+base       : 3.0.0
+  LD_C0_R.BIN  281570304 B  md5 13b92e73cb22de116762d9a838a7e4a3
+  LI_C0_R.IDX  412704 B  md5 4b20a3165d10e7eb672d527754a5e328
+entradas   : 12897   flags {'0': 4430, '1': 8467}   vacias 2389
+payload    : 602619398 B descomprimidos en 280756204 B empaquetados
+bloques    : 9351 comprimidos, 20 crudos
+problemas  : 0
+tablas conocidas:
+  #40 registros de 4 B                           inference
+      3.0.0: 64 + 256*4 = 1.088 B (medido); tabla nueva, semántica desconocida
+  #41 registros de 16 B                          inference
+      3.0.0: 64 + 32*16 = 576 B (medido); tabla nueva, semántica desconocida
+  #42 registros de 4 B                           inference
+      3.0.0: 64 + 256*4 = 1.088 B; count en +0=256 (medido); tabla nueva, semántica desconocida
+  #43 registros de 4 B                           inference
+      3.0.0: 64 + 64*4 = 320 B; count en +0=64 (medido); tabla nueva, semántica desconocida
+  #44 registros de 84 B                          inference
+      3.0.0: 64 + 4096*84 = 344.128 B; fila = 2.0.1a #40 [0:38] + 5 B nuevos (+38..+42) + [38:79] (el +79 de 2.0.1a, siempre 0, no se copia); 2.978/4.096 filas exactas byte a byte y el resto con datos actualizados (medido)
+  #45 registros de 16 B                          inference
+      64 + 4096*16 = 65.600 B (medido)
+  #46 registros de 4 B                           inference
+      64 + 256*4 = 1.088 B; el u32 de +0 dice 255 y no 256 (medido)
+  #47 registros de 8 B                           inference
+      64 + 4096*8 = 32.832 B (medido); semántica NO demostrada
+  #48 registros de 100 B                         inference
+      64 + 4096*100 = 409.664 B (medido)
+  #1097 registros de 56 B                        inference
+      3.0.0: 64 + 6000*56 = 336.064 B; count=6000 y version=3 en +0/+4; fila = 2.0.1a #983 sin los 12 B de +44..+55: [0:44] + [56:68]→[44:56]; el u16 de +16 pasa a 0x270F (9999) en las vacias; +32 y +34 cambian de valor en algunas filas (medido)
+  #4905 textos jp                                verified
+      3.0.0: 4000 filas; pool en 64+4000*32=128.064 (medido)
+  #4906 textos en                                verified
+      3.0.0: 4000 filas; pool en 64+4000*32=128.064 (medido)
+  #4907 textos fr                                verified
+      3.0.0: 4000 filas; pool en 64+4000*32=128.064 (medido)
+  #4908 textos it                                verified
+      3.0.0: 4000 filas; pool en 64+4000*32=128.064 (medido)
+  #4909 textos de                                verified
+      3.0.0: 4000 filas; pool en 64+4000*32=128.064 (medido)
+  #4910 textos es                                verified
+      3.0.0: 4000 filas; pool en 64+4000*32=128.064 (medido)
+  #4911 textos zh-TW                             verified
+      3.0.0: 4000 filas; pool en 64+4000*32=128.064 (medido)
+  #4912 textos kr                                verified
+      3.0.0: 4000 filas; pool en 64+4000*32=128.064 (medido)
+  #4913 textos zh-CN                             verified
+      3.0.0: 4000 filas; pool en 64+4000*32=128.064 (medido)
+  #4914 textos jp                                verified
+      3.0.0: 4000 filas; pool en 128.070 (=128.064+6, medido)
+  #4915 textos en                                verified
+      3.0.0: 4000 filas; pool en 128.070 (=128.064+6, medido)
+  #4916 textos fr                                verified
+      3.0.0: 4000 filas; pool en 128.070 (=128.064+6, medido)
+  #4917 textos it                                verified
+      3.0.0: 4000 filas; pool en 128.070 (=128.064+6, medido)
+  #4918 textos de                                verified
+      3.0.0: 4000 filas; pool en 128.070 (=128.064+6, medido)
+  #4919 textos es                                verified
+      3.0.0: 4000 filas; pool en 128.070 (=128.064+6, medido)
+  #4920 textos zh-TW                             verified
+      3.0.0: 4000 filas; pool en 128.070 (=128.064+6, medido)
+  #4921 textos kr                                verified
+      3.0.0: 4000 filas; pool en 128.070 (=128.064+6, medido)
+  #4922 textos zh-CN                             verified
+      3.0.0: 4000 filas; pool en 128.070 (=128.064+6, medido)

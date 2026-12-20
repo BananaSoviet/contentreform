@@ -205,7 +205,10 @@ def test_text_ops_valida_y_aplica_cuatro_operaciones(tmp_path, mundo, capsys):
     for i, (antes, despues) in enumerate(zip(slots, finales)):
         if i not in ORDINALES:
             assert antes == despues, "slot %d no tocado cambio" % i
-    assert nuevo[:64 + 32 * 10] == payload[:64 + 32 * 10]  # area de registros intacta
+    # Los registros de nombres ya no quedan intactos: los seis int32 de cada
+    # uno siguen el delta del pool hasta el fin de su slot (canon 18 §2).
+    esperado_reg = tables.shift_text_records(tables.get(TABLA), payload, slots, finales)
+    assert nuevo[:64 + 32 * 10] == esperado_reg[:64 + 32 * 10]
 
 
 def test_text_ops_reaplicar_no_escribe_nada(tmp_path, mundo, capsys):

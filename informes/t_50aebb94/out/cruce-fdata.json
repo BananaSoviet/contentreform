@@ -1,0 +1,62 @@
+{
+ "contenedor_g1t_entradas": 70,
+ "contenedor_g1t_sha_unicos": 47,
+ "contenedor_texturas": 1245,
+ "duplicados_grupos": 2,
+ "duplicados_entradas": 25,
+ "fdata_g1t_entradas": 16332,
+ "fdata_g1t_sha_unicos": 16206,
+ "fdata_tex_mip0_unicos": 15718,
+ "cruce_fichero_g1t": 0,
+ "cruce_textura_mip0": 396,
+ "cruce_textura_por_dim": [
+  [
+   "1x1",
+   396
+  ]
+ ],
+ "cruce_textura_por_fmt": [
+  [
+   "0x0b",
+   283
+  ],
+  [
+   "0x0d",
+   113
+  ]
+ ],
+ "cruce_no_1x1": 0,
+ "no_1x1_total": 819,
+ "huellas_n_tex>=2_contenedor": 35,
+ "huellas_compartidas": 0,
+ "huellas_n_tex1_contenedor": 5,
+ "huellas_n_tex1_compartidas": 2,
+ "huellas_n_tex1_detalle": [
+  [
+   "0600",
+   [
+    [
+     11,
+     1,
+     1,
+     1
+    ]
+   ],
+   25,
+   10
+  ],
+  [
+   "0600",
+   [
+    [
+     13,
+     1,
+     1,
+     1
+    ]
+   ],
+   2,
+   251
+  ]
+ ]
+}

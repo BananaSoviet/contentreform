@@ -1,0 +1,86 @@
+r=0 ints=[128000, 127997, 127994, 127991, 127988, 127985]
+   j=0 int=128000 | inicio=356208 fin=356208 fin_nul=356209 len=0 | int-inicio=-228208 int-fin=-228208 int-pool=-70
+   j=1 int=127997 | inicio=356209 fin=356209 fin_nul=356210 len=0 | int-inicio=-228212 int-fin=-228212 int-pool=-73
+   j=2 int=127994 | inicio=356210 fin=356210 fin_nul=356211 len=0 | int-inicio=-228216 int-fin=-228216 int-pool=-76
+   j=3 int=127991 | inicio=356211 fin=356211 fin_nul=356212 len=0 | int-inicio=-228220 int-fin=-228220 int-pool=-79
+   j=4 int=127988 | inicio=356212 fin=356212 fin_nul=356213 len=0 | int-inicio=-228224 int-fin=-228224 int-pool=-82
+   j=5 int=127985 | inicio=356213 fin=356213 fin_nul=356214 len=0 | int-inicio=-228228 int-fin=-228228 int-pool=-85
+r=4 ints=[128118, 128135, 128132, 128150, 128167, 128164]
+   j=0 int=128118 | inicio=128070 fin=128089 fin_nul=128090 len=19 | int-inicio=48 int-fin=29 int-pool=48
+   j=1 int=128135 | inicio=128090 fin=128090 fin_nul=128091 len=0 | int-inicio=45 int-fin=45 int-pool=65
+   j=2 int=128132 | inicio=128091 fin=128111 fin_nul=128112 len=20 | int-inicio=41 int-fin=21 int-pool=62
+   j=3 int=128150 | inicio=128112 fin=128131 fin_nul=128132 len=19 | int-inicio=38 int-fin=19 int-pool=80
+   j=4 int=128167 | inicio=128132 fin=128132 fin_nul=128133 len=0 | int-inicio=35 int-fin=35 int-pool=97
+   j=5 int=128164 | inicio=128133 fin=128153 fin_nul=128154 len=20 | int-inicio=31 int-fin=11 int-pool=94
+r=5 ints=[128174, 128191, 128188, 128206, 128223, 128220]
+   j=0 int=128174 | inicio=128154 fin=128171 fin_nul=128172 len=17 | int-inicio=20 int-fin=3 int-pool=104
+   j=1 int=128191 | inicio=128172 fin=128172 fin_nul=128173 len=0 | int-inicio=19 int-fin=19 int-pool=121
+   j=2 int=128188 | inicio=128173 fin=128191 fin_nul=128192 len=18 | int-inicio=15 int-fin=-3 int-pool=118
+   j=3 int=128206 | inicio=128192 fin=128209 fin_nul=128210 len=17 | int-inicio=14 int-fin=-3 int-pool=136
+   j=4 int=128223 | inicio=128210 fin=128210 fin_nul=128211 len=0 | int-inicio=13 int-fin=13 int-pool=153
+   j=5 int=128220 | inicio=128211 fin=128229 fin_nul=128230 len=18 | int-inicio=9 int-fin=-9 int-pool=150
+r=100 ints=[132456, 132472, 132469, 132486, 132502, 132499]
+   j=0 int=132456 | inicio=135504 fin=135523 fin_nul=135524 len=19 | int-inicio=-3048 int-fin=-3067 int-pool=4386
+   j=1 int=132472 | inicio=135524 fin=135524 fin_nul=135525 len=0 | int-inicio=-3052 int-fin=-3052 int-pool=4402
+   j=2 int=132469 | inicio=135525 fin=135545 fin_nul=135546 len=20 | int-inicio=-3056 int-fin=-3076 int-pool=4399
+   j=3 int=132486 | inicio=135546 fin=135565 fin_nul=135566 len=19 | int-inicio=-3060 int-fin=-3079 int-pool=4416
+   j=4 int=132502 | inicio=135566 fin=135566 fin_nul=135567 len=0 | int-inicio=-3064 int-fin=-3064 int-pool=4432
+   j=5 int=132499 | inicio=135567 fin=135587 fin_nul=135588 len=20 | int-inicio=-3068 int-fin=-3088 int-pool=4429
+r=131 ints=[133864, 133880, 133877, 133894, 133910, 133907]
+   j=0 int=133864 | inicio=137884 fin=137902 fin_nul=137903 len=18 | int-inicio=-4020 int-fin=-4038 int-pool=5794
+   j=1 int=133880 | inicio=137903 fin=137903 fin_nul=137904 len=0 | int-inicio=-4023 int-fin=-4023 int-pool=5810
+   j=2 int=133877 | inicio=137904 fin=137923 fin_nul=137924 len=19 | int-inicio=-4027 int-fin=-4046 int-pool=5807
+   j=3 int=133894 | inicio=137924 fin=137942 fin_nul=137943 len=18 | int-inicio=-4030 int-fin=-4048 int-pool=5824
+   j=4 int=133910 | inicio=137943 fin=137943 fin_nul=137944 len=0 | int-inicio=-4033 int-fin=-4033 int-pool=5840
+   j=5 int=133907 | inicio=137944 fin=137963 fin_nul=137964 len=19 | int-inicio=-4037 int-fin=-4056 int-pool=5837
+r=2282 ints=[220231, 220238, 220235, 220243, 220250, 220247]
+   j=0 int=220231 | inicio=293213 fin=293223 fin_nul=293224 len=10 | int-inicio=-72982 int-fin=-72992 int-pool=92161
+   j=1 int=220238 | inicio=293224 fin=293224 fin_nul=293225 len=0 | int-inicio=-72986 int-fin=-72986 int-pool=92168
+   j=2 int=220235 | inicio=293225 fin=293236 fin_nul=293237 len=11 | int-inicio=-72990 int-fin=-73001 int-pool=92165
+   j=3 int=220243 | inicio=293237 fin=293247 fin_nul=293248 len=10 | int-inicio=-72994 int-fin=-73004 int-pool=92173
+   j=4 int=220250 | inicio=293248 fin=293248 fin_nul=293249 len=0 | int-inicio=-72998 int-fin=-72998 int-pool=92180
+   j=5 int=220247 | inicio=293249 fin=293260 fin_nul=293261 len=11 | int-inicio=-73002 int-fin=-73013 int-pool=92177
+r=2965 ints=[242192, 242210, 242207, 242226, 242244, 242241]
+   j=0 int=242192 | inicio=337024 fin=337024 fin_nul=337025 len=0 | int-inicio=-94832 int-fin=-94832 int-pool=114122
+   j=1 int=242210 | inicio=337025 fin=337025 fin_nul=337026 len=0 | int-inicio=-94815 int-fin=-94815 int-pool=114140
+   j=2 int=242207 | inicio=337026 fin=337026 fin_nul=337027 len=0 | int-inicio=-94819 int-fin=-94819 int-pool=114137
+   j=3 int=242226 | inicio=337027 fin=337027 fin_nul=337028 len=0 | int-inicio=-94801 int-fin=-94801 int-pool=114156
+   j=4 int=242244 | inicio=337028 fin=337028 fin_nul=337029 len=0 | int-inicio=-94784 int-fin=-94784 int-pool=114174
+   j=5 int=242241 | inicio=337029 fin=337029 fin_nul=337030 len=0 | int-inicio=-94788 int-fin=-94788 int-pool=114171
+r=2966 ints=[242252, 242273, 242270, 242292, 242313, 242310]
+   j=0 int=242252 | inicio=337030 fin=337030 fin_nul=337031 len=0 | int-inicio=-94778 int-fin=-94778 int-pool=114182
+   j=1 int=242273 | inicio=337031 fin=337031 fin_nul=337032 len=0 | int-inicio=-94758 int-fin=-94758 int-pool=114203
+   j=2 int=242270 | inicio=337032 fin=337032 fin_nul=337033 len=0 | int-inicio=-94762 int-fin=-94762 int-pool=114200
+   j=3 int=242292 | inicio=337033 fin=337033 fin_nul=337034 len=0 | int-inicio=-94741 int-fin=-94741 int-pool=114222
+   j=4 int=242313 | inicio=337034 fin=337034 fin_nul=337035 len=0 | int-inicio=-94721 int-fin=-94721 int-pool=114243
+   j=5 int=242310 | inicio=337035 fin=337035 fin_nul=337036 len=0 | int-inicio=-94725 int-fin=-94725 int-pool=114240
+r=2967 ints=[242324, 242343, 242340, 242360, 242379, 242376]
+   j=0 int=242324 | inicio=337036 fin=337059 fin_nul=337060 len=23 | int-inicio=-94712 int-fin=-94735 int-pool=114254
+   j=1 int=242343 | inicio=337060 fin=337060 fin_nul=337061 len=0 | int-inicio=-94717 int-fin=-94717 int-pool=114273
+   j=2 int=242340 | inicio=337061 fin=337085 fin_nul=337086 len=24 | int-inicio=-94721 int-fin=-94745 int-pool=114270
+   j=3 int=242360 | inicio=337086 fin=337109 fin_nul=337110 len=23 | int-inicio=-94726 int-fin=-94749 int-pool=114290
+   j=4 int=242379 | inicio=337110 fin=337110 fin_nul=337111 len=0 | int-inicio=-94731 int-fin=-94731 int-pool=114309
+   j=5 int=242376 | inicio=337111 fin=337135 fin_nul=337136 len=24 | int-inicio=-94735 int-fin=-94759 int-pool=114306
+r=3999 ints=[228193, 228190, 228187, 228184, 228181, 228178]
+   j=0 int=228193 | inicio=356207 fin=356207 fin_nul=356208 len=0 | int-inicio=-128014 int-fin=-128014 int-pool=100123
+   j=1 int=228190 | inicio=356208 fin=356208 fin_nul=356209 len=0 | int-inicio=-128018 int-fin=-128018 int-pool=100120
+   j=2 int=228187 | inicio=356209 fin=356209 fin_nul=356210 len=0 | int-inicio=-128022 int-fin=-128022 int-pool=100117
+   j=3 int=228184 | inicio=356210 fin=356210 fin_nul=356211 len=0 | int-inicio=-128026 int-fin=-128026 int-pool=100114
+   j=4 int=228181 | inicio=356211 fin=356211 fin_nul=356212 len=0 | int-inicio=-128030 int-fin=-128030 int-pool=100111
+   j=5 int=228178 | inicio=356212 fin=356212 fin_nul=356213 len=0 | int-inicio=-128034 int-fin=-128034 int-pool=100108
+pares medidos: 23976
+  inicio             1
+  fin                0
+  fin_nul            0
+  rel_pool_inicio    0
+  rel_pool_fin       0
+  rel_pool_fin_nul   0
+muestra (r, j, int, inicio, fin, fin_nul):
+  (4, 0, 128118, 128070, 128089, 128090)
+  (4, 1, 128135, 128090, 128090, 128091)
+  (4, 2, 128132, 128091, 128111, 128112)
+  (4, 3, 128150, 128112, 128131, 128132)
+  (4, 4, 128167, 128132, 128132, 128133)
+  (4, 5, 128164, 128133, 128153, 128154)
+  (5, 0, 128174, 128154, 128171, 128172)
+  (5, 1, 128191, 128172, 128172, 128173)

@@ -1,0 +1,29 @@
+romfs     : C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+ficheros  : 31 .fdata, 5314164133 B
+entradas  : 85189
+  tipo         type_ktid   entradas    comprim.  B sin comprimir
+  g1s          0x7bcd279f     26161       26161       8486878136
+  g1a          0x6fa91671     18114       18114        726269472
+  g1t          0xafbec60c     16332       16332       7020638060
+  ktid         0x8e39aa37      6297        6257           394400
+  kidsobjdb    0x20a6a0bb      4894        4894        214592600
+  texinfo      0xf20de437      4751        4751          1071692
+  g1m          0x563bdef1      3633        3633        359024436
+  mtl          0xb340861a      1777        1749            78176
+  g1e          0xb097d41f      1294        1294         22859700
+  oid          0x1ab40ae8       642         635           542508
+  srsa         0xbbd39f2d       430         430        221387920
+  grp          0x56efe45c       390         322            45248
+  kscl         0x5599aa51       374         374          3909973
+  kts          0xed410290        42          42             4056
+  kidsrender   0xb1630f51        18          18           896140
+  sid          0x133d2c3b        17          17          3559668
+  g1n          0x786dcd84         6           6        211365748
+  efpl         0xd7f47fb1         5           5           379688
+  rigbin       0x27bc54b7         3           3               80
+  g1em         0x4d0102ac         2           2          4584632
+  g1co         0x54738c76         2           2            78672
+  swg          0x5c3e543c         2           2             1624
+  kidstask     0x1fdcaa40         1           1             3868
+  mit          0x6dbd6ea6         1           1              916
+  sgcbin       0xb0a14534         1           1            17248

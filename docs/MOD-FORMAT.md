@@ -191,7 +191,7 @@ Tables with declared geometry (registry `pokopia/tables/registry.py`):
 | `#983` | header 64 B, 4,600 rows of 68 B, `count` at +0, `version`=3 at +4 | geometry measured; **only demonstrated field**: `+34 u16 nameIndex` (text id = `nameIndex + 3`, `docs/SPEC-NAMES.md` §6.3) |
 | `#40` / `#41` / `#44` | 80 / 16 / 100 B per row, 4,096 rows | geometry measured, fields without a schema |
 | `#42` | 4 B per row, 256 rows | geometry measured; the header `count` says 255 |
-| `#4636`–`#4644` | texts (descriptions), 3,001 records of 32 B, pool at 96,096 | `docs/SPEC-NAMES.md` §3.2 |
+| `#4636`–`#4644` (2.0.1a) / `#4905`–`#4913` (3.0.0) | texts (descriptions) as a **textpool**: 3,001 / 4,000 rows of 8 B (`u32 a`, `u32 b`), one NUL-terminated string per row, pool at 64 + 8·count (`24,072` / `32,064`), `inicio(fila) = a − 8·(count − fila)` | measured 19-Dec-2026: `textpool.validar` = 0 problems in the 9 tables of both bases; the description row of an item is its `nameIndex` (not `nameIndex + 3`) |
 | `#4645`–`#4653` | texts (names), 3,001 records of 32 B, pool at 96,102 | `docs/SPEC-NAMES.md` §3.1 |
 
 A table **without** declared geometry can be edited anyway: it is warned about
@@ -212,8 +212,8 @@ A table **without** declared geometry can be edited anyway: it is warned about
 
 | Field | Type | Mandatory | Semantics |
 |---|---|---|---|
-| `table` | integer | **yes** | Must be a text table (`#4636`–`#4653`). |
-| `id` | integer | **yes** | Catalogue id. Valid: `4 … count+3` (here 4…3,004, `docs/SPEC-NAMES.md` §6). |
+| `table` | integer | **yes** | Must be a text table (`#4636`–`#4653`, `#4905`–`#4922`). |
+| `id` | integer | **yes** | Catalogue id. Names (`kind="text"`): `4 … count+3`. Descriptions (`kind="textpool"`): the **row** `0 … count-1`, which is the item's `nameIndex`. |
 | `slot` | integer 0–5 | no (`0`) | Offset inside the 6-slot block of the id. `0` = singular, `2` = plural. |
 | `expect_sha256` | 64 lowercase hex | **one of the two** | sha256 of the block of `id`; the criterion is fixed in §3.1. This is the form that travels. |
 | `expect` | string | **one of the two** | Current text of the slot in clear (`""` if empty). Accepted, never published. |
@@ -236,6 +236,15 @@ replaced and the **whole pool is reserialised keeping the slot order**. That is:
 
 Practical consequence: `text` and `edits` on the **same** table can be combined, but only the
 `edits` go to the record area.
+
+**Description tables (`kind="textpool"`).** `#4636`–`#4644` (2.0.1a) and `#4905`–`#4913` (3.0.0)
+are not 6-slot blocks: each row of 8 B is `u32 a, u32 b` plus **one** NUL-terminated string in a
+contiguous pool. There `id` is the row itself (`0 … count−1`), only `slot = 0` exists, the *block*
+of `expect_sha256` is the row's single string (so an empty row hashes `e3b0c442…`), and on write the
+kit rebuilds the payload: every `a` is recomputed (`a = 8·(count − fila) + inicio`), `b` is kept for
+the untouched rows and set to `1` on a written row that ends non-empty (`0` if it ends empty) — the
+measured flag of rows with text — and the padding tail after the last NUL is preserved. `expect`
+and `expect_sha256` work exactly as above (`pkp row <table> <fila>` prints the digest).
 
 **Text privacy:** error messages **never** print the text found, and never print the text expected
 either. A failed `expect` reports *how many bytes* were expected and *how many* are there, plus the
@@ -387,6 +396,8 @@ And that is why **same block, different slots does compose**: every `expect_sha2
 against the pristine block (§3.1), so two edits of one block do not invalidate each other's hash and
 the composed mod applies both. A pair on the **same `slot`** stays a conflict — the second would
 overwrite the first.
+
+`merge` stops with `merge.<seccion>` (nothing written) if either mod declares a section it does not compose (`text_ops`, `high_texts`, `edit_image`/`edit_map`, `load`, `include`, `aoc`, `migrate_ids`, `ConfigSchema`, `tokens`, `token_context`, `alias_token_names`, `config.json`/`i18n`): it never drops a section with `ok=True`. The same guard looks at every key of either manifest outside what `compose()` writes (`merge.<clave>`), covering `data`, `compiled_payload`, `settings`, `hooks` and unknown keys. Two different `license` values are `merge.license`; the same one is carried to the composed manifest.
 
 ---
 
@@ -561,12 +572,16 @@ md5 antes : BIN 358a672d506ce2b0399149ede64a6760  IDX 7e056a097f28a62f002ad961a6
 tabla #4650: 298584 -> 298594 B  flag=1 blockSize=0x10000
   slots totales: 18003 -> 18003; cambios:
     slot 762  0 B -> 10 B  nuevo='MOD-TEXT-1'
-  reempaquetado: ok  prefijo de texto identico: True
+  reempaquetado: ok  registros de texto: ok
   dry-run: no se ha escrito nada
 resultado: OK
 ```
 
 `762 = 6*(131-4)`. The payload grows by 10 bytes and the offsets of the later entries change.
+In name tables (`kind = "text"`) the six `int32` of every 32-byte record are shifted by the
+pool delta up to the end of their slot (canon 18 §2, `tables.shift_text_records`); the report
+prints `registros de texto: ok` when they match, because the prefix is no longer identical by
+design.
 
 ### 7.3 Writing a new row — `ejemplos/escribir-fila/mod.json`
 
@@ -668,7 +683,7 @@ tabla #4650: 298584 -> 298577 B  flag=1 blockSize=0x10000
   slots totales: 18003 -> 18003; cambios:
     slot 6  17 B -> 14 B  nuevo='MOD-RENOMBRA-1'
     slot 8  18 B -> 14 B  nuevo='MOD-RENOMBRA-2'
-  reempaquetado: ok  prefijo de texto identico: True
+  reempaquetado: ok  registros de texto: ok
   dry-run: no se ha escrito nada
 resultado: OK
 ```
@@ -1115,3 +1130,5 @@ their `sha256`/`size`/`original_sha256`, sets `game = ["2.0.1"]` and adds the sc
 this container is compiled output (allowed in `payload/`, hash-checked), not a declarative mod
 (rejected anywhere in the package). A compiled package is **not composable** with another compiled
 package: last mod wins in the overlay.
+
+`compile` counts `[[text_ops]]`, `[[edit_image]]`, `[[edit_map]]` and `[[load]]` as edits too (the same list `apply` applies), and copies each `edit_image.from_file` PNG into the package.

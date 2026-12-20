@@ -1,0 +1,5446 @@
+[
+ {
+  "row": 2279,
+  "ordinal": 55,
+  "ord_triplets": [
+   481,
+   482,
+   483,
+   383,
+   384,
+   385,
+   579,
+   580,
+   581,
+   514,
+   2,
+   0
+  ],
+  "cue_rows": [
+   383,
+   384,
+   385,
+   481,
+   482,
+   483,
+   579,
+   580,
+   581
+  ],
+  "cues": [
+   {
+    "row": 383,
+    "cue_id": "0xA579692A",
+    "dur_s": 31,
+    "loop_s": 7,
+    "flags": "0xA00"
+   },
+   {
+    "row": 384,
+    "cue_id": "0x2BFF23C9",
+    "dur_s": 37,
+    "loop_s": 8,
+    "flags": "0xA00"
+   },
+   {
+    "row": 385,
+    "cue_id": "0xB284DE68",
+    "dur_s": 60,
+    "loop_s": 8,
+    "flags": "0xA00"
+   },
+   {
+    "row": 481,
+    "cue_id": "0x070678CA",
+    "dur_s": 31,
+    "loop_s": 7,
+    "flags": "0xB00"
+   },
+   {
+    "row": 482,
+    "cue_id": "0x8D8C3369",
+    "dur_s": 37,
+    "loop_s": 8,
+    "flags": "0xB00"
+   },
+   {
+    "row": 483,
+    "cue_id": "0x1411EE08",
+    "dur_s": 60,
+    "loop_s": 8,
+    "flags": "0xB00"
+   },
+   {
+    "row": 579,
+    "cue_id": "0x60E1E30B",
+    "dur_s": 31,
+    "loop_s": 7,
+    "flags": "0xB00"
+   },
+   {
+    "row": 580,
+    "cue_id": "0xE7679DAA",
+    "dur_s": 37,
+    "loop_s": 8,
+    "flags": "0xB00"
+   },
+   {
+    "row": 581,
+    "cue_id": "0x6DED5849",
+    "dur_s": 60,
+    "loop_s": 8,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   514,
+   2,
+   0
+  ],
+  "nameIndex": 2969,
+  "text_id": 2972,
+  "ref_a": 0,
+  "u16_16": 2280,
+  "u32_20": 48,
+  "u16_32": 7690,
+  "u16_38": 14086,
+  "u8_42": 10,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 3,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 1,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪El mar♪",
+  "nombre_en": "♪ The Sea",
+  "desc_es": "CD de música n.º 100. Con un reproductor, podrás<br>escuchar un tema muy relajante.",
+  "desc_en": "Music CD #100. If you have a music player, you can<br>listen to a chill tune.",
+  "fila_hex": "0000000000000000f401000000000000e8080000300000000000403a000000000a1e990b0000063700000a00230308000100000000000400"
+ },
+ {
+  "row": 2280,
+  "ordinal": 56,
+  "ord_triplets": [
+   484,
+   485,
+   0,
+   386,
+   387,
+   0,
+   582,
+   583,
+   0,
+   514,
+   0,
+   0
+  ],
+  "cue_rows": [
+   386,
+   387,
+   484,
+   485,
+   582,
+   583
+  ],
+  "cues": [
+   {
+    "row": 386,
+    "cue_id": "0x7323CAEB",
+    "dur_s": 44,
+    "loop_s": 11,
+    "flags": "0xA00"
+   },
+   {
+    "row": 387,
+    "cue_id": "0xF9A9858A",
+    "dur_s": 64,
+    "loop_s": 2,
+    "flags": "0xA00"
+   },
+   {
+    "row": 484,
+    "cue_id": "0xD4B0DA8B",
+    "dur_s": 44,
+    "loop_s": 11,
+    "flags": "0xB00"
+   },
+   {
+    "row": 485,
+    "cue_id": "0x5B36952A",
+    "dur_s": 64,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 582,
+    "cue_id": "0x2E8C44CC",
+    "dur_s": 44,
+    "loop_s": 11,
+    "flags": "0xB00"
+   },
+   {
+    "row": 583,
+    "cue_id": "0xB511FF6B",
+    "dur_s": 64,
+    "loop_s": 2,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   514,
+   0,
+   0
+  ],
+  "nameIndex": 2970,
+  "text_id": 2973,
+  "ref_a": 0,
+  "u16_16": 2281,
+  "u32_20": 48,
+  "u16_32": 7691,
+  "u16_38": 14342,
+  "u8_42": 10,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 3,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 1,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Malva♪",
+  "nombre_en": "♪ Violet City",
+  "desc_es": "CD de música n.º 101. Con un reproductor, podrás<br>escuchar el tema de una ciudad clásica.",
+  "desc_en": "Music CD #101. If you have a music player, you can<br>listen to a tune for a good old-fashioned town.",
+  "fila_hex": "0000000000000000f401000000000000e9080000300000000000413a000000000b1e9a0b0000063800000a00230308000100000000000400"
+ },
+ {
+  "row": 2281,
+  "ordinal": 57,
+  "ord_triplets": [
+   486,
+   487,
+   0,
+   388,
+   389,
+   0,
+   584,
+   585,
+   0,
+   257,
+   0,
+   0
+  ],
+  "cue_rows": [
+   388,
+   389,
+   486,
+   487,
+   584,
+   585
+  ],
+  "cues": [
+   {
+    "row": 388,
+    "cue_id": "0x40CE2CAC",
+    "dur_s": 89,
+    "loop_s": 27,
+    "flags": "0xA00"
+   },
+   {
+    "row": 389,
+    "cue_id": "0xC753E74B",
+    "dur_s": 93,
+    "loop_s": 24,
+    "flags": "0xA00"
+   },
+   {
+    "row": 486,
+    "cue_id": "0xA25B3C4C",
+    "dur_s": 89,
+    "loop_s": 27,
+    "flags": "0xB00"
+   },
+   {
+    "row": 487,
+    "cue_id": "0x28E0F6EB",
+    "dur_s": 93,
+    "loop_s": 24,
+    "flags": "0xB00"
+   },
+   {
+    "row": 584,
+    "cue_id": "0xFC36A68D",
+    "dur_s": 89,
+    "loop_s": 27,
+    "flags": "0xB00"
+   },
+   {
+    "row": 585,
+    "cue_id": "0x82BC612C",
+    "dur_s": 93,
+    "loop_s": 24,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   257,
+   0,
+   0
+  ],
+  "nameIndex": 2971,
+  "text_id": 2974,
+  "ref_a": 0,
+  "u16_16": 2282,
+  "u32_20": 48,
+  "u16_32": 7692,
+  "u16_38": 14598,
+  "u8_42": 10,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 3,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 1,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Buceo♪",
+  "nombre_en": "♪ Dive",
+  "desc_es": "CD de música n.º 102. Con un reproductor, podrás<br>escuchar un tema la mar de misterioso.",
+  "desc_en": "Music CD #102. If you have a music player, you can<br>listen to an enigmatic tune.",
+  "fila_hex": "0000000000000000f401000000000000ea080000300000000000423a000000000c1e9b0b0000063900000a00230308000100000000000400"
+ },
+ {
+  "row": 2282,
+  "ordinal": 58,
+  "ord_triplets": [
+   488,
+   489,
+   0,
+   390,
+   391,
+   0,
+   586,
+   587,
+   0,
+   257,
+   0,
+   0
+  ],
+  "cue_rows": [
+   390,
+   391,
+   488,
+   489,
+   586,
+   587
+  ],
+  "cues": [
+   {
+    "row": 390,
+    "cue_id": "0x0E788E6D",
+    "dur_s": 82,
+    "loop_s": 2,
+    "flags": "0xA00"
+   },
+   {
+    "row": 391,
+    "cue_id": "0x94FE490C",
+    "dur_s": 87,
+    "loop_s": 7,
+    "flags": "0xA00"
+   },
+   {
+    "row": 488,
+    "cue_id": "0x70059E0D",
+    "dur_s": 82,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 489,
+    "cue_id": "0xF68B58AC",
+    "dur_s": 87,
+    "loop_s": 7,
+    "flags": "0xB00"
+   },
+   {
+    "row": 586,
+    "cue_id": "0xC9E1084E",
+    "dur_s": 82,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 587,
+    "cue_id": "0x5066C2ED",
+    "dur_s": 87,
+    "loop_s": 7,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   257,
+   0,
+   0
+  ],
+  "nameIndex": 2972,
+  "text_id": 2975,
+  "ref_a": 0,
+  "u16_16": 2283,
+  "u32_20": 48,
+  "u16_32": 7693,
+  "u16_38": 14854,
+  "u8_42": 10,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 3,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 1,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Canal - Noche♪",
+  "nombre_en": "♪ Canalave City (Night)",
+  "desc_es": "CD de música n.º 103. Con un reproductor, podrás<br>escuchar un tema de lo más melancólico.",
+  "desc_en": "Music CD #103. If you have a music player, you can<br>listen to a wistful tune.",
+  "fila_hex": "0000000000000000f401000000000000eb080000300000000000433a000000000d1e9c0b0000063a00000a00230308000100000000000400"
+ },
+ {
+  "row": 2283,
+  "ordinal": 59,
+  "ord_triplets": [
+   490,
+   0,
+   0,
+   392,
+   0,
+   0,
+   588,
+   0,
+   0,
+   3,
+   0,
+   0
+  ],
+  "cue_rows": [
+   392,
+   490,
+   588
+  ],
+  "cues": [
+   {
+    "row": 392,
+    "cue_id": "0xDC22F02E",
+    "dur_s": 42,
+    "loop_s": 1,
+    "flags": "0xA00"
+   },
+   {
+    "row": 490,
+    "cue_id": "0x3DAFFFCE",
+    "dur_s": 42,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 588,
+    "cue_id": "0x978B6A0F",
+    "dur_s": 42,
+    "loop_s": 1,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   3,
+   0,
+   0
+  ],
+  "nameIndex": 2973,
+  "text_id": 2976,
+  "ref_a": 0,
+  "u16_16": 2284,
+  "u32_20": 48,
+  "u16_32": 7694,
+  "u16_38": 15110,
+  "u8_42": 10,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 3,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 1,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Pueblo Arenisca - Verano♪",
+  "nombre_en": "♪ Undella Town (Summer)",
+  "desc_es": "CD de música n.º 104. Con un reproductor, podrás<br>escuchar un tema que recuerda al vaivén de las olas.",
+  "desc_en": "Music CD #104. If you have a music player, you can<br>listen to a beachy tune.",
+  "fila_hex": "0000000000000000f401000000000000ec080000300000000000443a000000000e1e9d0b0000063b00000a00230308000100000000000400"
+ },
+ {
+  "row": 2284,
+  "ordinal": 60,
+  "ord_triplets": [
+   491,
+   0,
+   0,
+   393,
+   0,
+   0,
+   589,
+   0,
+   0,
+   3,
+   0,
+   0
+  ],
+  "cue_rows": [
+   393,
+   491,
+   589
+  ],
+  "cues": [
+   {
+    "row": 393,
+    "cue_id": "0xA9CD51EF",
+    "dur_s": 51,
+    "loop_s": 2,
+    "flags": "0xA00"
+   },
+   {
+    "row": 491,
+    "cue_id": "0x0B5A618F",
+    "dur_s": 51,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 589,
+    "cue_id": "0x6535CBD0",
+    "dur_s": 51,
+    "loop_s": 2,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   3,
+   0,
+   0
+  ],
+  "nameIndex": 2974,
+  "text_id": 2977,
+  "ref_a": 0,
+  "u16_16": 2285,
+  "u32_20": 48,
+  "u16_32": 7695,
+  "u16_38": 15366,
+  "u8_42": 10,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 3,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 1,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Luminalia♪",
+  "nombre_en": "♪ Lumiose City",
+  "desc_es": "CD de música n.º 105. Con un reproductor, podrás<br>escuchar un tema frenético.",
+  "desc_en": "Music CD #105. If you have a music player, you can<br>listen to a bustling tune.",
+  "fila_hex": "0000000000000000f401000000000000ed080000300000000000453a000000000f1e9e0b0000063c00000a00230308000100000000000400"
+ },
+ {
+  "row": 2285,
+  "ordinal": 61,
+  "ord_triplets": [
+   492,
+   0,
+   0,
+   394,
+   0,
+   0,
+   590,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "cue_rows": [
+   394,
+   492,
+   590
+  ],
+  "cues": [
+   {
+    "row": 394,
+    "cue_id": "0x3361C445",
+    "dur_s": 84,
+    "loop_s": 13,
+    "flags": "0xA00"
+   },
+   {
+    "row": 492,
+    "cue_id": "0x94EED3E5",
+    "dur_s": 84,
+    "loop_s": 13,
+    "flags": "0xB00"
+   },
+   {
+    "row": 590,
+    "cue_id": "0xEECA3E26",
+    "dur_s": 84,
+    "loop_s": 13,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   1,
+   0,
+   0
+  ],
+  "nameIndex": 2975,
+  "text_id": 2978,
+  "ref_a": 0,
+  "u16_16": 2286,
+  "u32_20": 48,
+  "u16_32": 7696,
+  "u16_38": 15622,
+  "u8_42": 10,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 3,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 1,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Pueblo Po♪",
+  "nombre_en": "♪ Po Town",
+  "desc_es": "CD de música n.º 106. Con un reproductor, podrás<br>escuchar un tema bastante lúgubre.",
+  "desc_en": "Music CD #106. If you have a music player, you can<br>listen to a creepy tune.",
+  "fila_hex": "0000000000000000f401000000000000ee080000300000000000463a00000000101e9f0b0000063d00000a00230308000100000000000400"
+ },
+ {
+  "row": 2286,
+  "ordinal": 62,
+  "ord_triplets": [
+   493,
+   0,
+   0,
+   395,
+   0,
+   0,
+   591,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "cue_rows": [
+   395,
+   493,
+   591
+  ],
+  "cues": [
+   {
+    "row": 395,
+    "cue_id": "0x010C2606",
+    "dur_s": 84,
+    "loop_s": 14,
+    "flags": "0xA00"
+   },
+   {
+    "row": 493,
+    "cue_id": "0x629935A6",
+    "dur_s": 84,
+    "loop_s": 14,
+    "flags": "0xB00"
+   },
+   {
+    "row": 591,
+    "cue_id": "0xBC749FE7",
+    "dur_s": 84,
+    "loop_s": 14,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   1,
+   0,
+   0
+  ],
+  "nameIndex": 2976,
+  "text_id": 2979,
+  "ref_a": 0,
+  "u16_16": 2287,
+  "u32_20": 48,
+  "u16_32": 7697,
+  "u16_38": 15878,
+  "u8_42": 10,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 3,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 1,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Pueblo Ladera♪",
+  "nombre_en": "♪ Stow-on-Side",
+  "desc_es": "CD de música n.º 107. Con un reproductor, podrás<br>escuchar un tema con aire arcaico.",
+  "desc_en": "Music CD #107. If you have a music player, you can<br>listen to an old-fashioned tune.",
+  "fila_hex": "0000000000000000f401000000000000ef080000300000000000473a00000000111ea00b0000063e00000a00230308000100000000000400"
+ },
+ {
+  "row": 2287,
+  "ordinal": 63,
+  "ord_triplets": [
+   494,
+   0,
+   0,
+   396,
+   0,
+   0,
+   592,
+   0,
+   0,
+   2,
+   0,
+   0
+  ],
+  "cue_rows": [
+   396,
+   494,
+   592
+  ],
+  "cues": [
+   {
+    "row": 396,
+    "cue_id": "0xCEB687C7",
+    "dur_s": 95,
+    "loop_s": 17,
+    "flags": "0xA00"
+   },
+   {
+    "row": 494,
+    "cue_id": "0x30439767",
+    "dur_s": 95,
+    "loop_s": 17,
+    "flags": "0xB00"
+   },
+   {
+    "row": 592,
+    "cue_id": "0x8A1F01A8",
+    "dur_s": 95,
+    "loop_s": 17,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   2,
+   0,
+   0
+  ],
+  "nameIndex": 2977,
+  "text_id": 2980,
+  "ref_a": 0,
+  "u16_16": 2288,
+  "u32_20": 48,
+  "u16_32": 7698,
+  "u16_38": 16134,
+  "u8_42": 10,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 3,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 1,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Cántara♪",
+  "nombre_en": "♪ Cascarrafa",
+  "desc_es": "CD de música n.º 108. Con un reproductor, podrás<br>escuchar el tema de una ciudad bulliciosa.",
+  "desc_en": "Music CD #108. If you have a music player, you can<br>listen to a tune for a lively town.",
+  "fila_hex": "0000000000000000f401000000000000f0080000300000000000483a00000000121ea10b0000063f00000a00230308000100000000000400"
+ },
+ {
+  "row": 2288,
+  "ordinal": 64,
+  "ord_triplets": [
+   495,
+   0,
+   0,
+   397,
+   0,
+   0,
+   593,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "cue_rows": [
+   397,
+   495,
+   593
+  ],
+  "cues": [
+   {
+    "row": 397,
+    "cue_id": "0x9C60E988",
+    "dur_s": 83,
+    "loop_s": 2,
+    "flags": "0xA00"
+   },
+   {
+    "row": 495,
+    "cue_id": "0xFDEDF928",
+    "dur_s": 83,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 593,
+    "cue_id": "0x57C96369",
+    "dur_s": 83,
+    "loop_s": 2,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   1,
+   0,
+   0
+  ],
+  "nameIndex": 2978,
+  "text_id": 2981,
+  "ref_a": 0,
+  "u16_16": 2289,
+  "u32_20": 48,
+  "u16_32": 7699,
+  "u16_38": 16390,
+  "u8_42": 10,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 3,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 1,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Hotel Z♪",
+  "nombre_en": "♪ Hotel Z",
+  "desc_es": "CD de música n.º 109. Con un reproductor, podrás<br>escuchar un tema de lo más relajado.",
+  "desc_en": "Music CD #109. If you have a music player, you can<br>listen to a relaxed tune.",
+  "fila_hex": "0000000000000000f401000000000000f10800003000000000008a3a00000000131ea20b0000064000000a00230308000100000000000400"
+ },
+ {
+  "row": 2595,
+  "ordinal": 70,
+  "ord_triplets": [
+   603,
+   604,
+   0,
+   595,
+   596,
+   0,
+   611,
+   612,
+   0,
+   514,
+   0,
+   0
+  ],
+  "cue_rows": [
+   595,
+   596,
+   603,
+   604,
+   611,
+   612
+  ],
+  "cues": [
+   {
+    "row": 595,
+    "cue_id": "0x71BCF0A8",
+    "dur_s": 83,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 596,
+    "cue_id": "0xF842AB47",
+    "dur_s": 85,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 603,
+    "cue_id": "0xCB985AE9",
+    "dur_s": 83,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 604,
+    "cue_id": "0x521E1588",
+    "dur_s": 85,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 611,
+    "cue_id": "0x2573C52A",
+    "dur_s": 83,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 612,
+    "cue_id": "0xABF97FC9",
+    "dur_s": 85,
+    "loop_s": 3,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   514,
+   0,
+   0
+  ],
+  "nameIndex": 2610,
+  "text_id": 2613,
+  "ref_a": 0,
+  "u16_16": 2595,
+  "u32_20": 48,
+  "u16_32": 7700,
+  "u16_38": 17926,
+  "u8_42": 11,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 4,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 2,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Portual♪",
+  "nombre_en": "♪ Slateport City",
+  "desc_es": "CD de música n.º 110. Con un reproductor, podrás<br>escuchar el tema de una ciudad de lo más animada.",
+  "desc_en": "Music CD #110. If you have a music player, you can<br>listen to a tune for a spirited town!",
+  "fila_hex": "0000000000000000f401000000000000230a0000300000000000423a00000000141e320a0000064600000b00230408000200000000000400"
+ },
+ {
+  "row": 2596,
+  "ordinal": 71,
+  "ord_triplets": [
+   605,
+   606,
+   0,
+   597,
+   598,
+   0,
+   613,
+   614,
+   0,
+   771,
+   0,
+   0
+  ],
+  "cue_rows": [
+   597,
+   598,
+   605,
+   606,
+   613,
+   614
+  ],
+  "cues": [
+   {
+    "row": 597,
+    "cue_id": "0x3F675269",
+    "dur_s": 29,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 598,
+    "cue_id": "0xC5ED0D08",
+    "dur_s": 30,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 605,
+    "cue_id": "0x9942BCAA",
+    "dur_s": 29,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 606,
+    "cue_id": "0x1FC87749",
+    "dur_s": 30,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 613,
+    "cue_id": "0xF31E26EB",
+    "dur_s": 29,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 614,
+    "cue_id": "0x79A3E18A",
+    "dur_s": 30,
+    "loop_s": 2,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   771,
+   0,
+   0
+  ],
+  "nameIndex": 2611,
+  "text_id": 2614,
+  "ref_a": 0,
+  "u16_16": 2596,
+  "u32_20": 48,
+  "u16_32": 7701,
+  "u16_38": 18182,
+  "u8_42": 11,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 4,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 2,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Corazón - Día♪",
+  "nombre_en": "♪ Hearthome City (Day)",
+  "desc_es": "CD de música n.º 111. Con un reproductor, podrás<br>escuchar un tema que te hará bailar de la emoción.",
+  "desc_en": "Music CD #111. If you have a music player, you can<br>listen to a thrilling tune!",
+  "fila_hex": "0000000000000000f401000000000000240a0000300000000000433a00000000151e330a0000064700000b00230408000200000000000400"
+ },
+ {
+  "row": 2597,
+  "ordinal": 72,
+  "ord_triplets": [
+   607,
+   608,
+   0,
+   599,
+   600,
+   0,
+   615,
+   616,
+   0,
+   771,
+   0,
+   0
+  ],
+  "cue_rows": [
+   599,
+   600,
+   607,
+   608,
+   615,
+   616
+  ],
+  "cues": [
+   {
+    "row": 599,
+    "cue_id": "0x0D11B42A",
+    "dur_s": 62,
+    "loop_s": 7,
+    "flags": "0xB00"
+   },
+   {
+    "row": 600,
+    "cue_id": "0x93976EC9",
+    "dur_s": 61,
+    "loop_s": 7,
+    "flags": "0xB00"
+   },
+   {
+    "row": 607,
+    "cue_id": "0x66ED1E6B",
+    "dur_s": 62,
+    "loop_s": 7,
+    "flags": "0xB00"
+   },
+   {
+    "row": 608,
+    "cue_id": "0xED72D90A",
+    "dur_s": 61,
+    "loop_s": 7,
+    "flags": "0xB00"
+   },
+   {
+    "row": 615,
+    "cue_id": "0xC0C888AC",
+    "dur_s": 62,
+    "loop_s": 7,
+    "flags": "0xB00"
+   },
+   {
+    "row": 616,
+    "cue_id": "0x474E434B",
+    "dur_s": 61,
+    "loop_s": 7,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   771,
+   0,
+   0
+  ],
+  "nameIndex": 2612,
+  "text_id": 2615,
+  "ref_a": 0,
+  "u16_16": 2597,
+  "u32_20": 48,
+  "u16_32": 7702,
+  "u16_38": 18438,
+  "u8_42": 11,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 4,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 2,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Auditorio♪",
+  "nombre_en": "♪ Contest Hall",
+  "desc_es": "CD de música n.º 112. Con un reproductor, podrás<br>escuchar un tema cargado de estilo.",
+  "desc_en": "Music CD #112. If you have a music player, you can<br>listen to a gorgeous tune!",
+  "fila_hex": "0000000000000000f401000000000000250a0000300000000000433a00000000161e340a0000064800000b00230408000200000000000400"
+ },
+ {
+  "row": 2598,
+  "ordinal": 73,
+  "ord_triplets": [
+   609,
+   0,
+   0,
+   601,
+   0,
+   0,
+   617,
+   0,
+   0,
+   2,
+   0,
+   0
+  ],
+  "cue_rows": [
+   601,
+   609,
+   617
+  ],
+  "cues": [
+   {
+    "row": 601,
+    "cue_id": "0xDABC15EB",
+    "dur_s": 107,
+    "loop_s": 7,
+    "flags": "0xB00"
+   },
+   {
+    "row": 609,
+    "cue_id": "0x3497802C",
+    "dur_s": 107,
+    "loop_s": 7,
+    "flags": "0xB00"
+   },
+   {
+    "row": 617,
+    "cue_id": "0x8E72EA6D",
+    "dur_s": 107,
+    "loop_s": 7,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   2,
+   0,
+   0
+  ],
+  "nameIndex": 2613,
+  "text_id": 2616,
+  "ref_a": 0,
+  "u16_16": 2598,
+  "u32_20": 48,
+  "u16_32": 7703,
+  "u16_38": 18694,
+  "u8_42": 11,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 4,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 2,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Rodaje en Pokéwood♪",
+  "nombre_en": "♪ Filming Underway at Pokéstar Studios!",
+  "desc_es": "CD de música n.º 113. Con un reproductor, podrás<br>escuchar un tema con un ritmo bastante pegadizo.",
+  "desc_en": "Music CD #113. If you have a music player, you can<br>listen to a rhythmical tune!",
+  "fila_hex": "0000000000000000f401000000000000260a0000300000000000443a00000000171e350a0000064900000b00230408000200000000000400"
+ },
+ {
+  "row": 2599,
+  "ordinal": 74,
+  "ord_triplets": [
+   610,
+   0,
+   0,
+   602,
+   0,
+   0,
+   618,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "cue_rows": [
+   602,
+   610,
+   618
+  ],
+  "cues": [
+   {
+    "row": 602,
+    "cue_id": "0xA86677AC",
+    "dur_s": 35,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 610,
+    "cue_id": "0x0241E1ED",
+    "dur_s": 35,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 618,
+    "cue_id": "0x5C1D4C2E",
+    "dur_s": 35,
+    "loop_s": 3,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   1,
+   0,
+   0
+  ],
+  "nameIndex": 2614,
+  "text_id": 2617,
+  "ref_a": 0,
+  "u16_16": 2599,
+  "u32_20": 48,
+  "u16_32": 7704,
+  "u16_38": 18950,
+  "u8_42": 11,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 4,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 2,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Salón Camerino♪",
+  "nombre_en": "♪ Coiffure Clips",
+  "desc_es": "CD de música n.º 114. Con un reproductor, podrás<br>escuchar un tema rebosante de glamur.",
+  "desc_en": "Music CD #114. If you have a music player, you can<br>listen to an elegant tune!",
+  "fila_hex": "0000000000000000f401000000000000270a00003000000000008a3a00000000181e360a0000064a00000b00230408000200000000000400"
+ },
+ {
+  "row": 3751,
+  "ordinal": 1,
+  "ord_triplets": [
+   398,
+   399,
+   400,
+   300,
+   301,
+   302,
+   496,
+   497,
+   498,
+   514,
+   2,
+   0
+  ],
+  "cue_rows": [
+   300,
+   301,
+   302,
+   398,
+   399,
+   400,
+   496,
+   497,
+   498
+  ],
+  "cues": [
+   {
+    "row": 300,
+    "cue_id": "0x18DE82CB",
+    "dur_s": 60,
+    "loop_s": 16,
+    "flags": "0x100"
+   },
+   {
+    "row": 301,
+    "cue_id": "0xFABC4C6A",
+    "dur_s": 52,
+    "loop_s": 11,
+    "flags": "0x100"
+   },
+   {
+    "row": 302,
+    "cue_id": "0xDC9A1609",
+    "dur_s": 48,
+    "loop_s": 5,
+    "flags": "0x100"
+   },
+   {
+    "row": 398,
+    "cue_id": "0x8BBFCB0B",
+    "dur_s": 60,
+    "loop_s": 16,
+    "flags": "0xB00"
+   },
+   {
+    "row": 399,
+    "cue_id": "0x124585AA",
+    "dur_s": 52,
+    "loop_s": 11,
+    "flags": "0xB00"
+   },
+   {
+    "row": 400,
+    "cue_id": "0x98CB4049",
+    "dur_s": 48,
+    "loop_s": 5,
+    "flags": "0xB00"
+   },
+   {
+    "row": 496,
+    "cue_id": "0xE59B354C",
+    "dur_s": 60,
+    "loop_s": 16,
+    "flags": "0xB00"
+   },
+   {
+    "row": 497,
+    "cue_id": "0x6C20EFEB",
+    "dur_s": 52,
+    "loop_s": 11,
+    "flags": "0xB00"
+   },
+   {
+    "row": 498,
+    "cue_id": "0xF2A6AA8A",
+    "dur_s": 48,
+    "loop_s": 5,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   514,
+   2,
+   0
+  ],
+  "nameIndex": 2850,
+  "text_id": 2853,
+  "ref_a": 0,
+  "u16_16": 1303,
+  "u32_20": 48,
+  "u16_32": 7647,
+  "u16_38": 262,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Pantalla del título♪",
+  "nombre_en": "♪ Title Screen",
+  "desc_es": "CD de música n.º 1. Con un reproductor, podrás<br>escuchar un tema muy emocionante.",
+  "desc_en": "Music CD #1. If you have a music player, you can<br>listen to an exciting tune!",
+  "fila_hex": "0000000000000000f40100000000000017050000300000000000403a00000000df1d220b0000060100000100230108000000000000000400"
+ },
+ {
+  "row": 3752,
+  "ordinal": 2,
+  "ord_triplets": [
+   401,
+   402,
+   403,
+   303,
+   304,
+   305,
+   499,
+   500,
+   501,
+   514,
+   2,
+   0
+  ],
+  "cue_rows": [
+   303,
+   304,
+   305,
+   401,
+   402,
+   403,
+   499,
+   500,
+   501
+  ],
+  "cues": [
+   {
+    "row": 303,
+    "cue_id": "0xADC3358C",
+    "dur_s": 32,
+    "loop_s": 0,
+    "flags": "0x100"
+   },
+   {
+    "row": 304,
+    "cue_id": "0x8FA0FF2B",
+    "dur_s": 43,
+    "loop_s": 0,
+    "flags": "0x100"
+   },
+   {
+    "row": 305,
+    "cue_id": "0x717EC8CA",
+    "dur_s": 40,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 401,
+    "cue_id": "0x596A2CCC",
+    "dur_s": 32,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 402,
+    "cue_id": "0xDFEFE76B",
+    "dur_s": 43,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 403,
+    "cue_id": "0x6675A20A",
+    "dur_s": 40,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 499,
+    "cue_id": "0xB345970D",
+    "dur_s": 32,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 500,
+    "cue_id": "0x39CB51AC",
+    "dur_s": 43,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 501,
+    "cue_id": "0xC0510C4B",
+    "dur_s": 40,
+    "loop_s": 1,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   514,
+   2,
+   0
+  ],
+  "nameIndex": 2851,
+  "text_id": 2854,
+  "ref_a": 0,
+  "u16_16": 1304,
+  "u32_20": 48,
+  "u16_32": 7648,
+  "u16_38": 518,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Pueblo Paleta♪",
+  "nombre_en": "♪ Pallet Town Theme",
+  "desc_es": "CD de música n.º 2. Con un reproductor, podrás<br>escuchar el tema de un pueblo tranquilo.",
+  "desc_en": "Music CD #2. If you have a music player, you can<br>listen to a tune for a tranquil town.",
+  "fila_hex": "0000000000000000f40100000000000018050000300000000000403a00000000e01d230b0000060200000100230108000000000000000400"
+ },
+ {
+  "row": 3753,
+  "ordinal": 3,
+  "ord_triplets": [
+   404,
+   405,
+   406,
+   306,
+   307,
+   308,
+   502,
+   503,
+   504,
+   514,
+   2,
+   0
+  ],
+  "cue_rows": [
+   306,
+   307,
+   308,
+   404,
+   405,
+   406,
+   502,
+   503,
+   504
+  ],
+  "cues": [
+   {
+    "row": 306,
+    "cue_id": "0x42A7E84D",
+    "dur_s": 30,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 307,
+    "cue_id": "0x2485B1EC",
+    "dur_s": 33,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 308,
+    "cue_id": "0x06637B8B",
+    "dur_s": 31,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 404,
+    "cue_id": "0x27148E8D",
+    "dur_s": 30,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 405,
+    "cue_id": "0xAD9A492C",
+    "dur_s": 33,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 406,
+    "cue_id": "0x342003CB",
+    "dur_s": 31,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 502,
+    "cue_id": "0x80EFF8CE",
+    "dur_s": 30,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 503,
+    "cue_id": "0x0775B36D",
+    "dur_s": 33,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 504,
+    "cue_id": "0x8DFB6E0C",
+    "dur_s": 31,
+    "loop_s": 1,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   514,
+   2,
+   0
+  ],
+  "nameIndex": 2852,
+  "text_id": 2855,
+  "ref_a": 0,
+  "u16_16": 1305,
+  "u32_20": 48,
+  "u16_32": 7649,
+  "u16_38": 774,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Laboratorio del Profesor Oak♪",
+  "nombre_en": "♪ Professor Oak’s Laboratory",
+  "desc_es": "CD de música n.º 3. Con un reproductor, podrás<br>escuchar un tema muy académico.",
+  "desc_en": "Music CD #3. If you have a music player, you can<br>listen to a tune that reminds you of research!",
+  "fila_hex": "0000000000000000f40100000000000019050000300000000000403a00000000e11d240b0000060300000100230108000000000000000400"
+ },
+ {
+  "row": 3754,
+  "ordinal": 4,
+  "ord_triplets": [
+   407,
+   408,
+   409,
+   309,
+   310,
+   311,
+   505,
+   506,
+   507,
+   514,
+   2,
+   0
+  ],
+  "cue_rows": [
+   309,
+   310,
+   311,
+   407,
+   408,
+   409,
+   505,
+   506,
+   507
+  ],
+  "cues": [
+   {
+    "row": 309,
+    "cue_id": "0xD78C9B0E",
+    "dur_s": 23,
+    "loop_s": 0,
+    "flags": "0x100"
+   },
+   {
+    "row": 310,
+    "cue_id": "0xB96A64AD",
+    "dur_s": 25,
+    "loop_s": 0,
+    "flags": "0x100"
+   },
+   {
+    "row": 311,
+    "cue_id": "0x9B482E4C",
+    "dur_s": 46,
+    "loop_s": 23,
+    "flags": "0x100"
+   },
+   {
+    "row": 407,
+    "cue_id": "0xF4BEF04E",
+    "dur_s": 23,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 408,
+    "cue_id": "0x7B44AAED",
+    "dur_s": 25,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 409,
+    "cue_id": "0x01CA658C",
+    "dur_s": 46,
+    "loop_s": 23,
+    "flags": "0xB00"
+   },
+   {
+    "row": 505,
+    "cue_id": "0x4E9A5A8F",
+    "dur_s": 23,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 506,
+    "cue_id": "0xD520152E",
+    "dur_s": 25,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 507,
+    "cue_id": "0x5BA5CFCD",
+    "dur_s": 46,
+    "loop_s": 23,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   514,
+   2,
+   0
+  ],
+  "nameIndex": 2853,
+  "text_id": 2856,
+  "ref_a": 0,
+  "u16_16": 1306,
+  "u32_20": 48,
+  "u16_32": 7650,
+  "u16_38": 1030,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ruta hacia Ciudad Verde♪",
+  "nombre_en": "♪ Road to Viridian City",
+  "desc_es": "CD de música n.º 4. Con un reproductor, podrás<br>escuchar un tema muy alegre.",
+  "desc_en": "Music CD #4. If you have a music player, you can<br>listen to an uplifting tune.",
+  "fila_hex": "0000000000000000f4010000000000001a050000300000000000403a00000000e21d250b0000060400000100230108000000000000000400"
+ },
+ {
+  "row": 3755,
+  "ordinal": 5,
+  "ord_triplets": [
+   410,
+   411,
+   412,
+   312,
+   313,
+   314,
+   508,
+   509,
+   510,
+   514,
+   2,
+   0
+  ],
+  "cue_rows": [
+   312,
+   313,
+   314,
+   410,
+   411,
+   412,
+   508,
+   509,
+   510
+  ],
+  "cues": [
+   {
+    "row": 312,
+    "cue_id": "0x6C714DCF",
+    "dur_s": 58,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 313,
+    "cue_id": "0x4E4F176E",
+    "dur_s": 62,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 314,
+    "cue_id": "0x302CE10D",
+    "dur_s": 60,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 410,
+    "cue_id": "0xC269520F",
+    "dur_s": 58,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 411,
+    "cue_id": "0x48EF0CAE",
+    "dur_s": 62,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 412,
+    "cue_id": "0xCF74C74D",
+    "dur_s": 60,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 508,
+    "cue_id": "0x1C44BC50",
+    "dur_s": 58,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 509,
+    "cue_id": "0xA2CA76EF",
+    "dur_s": 62,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 510,
+    "cue_id": "0x2950318E",
+    "dur_s": 60,
+    "loop_s": 1,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   514,
+   2,
+   0
+  ],
+  "nameIndex": 2854,
+  "text_id": 2857,
+  "ref_a": 0,
+  "u16_16": 1307,
+  "u32_20": 48,
+  "u16_32": 7651,
+  "u16_38": 1286,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Plateada♪",
+  "nombre_en": "♪ Pewter City Theme",
+  "desc_es": "CD de música n.º 5. Con un reproductor, podrás<br>escuchar el tema de una ciudad con mucha vida.",
+  "desc_en": "Music CD #5. If you have a music player, you can<br>listen to a tune for a bustling town.",
+  "fila_hex": "0000000000000000f4010000000000001b050000300000000000403a00000000e31d260b0000060500000100230108000000000000000400"
+ },
+ {
+  "row": 3756,
+  "ordinal": 6,
+  "ord_triplets": [
+   413,
+   0,
+   0,
+   315,
+   0,
+   0,
+   511,
+   0,
+   0,
+   2,
+   0,
+   0
+  ],
+  "cue_rows": [
+   315,
+   413,
+   511
+  ],
+  "cues": [
+   {
+    "row": 315,
+    "cue_id": "0x01560090",
+    "dur_s": 29,
+    "loop_s": 0,
+    "flags": "0x100"
+   },
+   {
+    "row": 413,
+    "cue_id": "0x9013B3D0",
+    "dur_s": 29,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 511,
+    "cue_id": "0xE9EF1E11",
+    "dur_s": 29,
+    "loop_s": 0,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   2,
+   0,
+   0
+  ],
+  "nameIndex": 2855,
+  "text_id": 2858,
+  "ref_a": 0,
+  "u16_16": 1308,
+  "u32_20": 48,
+  "u16_32": 7652,
+  "u16_38": 1542,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Centro Pokémon♪",
+  "nombre_en": "♪ Pokémon Center",
+  "desc_es": "CD de música n.º 6. Con un reproductor, podrás<br>escuchar un tema que cura el alma.",
+  "desc_en": "Music CD #6. If you have a music player, you can<br>listen to a tune that puts your mind at ease.",
+  "fila_hex": "0000000000000000f4010000000000001c050000300000000000403a00000000e41d270b0000060600000100230108000000000000000400"
+ },
+ {
+  "row": 3757,
+  "ordinal": 7,
+  "ord_triplets": [
+   414,
+   415,
+   416,
+   316,
+   317,
+   318,
+   512,
+   513,
+   514,
+   257,
+   1,
+   0
+  ],
+  "cue_rows": [
+   316,
+   317,
+   318,
+   414,
+   415,
+   416,
+   512,
+   513,
+   514
+  ],
+  "cues": [
+   {
+    "row": 316,
+    "cue_id": "0x963AB351",
+    "dur_s": 84,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 317,
+    "cue_id": "0x78187CF0",
+    "dur_s": 93,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 318,
+    "cue_id": "0x59F6468F",
+    "dur_s": 85,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 414,
+    "cue_id": "0x5DBE1591",
+    "dur_s": 84,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 415,
+    "cue_id": "0xE443D030",
+    "dur_s": 93,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 416,
+    "cue_id": "0x6AC98ACF",
+    "dur_s": 85,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 512,
+    "cue_id": "0xB7997FD2",
+    "dur_s": 84,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 513,
+    "cue_id": "0x3E1F3A71",
+    "dur_s": 93,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 514,
+    "cue_id": "0xC4A4F510",
+    "dur_s": 85,
+    "loop_s": 1,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   257,
+   1,
+   0
+  ],
+  "nameIndex": 2856,
+  "text_id": 2859,
+  "ref_a": 0,
+  "u16_16": 1309,
+  "u32_20": 48,
+  "u16_32": 7653,
+  "u16_38": 1798,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Cuevas del Monte Moon♪",
+  "nombre_en": "♪ Caves of Mt. Moon",
+  "desc_es": "CD de música n.º 7. Con un reproductor, podrás<br>escuchar un tema de lo más misterioso.",
+  "desc_en": "Music CD #7. If you have a music player, you can<br>listen to a mystifying tune.",
+  "fila_hex": "0000000000000000f4010000000000001d050000300000000000403a00000000e51d280b0000060700000100230108000000000000000400"
+ },
+ {
+  "row": 3758,
+  "ordinal": 8,
+  "ord_triplets": [
+   417,
+   418,
+   419,
+   319,
+   320,
+   321,
+   515,
+   516,
+   517,
+   514,
+   2,
+   0
+  ],
+  "cue_rows": [
+   319,
+   320,
+   321,
+   417,
+   418,
+   419,
+   515,
+   516,
+   517
+  ],
+  "cues": [
+   {
+    "row": 319,
+    "cue_id": "0x2B1F6612",
+    "dur_s": 27,
+    "loop_s": 5,
+    "flags": "0x100"
+   },
+   {
+    "row": 320,
+    "cue_id": "0x0CFD2FB1",
+    "dur_s": 36,
+    "loop_s": 6,
+    "flags": "0x100"
+   },
+   {
+    "row": 321,
+    "cue_id": "0xEEDAF950",
+    "dur_s": 50,
+    "loop_s": 6,
+    "flags": "0x100"
+   },
+   {
+    "row": 417,
+    "cue_id": "0x2B687752",
+    "dur_s": 27,
+    "loop_s": 5,
+    "flags": "0xB00"
+   },
+   {
+    "row": 418,
+    "cue_id": "0xB1EE31F1",
+    "dur_s": 36,
+    "loop_s": 6,
+    "flags": "0xB00"
+   },
+   {
+    "row": 419,
+    "cue_id": "0x3873EC90",
+    "dur_s": 50,
+    "loop_s": 6,
+    "flags": "0xB00"
+   },
+   {
+    "row": 515,
+    "cue_id": "0x8543E193",
+    "dur_s": 27,
+    "loop_s": 5,
+    "flags": "0xB00"
+   },
+   {
+    "row": 516,
+    "cue_id": "0x0BC99C32",
+    "dur_s": 36,
+    "loop_s": 6,
+    "flags": "0xB00"
+   },
+   {
+    "row": 517,
+    "cue_id": "0x924F56D1",
+    "dur_s": 50,
+    "loop_s": 6,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   514,
+   2,
+   0
+  ],
+  "nameIndex": 2857,
+  "text_id": 2860,
+  "ref_a": 0,
+  "u16_16": 1310,
+  "u32_20": 48,
+  "u16_32": 7654,
+  "u16_38": 2054,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ruta hacia Ciudad Celeste♪",
+  "nombre_en": "♪ Road to Cerulean City",
+  "desc_es": "CD de música n.º 8. Con un reproductor, podrás<br>escuchar un tema muy vivaz.",
+  "desc_en": "Music CD #8. If you have a music player, you can<br>listen to a light-hearted tune.",
+  "fila_hex": "0000000000000000f4010000000000001e050000300000000000403a00000000e61d290b0000060800000100230108000000000000000400"
+ },
+ {
+  "row": 3759,
+  "ordinal": 9,
+  "ord_triplets": [
+   420,
+   421,
+   422,
+   322,
+   323,
+   324,
+   518,
+   519,
+   520,
+   514,
+   2,
+   0
+  ],
+  "cue_rows": [
+   322,
+   323,
+   324,
+   420,
+   421,
+   422,
+   518,
+   519,
+   520
+  ],
+  "cues": [
+   {
+    "row": 322,
+    "cue_id": "0xC00418D3",
+    "dur_s": 32,
+    "loop_s": 3,
+    "flags": "0x100"
+   },
+   {
+    "row": 323,
+    "cue_id": "0xA1E1E272",
+    "dur_s": 34,
+    "loop_s": 2,
+    "flags": "0x100"
+   },
+   {
+    "row": 324,
+    "cue_id": "0x83BFAC11",
+    "dur_s": 32,
+    "loop_s": 3,
+    "flags": "0x100"
+   },
+   {
+    "row": 420,
+    "cue_id": "0xF912D913",
+    "dur_s": 32,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 421,
+    "cue_id": "0x7F9893B2",
+    "dur_s": 34,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 422,
+    "cue_id": "0x061E4E51",
+    "dur_s": 32,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 518,
+    "cue_id": "0x52EE4354",
+    "dur_s": 32,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 519,
+    "cue_id": "0xD973FDF3",
+    "dur_s": 34,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 520,
+    "cue_id": "0x5FF9B892",
+    "dur_s": 32,
+    "loop_s": 3,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   514,
+   2,
+   0
+  ],
+  "nameIndex": 2858,
+  "text_id": 2861,
+  "ref_a": 0,
+  "u16_16": 1311,
+  "u32_20": 48,
+  "u16_32": 7655,
+  "u16_38": 2310,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Fucsia♪",
+  "nombre_en": "♪ Fuchsia City Theme",
+  "desc_es": "CD de música n.º 9. Con un reproductor, podrás<br>escuchar el tema de una ciudad muy agradable.",
+  "desc_en": "Music CD #9. If you have a music player, you can<br>listen to a tune for a refreshing town.",
+  "fila_hex": "0000000000000000f4010000000000001f050000300000000000403a00000000e71d2a0b0000060900000100230108000000000000000400"
+ },
+ {
+  "row": 3760,
+  "ordinal": 10,
+  "ord_triplets": [
+   423,
+   424,
+   425,
+   325,
+   326,
+   327,
+   521,
+   522,
+   523,
+   771,
+   3,
+   0
+  ],
+  "cue_rows": [
+   325,
+   326,
+   327,
+   423,
+   424,
+   425,
+   521,
+   522,
+   523
+  ],
+  "cues": [
+   {
+    "row": 325,
+    "cue_id": "0x78434129",
+    "dur_s": 32,
+    "loop_s": 4,
+    "flags": "0x100"
+   },
+   {
+    "row": 326,
+    "cue_id": "0x5A210AC8",
+    "dur_s": 34,
+    "loop_s": 0,
+    "flags": "0x100"
+   },
+   {
+    "row": 327,
+    "cue_id": "0x3BFED467",
+    "dur_s": 63,
+    "loop_s": 34,
+    "flags": "0x100"
+   },
+   {
+    "row": 423,
+    "cue_id": "0x82A74B69",
+    "dur_s": 32,
+    "loop_s": 4,
+    "flags": "0xB00"
+   },
+   {
+    "row": 424,
+    "cue_id": "0x092D0608",
+    "dur_s": 34,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 425,
+    "cue_id": "0x8FB2C0A7",
+    "dur_s": 63,
+    "loop_s": 34,
+    "flags": "0xB00"
+   },
+   {
+    "row": 521,
+    "cue_id": "0xDC82B5AA",
+    "dur_s": 32,
+    "loop_s": 4,
+    "flags": "0xB00"
+   },
+   {
+    "row": 522,
+    "cue_id": "0x63087049",
+    "dur_s": 34,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 523,
+    "cue_id": "0xE98E2AE8",
+    "dur_s": 63,
+    "loop_s": 34,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   771,
+   3,
+   0
+  ],
+  "nameIndex": 2859,
+  "text_id": 2862,
+  "ref_a": 0,
+  "u16_16": 1312,
+  "u32_20": 48,
+  "u16_32": 7656,
+  "u16_38": 2566,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Gimnasio Pokémon♪",
+  "nombre_en": "♪ Pokémon Gym",
+  "desc_es": "CD de música n.º 10. Con un reproductor, podrás<br>escuchar un tema que te llenará de energía.",
+  "desc_en": "Music CD #10. If you have a music player, you can<br>listen to a powerful tune!",
+  "fila_hex": "0000000000000000f40100000000000020050000300000000000403a00000000e81d2b0b0000060a00000100230108000000000000000400"
+ },
+ {
+  "row": 3761,
+  "ordinal": 11,
+  "ord_triplets": [
+   426,
+   427,
+   428,
+   328,
+   329,
+   330,
+   524,
+   525,
+   526,
+   514,
+   2,
+   0
+  ],
+  "cue_rows": [
+   328,
+   329,
+   330,
+   426,
+   427,
+   428,
+   524,
+   525,
+   526
+  ],
+  "cues": [
+   {
+    "row": 328,
+    "cue_id": "0x0D27F3EA",
+    "dur_s": 20,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 329,
+    "cue_id": "0xEF05BD89",
+    "dur_s": 21,
+    "loop_s": 0,
+    "flags": "0x100"
+   },
+   {
+    "row": 330,
+    "cue_id": "0xD0E38728",
+    "dur_s": 39,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 426,
+    "cue_id": "0x5051AD2A",
+    "dur_s": 20,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 427,
+    "cue_id": "0xD6D767C9",
+    "dur_s": 21,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 428,
+    "cue_id": "0x5D5D2268",
+    "dur_s": 39,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 524,
+    "cue_id": "0xAA2D176B",
+    "dur_s": 20,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 525,
+    "cue_id": "0x30B2D20A",
+    "dur_s": 21,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 526,
+    "cue_id": "0xB7388CA9",
+    "dur_s": 39,
+    "loop_s": 1,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   514,
+   2,
+   0
+  ],
+  "nameIndex": 2860,
+  "text_id": 2863,
+  "ref_a": 0,
+  "u16_16": 1313,
+  "u32_20": 48,
+  "u16_32": 7657,
+  "u16_38": 2822,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Camino a casa de Bill♪",
+  "nombre_en": "♪ Road to Bill",
+  "desc_es": "CD de música n.º 11. Con un reproductor, podrás<br>escuchar un tema que inspira valor.",
+  "desc_en": "Music CD #11. If you have a music player, you can<br>listen to a valiant tune.",
+  "fila_hex": "0000000000000000f40100000000000021050000300000000000403a00000000e91d2c0b0000060b00000100230108000000000000000400"
+ },
+ {
+  "row": 3762,
+  "ordinal": 12,
+  "ord_triplets": [
+   429,
+   430,
+   431,
+   331,
+   332,
+   333,
+   527,
+   528,
+   529,
+   514,
+   2,
+   0
+  ],
+  "cue_rows": [
+   331,
+   332,
+   333,
+   429,
+   430,
+   431,
+   527,
+   528,
+   529
+  ],
+  "cues": [
+   {
+    "row": 331,
+    "cue_id": "0xA20CA6AB",
+    "dur_s": 24,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 332,
+    "cue_id": "0x83EA704A",
+    "dur_s": 37,
+    "loop_s": 0,
+    "flags": "0x100"
+   },
+   {
+    "row": 333,
+    "cue_id": "0x65C839E9",
+    "dur_s": 47,
+    "loop_s": 24,
+    "flags": "0x100"
+   },
+   {
+    "row": 429,
+    "cue_id": "0x1DFC0EEB",
+    "dur_s": 24,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 430,
+    "cue_id": "0xA481C98A",
+    "dur_s": 37,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 431,
+    "cue_id": "0x2B078429",
+    "dur_s": 47,
+    "loop_s": 24,
+    "flags": "0xB00"
+   },
+   {
+    "row": 527,
+    "cue_id": "0x77D7792C",
+    "dur_s": 24,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 528,
+    "cue_id": "0xFE5D33CB",
+    "dur_s": 37,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 529,
+    "cue_id": "0x84E2EE6A",
+    "dur_s": 47,
+    "loop_s": 24,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   514,
+   2,
+   0
+  ],
+  "nameIndex": 2861,
+  "text_id": 2864,
+  "ref_a": 0,
+  "u16_16": 1314,
+  "u32_20": 48,
+  "u16_32": 7658,
+  "u16_38": 3078,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Carmín♪",
+  "nombre_en": "♪ Vermilion City Theme",
+  "desc_es": "CD de música n.º 12. Con un reproductor, podrás<br>escuchar el tema de una ciudad cargada de vida.",
+  "desc_en": "Music CD #12. If you have a music player, you can<br>listen to a tune for a town chock-full of energy.",
+  "fila_hex": "0000000000000000f40100000000000022050000300000000000403a00000000ea1d2d0b0000060c00000100230108000000000000000400"
+ },
+ {
+  "row": 3763,
+  "ordinal": 13,
+  "ord_triplets": [
+   432,
+   433,
+   434,
+   334,
+   335,
+   336,
+   530,
+   531,
+   532,
+   257,
+   1,
+   0
+  ],
+  "cue_rows": [
+   334,
+   335,
+   336,
+   432,
+   433,
+   434,
+   530,
+   531,
+   532
+  ],
+  "cues": [
+   {
+    "row": 334,
+    "cue_id": "0x36F1596C",
+    "dur_s": 33,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 335,
+    "cue_id": "0x18CF230B",
+    "dur_s": 71,
+    "loop_s": 8,
+    "flags": "0x100"
+   },
+   {
+    "row": 336,
+    "cue_id": "0xFAACECAA",
+    "dur_s": 36,
+    "loop_s": 2,
+    "flags": "0x100"
+   },
+   {
+    "row": 432,
+    "cue_id": "0xEBA670AC",
+    "dur_s": 33,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 433,
+    "cue_id": "0x722C2B4B",
+    "dur_s": 71,
+    "loop_s": 8,
+    "flags": "0xB00"
+   },
+   {
+    "row": 434,
+    "cue_id": "0xF8B1E5EA",
+    "dur_s": 36,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 530,
+    "cue_id": "0x4581DAED",
+    "dur_s": 33,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 531,
+    "cue_id": "0xCC07958C",
+    "dur_s": 71,
+    "loop_s": 8,
+    "flags": "0xB00"
+   },
+   {
+    "row": 532,
+    "cue_id": "0x528D502B",
+    "dur_s": 36,
+    "loop_s": 2,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   257,
+   1,
+   0
+  ],
+  "nameIndex": 2862,
+  "text_id": 2865,
+  "ref_a": 0,
+  "u16_16": 1315,
+  "u32_20": 48,
+  "u16_32": 7659,
+  "u16_38": 3334,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪S. S. Anne♪",
+  "nombre_en": "♪ The S.S. Anne",
+  "desc_es": "CD de música n.º 13. Con un reproductor, podrás<br>escuchar un tema muy lujoso.",
+  "desc_en": "Music CD #13. If you have a music player, you can<br>listen to a tune that reminds you of luxury.",
+  "fila_hex": "0000000000000000f40100000000000023050000300000000000403a00000000eb1d2e0b0000060d00000100230108000000000000000400"
+ },
+ {
+  "row": 3764,
+  "ordinal": 14,
+  "ord_triplets": [
+   438,
+   439,
+   440,
+   340,
+   341,
+   342,
+   536,
+   537,
+   538,
+   771,
+   3,
+   0
+  ],
+  "cue_rows": [
+   340,
+   341,
+   342,
+   438,
+   439,
+   440,
+   536,
+   537,
+   538
+  ],
+  "cues": [
+   {
+    "row": 340,
+    "cue_id": "0x60BABEEE",
+    "dur_s": 69,
+    "loop_s": 2,
+    "flags": "0x100"
+   },
+   {
+    "row": 341,
+    "cue_id": "0x4298888D",
+    "dur_s": 74,
+    "loop_s": 2,
+    "flags": "0x100"
+   },
+   {
+    "row": 342,
+    "cue_id": "0x2476522C",
+    "dur_s": 69,
+    "loop_s": 3,
+    "flags": "0x100"
+   },
+   {
+    "row": 438,
+    "cue_id": "0x86FB342E",
+    "dur_s": 69,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 439,
+    "cue_id": "0x0D80EECD",
+    "dur_s": 74,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 440,
+    "cue_id": "0x9406A96C",
+    "dur_s": 69,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 536,
+    "cue_id": "0xE0D69E6F",
+    "dur_s": 69,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 537,
+    "cue_id": "0x675C590E",
+    "dur_s": 74,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 538,
+    "cue_id": "0xEDE213AD",
+    "dur_s": 69,
+    "loop_s": 3,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   771,
+   3,
+   0
+  ],
+  "nameIndex": 2863,
+  "text_id": 2866,
+  "ref_a": 0,
+  "u16_16": 1316,
+  "u32_20": 48,
+  "u16_32": 7660,
+  "u16_38": 3590,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Guarida del Team Rocket♪",
+  "nombre_en": "♪ Rocket Hideout",
+  "desc_es": "CD de música n.º 14. Con un reproductor, podrás<br>escuchar un tema infame.",
+  "desc_en": "Music CD #14. If you have a music player, you can<br>listen to a terrifying tune.",
+  "fila_hex": "0000000000000000f40100000000000024050000300000000000403a00000000ec1d2f0b0000060e00000100230108000000000000000400"
+ },
+ {
+  "row": 3765,
+  "ordinal": 15,
+  "ord_triplets": [
+   441,
+   442,
+   443,
+   343,
+   344,
+   345,
+   539,
+   540,
+   541,
+   257,
+   1,
+   0
+  ],
+  "cue_rows": [
+   343,
+   344,
+   345,
+   441,
+   442,
+   443,
+   539,
+   540,
+   541
+  ],
+  "cues": [
+   {
+    "row": 343,
+    "cue_id": "0xF59F71AF",
+    "dur_s": 61,
+    "loop_s": 2,
+    "flags": "0x100"
+   },
+   {
+    "row": 344,
+    "cue_id": "0xD77D3B4E",
+    "dur_s": 59,
+    "loop_s": 4,
+    "flags": "0x100"
+   },
+   {
+    "row": 345,
+    "cue_id": "0xB95B04ED",
+    "dur_s": 62,
+    "loop_s": 3,
+    "flags": "0x100"
+   },
+   {
+    "row": 441,
+    "cue_id": "0x54A595EF",
+    "dur_s": 61,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 442,
+    "cue_id": "0xDB2B508E",
+    "dur_s": 59,
+    "loop_s": 4,
+    "flags": "0xB00"
+   },
+   {
+    "row": 443,
+    "cue_id": "0x61B10B2D",
+    "dur_s": 62,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 539,
+    "cue_id": "0xAE810030",
+    "dur_s": 61,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 540,
+    "cue_id": "0x3506BACF",
+    "dur_s": 59,
+    "loop_s": 4,
+    "flags": "0xB00"
+   },
+   {
+    "row": 541,
+    "cue_id": "0xBB8C756E",
+    "dur_s": 62,
+    "loop_s": 3,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   257,
+   1,
+   0
+  ],
+  "nameIndex": 2864,
+  "text_id": 2867,
+  "ref_a": 0,
+  "u16_16": 1317,
+  "u32_20": 48,
+  "u16_32": 7661,
+  "u16_38": 3846,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Silph S. A.♪",
+  "nombre_en": "♪ Silph Co.",
+  "desc_es": "CD de música n.º 15. Con un reproductor, podrás<br>escuchar un tema que levantará sospechas.",
+  "desc_en": "Music CD #15. If you have a music player, you can<br>listen to a suspicious tune.",
+  "fila_hex": "0000000000000000f40100000000000025050000300000000000403a00000000ed1d300b0000060f00000100230108000000000000000400"
+ },
+ {
+  "row": 3766,
+  "ordinal": 16,
+  "ord_triplets": [
+   435,
+   436,
+   437,
+   337,
+   338,
+   339,
+   533,
+   534,
+   535,
+   771,
+   3,
+   0
+  ],
+  "cue_rows": [
+   337,
+   338,
+   339,
+   435,
+   436,
+   437,
+   533,
+   534,
+   535
+  ],
+  "cues": [
+   {
+    "row": 337,
+    "cue_id": "0xCBD60C2D",
+    "dur_s": 57,
+    "loop_s": 13,
+    "flags": "0x100"
+   },
+   {
+    "row": 338,
+    "cue_id": "0xADB3D5CC",
+    "dur_s": 57,
+    "loop_s": 3,
+    "flags": "0x100"
+   },
+   {
+    "row": 339,
+    "cue_id": "0x8F919F6B",
+    "dur_s": 60,
+    "loop_s": 15,
+    "flags": "0x100"
+   },
+   {
+    "row": 435,
+    "cue_id": "0xB950D26D",
+    "dur_s": 57,
+    "loop_s": 13,
+    "flags": "0xB00"
+   },
+   {
+    "row": 436,
+    "cue_id": "0x3FD68D0C",
+    "dur_s": 57,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 437,
+    "cue_id": "0xC65C47AB",
+    "dur_s": 60,
+    "loop_s": 15,
+    "flags": "0xB00"
+   },
+   {
+    "row": 533,
+    "cue_id": "0x132C3CAE",
+    "dur_s": 57,
+    "loop_s": 13,
+    "flags": "0xB00"
+   },
+   {
+    "row": 534,
+    "cue_id": "0x99B1F74D",
+    "dur_s": 57,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 535,
+    "cue_id": "0x2037B1EC",
+    "dur_s": 60,
+    "loop_s": 15,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   771,
+   3,
+   0
+  ],
+  "nameIndex": 2865,
+  "text_id": 2868,
+  "ref_a": 0,
+  "u16_16": 1318,
+  "u32_20": 48,
+  "u16_32": 7662,
+  "u16_38": 4102,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Combate vs. Líderes - Kanto♪",
+  "nombre_en": "♪ Battle! (Gym Leader Battle)",
+  "desc_es": "CD de música n.º 16. Con un reproductor, podrás<br>escuchar un tema muy trepidante.",
+  "desc_en": "Music CD #16. If you have a music player, you can<br>listen to a heart-pumping tune!",
+  "fila_hex": "0000000000000000f40100000000000026050000300000000000403a00000000ee1d310b0000061000000100230108000000000000000400"
+ },
+ {
+  "row": 3767,
+  "ordinal": 17,
+  "ord_triplets": [
+   444,
+   445,
+   0,
+   347,
+   346,
+   0,
+   542,
+   543,
+   0,
+   257,
+   0,
+   0
+  ],
+  "cue_rows": [
+   346,
+   347,
+   444,
+   445,
+   542,
+   543
+  ],
+  "cues": [
+   {
+    "row": 346,
+    "cue_id": "0x6C61EE0F",
+    "dur_s": 57,
+    "loop_s": 0,
+    "flags": "0x100"
+   },
+   {
+    "row": 347,
+    "cue_id": "0x8A842470",
+    "dur_s": 64,
+    "loop_s": 0,
+    "flags": "0x100"
+   },
+   {
+    "row": 444,
+    "cue_id": "0x224FF7B0",
+    "dur_s": 57,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 445,
+    "cue_id": "0xA8D5B24F",
+    "dur_s": 64,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 542,
+    "cue_id": "0x7C2B61F1",
+    "dur_s": 57,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 543,
+    "cue_id": "0x02B11C90",
+    "dur_s": 64,
+    "loop_s": 0,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   257,
+   0,
+   0
+  ],
+  "nameIndex": 2866,
+  "text_id": 2869,
+  "ref_a": 0,
+  "u16_16": 1319,
+  "u32_20": 48,
+  "u16_32": 7663,
+  "u16_38": 4358,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Cueva Unión♪",
+  "nombre_en": "♪ Union Cave",
+  "desc_es": "CD de música n.º 17. Con un reproductor, podrás<br>escuchar un tema muy extraño.",
+  "desc_en": "Music CD #17. If you have a music player, you can<br>listen to an eerie tune.",
+  "fila_hex": "0000000000000000f40100000000000027050000300000000000413a00000000ef1d320b0000061100000100230108000000000000000400"
+ },
+ {
+  "row": 3768,
+  "ordinal": 18,
+  "ord_triplets": [
+   446,
+   447,
+   0,
+   348,
+   349,
+   0,
+   544,
+   545,
+   0,
+   257,
+   0,
+   0
+  ],
+  "cue_rows": [
+   348,
+   349,
+   446,
+   447,
+   544,
+   545
+  ],
+  "cues": [
+   {
+    "row": 348,
+    "cue_id": "0x1F68D731",
+    "dur_s": 67,
+    "loop_s": 0,
+    "flags": "0x100"
+   },
+   {
+    "row": 349,
+    "cue_id": "0x0146A0D0",
+    "dur_s": 80,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 446,
+    "cue_id": "0xEFFA5971",
+    "dur_s": 67,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 447,
+    "cue_id": "0x76801410",
+    "dur_s": 80,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 544,
+    "cue_id": "0x49D5C3B2",
+    "dur_s": 67,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 545,
+    "cue_id": "0xD05B7E51",
+    "dur_s": 80,
+    "loop_s": 1,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   257,
+   0,
+   0
+  ],
+  "nameIndex": 2867,
+  "text_id": 2870,
+  "ref_a": 0,
+  "u16_16": 1320,
+  "u32_20": 48,
+  "u16_32": 7664,
+  "u16_38": 4614,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Iris♪",
+  "nombre_en": "♪ Ecruteak City",
+  "desc_es": "CD de música n.º 18. Con un reproductor, podrás<br>escuchar un tema muy elegante.",
+  "desc_en": "Music CD #18. If you have a music player, you can<br>listen to a graceful tune.",
+  "fila_hex": "0000000000000000f40100000000000028050000300000000000413a00000000f01d330b0000061200000100230108000000000000000400"
+ },
+ {
+  "row": 3769,
+  "ordinal": 19,
+  "ord_triplets": [
+   448,
+   449,
+   0,
+   350,
+   351,
+   0,
+   546,
+   547,
+   0,
+   257,
+   0,
+   0
+  ],
+  "cue_rows": [
+   350,
+   351,
+   448,
+   449,
+   546,
+   547
+  ],
+  "cues": [
+   {
+    "row": 350,
+    "cue_id": "0xB44D89F2",
+    "dur_s": 42,
+    "loop_s": 0,
+    "flags": "0x100"
+   },
+   {
+    "row": 351,
+    "cue_id": "0x962B5391",
+    "dur_s": 43,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 448,
+    "cue_id": "0xBDA4BB32",
+    "dur_s": 42,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 449,
+    "cue_id": "0x442A75D1",
+    "dur_s": 43,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 546,
+    "cue_id": "0x17802573",
+    "dur_s": 42,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 547,
+    "cue_id": "0x9E05E012",
+    "dur_s": 43,
+    "loop_s": 1,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   257,
+   0,
+   0
+  ],
+  "nameIndex": 2868,
+  "text_id": 2871,
+  "ref_a": 0,
+  "u16_16": 1321,
+  "u32_20": 48,
+  "u16_32": 7665,
+  "u16_38": 4870,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Torre Campana♪",
+  "nombre_en": "♪ Bell Tower",
+  "desc_es": "CD de música n.º 19. Con un reproductor, podrás<br>escuchar un tema de lo más distinguido.",
+  "desc_en": "Music CD #19. If you have a music player, you can<br>listen to a dignified tune.",
+  "fila_hex": "0000000000000000f40100000000000029050000300000000000413a00000000f11d340b0000061300000100230108000000000000000400"
+ },
+ {
+  "row": 3770,
+  "ordinal": 20,
+  "ord_triplets": [
+   450,
+   451,
+   0,
+   352,
+   353,
+   0,
+   548,
+   549,
+   0,
+   257,
+   0,
+   0
+  ],
+  "cue_rows": [
+   352,
+   353,
+   450,
+   451,
+   548,
+   549
+  ],
+  "cues": [
+   {
+    "row": 352,
+    "cue_id": "0x6C8CB248",
+    "dur_s": 34,
+    "loop_s": 4,
+    "flags": "0x100"
+   },
+   {
+    "row": 353,
+    "cue_id": "0x4E6A7BE7",
+    "dur_s": 42,
+    "loop_s": 5,
+    "flags": "0x100"
+   },
+   {
+    "row": 450,
+    "cue_id": "0x47392D88",
+    "dur_s": 34,
+    "loop_s": 4,
+    "flags": "0xB00"
+   },
+   {
+    "row": 451,
+    "cue_id": "0xCDBEE827",
+    "dur_s": 42,
+    "loop_s": 5,
+    "flags": "0xB00"
+   },
+   {
+    "row": 548,
+    "cue_id": "0xA11497C9",
+    "dur_s": 34,
+    "loop_s": 4,
+    "flags": "0xB00"
+   },
+   {
+    "row": 549,
+    "cue_id": "0x279A5268",
+    "dur_s": 42,
+    "loop_s": 5,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   257,
+   0,
+   0
+  ],
+  "nameIndex": 2869,
+  "text_id": 2872,
+  "ref_a": 0,
+  "u16_16": 1322,
+  "u32_20": 48,
+  "u16_32": 7666,
+  "u16_38": 5126,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Arborada♪",
+  "nombre_en": "♪ Fortree City",
+  "desc_es": "CD de música n.º 20. Con un reproductor, podrás<br>escuchar un tema de lo más relajado.",
+  "desc_en": "Music CD #20. If you have a music player, you can<br>listen to a low-key tune.",
+  "fila_hex": "0000000000000000f4010000000000002a050000300000000000423a00000000f21d350b0000061400000100230108000000000000000400"
+ },
+ {
+  "row": 3771,
+  "ordinal": 21,
+  "ord_triplets": [
+   452,
+   453,
+   0,
+   354,
+   355,
+   0,
+   550,
+   551,
+   0,
+   514,
+   0,
+   0
+  ],
+  "cue_rows": [
+   354,
+   355,
+   452,
+   453,
+   550,
+   551
+  ],
+  "cues": [
+   {
+    "row": 354,
+    "cue_id": "0x01716509",
+    "dur_s": 55,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 355,
+    "cue_id": "0xE34F2EA8",
+    "dur_s": 55,
+    "loop_s": 1,
+    "flags": "0x100"
+   },
+   {
+    "row": 452,
+    "cue_id": "0x14E38F49",
+    "dur_s": 55,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 453,
+    "cue_id": "0x9B6949E8",
+    "dur_s": 55,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 550,
+    "cue_id": "0x6EBEF98A",
+    "dur_s": 55,
+    "loop_s": 1,
+    "flags": "0xB00"
+   },
+   {
+    "row": 551,
+    "cue_id": "0xF544B429",
+    "dur_s": 55,
+    "loop_s": 1,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   514,
+   0,
+   0
+  ],
+  "nameIndex": 2870,
+  "text_id": 2873,
+  "ref_a": 0,
+  "u16_16": 1323,
+  "u32_20": 48,
+  "u16_32": 7667,
+  "u16_38": 5382,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Arrecípolis♪",
+  "nombre_en": "♪ Sootopolis City",
+  "desc_es": "CD de música n.º 21. Con un reproductor, podrás<br>escuchar un tema la mar de fantasioso.",
+  "desc_en": "Music CD #21. If you have a music player, you can<br>listen to a dreamy tune.",
+  "fila_hex": "0000000000000000f4010000000000002b050000300000000000423a00000000f31d360b0000061500000100230108000000000000000400"
+ },
+ {
+  "row": 3772,
+  "ordinal": 22,
+  "ord_triplets": [
+   454,
+   455,
+   0,
+   356,
+   357,
+   0,
+   552,
+   553,
+   0,
+   257,
+   0,
+   0
+  ],
+  "cue_rows": [
+   356,
+   357,
+   454,
+   455,
+   552,
+   553
+  ],
+  "cues": [
+   {
+    "row": 356,
+    "cue_id": "0x965617CA",
+    "dur_s": 75,
+    "loop_s": 3,
+    "flags": "0x100"
+   },
+   {
+    "row": 357,
+    "cue_id": "0x7833E169",
+    "dur_s": 76,
+    "loop_s": 4,
+    "flags": "0x100"
+   },
+   {
+    "row": 454,
+    "cue_id": "0xE28DF10A",
+    "dur_s": 75,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 455,
+    "cue_id": "0x6913ABA9",
+    "dur_s": 76,
+    "loop_s": 4,
+    "flags": "0xB00"
+   },
+   {
+    "row": 552,
+    "cue_id": "0x3C695B4B",
+    "dur_s": 75,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 553,
+    "cue_id": "0xC2EF15EA",
+    "dur_s": 76,
+    "loop_s": 4,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   257,
+   0,
+   0
+  ],
+  "nameIndex": 2871,
+  "text_id": 2874,
+  "ref_a": 0,
+  "u16_16": 1324,
+  "u32_20": 48,
+  "u16_32": 7668,
+  "u16_38": 5638,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ruta 209 de Sinnoh - Día♪",
+  "nombre_en": "♪ Route 209 (Day)",
+  "desc_es": "CD de música n.º 22. Con un reproductor, podrás<br>escuchar un tema muy nostálgico.",
+  "desc_en": "Music CD #22. If you have a music player, you can<br>listen to a nostalgic tune.",
+  "fila_hex": "0000000000000000f4010000000000002c050000300000000000433a00000000f41d370b0000061600000100230108000000000000000400"
+ },
+ {
+  "row": 3773,
+  "ordinal": 23,
+  "ord_triplets": [
+   456,
+   457,
+   0,
+   358,
+   359,
+   0,
+   554,
+   555,
+   0,
+   257,
+   0,
+   0
+  ],
+  "cue_rows": [
+   358,
+   359,
+   456,
+   457,
+   554,
+   555
+  ],
+  "cues": [
+   {
+    "row": 358,
+    "cue_id": "0x2B3ACA8B",
+    "dur_s": 85,
+    "loop_s": 2,
+    "flags": "0x100"
+   },
+   {
+    "row": 359,
+    "cue_id": "0x0D18942A",
+    "dur_s": 88,
+    "loop_s": 6,
+    "flags": "0x100"
+   },
+   {
+    "row": 456,
+    "cue_id": "0xB03852CB",
+    "dur_s": 85,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 457,
+    "cue_id": "0x36BE0D6A",
+    "dur_s": 88,
+    "loop_s": 6,
+    "flags": "0xB00"
+   },
+   {
+    "row": 554,
+    "cue_id": "0x0A13BD0C",
+    "dur_s": 85,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 555,
+    "cue_id": "0x909977AB",
+    "dur_s": 88,
+    "loop_s": 6,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   257,
+   0,
+   0
+  ],
+  "nameIndex": 2872,
+  "text_id": 2875,
+  "ref_a": 0,
+  "u16_16": 1325,
+  "u32_20": 48,
+  "u16_32": 7669,
+  "u16_38": 5894,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Monte Corona♪",
+  "nombre_en": "♪ Mt. Coronet",
+  "desc_es": "CD de música n.º 23. Con un reproductor, podrás<br>escuchar un tema con aires de divinidad.",
+  "desc_en": "Music CD #23. If you have a music player, you can<br>listen to a celestial tune.",
+  "fila_hex": "0000000000000000f4010000000000002d050000300000000000433a00000000f51d380b0000061700000100230108000000000000000400"
+ },
+ {
+  "row": 3774,
+  "ordinal": 24,
+  "ord_triplets": [
+   458,
+   459,
+   0,
+   360,
+   361,
+   0,
+   556,
+   557,
+   0,
+   1028,
+   0,
+   0
+  ],
+  "cue_rows": [
+   360,
+   361,
+   458,
+   459,
+   556,
+   557
+  ],
+  "cues": [
+   {
+    "row": 360,
+    "cue_id": "0xC01F7D4C",
+    "dur_s": 100,
+    "loop_s": 19,
+    "flags": "0x100"
+   },
+   {
+    "row": 361,
+    "cue_id": "0xA1FD46EB",
+    "dur_s": 100,
+    "loop_s": 19,
+    "flags": "0x100"
+   },
+   {
+    "row": 458,
+    "cue_id": "0x7DE2B48C",
+    "dur_s": 100,
+    "loop_s": 19,
+    "flags": "0xB00"
+   },
+   {
+    "row": 459,
+    "cue_id": "0x04686F2B",
+    "dur_s": 100,
+    "loop_s": 19,
+    "flags": "0xB00"
+   },
+   {
+    "row": 556,
+    "cue_id": "0xD7BE1ECD",
+    "dur_s": 100,
+    "loop_s": 19,
+    "flags": "0xB00"
+   },
+   {
+    "row": 557,
+    "cue_id": "0x5E43D96C",
+    "dur_s": 100,
+    "loop_s": 19,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   1028,
+   0,
+   0
+  ],
+  "nameIndex": 2873,
+  "text_id": 2876,
+  "ref_a": 0,
+  "u16_16": 1326,
+  "u32_20": 48,
+  "u16_32": 7670,
+  "u16_38": 6150,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Sala de Juegos♪",
+  "nombre_en": "♪ Game Corner",
+  "desc_es": "CD de música n.º 24. Con un reproductor, podrás<br>escuchar un tema de lo más marchoso.",
+  "desc_en": "Music CD #24. If you have a music player, you can<br>listen to an upbeat, fast-paced tune.",
+  "fila_hex": "0000000000000000f4010000000000002e050000300000000000433a00000000f61d390b0000061800000100230108000000000000000400"
+ },
+ {
+  "row": 3775,
+  "ordinal": 25,
+  "ord_triplets": [
+   460,
+   0,
+   0,
+   362,
+   0,
+   0,
+   558,
+   0,
+   0,
+   3,
+   0,
+   0
+  ],
+  "cue_rows": [
+   362,
+   460,
+   558
+  ],
+  "cues": [
+   {
+    "row": 362,
+    "cue_id": "0x5504300D",
+    "dur_s": 43,
+    "loop_s": 4,
+    "flags": "0x100"
+   },
+   {
+    "row": 460,
+    "cue_id": "0x4B8D164D",
+    "dur_s": 43,
+    "loop_s": 4,
+    "flags": "0xB00"
+   },
+   {
+    "row": 558,
+    "cue_id": "0xA568808E",
+    "dur_s": 43,
+    "loop_s": 4,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   3,
+   0,
+   0
+  ],
+  "nameIndex": 2874,
+  "text_id": 2877,
+  "ref_a": 0,
+  "u16_16": 1327,
+  "u32_20": 48,
+  "u16_32": 7671,
+  "u16_38": 6406,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Fayenza♪",
+  "nombre_en": "♪ Driftveil City",
+  "desc_es": "CD de música n.º 25. Con un reproductor, podrás<br>escuchar un tema con influencia oriental.",
+  "desc_en": "Music CD #25. If you have a music player, you can<br>listen to a nautical tune.",
+  "fila_hex": "0000000000000000f4010000000000002f050000300000000000443a00000000f71d3a0b0000061900000100230108000000000000000400"
+ },
+ {
+  "row": 3776,
+  "ordinal": 26,
+  "ord_triplets": [
+   461,
+   0,
+   0,
+   363,
+   0,
+   0,
+   559,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "cue_rows": [
+   363,
+   461,
+   559
+  ],
+  "cues": [
+   {
+    "row": 363,
+    "cue_id": "0xE9E8E2CE",
+    "dur_s": 69,
+    "loop_s": 7,
+    "flags": "0x100"
+   },
+   {
+    "row": 461,
+    "cue_id": "0x1937780E",
+    "dur_s": 69,
+    "loop_s": 7,
+    "flags": "0xB00"
+   },
+   {
+    "row": 559,
+    "cue_id": "0x7312E24F",
+    "dur_s": 69,
+    "loop_s": 7,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   1,
+   0,
+   0
+  ],
+  "nameIndex": 2875,
+  "text_id": 2878,
+  "ref_a": 0,
+  "u16_16": 1328,
+  "u32_20": 48,
+  "u16_32": 7672,
+  "u16_38": 6662,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ruta 10 de Teselia♪",
+  "nombre_en": "♪ Route 10 (Unova)",
+  "desc_es": "CD de música n.º 26. Con un reproductor, podrás<br>escuchar un tema que transmite tensión.",
+  "desc_en": "Music CD #26. If you have a music player, you can<br>listen to a tense tune.",
+  "fila_hex": "0000000000000000f40100000000000030050000300000000000443a00000000f81d3b0b0000061a00000100230108000000000000000400"
+ },
+ {
+  "row": 3777,
+  "ordinal": 27,
+  "ord_triplets": [
+   462,
+   0,
+   0,
+   364,
+   0,
+   0,
+   560,
+   0,
+   0,
+   4,
+   0,
+   0
+  ],
+  "cue_rows": [
+   364,
+   462,
+   560
+  ],
+  "cues": [
+   {
+    "row": 364,
+    "cue_id": "0x7ECD958F",
+    "dur_s": 19,
+    "loop_s": 0,
+    "flags": "0x100"
+   },
+   {
+    "row": 462,
+    "cue_id": "0xE6E1D9CF",
+    "dur_s": 19,
+    "loop_s": 0,
+    "flags": "0xB00"
+   },
+   {
+    "row": 560,
+    "cue_id": "0x40BD4410",
+    "dur_s": 19,
+    "loop_s": 0,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   4,
+   0,
+   0
+  ],
+  "nameIndex": 2876,
+  "text_id": 2879,
+  "ref_a": 0,
+  "u16_16": 1329,
+  "u32_20": 48,
+  "u16_32": 7673,
+  "u16_38": 6918,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Complementos del Musical♪",
+  "nombre_en": "♪ Dress Up with Props",
+  "desc_es": "CD de música n.º 27. Con un reproductor, podrás<br>escuchar un tema pop de lo más cuco.",
+  "desc_en": "Music CD #27. If you have a music player, you can<br>listen to a cutesy pop tune.",
+  "fila_hex": "0000000000000000f40100000000000031050000300000000000443a00000000f91d3c0b0000061b00000100230108000000000000000400"
+ },
+ {
+  "row": 3778,
+  "ordinal": 28,
+  "ord_triplets": [
+   463,
+   0,
+   0,
+   365,
+   0,
+   0,
+   561,
+   0,
+   0,
+   2,
+   0,
+   0
+  ],
+  "cue_rows": [
+   365,
+   463,
+   561
+  ],
+  "cues": [
+   {
+    "row": 365,
+    "cue_id": "0x13B24850",
+    "dur_s": 56,
+    "loop_s": 3,
+    "flags": "0x100"
+   },
+   {
+    "row": 463,
+    "cue_id": "0xB48C3B90",
+    "dur_s": 56,
+    "loop_s": 3,
+    "flags": "0xB00"
+   },
+   {
+    "row": 561,
+    "cue_id": "0x0E67A5D1",
+    "dur_s": 56,
+    "loop_s": 3,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   2,
+   0,
+   0
+  ],
+  "nameIndex": 2877,
+  "text_id": 2880,
+  "ref_a": 0,
+  "u16_16": 1330,
+  "u32_20": 48,
+  "u16_32": 7674,
+  "u16_38": 7174,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Fractal♪",
+  "nombre_en": "♪ Snowbelle City",
+  "desc_es": "CD de música n.º 28. Con un reproductor, podrás<br>escuchar un tema muy melancólico.",
+  "desc_en": "Music CD #28. If you have a music player, you can<br>listen to a melancholy tune.",
+  "fila_hex": "0000000000000000f40100000000000032050000300000000000453a00000000fa1d3d0b0000061c00000100230108000000000000000400"
+ },
+ {
+  "row": 3779,
+  "ordinal": 29,
+  "ord_triplets": [
+   464,
+   0,
+   0,
+   366,
+   0,
+   0,
+   562,
+   0,
+   0,
+   4,
+   0,
+   0
+  ],
+  "cue_rows": [
+   366,
+   464,
+   562
+  ],
+  "cues": [
+   {
+    "row": 366,
+    "cue_id": "0xA896FB11",
+    "dur_s": 31,
+    "loop_s": 10,
+    "flags": "0x100"
+   },
+   {
+    "row": 464,
+    "cue_id": "0x82369D51",
+    "dur_s": 31,
+    "loop_s": 10,
+    "flags": "0xB00"
+   },
+   {
+    "row": 562,
+    "cue_id": "0xDC120792",
+    "dur_s": 31,
+    "loop_s": 10,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   4,
+   0,
+   0
+  ],
+  "nameIndex": 2878,
+  "text_id": 2881,
+  "ref_a": 0,
+  "u16_16": 1331,
+  "u32_20": 48,
+  "u16_32": 7675,
+  "u16_38": 7430,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Boutique♪",
+  "nombre_en": "♪ Boutique",
+  "desc_es": "CD de música n.º 29. Con un reproductor, podrás<br>escuchar un tema chic y a la última.",
+  "desc_en": "Music CD #29. If you have a music player, you can<br>replay a cool, stylish tune.",
+  "fila_hex": "0000000000000000f40100000000000033050000300000000000453a00000000fb1d3e0b0000061d00000100230108000000000000000400"
+ },
+ {
+  "row": 3780,
+  "ordinal": 30,
+  "ord_triplets": [
+   465,
+   0,
+   0,
+   367,
+   0,
+   0,
+   563,
+   0,
+   0,
+   4,
+   0,
+   0
+  ],
+  "cue_rows": [
+   367,
+   465,
+   563
+  ],
+  "cues": [
+   {
+    "row": 367,
+    "cue_id": "0x60D62367",
+    "dur_s": 63,
+    "loop_s": 6,
+    "flags": "0x100"
+   },
+   {
+    "row": 465,
+    "cue_id": "0x0BCB0FA7",
+    "dur_s": 63,
+    "loop_s": 6,
+    "flags": "0xB00"
+   },
+   {
+    "row": 563,
+    "cue_id": "0x65A679E8",
+    "dur_s": 63,
+    "loop_s": 6,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   4,
+   0,
+   0
+  ],
+  "nameIndex": 2879,
+  "text_id": 2882,
+  "ref_a": 0,
+  "u16_16": 1332,
+  "u32_20": 48,
+  "u16_32": 7676,
+  "u16_38": 7686,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Superentrenamiento♪",
+  "nombre_en": "♪ Super Training!",
+  "desc_es": "CD de música n.º 30. Con un reproductor, podrás<br>escuchar un tema muy energizante.",
+  "desc_en": "Music CD #30. If you have a music player, you can<br>listen to an energetic tune.",
+  "fila_hex": "0000000000000000f40100000000000034050000300000000000453a00000000fc1d3f0b0000061e00000100230108000000000000000400"
+ },
+ {
+  "row": 3781,
+  "ordinal": 31,
+  "ord_triplets": [
+   466,
+   0,
+   0,
+   368,
+   0,
+   0,
+   564,
+   0,
+   0,
+   4,
+   0,
+   0
+  ],
+  "cue_rows": [
+   368,
+   466,
+   564
+  ],
+  "cues": [
+   {
+    "row": 368,
+    "cue_id": "0xF5BAD628",
+    "dur_s": 42,
+    "loop_s": 4,
+    "flags": "0x100"
+   },
+   {
+    "row": 466,
+    "cue_id": "0xD9757168",
+    "dur_s": 42,
+    "loop_s": 4,
+    "flags": "0xB00"
+   },
+   {
+    "row": 564,
+    "cue_id": "0x3350DBA9",
+    "dur_s": 42,
+    "loop_s": 4,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   4,
+   0,
+   0
+  ],
+  "nameIndex": 2880,
+  "text_id": 2883,
+  "ref_a": 0,
+  "u16_16": 1333,
+  "u32_20": 48,
+  "u16_32": 7677,
+  "u16_38": 7942,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Gran Concurso Pokémon♪",
+  "nombre_en": "♪ Contest Spectacular!",
+  "desc_es": "CD de música n.º 31. Con un reproductor, podrás<br>escuchar un tema la mar de divertido.",
+  "desc_en": "Music CD #31. If you have a music player, you can<br>listen to a fun tune.",
+  "fila_hex": "0000000000000000f40100000000000035050000300000000000423a00000000fd1d400b0000061f00000100230108000000000000000400"
+ },
+ {
+  "row": 3782,
+  "ordinal": 32,
+  "ord_triplets": [
+   467,
+   0,
+   0,
+   369,
+   0,
+   0,
+   565,
+   0,
+   0,
+   2,
+   0,
+   0
+  ],
+  "cue_rows": [
+   369,
+   467,
+   565
+  ],
+  "cues": [
+   {
+    "row": 369,
+    "cue_id": "0x8A9F88E9",
+    "dur_s": 48,
+    "loop_s": 4,
+    "flags": "0x100"
+   },
+   {
+    "row": 467,
+    "cue_id": "0xA71FD329",
+    "dur_s": 48,
+    "loop_s": 4,
+    "flags": "0xB00"
+   },
+   {
+    "row": 565,
+    "cue_id": "0x00FB3D6A",
+    "dur_s": 48,
+    "loop_s": 4,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   2,
+   0,
+   0
+  ],
+  "nameIndex": 2881,
+  "text_id": 2884,
+  "ref_a": 0,
+  "u16_16": 1334,
+  "u32_20": 48,
+  "u16_32": 7678,
+  "u16_38": 8198,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Hauoli - Día♪",
+  "nombre_en": "♪ Hau’oli City (Day)",
+  "desc_es": "CD de música n.º 32. Con un reproductor, podrás<br>escuchar un tema muy tropical.",
+  "desc_en": "Music CD #32. If you have a music player, you can<br>listen to a tropical tune.",
+  "fila_hex": "0000000000000000f40100000000000036050000300000000000463a00000000fe1d410b0000062000000100230108000000000000000400"
+ },
+ {
+  "row": 3783,
+  "ordinal": 33,
+  "ord_triplets": [
+   468,
+   0,
+   0,
+   370,
+   0,
+   0,
+   566,
+   0,
+   0,
+   2,
+   0,
+   0
+  ],
+  "cue_rows": [
+   370,
+   468,
+   566
+  ],
+  "cues": [
+   {
+    "row": 370,
+    "cue_id": "0x1F843BAA",
+    "dur_s": 65,
+    "loop_s": 5,
+    "flags": "0x100"
+   },
+   {
+    "row": 468,
+    "cue_id": "0x74CA34EA",
+    "dur_s": 65,
+    "loop_s": 5,
+    "flags": "0xB00"
+   },
+   {
+    "row": 566,
+    "cue_id": "0xCEA59F2B",
+    "dur_s": 65,
+    "loop_s": 5,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   2,
+   0,
+   0
+  ],
+  "nameIndex": 2882,
+  "text_id": 2885,
+  "ref_a": 0,
+  "u16_16": 1335,
+  "u32_20": 48,
+  "u16_32": 7679,
+  "u16_38": 8454,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Paraíso Æther♪",
+  "nombre_en": "♪ Aether Paradise",
+  "desc_es": "CD de música n.º 33. Con un reproductor, podrás<br>escuchar un tema con cierto aire de misterio.",
+  "desc_en": "Music CD #33. If you have a music player, you can<br>listen to a mysterious tune.",
+  "fila_hex": "0000000000000000f40100000000000037050000300000000000463a00000000ff1d420b0000062100000100230108000000000000000400"
+ },
+ {
+  "row": 3784,
+  "ordinal": 34,
+  "ord_triplets": [
+   469,
+   0,
+   0,
+   371,
+   0,
+   0,
+   567,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "cue_rows": [
+   371,
+   469,
+   567
+  ],
+  "cues": [
+   {
+    "row": 371,
+    "cue_id": "0xB468EE6B",
+    "dur_s": 64,
+    "loop_s": 2,
+    "flags": "0x100"
+   },
+   {
+    "row": 469,
+    "cue_id": "0x427496AB",
+    "dur_s": 64,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 567,
+    "cue_id": "0x9C5000EC",
+    "dur_s": 64,
+    "loop_s": 2,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   1,
+   0,
+   0
+  ],
+  "nameIndex": 2883,
+  "text_id": 2886,
+  "ref_a": 0,
+  "u16_16": 1336,
+  "u32_20": 48,
+  "u16_32": 7680,
+  "u16_38": 8710,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ultraurbe♪",
+  "nombre_en": "♪ Ultra Ruin",
+  "desc_es": "CD de música n.º 34. Con un reproductor, podrás<br>escuchar un tema distorsionado con ruido blanco.",
+  "desc_en": "Music CD #34. If you have a music player, you can<br>play a tune full of static and jumbled noises.",
+  "fila_hex": "0000000000000000f40100000000000038050000300000000000463a00000000001e430b0000062200000100230108000000000000000400"
+ },
+ {
+  "row": 3785,
+  "ordinal": 35,
+  "ord_triplets": [
+   472,
+   0,
+   0,
+   374,
+   0,
+   0,
+   570,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "cue_rows": [
+   374,
+   472,
+   570
+  ],
+  "cues": [
+   {
+    "row": 374,
+    "cue_id": "0xDE3253ED",
+    "dur_s": 219,
+    "loop_s": 61,
+    "flags": "0x100"
+   },
+   {
+    "row": 472,
+    "cue_id": "0xDDC95A2D",
+    "dur_s": 219,
+    "loop_s": 61,
+    "flags": "0xB00"
+   },
+   {
+    "row": 570,
+    "cue_id": "0x37A4C46E",
+    "dur_s": 219,
+    "loop_s": 61,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   1,
+   0,
+   0
+  ],
+  "nameIndex": 2884,
+  "text_id": 2887,
+  "ref_a": 0,
+  "u16_16": 1337,
+  "u32_20": 48,
+  "u16_32": 7681,
+  "u16_38": 8966,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Área Silvestre - Norte♪",
+  "nombre_en": "♪ Wild Area (North)",
+  "desc_es": "CD de música n.º 35. Con un reproductor, podrás<br>escuchar un tema muy dinámico.",
+  "desc_en": "Music CD #35. If you have a music player, you can<br>listen to a dynamic tune.",
+  "fila_hex": "0000000000000000f40100000000000039050000300000000000473a00000000011e440b0000062300000100230108000000000000000400"
+ },
+ {
+  "row": 3786,
+  "ordinal": 36,
+  "ord_triplets": [
+   473,
+   0,
+   0,
+   375,
+   0,
+   0,
+   571,
+   0,
+   0,
+   3,
+   0,
+   0
+  ],
+  "cue_rows": [
+   375,
+   473,
+   571
+  ],
+  "cues": [
+   {
+    "row": 375,
+    "cue_id": "0x731706AE",
+    "dur_s": 150,
+    "loop_s": 50,
+    "flags": "0x100"
+   },
+   {
+    "row": 473,
+    "cue_id": "0xAB73BBEE",
+    "dur_s": 150,
+    "loop_s": 50,
+    "flags": "0xB00"
+   },
+   {
+    "row": 571,
+    "cue_id": "0x054F262F",
+    "dur_s": 150,
+    "loop_s": 50,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   3,
+   0,
+   0
+  ],
+  "nameIndex": 2885,
+  "text_id": 2888,
+  "ref_a": 0,
+  "u16_16": 1338,
+  "u32_20": 48,
+  "u16_32": 7682,
+  "u16_38": 9222,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Ciudad Puntera♪",
+  "nombre_en": "♪ Wyndon",
+  "desc_es": "CD de música n.º 36. Con un reproductor, podrás<br>escuchar un tema muy estimulante.",
+  "desc_en": "Music CD #36. If you have a music player, you can<br>listen to an exciting tune!",
+  "fila_hex": "0000000000000000f4010000000000003a050000300000000000473a00000000021e450b0000062400000100230108000000000000000400"
+ },
+ {
+  "row": 3787,
+  "ordinal": 37,
+  "ord_triplets": [
+   474,
+   0,
+   0,
+   376,
+   0,
+   0,
+   572,
+   0,
+   0,
+   3,
+   0,
+   0
+  ],
+  "cue_rows": [
+   376,
+   474,
+   572
+  ],
+  "cues": [
+   {
+    "row": 376,
+    "cue_id": "0x07FBB96F",
+    "dur_s": 69,
+    "loop_s": 2,
+    "flags": "0x100"
+   },
+   {
+    "row": 474,
+    "cue_id": "0x791E1DAF",
+    "dur_s": 69,
+    "loop_s": 2,
+    "flags": "0xB00"
+   },
+   {
+    "row": 572,
+    "cue_id": "0xD2F987F0",
+    "dur_s": 69,
+    "loop_s": 2,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   3,
+   0,
+   0
+  ],
+  "nameIndex": 2886,
+  "text_id": 2889,
+  "ref_a": 0,
+  "u16_16": 1339,
+  "u32_20": 48,
+  "u16_32": 7683,
+  "u16_38": 9478,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Torre Rose♪",
+  "nombre_en": "♪ Rose Tower",
+  "desc_es": "CD de música n.º 37. Con un reproductor, podrás<br>escuchar un tema con mucho ritmo.",
+  "desc_en": "Music CD #37. If you have a music player, you can<br>listen to a high-tempo tune.",
+  "fila_hex": "0000000000000000f4010000000000003b050000300000000000473a00000000031e460b0000062500000100230108000000000000000400"
+ },
+ {
+  "row": 3788,
+  "ordinal": 38,
+  "ord_triplets": [
+   470,
+   471,
+   0,
+   372,
+   373,
+   0,
+   568,
+   569,
+   0,
+   1028,
+   0,
+   0
+  ],
+  "cue_rows": [
+   372,
+   373,
+   470,
+   471,
+   568,
+   569
+  ],
+  "cues": [
+   {
+    "row": 372,
+    "cue_id": "0x494DA12C",
+    "dur_s": 63,
+    "loop_s": 36,
+    "flags": "0x100"
+   },
+   {
+    "row": 373,
+    "cue_id": "0x2B2B6ACB",
+    "dur_s": 118,
+    "loop_s": 22,
+    "flags": "0x100"
+   },
+   {
+    "row": 470,
+    "cue_id": "0x101EF86C",
+    "dur_s": 63,
+    "loop_s": 36,
+    "flags": "0xB00"
+   },
+   {
+    "row": 471,
+    "cue_id": "0x96A4B30B",
+    "dur_s": 118,
+    "loop_s": 22,
+    "flags": "0xB00"
+   },
+   {
+    "row": 568,
+    "cue_id": "0x69FA62AD",
+    "dur_s": 63,
+    "loop_s": 36,
+    "flags": "0xB00"
+   },
+   {
+    "row": 569,
+    "cue_id": "0xF0801D4C",
+    "dur_s": 118,
+    "loop_s": 22,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   1028,
+   0,
+   0
+  ],
+  "nameIndex": 2887,
+  "text_id": 2890,
+  "ref_a": 0,
+  "u16_16": 1340,
+  "u32_20": 48,
+  "u16_32": 7684,
+  "u16_38": 9734,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Combate vs. Líderes - Galar♪",
+  "nombre_en": "♪ Battle! (Gym Leader) 1",
+  "desc_es": "CD de música n.º 38. Con un reproductor, podrás<br>escuchar un tema que te llenará de fuerza.",
+  "desc_en": "Music CD #38. If you have a music player, you can<br>listen to an invigorating tune.",
+  "fila_hex": "0000000000000000f4010000000000003c050000300000000000473a00000000041e470b0000062600000100230108000000000000000400"
+ },
+ {
+  "row": 3789,
+  "ordinal": 39,
+  "ord_triplets": [
+   475,
+   0,
+   0,
+   377,
+   0,
+   0,
+   573,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "cue_rows": [
+   377,
+   475,
+   573
+  ],
+  "cues": [
+   {
+    "row": 377,
+    "cue_id": "0x9CE06C30",
+    "dur_s": 274,
+    "loop_s": 14,
+    "flags": "0x100"
+   },
+   {
+    "row": 475,
+    "cue_id": "0x46C87F70",
+    "dur_s": 274,
+    "loop_s": 14,
+    "flags": "0xB00"
+   },
+   {
+    "row": 573,
+    "cue_id": "0xA0A3E9B1",
+    "dur_s": 274,
+    "loop_s": 14,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   1,
+   0,
+   0
+  ],
+  "nameIndex": 2888,
+  "text_id": 2891,
+  "ref_a": 0,
+  "u16_16": 1341,
+  "u32_20": 48,
+  "u16_32": 7685,
+  "u16_38": 9990,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Villa Jubileo♪",
+  "nombre_en": "♪ Jubilife Village",
+  "desc_es": "CD de música n.º 39. Con un reproductor, podrás<br>escuchar un tema que te traerá bonitos recuerdos.",
+  "desc_en": "Music CD #39. If you have a music player, you can<br>listen to a warm, nostalgic tune.",
+  "fila_hex": "0000000000000000f4010000000000003d050000300000000000493a00000000051e480b0000062700000100230108000000000000000400"
+ },
+ {
+  "row": 3790,
+  "ordinal": 40,
+  "ord_triplets": [
+   476,
+   0,
+   0,
+   378,
+   0,
+   0,
+   574,
+   0,
+   0,
+   2,
+   0,
+   0
+  ],
+  "cue_rows": [
+   378,
+   476,
+   574
+  ],
+  "cues": [
+   {
+    "row": 378,
+    "cue_id": "0x551F9486",
+    "dur_s": 100,
+    "loop_s": 21,
+    "flags": "0x100"
+   },
+   {
+    "row": 476,
+    "cue_id": "0xD05CF1C6",
+    "dur_s": 100,
+    "loop_s": 21,
+    "flags": "0xB00"
+   },
+   {
+    "row": 574,
+    "cue_id": "0x2A385C07",
+    "dur_s": 100,
+    "loop_s": 21,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   2,
+   0,
+   0
+  ],
+  "nameIndex": 2889,
+  "text_id": 2892,
+  "ref_a": 0,
+  "u16_16": 1342,
+  "u32_20": 48,
+  "u16_32": 7686,
+  "u16_38": 10246,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Sur de Paldea♪",
+  "nombre_en": "♪ South Province",
+  "desc_es": "CD de música n.º 40. Con un reproductor, podrás<br>escuchar un tema épico.",
+  "desc_en": "Music CD #40. If you have a music player, you can<br>listen to a magnificent tune.",
+  "fila_hex": "0000000000000000f4010000000000003e050000300000000000483a00000000061e490b0000062800000100230108000000000000000400"
+ },
+ {
+  "row": 3798,
+  "ordinal": 41,
+  "ord_triplets": [
+   477,
+   0,
+   0,
+   379,
+   0,
+   0,
+   575,
+   0,
+   0,
+   3,
+   0,
+   0
+  ],
+  "cue_rows": [
+   379,
+   477,
+   575
+  ],
+  "cues": [
+   {
+    "row": 379,
+    "cue_id": "0xEA044747",
+    "dur_s": 71,
+    "loop_s": 9,
+    "flags": "0x100"
+   },
+   {
+    "row": 477,
+    "cue_id": "0x9E075387",
+    "dur_s": 71,
+    "loop_s": 9,
+    "flags": "0xB00"
+   },
+   {
+    "row": 575,
+    "cue_id": "0xF7E2BDC8",
+    "dur_s": 71,
+    "loop_s": 9,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   3,
+   0,
+   0
+  ],
+  "nameIndex": 2902,
+  "text_id": 2905,
+  "ref_a": 0,
+  "u16_16": 1343,
+  "u32_20": 48,
+  "u16_32": 7687,
+  "u16_38": 10502,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪La academia♪",
+  "nombre_en": "♪ The Academy",
+  "desc_es": "CD de música n.º 41. Con un reproductor, podrás<br>escuchar un tema grandioso.",
+  "desc_en": "Music CD #41. If you have a music player, you can<br>listen to a splendid tune.",
+  "fila_hex": "0000000000000000f4010000000000003f050000300000000000483a00000000071e560b0000062900000100230108000000000000000400"
+ },
+ {
+  "row": 3799,
+  "ordinal": 42,
+  "ord_triplets": [
+   480,
+   0,
+   0,
+   382,
+   0,
+   0,
+   578,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "cue_rows": [
+   382,
+   480,
+   578
+  ],
+  "cues": [
+   {
+    "row": 382,
+    "cue_id": "0x13CDACC9",
+    "dur_s": 141,
+    "loop_s": 14,
+    "flags": "0x100"
+   },
+   {
+    "row": 480,
+    "cue_id": "0x395C1709",
+    "dur_s": 141,
+    "loop_s": 14,
+    "flags": "0xB00"
+   },
+   {
+    "row": 578,
+    "cue_id": "0x9337814A",
+    "dur_s": 141,
+    "loop_s": 14,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   1,
+   0,
+   0
+  ],
+  "nameIndex": 2903,
+  "text_id": 2906,
+  "ref_a": 0,
+  "u16_16": 1344,
+  "u32_20": 48,
+  "u16_32": 7688,
+  "u16_38": 10758,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Área Cero♪",
+  "nombre_en": "♪ Area Zero",
+  "desc_es": "CD de música n.º 42. Con un reproductor, podrás<br>escuchar un tema con una atmósfera única.",
+  "desc_en": "Music CD #42. If you have a music player, you can<br>listen to a tune that feels special somehow.",
+  "fila_hex": "0000000000000000f40100000000000040050000300000000000483a00000000081e570b0000062a00000100230108000000000000000400"
+ },
+ {
+  "row": 3800,
+  "ordinal": 43,
+  "ord_triplets": [
+   478,
+   479,
+   0,
+   380,
+   381,
+   0,
+   576,
+   577,
+   0,
+   1028,
+   0,
+   0
+  ],
+  "cue_rows": [
+   380,
+   381,
+   478,
+   479,
+   576,
+   577
+  ],
+  "cues": [
+   {
+    "row": 380,
+    "cue_id": "0x7EE8FA08",
+    "dur_s": 128,
+    "loop_s": 8,
+    "flags": "0x100"
+   },
+   {
+    "row": 381,
+    "cue_id": "0x60C6C3A7",
+    "dur_s": 60,
+    "loop_s": 18,
+    "flags": "0x100"
+   },
+   {
+    "row": 478,
+    "cue_id": "0x6BB1B548",
+    "dur_s": 128,
+    "loop_s": 8,
+    "flags": "0xB00"
+   },
+   {
+    "row": 479,
+    "cue_id": "0xF2376FE7",
+    "dur_s": 60,
+    "loop_s": 18,
+    "flags": "0xB00"
+   },
+   {
+    "row": 576,
+    "cue_id": "0xC58D1F89",
+    "dur_s": 128,
+    "loop_s": 8,
+    "flags": "0xB00"
+   },
+   {
+    "row": 577,
+    "cue_id": "0x4C12DA28",
+    "dur_s": 60,
+    "loop_s": 18,
+    "flags": "0xB00"
+   }
+  ],
+  "tail": [
+   1028,
+   0,
+   0
+  ],
+  "nameIndex": 2904,
+  "text_id": 2907,
+  "ref_a": 0,
+  "u16_16": 1345,
+  "u32_20": 48,
+  "u16_32": 7689,
+  "u16_38": 11014,
+  "u8_42": 1,
+  "u8_43": 0,
+  "u8_44": 35,
+  "u8_45": 1,
+  "u8_46": 8,
+  "u8_47": 0,
+  "u32_48": 0,
+  "u8_52": 0,
+  "u8_53": 0,
+  "u8_54": 4,
+  "u8_55": 0,
+  "nombre_es": "♪Combate vs. Líderes - Paldea♪",
+  "nombre_en": "♪ Battle! (Gym Leader) 2",
+  "desc_es": "CD de música n.º 43. Con un reproductor, podrás<br>escuchar un tema que infunde valor.",
+  "desc_en": "Music CD #43. If you have a music player, you can<br>listen to a tune that fills you with courage!",
+  "fila_hex": "0000000000000000f40100000000000041050000300000000000483a00000000091e580b0000062b00000100230108000000000000000400"
+ }
+]

@@ -1,0 +1,70 @@
+entradas .fdata recorridas: 85189
+A) entradas con la fecha del bytecode: 36
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x7785de87 tipo=kidsobjdb bytes=1244 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0xd961ee6e tipo=kidsobjdb bytes=5384 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x932a5e5f tipo=kidsobjdb bytes=4296 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x8e041d69 tipo=kidsobjdb bytes=10336 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x608f7344 tipo=kidsobjdb bytes=2824 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x422b8674 tipo=kidsobjdb bytes=58024 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x89c2f3a0 tipo=kidsobjdb bytes=8412 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0xa19447f0 tipo=kidsobjdb bytes=5768 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0xc4453797 tipo=kidsobjdb bytes=6848 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x5cda3f36 tipo=kidsobjdb bytes=56876 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0xbbdd84f0 tipo=kidsobjdb bytes=15108 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x689ccf23 tipo=kidsobjdb bytes=17092 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0xb208025d tipo=kidsobjdb bytes=17092 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x544af65f tipo=kidsobjdb bytes=13232 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0xd601a84d tipo=kidsobjdb bytes=8576 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x68d9c686 tipo=kidsobjdb bytes=41972 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x2b99feff tipo=kidsobjdb bytes=15280 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x9e83735d tipo=kidsobjdb bytes=5904 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0xc64bc098 tipo=kidsobjdb bytes=12520 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0xf04e3499 tipo=kidsobjdb bytes=15936 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x4b13d561.fdata 0xd758b26f tipo=kidsobjdb bytes=17000 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x4b13d561.fdata 0x28029070 tipo=kidsobjdb bytes=17000 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x4b13d561.fdata 0x081fd658 tipo=kidsobjdb bytes=14804 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x4b13d561.fdata 0x4be065d8 tipo=kidsobjdb bytes=12928 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x52482d03.fdata 0x07d796a0 tipo=kidsobjdb bytes=13960 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x52482d03.fdata 0x34536b2c tipo=kidsobjdb bytes=328 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x52482d03.fdata 0xe81f5d01 tipo=kidsobjdb bytes=10496 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x52482d03.fdata 0xddd6dfdc tipo=kidsobjdb bytes=308 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x52482d03.fdata 0x43ca89a4 tipo=kidsobjdb bytes=440 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x52482d03.fdata 0x4e508572 tipo=kidsobjdb bytes=704 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x52482d03.fdata 0xe9505d7b tipo=kidsobjdb bytes=308 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x52482d03.fdata 0xdc3686cf tipo=kidsobjdb bytes=3232 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x52482d03.fdata 0x5f5f9ef1 tipo=kidsobjdb bytes=1508 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x52482d03.fdata 0x522b350b tipo=kidsobjdb bytes=308 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x52482d03.fdata 0x2f853901 tipo=kidsobjdb bytes=844 offset=125 len_previo=24
+   KIDS_PLATFORM_OUNCE/0x52482d03.fdata 0xb754f0ad tipo=kidsobjdb bytes=2200 offset=125 len_previo=24
+B) entradas con cadena itemcolor: 6
+   KIDS_PLATFORM_OUNCE/0x00011c54.fdata 0xbe5bf183 tipo=kscl offset=5906
+   KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x6d011726 tipo=kidsobjdb offset=41995
+   MountPoint_1/0x00176283.fdata 0xd0dd82e1 tipo=kscl offset=174
+   MountPoint_1/0x00176283.fdata 0x9ebdbde2 tipo=texinfo offset=13
+   MountPoint_3/0x00184b41.fdata 0x63fbda46 tipo=kscl offset=615
+   MountPoint_3/0x00184b41.fdata 0xbaa3f21b tipo=kscl offset=141
+C) u32 name_hash buscados:
+   0x63fbda46 (kscl itemcolor base (0x184b41)): 1 aciertos
+      KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x208be13a tipo=kidsobjdb offset=76432
+   0xbaa3f21b (kscl itemcolor (0x184b41)): 1 aciertos
+      KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x208be13a tipo=kidsobjdb offset=191696
+   0xd0dd82e1 (itemcolor (0x176283)): 1 aciertos
+      KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x208be13a tipo=kidsobjdb offset=301296
+   0x00184b41 (fichero 0x184b41): 37 aciertos
+      KIDS_PLATFORM_OUNCE/0x38f972af.fdata 0x4a802a42 tipo=g1s offset=3536638
+      KIDS_PLATFORM_OUNCE/0x38f972af.fdata 0x4041e0ff tipo=g1s offset=3143058
+      KIDS_PLATFORM_OUNCE/0x38f972af.fdata 0x3734ab1b tipo=g1s offset=211986
+      KIDS_PLATFORM_OUNCE/0x38f972af.fdata 0xf0d7fec1 tipo=g1s offset=322378
+      KIDS_PLATFORM_OUNCE/0x38f972af.fdata 0xbee7603c tipo=g1s offset=323054
+      KIDS_PLATFORM_OUNCE/0x38f972af.fdata 0xe9257075 tipo=g1s offset=316682
+      KIDS_PLATFORM_OUNCE/0x38f972af.fdata 0x3104f4b0 tipo=g1s offset=317634
+      KIDS_PLATFORM_OUNCE/0x38f972af.fdata 0x7bc37e83 tipo=g1s offset=313234
+      KIDS_PLATFORM_OUNCE/0x38f972af.fdata 0x7e1506e8 tipo=g1s offset=313906
+      KIDS_PLATFORM_OUNCE/0x38f972af.fdata 0xca7e894f tipo=g1s offset=307534
+   0x00176283 (fichero 0x176283): 0 aciertos
+D) kscl por fichero:
+   KIDS_PLATFORM_OUNCE/0x00011c54.fdata: 351
+   MountPoint_1/0x00176283.fdata: 5
+   MountPoint_2/0x0017d6e2.fdata: 5
+   MountPoint_3/0x00184b41.fdata: 13
+   total kscl con firma LCSK: 374

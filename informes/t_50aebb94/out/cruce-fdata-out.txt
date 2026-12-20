@@ -1,0 +1,13 @@
+contenedor: 70 entradas GT1G, 47 sha256 unicos, 1245 texturas
+  duplicados exactos dentro del contenedor: 2 grupos, 25 entradas
+  ejemplo: [[6218, 6226, 6227, 6228, 6229, 6230, 6231, 6232, 6233, 6236, 6239, 6240, 6241, 6242, 6250, 6251, 6252, 6253, 6254, 6255, 6256, 6257, 6258]] dims de esos: [('1x1', 23)]
+fdata: 16332 g1t, 16206 sha unicos, 0 texturas (mip0 distintos 15718) [33.1s]
+cruce fichero g1t entero: 0 de 70 entradas (47 sha unicos) en .fdata
+cruce textura mip0 (sha256): 396 de 1245
+  por dimension: [('1x1', 396)]
+  por formato: [('0x0b', 283), ('0x0d', 113)]
+  no-1x1 que coinciden: 0 []
+  texturas no-1x1 del contenedor: 819
+huellas (n_tex>=2) del contenedor: 35 distintas (38 entradas); compartidas con .fdata: 0
+huellas (n_tex==1) del contenedor: 5 distintas (32 entradas); compartidas: 2 -> [('0600', ((11, 1, 1, 1),), 25, 10), ('0600', ((13, 1, 1, 1),), 2, 251)]
+elapsed 55.5

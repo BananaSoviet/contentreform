@@ -1,0 +1,6 @@
+# cmd: PKP_ROMFS=C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs python3.11 pkp.py mod validate ejemplos/banco-lote-3.0.0
+# fecha UTC: 2026-12-19T22:42:33Z
+mod: banco-lote-3-0-0@0.1.0  (2 ediciones de bytes, 10 de texto, 0 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+resultado: OK (0 errores, 0 avisos)
+EXIT=0

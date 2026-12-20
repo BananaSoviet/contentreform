@@ -1,0 +1,71 @@
+tablas texinfo con item_NNNN: 4
+motor_asset_re\KIDS_PLATFORM_OUNCE\0x00011c54.fdata 0xb4b1fe49 idx 374 n=1333 items=1333 rango=6..4001 prev=0xa0ce9914 g1t
+   g1t prev: 0xa0ce9914 usize 8388684 csize 3336087
+motor_asset_re\KIDS_PLATFORM_OUNCE\MountPoint_1\0x00176283.fdata 0xc8d83a39 idx 14 n=14 items=14 rango=422..2593 prev=0x35d04d04 g1t
+   g1t prev: 0x35d04d04 usize 196684 csize 35654
+motor_asset_re\KIDS_PLATFORM_OUNCE\MountPoint_2\0x0017d6e2.fdata 0x51087a18 idx 18 n=272 items=272 rango=435..3750 prev=0x26a15463 g1t
+   g1t prev: 0x26a15463 usize 2097204 csize 678263
+motor_asset_re\KIDS_PLATFORM_OUNCE\MountPoint_3\0x00184b41.fdata 0xd938b9f7 idx 28 n=194 items=194 rango=49..4799 prev=0x17725bc2 g1t
+   g1t prev: 0x17725bc2 usize 2621516 csize 448353
+item_NNNN distintos: 1804
+primeros: [6, 7, 8, 14, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35] ... [3969, 3976, 3984, 3985, 3994, 3997, 3998, 3999, 4001, 4799]
+
+Discos: fila, ord, +16, sprite item_<+16>?
+fila 2279 ord 55 +16=2280 item_2280=False +32=7690
+fila 2280 ord 56 +16=2281 item_2281=False +32=7691
+fila 2281 ord 57 +16=2282 item_2282=False +32=7692
+fila 2282 ord 58 +16=2283 item_2283=False +32=7693
+fila 2283 ord 59 +16=2284 item_2284=False +32=7694
+fila 2284 ord 60 +16=2285 item_2285=False +32=7695
+fila 2285 ord 61 +16=2286 item_2286=False +32=7696
+fila 2286 ord 62 +16=2287 item_2287=False +32=7697
+fila 2287 ord 63 +16=2288 item_2288=False +32=7698
+fila 2288 ord 64 +16=2289 item_2289=False +32=7699
+fila 2595 ord 70 +16=2595 item_2595=False +32=7700
+fila 2596 ord 71 +16=2596 item_2596=False +32=7701
+fila 2597 ord 72 +16=2597 item_2597=False +32=7702
+fila 2598 ord 73 +16=2598 item_2598=False +32=7703
+fila 2599 ord 74 +16=2599 item_2599=False +32=7704
+fila 3751 ord  1 +16=1303 item_1303=False +32=7647
+fila 3752 ord  2 +16=1304 item_1304=False +32=7648
+fila 3753 ord  3 +16=1305 item_1305=False +32=7649
+fila 3754 ord  4 +16=1306 item_1306=False +32=7650
+fila 3755 ord  5 +16=1307 item_1307=False +32=7651
+fila 3756 ord  6 +16=1308 item_1308=False +32=7652
+fila 3757 ord  7 +16=1309 item_1309=False +32=7653
+fila 3758 ord  8 +16=1310 item_1310=False +32=7654
+fila 3759 ord  9 +16=1311 item_1311=False +32=7655
+fila 3760 ord 10 +16=1312 item_1312=False +32=7656
+fila 3761 ord 11 +16=1313 item_1313=False +32=7657
+fila 3762 ord 12 +16=1314 item_1314=False +32=7658
+fila 3763 ord 13 +16=1315 item_1315=False +32=7659
+fila 3764 ord 14 +16=1316 item_1316=False +32=7660
+fila 3765 ord 15 +16=1317 item_1317=False +32=7661
+fila 3766 ord 16 +16=1318 item_1318=False +32=7662
+fila 3767 ord 17 +16=1319 item_1319=False +32=7663
+fila 3768 ord 18 +16=1320 item_1320=False +32=7664
+fila 3769 ord 19 +16=1321 item_1321=False +32=7665
+fila 3770 ord 20 +16=1322 item_1322=False +32=7666
+fila 3771 ord 21 +16=1323 item_1323=False +32=7667
+fila 3772 ord 22 +16=1324 item_1324=False +32=7668
+fila 3773 ord 23 +16=1325 item_1325=False +32=7669
+fila 3774 ord 24 +16=1326 item_1326=False +32=7670
+fila 3775 ord 25 +16=1327 item_1327=False +32=7671
+fila 3776 ord 26 +16=1328 item_1328=False +32=7672
+fila 3777 ord 27 +16=1329 item_1329=False +32=7673
+fila 3778 ord 28 +16=1330 item_1330=False +32=7674
+fila 3779 ord 29 +16=1331 item_1331=False +32=7675
+fila 3780 ord 30 +16=1332 item_1332=False +32=7676
+fila 3781 ord 31 +16=1333 item_1333=False +32=7677
+fila 3782 ord 32 +16=1334 item_1334=False +32=7678
+fila 3783 ord 33 +16=1335 item_1335=False +32=7679
+fila 3784 ord 34 +16=1336 item_1336=False +32=7680
+fila 3785 ord 35 +16=1337 item_1337=False +32=7681
+fila 3786 ord 36 +16=1338 item_1338=False +32=7682
+fila 3787 ord 37 +16=1339 item_1339=False +32=7683
+fila 3788 ord 38 +16=1340 item_1340=False +32=7684
+fila 3789 ord 39 +16=1341 item_1341=False +32=7685
+fila 3790 ord 40 +16=1342 item_1342=False +32=7686
+fila 3798 ord 41 +16=1343 item_1343=False +32=7687
+fila 3799 ord 42 +16=1344 item_1344=False +32=7688
+fila 3800 ord 43 +16=1345 item_1345=False +32=7689

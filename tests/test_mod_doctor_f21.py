@@ -154,3 +154,86 @@ def test_9_paquete_ilegible_es_fallo_y_no_traza(tmp_path, capsys):
     assert "FALLO doctor.paquete" in salida
     assert "sin-manifiesto" in salida
     assert "Traceback" not in salida
+# --- celdas type="bytes" (t_edd0e5f8) ---------------------------------------
+
+BYTES_EDITS = """
+[[edits]]
+table = {table}
+row = {fila}
+offset = {offset}
+type = "bytes"
+expect = "{expect}"
+value = "{value}"
+why = "celda bytes de prueba"
+confidence = "verified"
+"""
+
+H0 = os.path.join("build", "guion-h0-disco-3.0.0")
+
+
+def bytes_edits(fila=0, offset=0, expect="00000000", value="deadbeef"):
+    return BYTES_EDITS.format(table=TABLE, fila=fila, offset=offset,
+                              expect=expect, value=value)
+
+
+def test_10_celda_bytes_valida_la_aceptan_doctor_y_validate(tmp_path, capsys):
+    paquete(tmp_path, "m7-bytes", "bytes valido", bytes_edits())
+    assert main(["mod", "doctor", str(tmp_path / "m7-bytes")]) == 0
+    salida = capsys.readouterr().out
+    assert "tipo no admitido" not in salida
+    assert "FALLO" not in salida
+    assert "resultado: sano" in salida
+
+    assert main(["mod", "validate", str(tmp_path / "m7-bytes"), "--no-container"]) == 0
+    salida = capsys.readouterr().out
+    assert "resultado: OK" in salida
+
+
+def test_11_celda_bytes_que_cruza_el_stride_se_rechaza(tmp_path, capsys):
+    paquete(tmp_path, "m7-bytes-mal", "bytes cruza stride",
+            bytes_edits(offset=STRIDE - 2, expect="0000", value="deadbeef"))
+    assert main(["mod", "doctor", str(tmp_path / "m7-bytes-mal")]) == 1
+    salida = capsys.readouterr().out
+    assert f"#{TABLE} fila 0 +{STRIDE - 2} bytes" in salida
+    assert "cruza el stride de %d B" % STRIDE in salida
+    assert "tipo no admitido" not in salida
+
+
+def test_12_bytes_con_hex_invalido_se_rechaza_con_error_claro(tmp_path, capsys,
+                                                              monkeypatch):
+    ruta = paquete(tmp_path, "m7-hex", "hex malo", bytes_edits(value="zzzz"))
+    # validate: el validador del manifiesto lo rechaza y dice hex.
+    assert main(["mod", "validate", str(ruta), "--no-container"]) == 1
+    salida = capsys.readouterr().out
+    assert "hex valido" in salida and "zzzz" in salida
+
+    # doctor: si una celda bytes llega con hex invalido, error claro y no
+    # "tipo no admitido".
+    from types import SimpleNamespace
+    from pokopia.mod import f21_validate
+
+    class _Mod:
+        name = "m7-hex"
+        doc = {}
+        edits = [SimpleNamespace(
+            table=TABLE, row=0, offset=0, type="bytes", value="zzzz",
+            origin="edits", index=0,
+            where=lambda: "edits[0] #%d fila 0 +0 bytes" % TABLE)]
+
+    monkeypatch.setattr(f21_validate.Origen, "leer_manifest", lambda self: _Mod())
+    informe = f21_validate.doctor_paquetes([str(ruta)], dump=None)
+    assert informe["ok"] is False
+    detalles = " ".join(c["detail"] for c in informe["checks"])
+    assert "hex valido" in detalles
+    assert "tipo no admitido" not in detalles
+
+
+@pytest.mark.skipif(not (os.path.isdir(H0) and _B.name == "3.0.0"),
+                    reason="sin build/guion-h0-disco-3.0.0 o base activa distinta de 3.0.0")
+def test_13_doctor_acepta_el_paquete_h0_sin_tipo_no_admitido(capsys):
+    assert main(["mod", "doctor", H0]) == 0
+    salida = capsys.readouterr().out
+    assert "tipo no admitido" not in salida
+    assert "FALLO" not in salida
+    assert "celda.guion-h0-disco" not in salida
+    assert "resultado: sano con avisos (0 fallo(s), 1 aviso(s))" in salida

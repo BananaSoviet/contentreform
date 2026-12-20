@@ -1,0 +1,27 @@
+origen : C:\games\switch2\Recompia-0.25.5\nup_dump\base\exefs\main
+tamano : 30244222 B
+md5     : daa7f2edaf33ff5a064f20d9cf151dd4
+flags   : 0x003f  comprimido text/rodata/data = [True, True, True]
+build id: 24b7f2793553d9d274609fdd0db4b90f032c50db000000000000000000000000
+
+seg    dir. base    tamano        comprimido   offset fichero
+text   0x0000000000    42530304 B    23895573 B   0x0000010a
+rodata 0x0002890000    11550660 B     5574201 B   0x016c9f1f
+data   0x0003394000     2852128 B      774182 B   0x01c1ad58
+
+text      42530304 B  sha256 5cd0784f7902ff14  cabecera OK  (escrito)
+rodata    11550660 B  sha256 348ed92dba80d47f  cabecera OK  (escrito)
+data       2852128 B  sha256 cb3164182c736cae  cabecera OK  (escrito)
+
+json: C:/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-mods/workspaces/t_e9df3c44/build/t_e9df3c44\nso\segmentos.json
+total: 1.40 s
+is_hold_skill_wheel            text=-1 rodata=638908 data=-1
+m_PokemonSkill                 text=-1 rodata=349764 data=-1
+m_pokeSkillHistory             text=-1 rodata=702963 data=-1
+m_pokeSkillWheelHistory        text=-1 rodata=257976 data=-1
+speciality_id                  text=-1 rodata=409053 data=-1
+speciality_stain_parts         text=-1 rodata=481363 data=-1
+speciality_stain_cube          text=-1 rodata=710760 data=-1
+m_sSpecialtyWorkFlag           text=-1 rodata=349779 data=-1
+m_sTownNpcForceSpecialtyWork   text=-1 rodata=294510 data=-1
+m_StorySkitTalkMenu            text=-1 rodata=367508 data=-1

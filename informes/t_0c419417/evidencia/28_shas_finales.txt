@@ -1,0 +1,16 @@
+== shas finales ronda 2b (2026-12-20 05:20)
+60a4994bb4ac7f4c688d135a93400b68f6c9efac34d8a8ee8495611172d8cd08 *build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+7b4c16e39d0944fa137484df3141467eb1125a960758fc6749b7044e66b2cd89 *build/banco-unico-3.0.0/mod.toml
+2e66a3d39b5ec070407bd5cffddb58470e2082a81db3db0ff02f829fa262cb8c *docs/GUION-BANCO-UNICO-3.0.0.md
+63a1d7b1fc350ce8ac1b0f61ff3b99cfc67857ad1fa76271963335f89402561f *informes/t_0c419417/INFORME.md
+ce89c4f0a7c2e90531b07e431499a7d5ef05f063b7dece11da5f9b88f0300e6d *pokopia/mod/overlay.py
+9e5232ac9bd9fd7315cbbe9010ef619c10490a73023cdf09bdf70f9f5a876675 *tests/test_mod_zip_sin_zip64.py
+2864251727 build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+27218 docs/GUION-BANCO-UNICO-3.0.0.md
+18931 informes/t_0c419417/INFORME.md
+-- overlay.py vs HEAD:
+ pokopia/mod/overlay.py | 24 +++++++++++++++++++++++-
+ 1 file changed, 23 insertions(+), 1 deletion(-)
+-- tests:
+...............                                                          [100%]
+15 passed in 0.86s

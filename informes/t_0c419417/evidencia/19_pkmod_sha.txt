@@ -1,0 +1,1 @@
+60a4994bb4ac7f4c688d135a93400b68f6c9efac34d8a8ee8495611172d8cd08 *build/pkmod/banco-unico-3-0-0-0.1.0.pkmod

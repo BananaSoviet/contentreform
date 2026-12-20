@@ -1,0 +1,800 @@
+# Censo de la base 3.0.0 — contenedor KTGL, 31 `.fdata`, formatos `.g1t` y textos
+
+**Fecha de la medición:** 19-dic-2026 [P: date, 2026-12-19]  
+**Tarjeta:** `t_377ee5d4` (perfil `worker`)  
+**Kit:** `contentreform-kit`, rama `master`, HEAD `ae968ef134e032ae1ef0ecc53443b0119aea2764`; el árbol tenía `M ESTADO.md` y `M docs/PRUEBAS-DE-EDU.md` antes de empezar y no se tocaron.  
+**Dump, solo lectura:** `<romfs>` (romfs del dump de la base 3.0.0; ruta local y salidas en `informes/t_377ee5d4/LEEME.md`). No se escribió nada en el dump.  
+**Ficheros del contenedor:** `LD_C0_R.BIN` 281.570.304 B md5 `13b92e73cb22de116762d9a838a7e4a3`; `LI_C0_R.IDX` 412.704 B md5 `4b20a3165d10e7eb672d527754a5e328` [P: pkp info, 2026-12-19]  
+**Referencia histórica:** `pokopia-tools/docs/CENSO-ENCHUFES.md` (censo de 2.0.1a, 22-nov-2026). Este documento lo sustituye como referencia del kit para 3.0.0 y cita aquel como histórico.  
+**Sellos:** cada tabla lleva su orden en la columna `Sello` y cada cifra del texto lleva `[P: <orden>, fecha]`; las órdenes y las salidas literales completas están en `informes/t_377ee5d4/`.  
+**Sin assets:** este censo solo contiene cifras, hashes, offsets y magics de 4–8 bytes; no se copia texto del juego. Las salidas literales se muestran con la ruta local del dump sustituida por `<romfs>`.  
+
+## 0. Método, definiciones y cifras zanjadas (vigentes del §0 histórico)
+
+La medición es de solo lectura: se lee el índice `LI_C0_R.IDX` con `pokopia.container.ktgl`, se descomprimen las entradas en memoria y se descartan; no se escribe en el dump ni se modifica el kit. Los scripts propios están en `informes/t_377ee5d4/` y las salidas literales completas se conservan allí.
+
+Órdenes (el valor de `PKP_ROMFS` es el romfs del dump; aquí va como `<romfs>`):
+```
+export PKP_ROMFS=<romfs>
+cd contentreform-kit
+python pkp.py info
+python pkp.py fdata stat <romfs>
+python pkp.py tex stat <romfs>
+python informes/t_377ee5d4/probe_container.py
+python informes/t_377ee5d4/probe_fdata.py
+python informes/t_377ee5d4/probe_g1t.py
+python informes/t_377ee5d4/probe_text2.py
+python informes/t_377ee5d4/probe_misc.py
+python informes/t_377ee5d4/probe_container_g1t.py
+```
+
+Definiciones usadas en todo el documento:
+
+- **Vacía**: se dan las dos definiciones, porque no coinciden: `raw_size=0` (payload lógico vacío) y `packed_size=0` (sin bytes en el contenedor). `pkp.py info` imprime la de `packed_size=0` [P: pkp info, 2026-12-19].
+- **`raw_size` / `packed_size`**: bytes del payload sin comprimir / bytes ocupados por la entrada en el `BIN` comprimido; `BIN` incluye la alineación de bloques; `IDX` es el índice de 32 B por entrada.
+- **Bytes de texto** de las tablas: `sin NUL` = suma de `len(s)` de las cadenas no vacías; `con NUL` = suma de `len(s)+1` de todos los slots (incluidos los vacíos). Para nombres, `con NUL` coincide exactamente con el pool; para descripciones el pool tiene 45 B de cola tras el último NUL.
+- **Entrada `.fdata` sin comprimir**: `compressed_size == uncompressed_size` (columna `es_comprimido=0` del CSV). En el CSV `tamano` es `entry_size` (cabecera 0x30 + metadata + `comprimido`), `comprimido` es `compressed_size` y `sin_comprimir` es `uncompressed_size`; `bytes_comprimidos` del resumen suma `compressed_size` y no incluye cabeceras ni alineación (por eso 5.307.279.582 B frente a 5.314.164.133 B de ficheros).
+- **Formatos `.g1t` escribibles**: se dan dos medidas: `textures.encodable(code)` (lo que enseña `pkp tex stat` como «escribible») y pertenencia a `textures.ENCODABLE_BC` (solo los BC que re-codifica `etcpak`); los formatos crudos se escriben por otras ramas de `textures.encode_rgba` y BC6H (`0x65`) por `textures_bc6h` (módulo opcional).
+- **Marcas**: `MEDIDO` es lo que se ha leído con orden y salida literal; `NEGATIVA ACOTADA` es un recuento 0 comprobado; `SIN MEDIR` no se usa en este documento. Las filas `SIN MEDIR` de runtime/banco del censo histórico quedan excluidas por la tarjeta.
+
+Cifras zanjadas en 3.0.0 (las comparables del §0; las de 2.0.1a viven en el histórico):
+
+| Magnitud | Valor medido en 3.0.0 | Orden | Sello |
+|---|---|---|---|
+| Entradas del índice KTGL | 12.897 = 4.430 flag 0 + 8.467 flag 1 | `pkp.py info`; `probe_container.py` | [P: pkp info/container, 2026-12-19] |
+| Vacías por `raw_size=0` | 2.390 | `probe_container.py` | [P: probe_container.py, 2026-12-19] |
+| Vacías por `packed_size=0` | 2.389 (la cifra que imprime `pkp info` como «vacias») | `pkp.py info`; `probe_container.py` | [P: pkp info, 2026-12-19] |
+| Vacías por ambas definiciones | 2.389; `raw_size=0` y `packed_size>0`: 1 entrada (#12188: packed 128 B, flag 1); `packed_size=0` con `raw_size>0`: 0 | `probe_container.py` | [P: probe_container.py, 2026-12-19] |
+| Payload del contenedor | `raw_size` 602.619.398 B; `packed_size` 280.756.204 B; `BIN` 281.570.304 B; `IDX` 412.704 B; 9.351 bloques comprimidos + 20 crudos; 0 errores | `pkp.py info`; `probe_container.py` | [P: pkp info/container, 2026-12-19] |
+| Tablas de texto con esquema de pool 8 B (todo el contenedor) | 2.693 tablas; 694.912 registros; 298.668 cadenas no vacías; 36.131.019 B sin NUL / 36.825.931 B con NUL | `probe_misc.py` | [P: probe_misc.py, 2026-12-19] |
+| Inventario `.fdata` | 31 ficheros; 85.189 entradas; 5.314.164.133 B de ficheros; 17.278.584.661 B sin comprimir; 5.307.279.582 B comprimidos; 25 tipos; 143 entradas sin comprimir | `pkp.py fdata stat`; `probe_fdata.py` | [P: pkp fdata stat, 2026-12-19] |
+| Blobs del contenedor ≥604 B | 6.836 entradas; 602.161.266 B (de 602.619.398 B de `raw_size` total) | `probe_misc.py` | [P: probe_misc.py, 2026-12-19] |
+
+Filas del §0 histórico que **no** se reproducen aquí: las que dependen de la semántica de tablas cuyo id o geometría cambió en 3.0.0 (colocación, caja comunal, discos), las del save congelado de 2.0.1a y las de inventario de piezas/verdad de especialidades sobre el corpus antiguo; quedan como histórico 2.0.1a en `CENSO-ENCHUFES.md`. Las filas `SIN MEDIR` de runtime/banco quedan excluidas por instrucción de la tarjeta. No se inventa su equivalente 3.0.0: haría falta una tarjeta de interpretación de esas tablas.
+
+## 1. Contenedor KTGL (12.897 entradas)
+
+Salida literal de `pkp.py info` (cabecera y resumen):
+
+```
+contenedor : <romfs>
+base       : 3.0.0
+  LD_C0_R.BIN  281570304 B  md5 13b92e73cb22de116762d9a838a7e4a3
+  LI_C0_R.IDX  412704 B  md5 4b20a3165d10e7eb672d527754a5e328
+entradas   : 12897   flags {'0': 4430, '1': 8467}   vacias 2389
+payload    : 602619398 B descomprimidos en 280756204 B empaquetados
+bloques    : 9351 comprimidos, 20 crudos
+problemas  : 0
+```
+
+Salida literal del resumen de `probe_container.py` (el volcado íntegro de las 12.869 no identificadas está en `informes/t_377ee5d4/container-out.txt` y en `no-identificadas-3.0.0.txt`):
+
+```
+entradas 12897 bin 281570304 md5idx pokopia.container.ktgl
+base 3.0.0
+== summary ==
+entries = 12897
+registry_specs = 28
+known_ids_present = 28
+known_ok = 27
+known_fail = [(46, 'fail: #46: count del header 255 != 256 declarado', 255, 0, 1088)]
+known_bytes = 6022944
+unknown_entries = 12869
+unknown_nonempty = 10479
+unknown_empty = 2390
+unknown_bytes = 596596454
+unknown_nonempty_bytes = 596596454
+```
+
+```
+unpack errors 0 elapsed 1.5
+stats {"blocks_comp": 9351, "block_sizes": {"65536": 8680, "524288": 656, "131072": 35}, "raw_entries": 2441, "blocks_raw": 20}
+```
+
+Resumen medido [P: probe_container.py, 2026-12-19]:
+
+| Campo | Valor | Orden | Sello |
+|---|---|---|---|
+| Entradas | 12.897 | `pkp.py info` / `probe_container.py` | [P: pkp info, 2026-12-19] |
+| Flags | flag 0: 4.430; flag 1: 8.467 | `probe_container.py` | [P: probe_container.py, 2026-12-19] |
+| Vacías `raw_size=0` | 2.390 | `probe_container.py` | [P: probe_container.py, 2026-12-19] |
+| Vacías `packed_size=0` | 2.389 | `pkp.py info` / `probe_container.py` | [P: pkp info, 2026-12-19] |
+| Vacías ambas | 2.389 | `probe_container.py` | [P: probe_container.py, 2026-12-19] |
+| `raw_size=0` y `packed_size>0` | [12188, 128, 1] (id #12188: packed 128 B, flag 1) | `probe_container.py` | [P: probe_container.py, 2026-12-19] |
+| `packed_size=0` y `raw_size>0` | 0 | `probe_container.py` | [P: probe_container.py, 2026-12-19] |
+| Total `raw_size` | 602.619.398 B | `probe_container.py` | [P: probe_container.py, 2026-12-19] |
+| Total `packed_size` | 280.756.204 B | `probe_container.py` | [P: probe_container.py, 2026-12-19] |
+| `LD_C0_R.BIN` / `LI_C0_R.IDX` | 281.570.304 B / 412.704 B | `pkp.py info` | [P: pkp info, 2026-12-19] |
+| Bloques y errores de descompresión | comprimidos 9.351 (tamaños {'65536': 8680, '524288': 656, '131072': 35}), crudos 20, errores 0 | `probe_container.py` | [P: probe_container.py, 2026-12-19] |
+
+### 1.1 Tablas identificadas por `registry.known('3.0.0')`
+
+Hay 28 especificaciones: 10 de registros (`inference`) y 18 de texto (`verified`: 9 de nombres y 9 de descripciones). **28/28 ids existen**; 27/28 pasan `check_header` estricto y #46 falla por el u32 de +0 (255 frente a 256 declarado; su payload mide 1.088 B = 64+256×4). Además, la geometría que `registry` declara para **las 9 descripciones es incorrecta** (ver §4): la medición da stride 8 y pool en 32.064 B, no stride 32 y pool en 128.064 B. [P: probe_container.py, 2026-12-19]
+
+| id | kind | confianza | geometría/rango | bytes raw | count/version +0/+4 | check_header | Sello |
+|---|---|---|---|---|---|---|---|
+| 40 | records | inference | 64+256*4 | 1.088 | 256 / ? | ok | [P: probe_container.py, 2026-12-19] |
+| 41 | records | inference | 64+32*16 | 576 | 32 / ? | ok | [P: probe_container.py, 2026-12-19] |
+| 42 | records | inference | 64+256*4 | 1.088 | 256 / ? | ok | [P: probe_container.py, 2026-12-19] |
+| 43 | records | inference | 64+64*4 | 320 | 64 / ? | ok | [P: probe_container.py, 2026-12-19] |
+| 44 | records | inference | 64+4096*84 | 344.128 | 4.096 / ? | ok | [P: probe_container.py, 2026-12-19] |
+| 45 | records | inference | 64+4096*16 | 65.600 | 4.096 / 3 | ok | [P: probe_container.py, 2026-12-19] |
+| 46 | records | inference | 64+256*4 | 1.088 | 256 / ? | fail: #46: count del header 255 != 256 declarado | [P: probe_container.py, 2026-12-19] |
+| 47 | records | inference | 64+4096*8 | 32.832 | 4.096 / ? | ok | [P: probe_container.py, 2026-12-19] |
+| 48 | records | inference | 64+4096*100 | 409.664 | 4.096 / ? | ok | [P: probe_container.py, 2026-12-19] |
+| 1097 | records | inference | 64+6000*56 | 336.064 | 6.000 / 3 | ok | [P: probe_container.py, 2026-12-19] |
+| 4905 | text | verified | medido: 64+4000*8+pool@32064 (registry declara 64+4000*32+pool@128064) | 282.728 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4906 | text | verified | medido: 64+4000*8+pool@32064 (registry declara 64+4000*32+pool@128064) | 184.880 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4907 | text | verified | medido: 64+4000*8+pool@32064 (registry declara 64+4000*32+pool@128064) | 200.392 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4908 | text | verified | medido: 64+4000*8+pool@32064 (registry declara 64+4000*32+pool@128064) | 190.920 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4909 | text | verified | medido: 64+4000*8+pool@32064 (registry declara 64+4000*32+pool@128064) | 198.128 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4910 | text | verified | medido: 64+4000*8+pool@32064 (registry declara 64+4000*32+pool@128064) | 193.248 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4911 | text | verified | medido: 64+4000*8+pool@32064 (registry declara 64+4000*32+pool@128064) | 168.960 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4912 | text | verified | medido: 64+4000*8+pool@32064 (registry declara 64+4000*32+pool@128064) | 189.088 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4913 | text | verified | medido: 64+4000*8+pool@32064 (registry declara 64+4000*32+pool@128064) | 163.536 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4914 | text | verified | 64+4000*32+pool@128070 | 219.848 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4915 | text | verified | 64+4000*32+pool@128070 | 354.104 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4916 | text | verified | 64+4000*32+pool@128070 | 358.336 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4917 | text | verified | 64+4000*32+pool@128070 | 359.920 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4918 | text | verified | 64+4000*32+pool@128070 | 456.136 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4919 | text | verified | 64+4000*32+pool@128070 | 356.232 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4920 | text | verified | 64+4000*32+pool@128070 | 308.160 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4921 | text | verified | 64+4000*32+pool@128070 | 339.296 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+| 4922 | text | verified | 64+4000*32+pool@128070 | 306.584 | 4.000 / 2 | ok | [P: probe_container.py, 2026-12-19] |
+
+### 1.2 Entradas no identificadas por el registro
+
+`registry` solo conoce 28 tablas; las demás (12.869 entradas) no tienen spec en el kit. [P: probe_container.py, 2026-12-19]
+
+| Bloque | Valor 3.0.0 | Sello |
+|---|---|---|
+| Entradas sin spec | 12.869 de 12.897 (99,78 % de las entradas) | [P: probe_container.py, 2026-12-19] |
+| — no vacías | 10.479 entradas; 596.596.454 B raw; 279.463.532 B packed (99,00 % de los bytes raw del contenedor) | [P: probe_container.py, 2026-12-19] |
+| — vacías | 2.390 entradas | [P: probe_container.py, 2026-12-19] |
+| — identificadas (28 ids) | 28 entradas; 6.022.944 B raw; 1.292.672 B packed (1,00 % de los bytes raw) | [P: probe_container.py, 2026-12-19] |
+
+Top 20 de las no identificadas por bytes `raw_size` (lista completa con las 12.869 en `informes/t_377ee5d4/no-identificadas-3.0.0.txt`; top 100 en `no-identificadas-top-bytes-3.0.0.txt`):
+
+| id | bytes raw | bytes packed | flag | primeros bytes / magic | Sello |
+|---|---|---|---|---|---|
+| 6182 | 48.768.688 | 16.965.248 | 1 | 'GT1G0600' | [P: probe_container.py, 2026-12-19] |
+| 6179 | 34.480.304 | 10.131.456 | 1 | 'GT1G0600' | [P: probe_container.py, 2026-12-19] |
+| 6180 | 32.393.392 | 12.834.816 | 1 | 'GT1G0600' | [P: probe_container.py, 2026-12-19] |
+| 6190 | 32.047.696 | 9.942.912 | 1 | 'GT1G0600' | [P: probe_container.py, 2026-12-19] |
+| 6187 | 26.114.128 | 5.210.368 | 1 | 'GT1G0600' | [P: probe_container.py, 2026-12-19] |
+| 6188 | 25.071.184 | 7.927.296 | 1 | 'GT1G0600' | [P: probe_container.py, 2026-12-19] |
+| 12892 | 15.134.496 | 15.134.496 | 0 | hex:01000000e3dd1c00 | [P: probe_container.py, 2026-12-19] |
+| 12889 | 14.931.584 | 14.931.584 | 0 | hex:01000000cf7a1c00 | [P: probe_container.py, 2026-12-19] |
+| 12886 | 14.800.736 | 14.800.736 | 0 | hex:01000000eb3a1c00 | [P: probe_container.py, 2026-12-19] |
+| 12884 | 14.740.984 | 14.740.984 | 0 | hex:01000000be1d1c00 | [P: probe_container.py, 2026-12-19] |
+| 12883 | 14.726.648 | 14.726.648 | 0 | hex:01000000be161c00 | [P: probe_container.py, 2026-12-19] |
+| 12888 | 14.513.040 | 14.513.040 | 0 | hex:0100000071ae1b00 | [P: probe_container.py, 2026-12-19] |
+| 12879 | 14.502.648 | 14.502.648 | 0 | hex:010000005ea91b00 | [P: probe_container.py, 2026-12-19] |
+| 12882 | 14.502.648 | 14.502.648 | 0 | hex:010000005ea91b00 | [P: probe_container.py, 2026-12-19] |
+| 12885 | 14.492.976 | 14.492.976 | 0 | hex:01000000a5a41b00 | [P: probe_container.py, 2026-12-19] |
+| 12878 | 14.484.512 | 14.484.512 | 0 | hex:0100000083a01b00 | [P: probe_container.py, 2026-12-19] |
+| 12891 | 14.268.664 | 14.268.664 | 0 | hex:010000001e371b00 | [P: probe_container.py, 2026-12-19] |
+| 6186 | 12.535.344 | 3.330.688 | 1 | 'GT1G0600' | [P: probe_container.py, 2026-12-19] |
+| 6225 | 11.844.424 | 2.226.688 | 1 | 'GT1G0600' | [P: probe_container.py, 2026-12-19] |
+| 6222 | 10.097.480 | 1.759.488 | 1 | 'GT1G0600' | [P: probe_container.py, 2026-12-19] |
+
+Grupos de primeras 4 bytes (magics imprimibles o prefijo hex) por bytes entre las no identificadas no vacías; top 15 [P: probe_container.py, 2026-12-19]:
+
+| prefijo/magic | entradas | bytes raw | % de bytes no identificados | Sello |
+|---|---|---|---|---|
+| GT1G | 70 | 314.713.120 | 52,75 % | [P: probe_container.py, 2026-12-19] |
+| hex:01000000 | 678 | 161.325.742 | 27,04 % | [P: probe_container.py, 2026-12-19] |
+| hex:06000000 | 560 | 23.445.404 | 3,93 % | [P: probe_container.py, 2026-12-19] |
+| hex:e8030000 | 375 | 18.434.064 | 3,09 % | [P: probe_container.py, 2026-12-19] |
+| hex:80800100 | 12 | 4.915.224 | 0,82 % | [P: probe_container.py, 2026-12-19] |
+| hex:00000000 | 1.132 | 3.044.326 | 0,51 % | [P: probe_container.py, 2026-12-19] |
+| hex:87010000 | 32 | 2.552.464 | 0,43 % | [P: probe_container.py, 2026-12-19] |
+| 3SPK | 1 | 2.050.432 | 0,34 % | [P: probe_container.py, 2026-12-19] |
+| hex:5a000000 | 1 | 1.869.324 | 0,31 % | [P: probe_container.py, 2026-12-19] |
+| hex:21000000 | 856 | 1.834.644 | 0,31 % | [P: probe_container.py, 2026-12-19] |
+| hex:91010000 | 125 | 1.803.440 | 0,30 % | [P: probe_container.py, 2026-12-19] |
+| hex:33000000 | 774 | 1.764.146 | 0,30 % | [P: probe_container.py, 2026-12-19] |
+| hex:00040000 | 73 | 1.326.936 | 0,22 % | [P: probe_container.py, 2026-12-19] |
+| hex:17000000 | 31 | 1.223.498 | 0,21 % | [P: probe_container.py, 2026-12-19] |
+| hex:c9000000 | 212 | 1.105.160 | 0,19 % | [P: probe_container.py, 2026-12-19] |
+
+Nota medida: las 70 entradas no identificadas con magic `GT1G` (314.713.120 B) parsean **70/70** con `pokopia.g1t.parse` (0 fallos) y dan **1.245 texturas** [P: probe_unknown_g1t.py, 2026-12-19]; no están declaradas en `registry`, pero su formato `.g1t` sí se lee. Se cuentan aparte en §3 (columna «contenedor GT1G»).
+
+## 2. Los 31 `.fdata`
+
+Salida literal de `pkp.py fdata stat` (romfs sustituido por `<romfs>`):
+
+```
+romfs     : <romfs>
+ficheros  : 31 .fdata, 5314164133 B
+entradas  : 85189
+  tipo         type_ktid   entradas    comprim.  B sin comprimir
+  g1s          0x7bcd279f     26161       26161       8486878136
+  g1a          0x6fa91671     18114       18114        726269472
+  g1t          0xafbec60c     16332       16332       7020638060
+  ktid         0x8e39aa37      6297        6257           394400
+  kidsobjdb    0x20a6a0bb      4894        4894        214592600
+  texinfo      0xf20de437      4751        4751          1071692
+  g1m          0x563bdef1      3633        3633        359024436
+  mtl          0xb340861a      1777        1749            78176
+  g1e          0xb097d41f      1294        1294         22859700
+  oid          0x1ab40ae8       642         635           542508
+  srsa         0xbbd39f2d       430         430        221387920
+  grp          0x56efe45c       390         322            45248
+  kscl         0x5599aa51       374         374          3909973
+  kts          0xed410290        42          42             4056
+  kidsrender   0xb1630f51        18          18           896140
+  sid          0x133d2c3b        17          17          3559668
+  g1n          0x786dcd84         6           6        211365748
+  efpl         0xd7f47fb1         5           5           379688
+  rigbin       0x27bc54b7         3           3               80
+  g1em         0x4d0102ac         2           2          4584632
+  g1co         0x54738c76         2           2            78672
+  swg          0x5c3e543c         2           2             1624
+  kidstask     0x1fdcaa40         1           1             3868
+  mit          0x6dbd6ea6         1           1              916
+  sgcbin       0xb0a14534         1           1            17248
+```
+
+Salida literal del resumen de `probe_fdata.py` (`fdata-out.txt` completo en `informes/t_377ee5d4/`):
+
+```
+== resumen ==
+fdata_files = 31
+total_entradas = 85189
+total_bytes_ficheros = 5314164133
+total_bytes_comprimidos = 5307279582
+total_bytes_sin_comprimir = 17278584661
+total_comprimidas = 85046
+total_sin_comprimir = 143
+flags = {4194304: 85189}
+entry_types = {0: 40532, 8: 34446, 20: 3633, 4: 1684, 1: 4894}
+cabeceras_distintas = [("b'PDRK0000'", 16, 0)]
+tipos = 25
+nuevos_respecto_2.0.1a = []
+faltan_vs_2.0.1a = []
+```
+
+Cabecera de los 31 ficheros: todos `PDRK0000`, `header_size=16`, u32 de +12 = 0 (una sola forma de cabecera: `cabeceras_distintas = [("b'PDRK0000'", 16, 0)]`). Los 85.189 flags son `4194304` (0x400000). Entradas por `entry_type`: 0: 40.532; 1: 4.894; 4: 1.684; 8: 34.446; 20: 3.633 [P: probe_fdata.py, 2026-12-19].
+
+### 2.1 Por fichero
+
+| fichero | entradas | bytes fichero | bytes sin comprimir | comprimidas | sin comprimir | tipos (entradas) | Sello |
+|---|---|---|---|---|---|---|---|
+| 0x00011c54.fdata | 7.872 | 142.246.378 | 934.756.638 | 7.872 | 0 | g1t:3919, texinfo:3602, kscl:351 | [P: probe_fdata.py, 2026-12-19] |
+| 0x05d525ae.fdata | 21.930 | 918.225.824 | 2.055.440.908 | 21.924 | 6 | g1a:18114, g1e:1294, g1s:1204, srsa:430, ktid:424, g1t:420, g1m:13, sid:11, g1n:6, kidsrender:5, efpl:4, g1em:2, mit:1, sgcbin:1, texinfo:1 | [P: probe_fdata.py, 2026-12-19] |
+| 0x2943e4da.fdata | 86 | 21.073.638 | 104.866.624 | 86 | 0 | kidsobjdb:86 | [P: probe_fdata.py, 2026-12-19] |
+| 0x38f972af.fdata | 25.023 | 2.560.389.883 | 8.249.345.880 | 25.023 | 0 | g1s:24957, g1m:38, kidsrender:13, sid:6, g1t:4, ktid:3, efpl:1, kidstask:1 | [P: probe_fdata.py, 2026-12-19] |
+| 0x4b13d561.fdata | 520 | 264.309 | 564.620 | 520 | 0 | kidsobjdb:520 | [P: probe_fdata.py, 2026-12-19] |
+| 0x514c644e.fdata | 1.939 | 871.981 | 1.596.652 | 1.939 | 0 | kidsobjdb:1939 | [P: probe_fdata.py, 2026-12-19] |
+| 0x52482d03.fdata | 36 | 13.065.894 | 65.176.392 | 36 | 0 | kidsobjdb:36 | [P: probe_fdata.py, 2026-12-19] |
+| 0x57e5b452.fdata | 1.322 | 94.821.447 | 405.632.276 | 1.322 | 0 | g1t:1028, ktid:291, kts:3 | [P: probe_fdata.py, 2026-12-19] |
+| 0x738d2a35.fdata | 7.711 | 719.767.549 | 2.850.774.064 | 7.678 | 33 | g1t:4510, ktid:1955, g1m:394, mtl:384, oid:339, grp:115, kts:9, rigbin:3, swg:2 | [P: probe_fdata.py, 2026-12-19] |
+| 0x79c5b922.fdata | 7.784 | 378.391.244 | 853.453.260 | 7.731 | 53 | g1t:2340, g1m:2222, ktid:2099, mtl:885, grp:125, oid:108, kts:3, g1co:2 | [P: probe_fdata.py, 2026-12-19] |
+| 0xacd220a8.fdata | 713 | 3.143.826 | 23.997.860 | 713 | 0 | kidsobjdb:713 | [P: probe_fdata.py, 2026-12-19] |
+| 0xe634eeb2.fdata | 3 | 1.863.307 | 14.798.696 | 3 | 0 | kidsobjdb:3 | [P: probe_fdata.py, 2026-12-19] |
+| 0x00176283.fdata | 91 | 2.690.742 | 16.034.645 | 91 | 0 | g1t:51, texinfo:35, kscl:5 | [P: probe_fdata.py, 2026-12-19] |
+| 0x939e81a6.fdata | 31 | 1.909.114 | 11.770.168 | 31 | 0 | g1t:19, ktid:7, g1m:1, grp:1, kts:1, mtl:1, oid:1 | [P: probe_fdata.py, 2026-12-19] |
+| 0x99d71093.fdata | 146 | 6.055.460 | 17.181.604 | 142 | 4 | g1t:61, ktid:28, g1m:26, mtl:13, oid:8, grp:5, kts:5 | [P: probe_fdata.py, 2026-12-19] |
+| 0xaced3bfa.fdata | 3 | 1.213 | 2.344 | 3 | 0 | kidsobjdb:3 | [P: probe_fdata.py, 2026-12-19] |
+| 0xed66e8af.fdata | 21 | 67.517 | 540.016 | 21 | 0 | kidsobjdb:21 | [P: probe_fdata.py, 2026-12-19] |
+| 0x0017d6e2.fdata | 1.434 | 21.929.104 | 132.562.234 | 1.434 | 0 | g1t:726, texinfo:703, kscl:5 | [P: probe_fdata.py, 2026-12-19] |
+| 0xc884bce7.fdata | 1.515 | 146.708.582 | 620.450.392 | 1.504 | 11 | g1t:878, ktid:366, g1m:77, mtl:77, oid:68, grp:44, kts:5 | [P: probe_fdata.py, 2026-12-19] |
+| 0xcebd4bd4.fdata | 1.575 | 65.861.627 | 150.737.980 | 1.559 | 16 | g1t:486, g1m:433, ktid:395, mtl:167, oid:56, grp:33, kts:5 | [P: probe_fdata.py, 2026-12-19] |
+| 0xe1d3773b.fdata | 165 | 78.989 | 154.052 | 165 | 0 | kidsobjdb:165 | [P: probe_fdata.py, 2026-12-19] |
+| 0xe80c0628.fdata | 639 | 288.524 | 528.064 | 639 | 0 | kidsobjdb:639 | [P: probe_fdata.py, 2026-12-19] |
+| 0xe8fc91c2.fdata | 149 | 17.463.577 | 44.396.192 | 149 | 0 | g1t:116, ktid:33 | [P: probe_fdata.py, 2026-12-19] |
+| 0xed675d0e.fdata | 21 | 64.576 | 417.520 | 21 | 0 | kidsobjdb:21 | [P: probe_fdata.py, 2026-12-19] |
+| 0x00184b41.fdata | 913 | 24.950.895 | 163.049.864 | 913 | 0 | g1t:490, texinfo:410, kscl:13 | [P: probe_fdata.py, 2026-12-19] |
+| 0x03a38715.fdata | 924 | 48.252.083 | 129.430.872 | 917 | 7 | g1t:307, ktid:237, g1m:235, mtl:84, oid:32, grp:24, kts:5 | [P: probe_fdata.py, 2026-12-19] |
+| 0x16b9b27c.fdata | 318 | 150.637 | 304.936 | 318 | 0 | kidsobjdb:318 | [P: probe_fdata.py, 2026-12-19] |
+| 0x1cf24169.fdata | 393 | 189.997 | 358.636 | 393 | 0 | kidsobjdb:393 | [P: probe_fdata.py, 2026-12-19] |
+| 0xb6a6f383.fdata | 475 | 28.355.527 | 89.721.840 | 475 | 0 | g1t:387, ktid:85, kts:3 | [P: probe_fdata.py, 2026-12-19] |
+| 0xed67d16d.fdata | 37 | 167.627 | 1.286.188 | 37 | 0 | kidsobjdb:37 | [P: probe_fdata.py, 2026-12-19] |
+| 0xfd6af828.fdata | 1.400 | 94.853.062 | 339.253.244 | 1.387 | 13 | g1t:590, ktid:374, g1m:194, mtl:166, grp:43, oid:30, kts:3 | [P: probe_fdata.py, 2026-12-19] |
+
+Totales por fichero: 31 ficheros, 85.189 entradas, 5.314.164.133 B de fichero, 17.278.584.661 B sin comprimir, 5.307.279.582 B comprimidos [P: probe_fdata.py, 2026-12-19].
+
+### 2.2 Por tipo
+
+| tipo | type_ktid | entradas | bytes sin comprimir | comprimidas | sin comprimir | bytes comprimidos | ficheros | Sello |
+|---|---|---|---|---|---|---|---|---|
+| g1s | 0x7bcd279f | 26.161 | 8.486.878.136 | 26.161 | 0 | 2.623.572.344 | 2 | [P: probe_fdata.py, 2026-12-19] |
+| g1t | 0xafbec60c | 16.332 | 7.020.638.060 | 16.332 | 0 | 1.728.646.711 | 17 | [P: probe_fdata.py, 2026-12-19] |
+| g1a | 0x6fa91671 | 18.114 | 726.269.472 | 18.114 | 0 | 467.052.785 | 1 | [P: probe_fdata.py, 2026-12-19] |
+| g1m | 0x563bdef1 | 3.633 | 359.024.436 | 3.633 | 0 | 196.849.792 | 10 | [P: probe_fdata.py, 2026-12-19] |
+| srsa | 0xbbd39f2d | 430 | 221.387.920 | 430 | 0 | 201.497.662 | 1 | [P: probe_fdata.py, 2026-12-19] |
+| kidsobjdb | 0x20a6a0bb | 4.894 | 214.592.600 | 4.894 | 0 | 40.933.222 | 14 | [P: probe_fdata.py, 2026-12-19] |
+| g1n | 0x786dcd84 | 6 | 211.365.748 | 6 | 0 | 39.031.595 | 1 | [P: probe_fdata.py, 2026-12-19] |
+| g1e | 0xb097d41f | 1.294 | 22.859.700 | 1.294 | 0 | 2.901.374 | 1 | [P: probe_fdata.py, 2026-12-19] |
+| g1em | 0x4d0102ac | 2 | 4.584.632 | 2 | 0 | 2.181.000 | 1 | [P: probe_fdata.py, 2026-12-19] |
+| kscl | 0x5599aa51 | 374 | 3.909.973 | 374 | 0 | 804.236 | 4 | [P: probe_fdata.py, 2026-12-19] |
+| sid | 0x133d2c3b | 17 | 3.559.668 | 17 | 0 | 2.063.079 | 2 | [P: probe_fdata.py, 2026-12-19] |
+| texinfo | 0xf20de437 | 4.751 | 1.071.692 | 4.751 | 0 | 329.101 | 5 | [P: probe_fdata.py, 2026-12-19] |
+| kidsrender | 0xb1630f51 | 18 | 896.140 | 18 | 0 | 145.290 | 2 | [P: probe_fdata.py, 2026-12-19] |
+| oid | 0x1ab40ae8 | 642 | 542.508 | 635 | 7 | 354.412 | 8 | [P: probe_fdata.py, 2026-12-19] |
+| ktid | 0x8e39aa37 | 6.297 | 394.400 | 6.257 | 40 | 462.765 | 13 | [P: probe_fdata.py, 2026-12-19] |
+| efpl | 0xd7f47fb1 | 5 | 379.688 | 5 | 0 | 293.338 | 2 | [P: probe_fdata.py, 2026-12-19] |
+| g1co | 0x54738c76 | 2 | 78.672 | 2 | 0 | 46.980 | 1 | [P: probe_fdata.py, 2026-12-19] |
+| mtl | 0xb340861a | 1.777 | 78.176 | 1.749 | 28 | 77.024 | 8 | [P: probe_fdata.py, 2026-12-19] |
+| grp | 0x56efe45c | 390 | 45.248 | 322 | 68 | 17.793 | 8 | [P: probe_fdata.py, 2026-12-19] |
+| sgcbin | 0xb0a14534 | 1 | 17.248 | 1 | 0 | 4.461 | 1 | [P: probe_fdata.py, 2026-12-19] |
+| kts | 0xed410290 | 42 | 4.056 | 42 | 0 | 3.033 | 10 | [P: probe_fdata.py, 2026-12-19] |
+| kidstask | 0x1fdcaa40 | 1 | 3.868 | 1 | 0 | 1.280 | 1 | [P: probe_fdata.py, 2026-12-19] |
+| swg | 0x5c3e543c | 2 | 1.624 | 2 | 0 | 193 | 1 | [P: probe_fdata.py, 2026-12-19] |
+| mit | 0x6dbd6ea6 | 1 | 916 | 1 | 0 | 491 | 1 | [P: probe_fdata.py, 2026-12-19] |
+| rigbin | 0x27bc54b7 | 3 | 80 | 3 | 0 | 129 | 1 | [P: probe_fdata.py, 2026-12-19] |
+
+Tipos nuevos respecto a 2.0.1a: **ninguno** (`nuevos_respecto_2.0.1a = []`, `faltan_vs_2.0.1a = []`); los 25 nombres presentes son efpl, g1a, g1co, g1e, g1em, g1m, g1n, g1s, g1t, grp, kidsobjdb, kidsrender, kidstask, kscl, ktid, kts, mit, mtl, oid, rigbin, sgcbin, sid, srsa, swg, texinfo [P: probe_fdata.py, 2026-12-19].
+
+Entradas sin comprimir (143): ktid 40, grp 68, mtl 28, oid 7; el resto de tipos con 0. Están marcadas en `fdata-entradas-3.0.0.csv` con `es_comprimido=0` y `comprimido == sin_comprimir` [P: probe_fdata.py, 2026-12-19].
+
+### 2.3 Los cinco tipos pedidos: qué `.fdata` los contienen
+
+| tipo | type_ktid | entradas | bytes sin comprimir | comprimidas | sin comprimir | nº ficheros | ficheros | Sello |
+|---|---|---|---|---|---|---|---|---|
+| g1m | 0x563bdef1 | 3.633 | 359.024.436 | 3.633 | 0 | 10 | 0x03a38715.fdata, 0x05d525ae.fdata, 0x38f972af.fdata, 0x738d2a35.fdata, 0x79c5b922.fdata, 0x939e81a6.fdata, 0x99d71093.fdata, 0xc884bce7.fdata, 0xcebd4bd4.fdata, 0xfd6af828.fdata | [P: probe_fdata.py, 2026-12-19] |
+| g1t | 0xafbec60c | 16.332 | 7.020.638.060 | 16.332 | 0 | 17 | 0x00011c54.fdata, 0x00176283.fdata, 0x0017d6e2.fdata, 0x00184b41.fdata, 0x03a38715.fdata, 0x05d525ae.fdata, 0x38f972af.fdata, 0x57e5b452.fdata, 0x738d2a35.fdata, 0x79c5b922.fdata, 0x939e81a6.fdata, 0x99d71093.fdata, 0xb6a6f383.fdata, 0xc884bce7.fdata, 0xcebd4bd4.fdata, 0xe8fc91c2.fdata, 0xfd6af828.fdata | [P: probe_fdata.py, 2026-12-19] |
+| mtl | 0xb340861a | 1.777 | 78.176 | 1.749 | 28 | 8 | 0x03a38715.fdata, 0x738d2a35.fdata, 0x79c5b922.fdata, 0x939e81a6.fdata, 0x99d71093.fdata, 0xc884bce7.fdata, 0xcebd4bd4.fdata, 0xfd6af828.fdata | [P: probe_fdata.py, 2026-12-19] |
+| ktid | 0x8e39aa37 | 6.297 | 394.400 | 6.257 | 40 | 13 | 0x03a38715.fdata, 0x05d525ae.fdata, 0x38f972af.fdata, 0x57e5b452.fdata, 0x738d2a35.fdata, 0x79c5b922.fdata, 0x939e81a6.fdata, 0x99d71093.fdata, 0xb6a6f383.fdata, 0xc884bce7.fdata, 0xcebd4bd4.fdata, 0xe8fc91c2.fdata, 0xfd6af828.fdata | [P: probe_fdata.py, 2026-12-19] |
+| texinfo | 0xf20de437 | 4.751 | 1.071.692 | 4.751 | 0 | 5 | 0x00011c54.fdata, 0x00176283.fdata, 0x0017d6e2.fdata, 0x00184b41.fdata, 0x05d525ae.fdata | [P: probe_fdata.py, 2026-12-19] |
+
+Los 31 ficheros y sus tipos están en el CSV de entradas `informes/t_377ee5d4/fdata-entradas-3.0.0.csv` (85.189 filas: fichero, índice, hash, type_ktid, tipo, offset, tamaño, comprimido, sin_comprimir, flags, es_comprimido).
+
+## 3. Formatos `.g1t` del dump entero
+
+Salida literal de `pkp.py tex stat` (romfs sustituido):
+
+```
+romfs      : <romfs>
+entradas   : 16332 g1t (de los .fdata del romfs)
+texturas   : 16660 (ilegibles: 0)
+versiones  : {'0600': 15595, '0500': 10, '1600': 725, '2600': 2}
+plataformas: {'0x18': 16332}
+  code   nombre     texturas        %   decodif. escribible
+  0x60   dxt1           4808   28.86%         si         si
+  0x62   dxt5           3928   23.58%         si         si
+  0x66   bc7            3581   21.49%         si         si
+  0x64   bc5            2704   16.23%         si         si
+  0x63   bc4            1101    6.61%         si         si
+  0x0d   rgba32f         277    1.66%         si         si
+  0x0a   bgra8           188    1.13%         si         si
+  0x0c   rg8              35    0.21%         si         si
+  0x65   bc6h             23    0.14%         si         no
+  0x0b   r32f             10    0.06%         si         si
+  0x10   dxt1              2    0.01%         si         si
+  0x01   rgba8             2    0.01%         si         si
+  0x12   dxt5              1    0.01%         si         si
+escribibles: 16637 de 16660 (99.86 %)
+```
+
+`pkp.py tex stat` recorre los 31 `.fdata`: **16.332 entradas g1t, 16.660 texturas, 0 ilegibles**; versiones `0600:15595, 0500:10, 1600:725, 2600:2`; plataformas `0x18:16332` [P: tex stat, 2026-12-19].
+
+Además, en el contenedor KTGL hay **70 entradas GT1G** no declaradas en `registry` que parsean con el mismo `g1t.py` (70/70, 1.245 texturas; ver §1.2) y que `pkp tex stat` no ve porque no están en `.fdata`. Para dar el dump entero se miden las dos fuentes por separado y se suman: `.fdata`: 16.332 entradas / 16.660 texturas; contenedor: 70 entradas / 1.245 texturas; **total dump: 16.402 entradas / 17.905 texturas** [P: probe_container_g1t.py, 2026-12-19].
+
+### 3.1 Formatos
+
+| code | nombre | `.fdata` | contenedor GT1G | total dump | % del dump | decodificable | encodable() | ENCODABLE_BC | Sello |
+|---|---|---|---|---|---|---|---|---|---|
+| 0x60 | dxt1 | 4.808 | 477 | 5.285 | 29,52 % | sí | sí | sí | [P: probe_g1t.py/tex stat, 2026-12-19] |
+| 0x62 | dxt5 | 3.928 | 0 | 3.928 | 21,94 % | sí | sí | sí | [P: probe_g1t.py/tex stat, 2026-12-19] |
+| 0x66 | bc7 | 3.581 | 180 | 3.761 | 21,01 % | sí | sí | sí | [P: probe_g1t.py/tex stat, 2026-12-19] |
+| 0x64 | bc5 | 2.704 | 0 | 2.704 | 15,10 % | sí | sí | sí | [P: probe_g1t.py/tex stat, 2026-12-19] |
+| 0x63 | bc4 | 1.101 | 13 | 1.114 | 6,22 % | sí | sí | sí | [P: probe_g1t.py/tex stat, 2026-12-19] |
+| 0x0d | rgba32f | 277 | 123 | 400 | 2,23 % | sí | sí | no | [P: probe_g1t.py/tex stat, 2026-12-19] |
+| 0x0b | r32f | 10 | 283 | 293 | 1,64 % | sí | sí | no | [P: probe_g1t.py/tex stat, 2026-12-19] |
+| 0x0a | bgra8 | 188 | 20 | 208 | 1,16 % | sí | sí | no | [P: probe_g1t.py/tex stat, 2026-12-19] |
+| 0x10 | dxt1 | 2 | 129 | 131 | 0,73 % | sí | sí | sí | [P: probe_g1t.py/tex stat, 2026-12-19] |
+| 0x0c | rg8 | 35 | 0 | 35 | 0,20 % | sí | sí | no | [P: probe_g1t.py/tex stat, 2026-12-19] |
+| 0x65 | bc6h | 23 | 0 | 23 | 0,13 % | sí | no | no | [P: probe_g1t.py/tex stat, 2026-12-19] |
+| 0x12 | dxt5 | 1 | 15 | 16 | 0,09 % | sí | sí | sí | [P: probe_g1t.py/tex stat, 2026-12-19] |
+| 0x5f | bc7 | 0 | 5 | 5 | 0,03 % | sí | sí | sí | [P: probe_g1t.py/tex stat, 2026-12-19] |
+| 0x01 | rgba8 | 2 | 0 | 2 | 0,01 % | sí | sí | no | [P: probe_g1t.py/tex stat, 2026-12-19] |
+
+Cálculo de escribibilidad (con los formatos de cada fuente): [P: tex stat/probe_g1t.py, 2026-12-19]
+
+| fuente | texturas | encodable() = sí | ENCODABLE_BC = sí | no escribibles por `encodable()` | Sello |
+|---|---|---|---|---|---|
+| `.fdata` (31 ficheros) | 16.660 | 16.637 (99,86 %) | 16.125 (96,79 %) | 23 BC6H 0x65 (0,14 %) | [P: tex stat/probe_g1t.py, 2026-12-19] |
+| contenedor GT1G (70 entradas) | 1.245 | 1.245 (100,00 %) | 819 (65,78 %) | 0 no escribibles; 426 fuera de ENCODABLE_BC pero escribibles por ramas crudas (0x0b 283, 0x0d 123, 0x0a 20) | [P: probe_container_g1t.py, 2026-12-19] |
+| total dump | 17.905 | 17.882 (99,87 %) | 16.944 (94,63 %) | 23 BC6H 0x65 (0,13 %) | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+
+`textures.ENCODABLE_BC` en este kit es ['0x10', '0x12', '0x59', '0x5b', '0x5f', '0x60', '0x62', '0x63', '0x64', '0x66']. En el dump aparecen 8 de esos códigos (0x10, 0x12, 0x60, 0x62, 0x63, 0x64, 0x66 y 0x5f solo en el contenedor); 0x59 y 0x5b no aparecen. `encodable()` da sí a todos los códigos del dump salvo 0x65 (BC6H): 99.86 % escribible en `.fdata` y 99,87 % en el total. La diferencia con `ENCODABLE_BC` son los formatos crudos (`0x01`, `0x0a`, `0x0b`, `0x0c`, `0x0d`: 512 texturas en `.fdata`), que no pasan por `etcpak` pero sí por las ramas crudas de `textures.encode_rgba`.
+
+### 3.2 Dimensiones
+
+| dimensión | `.fdata` | contenedor GT1G | total dump | % del dump | Sello |
+|---|---|---|---|---|---|
+| 256x256 | 6.214 | 13 | 6.227 | 34,78 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 1024x1024 | 3.854 | 3 | 3.857 | 21,54 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 512x512 | 3.253 | 5 | 3.258 | 18,20 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 1024x512 | 817 | 670 | 1.487 | 8,30 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 512x256 | 795 | 100 | 895 | 5,00 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 1x1 | 348 | 426 | 774 | 4,32 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 64x64 | 428 | 1 | 429 | 2,40 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 128x128 | 393 | 7 | 400 | 2,23 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 256x512 | 140 | 1 | 141 | 0,79 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 2048x2048 | 98 | 0 | 98 | 0,55 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 512x1024 | 42 | 0 | 42 | 0,23 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 128x256 | 36 | 0 | 36 | 0,20 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 2048x1024 | 33 | 0 | 33 | 0,18 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 32x64 | 28 | 0 | 28 | 0,16 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 256x128 | 24 | 2 | 26 | 0,15 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 128x64 | 19 | 0 | 19 | 0,11 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 4x4 | 8 | 9 | 17 | 0,09 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 1024x128 | 16 | 0 | 16 | 0,09 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 512x128 | 14 | 0 | 14 | 0,08 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 2048x256 | 13 | 0 | 13 | 0,07 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 1024x256 | 12 | 0 | 12 | 0,07 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 4096x2048 | 9 | 0 | 9 | 0,05 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 16x16 | 8 | 1 | 9 | 0,05 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 32x32 | 4 | 2 | 6 | 0,03 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 128x512 | 6 | 0 | 6 | 0,03 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 256x64 | 5 | 0 | 5 | 0,03 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 1280x720 | 0 | 5 | 5 | 0,03 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 256x1 | 4 | 0 | 4 | 0,02 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 4x128 | 4 | 0 | 4 | 0,02 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 64x512 | 4 | 0 | 4 | 0,02 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 4096x1024 | 4 | 0 | 4 | 0,02 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 2048x512 | 3 | 0 | 3 | 0,02 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 1024x2048 | 2 | 0 | 2 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 8x8 | 2 | 0 | 2 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 4x16 | 2 | 0 | 2 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 2x256 | 2 | 0 | 2 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 4x64 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 128x1024 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 2048x4096 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 4096x4096 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 16x64 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 8x128 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 512x4096 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 256x16 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 256x32 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 4x256 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 256x4 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 8x64 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 16x128 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 128x32 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 16x4096 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+| 256x1024 | 1 | 0 | 1 | 0,01 % | [P: probe_g1t.py/probe_container_g1t.py, 2026-12-19] |
+
+Resumen de dimensiones dominantes: 256×256 6.214 (`.fdata`; 37,30 % de 16.660), 1024×1024 3.854, 512×512 3.253, 1024×512 817, 512×256 795, 64×64 428, 128×128 393, 1×1 348 [P: probe_g1t.py, 2026-12-19]. Las dimensiones del contenedor son sobre todo 1024×512 (670), 1×1 (426) y 512×256 (100) [P: probe_container_g1t.py, 2026-12-19].
+
+## 4. Tablas de texto de 3.0.0
+
+Familias de `bases.py` 3.0.0: `text_desc_start=4905` (ids 4905–4913) y `text_names_start=4914` (ids 4914–4922), 9 idiomas cada una (3.0.0); `count=4000`, `version=2`; el `bases.py` declara `text_pool_desc=128064` y `text_pool_names=128070` [P: probe_text2.py, 2026-12-19].
+
+Salida literal de `probe_text2.py` (45 líneas; `text2-out.txt` en `informes/t_377ee5d4/`):
+
+```
+base 3.0.0 bases.py desc_start 4905 names_start 4914 count 4000 pool_desc_declarado 128064 pool_names_declarado 128070
+es index en NAMES_LANGS = 5
+
+== desc [4905, 4906, 4907, 4908, 4909, 4910, 4911, 4912, 4913] ==
+#4905 jp    payload=282728 count=4000 ver=2 stride=8 pool@32064 pool=250664 slots=4000 nonempty=1746 bytes_sin_nul=246658 bytes_con_nul=248404 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'ascii': 29896, 'cjk': 10032, 'hiragana': 45366, 'latin_nonascii': 6787, 'katakana': 10069} chars 102150 bad_utf8 0
+#4906 en    payload=184880 count=4000 ver=2 stride=8 pool@32064 pool=152816 slots=4000 nonempty=1746 bytes_sin_nul=148809 bytes_con_nul=150555 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'ascii': 147147, 'latin_nonascii': 634} chars 147781 bad_utf8 0
+#4907 fr    payload=200392 count=4000 ver=2 stride=8 pool@32064 pool=168328 slots=4000 nonempty=1746 bytes_sin_nul=164322 bytes_con_nul=166068 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'ascii': 155518, 'latin_nonascii': 4402, 'de_marca': 1, 'fr_marca': 44} chars 159920 bad_utf8 0
+#4908 it    payload=190920 count=4000 ver=2 stride=8 pool@32064 pool=158856 slots=4000 nonempty=1746 bytes_sin_nul=154850 bytes_con_nul=156596 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'ascii': 152790, 'latin_nonascii': 1030} chars 153820 bad_utf8 0
+#4909 de    payload=198128 count=4000 ver=2 stride=8 pool@32064 pool=166064 slots=4000 nonempty=1746 bytes_sin_nul=162062 bytes_con_nul=163808 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'ascii': 156069, 'latin_nonascii': 2986, 'de_marca': 2731} chars 159055 bad_utf8 0
+#4910 es    payload=193248 count=4000 ver=2 stride=8 pool@32064 pool=161184 slots=4000 nonempty=1746 bytes_sin_nul=157179 bytes_con_nul=158925 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'ascii': 151667, 'latin_nonascii': 2756, 'es_marca': 497, 'de_marca': 1} chars 154423 bad_utf8 0
+#4911 zh-TW payload=168960 count=4000 ver=2 stride=8 pool@32064 pool=136896 slots=4000 nonempty=1746 bytes_sin_nul=132889 bytes_con_nul=134635 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'cjk': 37445, 'latin_nonascii': 4422, 'ascii': 7288} chars 49155 bad_utf8 0
+#4912 kr    payload=189088 count=4000 ver=2 stride=8 pool@32064 pool=157024 slots=4000 nonempty=1746 bytes_sin_nul=153024 bytes_con_nul=154770 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'hangul': 43060, 'ascii': 23829, 'latin_nonascii': 5} chars 66894 bad_utf8 0
+#4913 zh-CN payload=163536 count=4000 ver=2 stride=8 pool@32064 pool=131472 slots=4000 nonempty=1746 bytes_sin_nul=127466 bytes_con_nul=129212 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+    scripts {'cjk': 35615, 'latin_nonascii': 4445, 'ascii': 7286} chars 47346 bad_utf8 0
+RESUMEN desc {'start': 4905, 'ids': [4905, 4906, 4907, 4908, 4909, 4910, 4911, 4912, 4913], 'tables': 9, 'records': 36000, 'slots': 36000, 'nonempty': 15714, 'bytes_nonempty_no_nul': 1447259, 'bytes_nonempty_with_nul': 1462973, 'pool_bytes': 1483304, 'pool_starts': [32064]}
+
+== names [4914, 4915, 4916, 4917, 4918, 4919, 4920, 4921, 4922] ==
+#4914 jp    payload=219848 count=4000 ver=2 stride=32 pool@128070 pool=91778 slots=23994 nonempty=2515 bytes_sin_nul=67784 bytes_con_nul=70299 okNUL=True contiguas=- b=-
+    scripts {'katakana': 9703, 'hiragana': 11433, 'latin_nonascii': 294, 'ascii': 1490, 'cjk': 668} chars 23588 bad_utf8 0
+#4915 en    payload=354104 count=4000 ver=2 stride=32 pool@128070 pool=226034 slots=24000 nonempty=10060 bytes_sin_nul=202034 bytes_con_nul=212094 okNUL=True contiguas=- b=-
+    scripts {'ascii': 193090, 'latin_nonascii': 3080} chars 196170 bad_utf8 0
+#4916 fr    payload=358336 count=4000 ver=2 stride=32 pool@128070 pool=230266 slots=23999 nonempty=10060 bytes_sin_nul=206267 bytes_con_nul=216327 okNUL=True contiguas=- b=-
+    scripts {'ascii': 194627, 'latin_nonascii': 5704, 'fr_marca': 68} chars 200331 bad_utf8 0
+#4917 it    payload=359920 count=4000 ver=2 stride=32 pool@128070 pool=231850 slots=23995 nonempty=10060 bytes_sin_nul=207855 bytes_con_nul=217915 okNUL=True contiguas=- b=-
+    scripts {'ascii': 205223, 'latin_nonascii': 1076} chars 206299 bad_utf8 0
+#4918 de    payload=456136 count=4000 ver=2 stride=32 pool@128070 pool=328066 slots=23999 nonempty=15090 bytes_sin_nul=304067 bytes_con_nul=319157 okNUL=True contiguas=- b=-
+    scripts {'ascii': 292549, 'latin_nonascii': 5399, 'de_marca': 4259} chars 297948 bad_utf8 0
+#4919 es    payload=356232 count=4000 ver=2 stride=32 pool@128070 pool=228162 slots=23995 nonempty=10060 bytes_sin_nul=204167 bytes_con_nul=214227 okNUL=True contiguas=- b=-
+    scripts {'ascii': 196731, 'latin_nonascii': 3486, 'es_marca': 460} chars 200217 bad_utf8 0
+#4920 zh-TW payload=308160 count=4000 ver=2 stride=32 pool@128070 pool=180090 slots=24001 nonempty=10060 bytes_sin_nul=156089 bytes_con_nul=166149 okNUL=True contiguas=- b=-
+    scripts {'cjk': 48899, 'latin_nonascii': 2792, 'ascii': 1016} chars 52707 bad_utf8 0
+#4921 kr    payload=339296 count=4000 ver=2 stride=32 pool@128070 pool=211226 slots=23998 nonempty=10060 bytes_sin_nul=187228 bytes_con_nul=197288 okNUL=True contiguas=- b=-
+    scripts {'hangul': 57528, 'ascii': 13948, 'latin_nonascii': 232} chars 71708 bad_utf8 0
+#4922 zh-CN payload=306584 count=4000 ver=2 stride=32 pool@128070 pool=178514 slots=23998 nonempty=10060 bytes_sin_nul=154516 bytes_con_nul=164576 okNUL=True contiguas=- b=-
+    scripts {'cjk': 48388, 'latin_nonascii': 2768, 'ascii': 1012, 'katakana': 12} chars 52180 bad_utf8 0
+RESUMEN names {'start': 4914, 'ids': [4914, 4915, 4916, 4917, 4918, 4919, 4920, 4921, 4922], 'tables': 9, 'records': 36000, 'slots': 215979, 'nonempty': 88025, 'bytes_nonempty_no_nul': 1690007, 'bytes_nonempty_with_nul': 1778032, 'pool_bytes': 1905986, 'pool_starts': [128070]}
+elapsed 1.09
+```
+
+### 4.1 Resumen por familia (geometría medida)
+
+| familia | ids | tablas | registros (count cab.) | slots | no vacías | bytes sin NUL (no vacías) | bytes con NUL (no vacías) | bytes con NUL (todos los slots) y pool | pool start | Sello |
+|---|---|---|---|---|---|---|---|---|---|---|
+| descripciones | 4905–4913 | 9 | 36.000 | 36.000 | 15.714 | 1.447.259 | 1.462.973 | 1.483.259 + 45 B de cola = 1.483.304 B de pool | 32.064 | [P: probe_text2.py, 2026-12-19] |
+| nombres | 4914–4922 | 9 | 36.000 | 215.979 | 88.025 | 1.690.007 | 1.778.032 | 1.905.986 (+0 B de cola = pool 1.905.986) | 128.070 | [P: probe_text2.py, 2026-12-19] |
+
+Nota de definición: en **descripciones** `slots=36.000` = una cadena por registro de 4.000; `bytes con NUL (todos los slots)` = 1.483.259 B y el pool tiene 1.483.304 B (45 B de cola medidos). En **nombres** hay 6 slots por registro de 4.000 (24.000 huecos) repartidos en 215.979 slots reales (el pool truncado/sin relleno de algunos idiomas explica la diferencia); `bytes con NUL (todos los slots)` = 1.905.986 B = pool exactamente [P: probe_text2.py, 2026-12-19].
+
+### 4.2 Por tabla
+
+| familia | id | idioma | payload B | count cab. | version | stride medido | pool start | pool B | slots | no vacías | bytes sin NUL | bytes con NUL (no vacías) | Sello |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| desc | 4905 | jp | 282.728 | 4.000 | 2 | 8 | 32.064 | 250.664 | 4.000 | 1.746 | 246.658 | 248.404 | [P: probe_text2.py, 2026-12-19] |
+| desc | 4906 | en | 184.880 | 4.000 | 2 | 8 | 32.064 | 152.816 | 4.000 | 1.746 | 148.809 | 150.555 | [P: probe_text2.py, 2026-12-19] |
+| desc | 4907 | fr | 200.392 | 4.000 | 2 | 8 | 32.064 | 168.328 | 4.000 | 1.746 | 164.322 | 166.068 | [P: probe_text2.py, 2026-12-19] |
+| desc | 4908 | it | 190.920 | 4.000 | 2 | 8 | 32.064 | 158.856 | 4.000 | 1.746 | 154.850 | 156.596 | [P: probe_text2.py, 2026-12-19] |
+| desc | 4909 | de | 198.128 | 4.000 | 2 | 8 | 32.064 | 166.064 | 4.000 | 1.746 | 162.062 | 163.808 | [P: probe_text2.py, 2026-12-19] |
+| desc | 4910 | es | 193.248 | 4.000 | 2 | 8 | 32.064 | 161.184 | 4.000 | 1.746 | 157.179 | 158.925 | [P: probe_text2.py, 2026-12-19] |
+| desc | 4911 | zh-TW | 168.960 | 4.000 | 2 | 8 | 32.064 | 136.896 | 4.000 | 1.746 | 132.889 | 134.635 | [P: probe_text2.py, 2026-12-19] |
+| desc | 4912 | kr | 189.088 | 4.000 | 2 | 8 | 32.064 | 157.024 | 4.000 | 1.746 | 153.024 | 154.770 | [P: probe_text2.py, 2026-12-19] |
+| desc | 4913 | zh-CN | 163.536 | 4.000 | 2 | 8 | 32.064 | 131.472 | 4.000 | 1.746 | 127.466 | 129.212 | [P: probe_text2.py, 2026-12-19] |
+| names | 4914 | jp | 219.848 | 4.000 | 2 | 32 | 128.070 | 91.778 | 23.994 | 2.515 | 67.784 | 70.299 | [P: probe_text2.py, 2026-12-19] |
+| names | 4915 | en | 354.104 | 4.000 | 2 | 32 | 128.070 | 226.034 | 24.000 | 10.060 | 202.034 | 212.094 | [P: probe_text2.py, 2026-12-19] |
+| names | 4916 | fr | 358.336 | 4.000 | 2 | 32 | 128.070 | 230.266 | 23.999 | 10.060 | 206.267 | 216.327 | [P: probe_text2.py, 2026-12-19] |
+| names | 4917 | it | 359.920 | 4.000 | 2 | 32 | 128.070 | 231.850 | 23.995 | 10.060 | 207.855 | 217.915 | [P: probe_text2.py, 2026-12-19] |
+| names | 4918 | de | 456.136 | 4.000 | 2 | 32 | 128.070 | 328.066 | 23.999 | 15.090 | 304.067 | 319.157 | [P: probe_text2.py, 2026-12-19] |
+| names | 4919 | es | 356.232 | 4.000 | 2 | 32 | 128.070 | 228.162 | 23.995 | 10.060 | 204.167 | 214.227 | [P: probe_text2.py, 2026-12-19] |
+| names | 4920 | zh-TW | 308.160 | 4.000 | 2 | 32 | 128.070 | 180.090 | 24.001 | 10.060 | 156.089 | 166.149 | [P: probe_text2.py, 2026-12-19] |
+| names | 4921 | kr | 339.296 | 4.000 | 2 | 32 | 128.070 | 211.226 | 23.998 | 10.060 | 187.228 | 197.288 | [P: probe_text2.py, 2026-12-19] |
+| names | 4922 | zh-CN | 306.584 | 4.000 | 2 | 32 | 128.070 | 178.514 | 23.998 | 10.060 | 154.516 | 164.576 | [P: probe_text2.py, 2026-12-19] |
+
+### 4.3 Verificación de los ids de idioma (no se da por supuesto)
+
+- Las listas de ids son exactamente 4905–4913 y 4914–4922 (9 + 9, contiguos) y `registry.get(id, '3.0.0')` devuelve `language` `jp, en, fr, it, de, es, zh-TW, kr, zh-CN` en ese orden para ambas familias: índice 5 = `es` ⇒ desc `#4910` y nombres `#4919` [P: probe_text2.py/registry, 2026-12-19].
+- Medido sobre el contenido (marcas Unicode de cada idioma, no el nombre): solo `#4910` (desc) y `#4919` (nombres) tienen `es_marca` (`¿¡ñ`): 497 marcas en desc y 460 en nombres. Solo `#4907`/`#4916` tienen `fr_marca` (44/68); `de_marca` se concentra en `#4909`/`#4918` (2731/4259) con 1 marca suelta en `#4907` y `#4910`; las tablas jp tienen hiragana+katakana; kr tiene hangul; zh-TW/zh-CN tienen CJK [P: probe_text2.py, 2026-12-19].
+- Los ids son los de 2.0.1a desplazados +269 (4636→4905 y 4645→4914), como documenta el censo histórico. Listas medidas de ids con `es_marca`, `fr_marca` y `de_marca` (>0): es [4910, 4919], fr [4907, 4916], de [4907, 4909, 4910, 4918] [P: probe_text2.py, 2026-12-19].
+
+### 4.4 Aviso de kit: la geometría de las 9 descripciones no es la declarada
+
+`registry` (y `pkp.py info`) declaran para `#4905`–`#4913` 4.000 registros de 32 B y pool en 64+4.000×32 = 128.064. La medición da **stride 8 B y pool en 32.064 = 64+4.000×8**: con esa geometría cuadran 4.000/4.000 slots contiguos y 4.000/4.000 terminados en NUL en cada una de las 9 tablas, y el pool resultante es exactamente el payload menos 32.064 (p. ej. #4905: 282.728−32.064=250.664; #4910: 193.248−32.064=161.184). Con la geometría declarada el parseo da otra cosa y basura (p. ej. `text-out.txt` daba #4905 «slots=2781, nonempty=1097, non_utf8=1»), por eso esas cifras se descartan y no se usan [P: probe_text2.py, 2026-12-19].
+
+Evidencia literal del parseo con la geometría declarada (extracto de `text-out.txt`, solo para mostrar el error; no se usa):
+
+```
+desc #4905 jp    payload=282728 count=4000 ver=2 pool_start=128064 pool=154664 slots=2781 nonempty=1097 bytes=151883 chars=62524
+desc #4910 es    payload=193248 count=4000 ver=2 pool_start=128064 pool=65184 slots=2197 nonempty=720 bytes=62987 chars=61782
+```
+
+Evidencia literal del parseo con la geometría medida (`text2-out.txt`):
+
+```
+#4905 jp    payload=282728 count=4000 ver=2 stride=8 pool@32064 pool=250664 slots=4000 nonempty=1746 bytes_sin_nul=246658 bytes_con_nul=248404 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+#4910 es    payload=193248 count=4000 ver=2 stride=8 pool@32064 pool=161184 slots=4000 nonempty=1746 bytes_sin_nul=157179 bytes_con_nul=158925 okNUL=4000 contiguas=4000 b={0: 2249, 1: 1387, 10: 214, 11: 108, 8: 28, 9: 13, 18: 1}
+```
+
+No se ha tocado `registry.py` ni `bases.py`: es una tarjeta de solo lectura; queda como defecto de medición del kit que `bases.text_pool_desc` sea 128.064 y que `TableSpec` de desc use stride 32 (el pool correcto medido es 32.064 y stride 8). `check_header` no lo detecta porque solo contrasta count/version y longitud ≥ fin de registros.
+
+### 4.5 Censo global de texto con el esquema 8 B
+
+Aplicando `textpool.es_tabla` (≥1 cadena no vacía, registros contiguos, NUL final, UTF-8 estricto) a todas las entradas del contenedor: **2.693 tablas, 694.912 registros, 298.668 cadenas no vacías, 36.131.019 B sin NUL, 36.825.931 B con NUL** [P: probe_misc.py, 2026-12-19]. Incluye las 9 descripciones (ids en `includes_desc_ids` de `misc-summary.json`); las 9 de nombres tienen registros de 32 B y se cuentan en §4.1, no aquí.
+
+Salida literal del resumen de `probe_misc.py`:
+
+```
+== texto pool 8B ==
+{
+  "tables": 2693,
+  "records": 694912,
+  "slots": 694912,
+  "nonempty": 298668,
+  "bytes_no_nul": 36131019,
+  "bytes_with_nul": 36825931,
+  "ids_first": [
+    1625,
+    1722,
+    2070,
+    2071,
+    2072,
+    2073,
+    2074,
+    2075,
+    2076,
+    2077,
+    2078,
+    2079,
+    2080,
+    2081,
+    2082,
+    2083,
+    2084,
+    2085,
+    2086,
+    2087
+  ],
+  "includes_desc_ids": [
+    4905,
+    4906,
+    4907,
+    4908,
+    4909,
+    4910,
+    4911,
+    4912,
+    4913
+  ]
+}
+== blobs >=604 B ==
+{'count': 6836, 'bytes': 602161266, 'total_raw': 602619398}
+```
+
+## 5. Qué queda sin identificar en 3.0.0
+
+- **Contenedor**: 12.869 entradas sin spec en `registry` (10.479 no vacías), 596.596.454 B raw = 99,00 % de los bytes raw; 2.390 vacías. **Clasificadas en §6** (19-dic-2026): 2.763 entradas / 359.349.008 B (60,23 %) tienen lector de contenido en el kit y geometría medida — 70 `GT1G` = 314.713.120 B (`g1t.py`, 1.245 texturas), 2.684 tablas textpool = 40.795.192 B (`textpool.py`), 6 paquetes de shaders g1s = 3.831.492 B (`g1s.py`, 132 shaders), 3 modelos g1m anidados = 9.204 B (`tools/modelos/g1m.py`) — y 2.454 entradas / 6.013.880 B (1,01 %) son tablas de geometría consistente sin spec (`records64`). **Sin lector quedan 5.262 entradas / 231.233.566 B (38,76 %)**: 17 tablas de pares `hex:01000000` (161.186.392 B, 27,02 %; incluye `#12892` y `#12889`) y 5.245 entradas de 916 familias del bucket `otro` (70.047.174 B, 11,74 %; mayor: `hex:06000000`, 479 entradas / 23.436.588 B) [P: probe_esquemas.py/probe_crosstab.py, 2026-12-19]. Cerrar: (a) identificar la estructura y la semántica de las 17 tablas de pares y de las familias sin lector de §6.6; (b) declarar en `registry` lo que ya tiene lector (los 70 `GT1G` y los 2.684 textpool); (c) el uso en runtime de las texturas del contenedor (¿capa UI?) no está demostrado: **[NP]** [P: §6, 2026-12-19].
+- **Tipos `.fdata`**: 25/25 tienen nombre (`fdata.type_name`) y no hay tipos nuevos respecto a 2.0.1a; la semántica de contenido de los tipos opacos del censo histórico no se ha demostrado aquí (no se ha abierto su payload). Cerrar: un consumidor/parser por tipo o contraste con el código del juego; no es una medición de dump en una pasada.
+- **`.g1t`**: 16.332/16.332 entradas `.fdata` legibles y 16.660 texturas; 17.905 contando las 70 del contenedor; 0 ilegibles. Queda fuera de `textures.encodable()` solo `0x65` BC6H (23 texturas `.fdata`, 0,14 %) [P: tex stat/probe_container_g1t.py, 2026-12-19]; `textures_bc6h` existe como módulo opcional llamado por `encode_rgba`, pero no se ha probado un round-trip. Cerrar: probar encode/decode BC6H con el helper disponible. Los formatos crudos cuentan como escribibles por `encodable()` pero quedan fuera de `ENCODABLE_BC` (426 texturas del contenedor y 512 de `.fdata`): cerrar con una prueba de inject por formato si se quiere contrato de reescritura BC.
+- **Kit**: las 9 descripciones #4905–#4913 tienen en `registry` stride 32/pool 128.064 en vez de 8/32.064 (y `bases.text_pool_desc=128064`); #46 tiene count 255 en cabecera frente a 256 declarado aunque su tamaño 1.088 B cuadra con 256 filas. Es deuda de medición del kit, no del dump; se cerraría corrigiendo la spec (fuera de esta tarjeta de solo lectura) y añadiendo a `check_header` la validación de geometría/pool que hoy no hace.
+
+## 6. Familias de las no identificadas
+
+**Fecha de la medición:** 19-dic-2026. **Tarjeta:** `t_50aebb94` (perfil `worker`). **Kit:** `contentreform-kit`, HEAD `ae968ef` con cambios sin commitear de otras tarjetas (no se tocaron; ver nota de árbol). **Dump, solo lectura.** **Sin assets:** solo magics, dimensiones, hashes y cifras.
+
+**Conjunto medido:** los 12.869 ids de `informes/t_377ee5d4/no-identificadas-3.0.0.txt` (la foto de §1.2): 10.479 no vacías (596.596.454 B raw, 279.463.404 B packed) y 2.390 vacías [P: probe_familias.py, 2026-12-19]. Nota de árbol: el `registry` del árbol de trabajo (con cambios sin commitear de otra tarjeta) declara ya 30 specs y en él `#23` (12.080 B) y `#537` (4.888 B) dejan de ser «no identificadas» (596.596.454 − 596.579.486 = 16.968 B); este apartado usa la foto de 12.869 para no mezclar conjuntos [P: probe_familias.py, 2026-12-19].
+
+### 6.1 Familias por primeros bytes (magic / prefijo de 4 B)
+
+Criterio: firma = los 8 primeros bytes si los 8 son ASCII imprimible (`GT1G0600`); si no, los 4 primeros bytes en hexadecimal (`hex:01000000`). Salen **1.615 firmas de 8 B distintas** agrupadas en **1.017 familias**; 628 familias tienen **una sola entrada**; el top 5 acumula el **86,81 %** de los bytes de las no identificadas, el top 20 el **91,34 %**, el top 81 el **95,02 %** y 296 familias el **99,01 %** [P: probe_familias.py, 2026-12-19]. Los 10.479 registros con firma, esquema y primeros 64 B en hex están en `informes/t_50aebb94/out/familias-3.0.0.csv`.
+
+| Familia (firma literal) | Entradas | Bytes raw | Bytes packed | % bytes no ident. | flags (1:0) | ids (tramos contiguos) | Sello |
+|---|---|---|---|---|---|---|---|
+| `GT1G0600` | 69 | 309.176.692 | 86.925.824 | 51,82 % | 69:0 | 6179–6293 (4) | [P: probe_familias.py, 2026-12-19] |
+| `hex:01000000` | 678 | 161.325.742 | 161.373.416 | 27,04 % | 582:96 | 1433–12894 (105) | [P: probe_familias.py, 2026-12-19] |
+| `hex:06000000` | 560 | 23.445.404 | 3.300.960 | 3,93 % | 535:25 | 542–12585 (90) | [P: probe_familias.py, 2026-12-19] |
+| `hex:e8030000` | 375 | 18.434.064 | 7.028.296 | 3,09 % | 237:138 | 534–12854 (17) | [P: probe_familias.py, 2026-12-19] |
+| `GT1G4600` | 1 | 5.536.428 | 1.875.840 | 0,93 % | 1:0 | 6212 (1) | [P: probe_familias.py, 2026-12-19] |
+| `hex:80800100` | 12 | 4.915.224 | 31.616 | 0,82 % | 12:0 | 12603–12641 (4) | [P: probe_familias.py, 2026-12-19] |
+| `hex:00000000` | 1.132 | 3.044.326 | 2.041.192 | 0,51 % | 120:1.012 | 6734–12872 (165) | [P: probe_familias.py, 2026-12-19] |
+| `hex:87010000` | 32 | 2.552.464 | 734.592 | 0,43 % | 32:0 | 1479–4067 (7) | [P: probe_familias.py, 2026-12-19] |
+| `3SPK1000` | 1 | 2.050.432 | 270.848 | 0,34 % | 1:0 | 6211 (1) | [P: probe_familias.py, 2026-12-19] |
+| `hex:5a000000` | 1 | 1.869.324 | 303.616 | 0,31 % | 1:0 | 6207 (1) | [P: probe_familias.py, 2026-12-19] |
+| `hex:21000000` | 856 | 1.834.644 | 670.336 | 0,31 % | 856:0 | 1452–11951 (55) | [P: probe_familias.py, 2026-12-19] |
+| `hex:91010000` | 125 | 1.803.440 | 466.432 | 0,30 % | 125:0 | 1377–4931 (22) | [P: probe_familias.py, 2026-12-19] |
+| `hex:33000000` | 774 | 1.764.146 | 642.304 | 0,30 % | 774:0 | 20–11434 (31) | [P: probe_familias.py, 2026-12-19] |
+| `hex:00040000` | 73 | 1.326.936 | 281.088 | 0,22 % | 73:0 | 519–5219 (20) | [P: probe_familias.py, 2026-12-19] |
+| `hex:17000000` | 31 | 1.223.498 | 237.580 | 0,21 % | 29:2 | 1522–12452 (14) | [P: probe_familias.py, 2026-12-19] |
+| `hex:c9000000` | 212 | 1.105.160 | 405.248 | 0,19 % | 212:0 | 0–4580 (14) | [P: probe_familias.py, 2026-12-19] |
+| `hex:b1040000` | 24 | 1.079.656 | 167.936 | 0,18 % | 24:0 | 70–2429 (6) | [P: probe_familias.py, 2026-12-19] |
+| `hex:f5010000` | 48 | 916.776 | 313.088 | 0,15 % | 48:0 | 22–5471 (13) | [P: probe_familias.py, 2026-12-19] |
+| `hex:1f000000` | 511 | 776.656 | 174.592 | 0,13 % | 511:0 | 12–11494 (21) | [P: probe_familias.py, 2026-12-19] |
+| `hex:0d000000` | 63 | 776.166 | 169.940 | 0,13 % | 61:2 | 547–12538 (36) | [P: probe_familias.py, 2026-12-19] |
+| `hex:a5060000` | 9 | 763.736 | 225.024 | 0,13 % | 9:0 | 5436–5444 (1) | [P: probe_familias.py, 2026-12-19] |
+| `hex:90010000` | 21 | 732.224 | 225.280 | 0,12 % | 21:0 | 1101–4112 (5) | [P: probe_familias.py, 2026-12-19] |
+| resto (995 familias) | 4.871 | 50.143.316 | — | 8,40 % | — | — | [P: probe_familias.py, 2026-12-19] |
+
+Familias con magic ASCII que no son ruido: `GT1G0600` (69), `GT1G4600` (1, `#6212`), `3SPK1000` (1, `#6211`), `_DVS1000` (1, `#6213`), `ALGB` (2: `#12666` 30.672 B y `#12668` 4.216 B). Las otras 21 «familias» ASCII (de las 26 con firma ASCII de 8 B) son 4 bytes imprimibles al azar dentro de datos binarios (1–4 entradas, ≤ 330 B cada familia) [P: probe_familias.py, 2026-12-19].
+
+### 6.2 El prefijo de 4 B no es el formato
+
+El mismo prefijo se reparte entre esquemas distintos porque los 4 primeros bytes son un campo de cabecera (count, versión o «clase»), no un magic. Cruce medido familia × esquema (los 10.479, `probe_crosstab.py`; tabla completa en `out/crosstab.json`):
+
+| Familia | n | Bytes | Esquemas medidos (entradas) | Sello |
+|---|---|---|---|---|
+| `GT1G0600` | 69 | 309.176.692 | g1t 69 | [P: probe_crosstab.py, 2026-12-19] |
+| `GT1G4600` | 1 | 5.536.428 | g1t 1 | [P: probe_crosstab.py, 2026-12-19] |
+| `hex:01000000` | 678 | 161.325.742 | pares_01000000 17 (161.186.392 B) · records64 576 (41,5 KB) · otro 85 (94,6 KB; dentro, los 3 g1m `#6204`–`#6206`) | [P: probe_crosstab.py/probe_g1m_kit.py, 2026-12-19] |
+| `hex:06000000` | 560 | 23.445.404 | otro 479 (23.436.588 B) · records64 63 (5,7 KB) · textpool 18 (3,0 KB) | [P: probe_crosstab.py, 2026-12-19] |
+| `hex:e8030000` | 375 | 18.434.064 | textpool 225 (14.917,1 KB) · otro 138 (2.891,8 KB) · records64 12 (193,1 KB) | [P: probe_crosstab.py, 2026-12-19] |
+| `hex:80800100` | 12 | 4.915.224 | otro 12 | [P: probe_crosstab.py, 2026-12-19] |
+| `hex:00000000` | 1.132 | 3.044.326 | otro 1.132 | [P: probe_crosstab.py, 2026-12-19] |
+| `hex:87010000` | 32 | 2.552.464 | textpool 27 (2.461,8 KB) · records64 5 (30,9 KB) | [P: probe_crosstab.py, 2026-12-19] |
+| `hex:21000000` | 856 | 1.834.644 | otro 841 (1.758,7 KB) · textpool 9 · records64 6 | [P: probe_crosstab.py, 2026-12-19] |
+| `hex:91010000` | 125 | 1.803.440 | records64 53 (333,8 KB) · textpool 45 (1.330,3 KB) · otro 27 (97,0 KB) | [P: probe_crosstab.py, 2026-12-19] |
+| `hex:33000000` | 774 | 1.764.146 | otro 457 (1.372,1 KB) · textpool 297 (332,9 KB) · records64 20 (17,8 KB) | [P: probe_crosstab.py, 2026-12-19] |
+| `hex:c9000000` | 212 | 1.105.160 | textpool 189 (884,7 KB) · records64 13 (174,4 KB) · otro 10 (20,2 KB) | [P: probe_crosstab.py, 2026-12-19] |
+
+### 6.3 Esquema real de las 10.479 y lector en el kit
+
+Los cinco esquemas con los que se explican las 10.479 no vacías (criterio todo-o-nada por payload, `probe_esquemas.py`):
+
+| Esquema | Definición medida | Entradas | Bytes | % bytes | Lector en el kit | Comprobación | Sello |
+|---|---|---|---|---|---|---|---|
+| **g1t** | payload = fichero `.g1t` entero (`GT1G` + versión) | 70 | 314.713.120 | 52,75 % | `pokopia/g1t.py::parse` (+`rebuild`) | 70/70 parsean; `rebuild()` idéntico 70/70 | [P: probe_esquemas.py/probe_gt1g.py, 2026-12-19] |
+| **pares_01000000** | `u32 1`, `u32 N`, N pares `(u32 a, u32 b)`; `size = 8 + 8·N` | 17 | 161.186.392 | 27,02 % | **no hay** | 17/17 cuadran `8+8·N` | [P: probe_esquemas.py, 2026-12-19] |
+| **textpool** | §4: `count@+0`, `version 2@+4`, 64 B de cabecera, filas de 8 B, pool contiguo | 2.684 | 40.795.192 | 6,84 % | `pokopia/tables/textpool.py::es_tabla` (+`validar`) | 2.684 + las 9 descripciones `#4905`–`#4913` declaradas = las 2.693 del §4.5 | [P: probe_esquemas.py; §4.5, 2026-12-19] |
+| **records64** | cabecera de 64 B (bytes 8..64 a cero), `count@+0`, `version@+4` ∈ {0,2,3}, tamaño exacto `64 + count·stride` (o `+4` de cola) | 2.454 | 6.013.880 | 1,01 % | genérico: `registry.read_row` con un `TableSpec(kind='records')`; **sin spec por id** | geometría exacta por tamaño; versión 0 en 2.264, 2 en 126, 3 en 64 | [P: probe_esquemas.py, 2026-12-19] |
+| **otro** | sin esquema reconocido | 5.254 | 73.887.870 | 12,38 % | parcial: 6 paquetes g1s (`g1s.py::parse_package`, 3.831.492 B) y 3 modelos g1m (`tools/modelos/g1m.py::clasificar`, 9.204 B); **resto 5.245 entradas / 70.047.174 B sin lector** | g1s 6/6 y `pack_package` idéntico 6/6; g1m 3/3 con 0 problemas | [P: probe_esquemas.py/probe_g1s_pkg.py/probe_g1m_kit.py, 2026-12-19] |
+
+Totales derivados: con lector de contenido y geometría medida **2.763 entradas / 359.349.008 B (60,23 %)** (g1t 70 + textpool 2.684 + g1s 6 + g1m 3); geometría genérica sin spec (records64) 2.454 / 6.013.880 B (1,01 %); **sin lector 5.262 entradas / 231.233.566 B (38,76 %)**: pares_01000000 17 / 161.186.392 B + resto del bucket `otro` 5.245 / 70.047.174 B [P: probe_esquemas.py/probe_crosstab.py, 2026-12-19]. Negativas acotadas sobre las 10.479: 0 entradas con magics de audio (`KTSR`, `ASRS`, `KA1A`, `TSRS`), 0 con `GT1S`, `BNTX`, `FTEX`, `MSBT`, `Yaz0`, 0 con `GT1M`; `_M1G` en 3 (`#6204`–`#6206`, modelos anidados) y `_S2G7` en 6 (paquetes g1s) [P: probe_negativas.py, 2026-12-19].
+
+### 6.4 `GT1G0600` (y `GT1G4600`): qué es
+
+- **Qué es:** cada entrada es **un fichero `.g1t` completo** (cabecera `GT1G` + versión ASCII) que empaqueta **N texturas independientes** en un mismo fichero; **no** es un contenedor KTGL anidado ni una única textura ni un atlas con rectángulos. `g1t.parse` lo lee entero (70/70) y `rebuild()` devuelve los bytes originales (70/70) [P: probe_gt1g.py, 2026-12-19].
+- **Cabecera (24 B + tabla):** `4s` magic `GT1G` | `4s` versión (`0600` en 69 entradas; `4600` en `#6212`) | `u32` `total_size` (== `len(blob)` en 70/70) | `u32` `header_size` (== 28 + 4·n_tex en las 70: 32 con 1 textura, 104 con 19, 328 con 75, 488 con 115) | `u32` n_tex | `u32` plataforma `0x18` (70/70) | `u32` `extra_size` (0 en 69; 48 en `#6212`) | tabla de n offsets relativos | n registros de textura (cabecera de 8 B + sección extra + cadena de mips alineada a 512 B) [P: probe_gt1g.py, 2026-12-19].
+- **Recuento:** 70 entradas (69 `GT1G0600` + 1 `GT1G4600`), 314.713.120 B raw, 88.801.664 B packed (todas flag 1, comprimidas), **1.245 texturas**; de 1 a 115 texturas por fichero (1 textura: 32 ficheros; 115: 4; 75: 4; 29: 4; 19: 4; 9: 5); 0 truncadas; todas de 1 frame [P: probe_gt1g.py, 2026-12-19].
+- **Formatos de las 1.245 texturas:** `0x60` dxt1 477 · `0x0b` r32f 283 · `0x66` bc7 180 · `0x10` dxt1 129 · `0x0d` rgba32f 123 · `0x0a` bgra8 20 · `0x12` dxt5 15 · `0x63` bc4 13 · `0x5f` bc7 5. Todas decodificables y `textures.encodable()` = sí; fuera de `ENCODABLE_BC` las crudas (0x0b 283 + 0x0d 123 + 0x0a 20 = 426) [P: probe_gt1g.py; §3.1, 2026-12-19].
+- **Dimensiones:** 1024×512 **670**, 1×1 **426**, 512×256 100, 256×256 13, 4×4 9, 128×128 7, 512×512 5, 1280×720 5, 1024×1024 3, 32×32 2, 256×128 2, 16×16 1, 64×64 1, 256×512 1 (14 distintas). Mips: 4 → 675, 1 → 455, 3 → 100, 7 → 7, 6 → 7, 8 → 1 [P: probe_gt1g.py, 2026-12-19].
+- **Relleno y duplicados:** cada textura 1×1 ocupa 512 B alineados dentro del fichero (en `#6182`, `0x0d`: mip0 de 16 B + 496 B de relleno; en `#6179`, `0x0a`: 4 + 508). Dentro del contenedor hay **2 grupos de ficheros idénticos byte a byte, 25 entradas en total** (23 + 2), todas ficheros de 568 B con una única textura 1×1 `0x0b` (de los 27 `GT1G` de 568 B, los otros 2 son únicos): 70 entradas → 47 sha256 únicos [P: verify_grupos.py, 2026-12-19].
+- **Ejemplos (id, cifras):** `#6182` 48.768.688 B, 115 texturas (70 de 1024×512 + 45 de 1×1), `header_size` 488, md5 `2175a853623e5845c61276d601c9ebb9`; `#6179` 34.480.304 B, 115 (97 + 18), md5 `370295ea854198bfd6a9cf8914379f4c`; `#6190` 32.047.696 B, 75 (46 + 29), `header_size` 328, md5 `90e373154aa6566da77157612c41813c`; `#6212` (`GT1G4600`) 5.536.428 B, `header_size` 116 (28 + 4·22), `extra_size` 48, 22 texturas: 5 de 1280×720 bc7 `0x5f` (1 mip), 5 de 128×128 (3 dxt5 `0x12`, 2 dxt1 `0x10`), 4 de 256×256 dxt1, 3 de 512×512 dxt1, 2 de 256×128 dxt1, 1 de 64×64 dxt5, 1 de 32×32 dxt1 y 1 de 256×512 dxt5, md5 `5ac9c8c261acbfc66e6a5575dc8759ef` [P: probe_gt1g.py/verify_ejemplos.py, 2026-12-19].
+- **Dónde están:** los 70 `GT1G` ocupan los ids **6179–6293** en 4 tramos contiguos (6179–6203, 6216–6219, 6222–6260 y 6293). Ese bloque 6179–6293 es el bloque de assets del contenedor: además de los 70 g1t (con `#6212` `GT1G4600` dentro) viven ahí los 3 g1m (`#6204`–`#6206`), 4 paquetes g1s (`#6207`, `#6209`, `#6291`, `#6292`; 129 shaders), `#6208` (104.124 B) y `#6210` (65.028 B), `#6211` (`3SPK1000`), `#6213` (`_DVS1000`), `#6214`/`#6215` (arrays de float) y **32 vacías** (`#6220`–`#6221` y `#6261`–`#6290`); justo detrás, `#6294` y `#6295` son otros 2 paquetes g1s (2 y 1 shaders). Total g1s: 6 paquetes, 132 shaders [P: probe_familias.py/probe_negativas.py/probe_g1s_pkg.py, 2026-12-19].
+
+### 6.5 `hex:01000000`: las 17 tablas de pares; `#12892` y `#12889`
+
+La familia `hex:01000000` (678 entradas / 161.325.742 B) son cuatro cosas distintas: **17 tablas de pares** (161.186.392 B = 99,91 % de los bytes de la familia), 576 `records64` (41,5 KB), 85 `otro` (94,6 KB) y, dentro de esos 85, los 3 g1m anidados `#6204`–`#6206` [P: probe_crosstab.py/probe_g1m_kit.py, 2026-12-19].
+
+- **Estructura de las 17:** `u32 = 1` en +0 (constante en las 17), `u32 = N` en +4, y a partir de +8 **N pares `(u32 a, u32 b)` de 8 B**; `size = 8 + 8·N` exacto en 17/17; `a` **estrictamente creciente** en las 17; todas con `flag 0` (sin comprimir) [P: probe_esquemas.py/verify_pares.py, 2026-12-19].
+- **Dónde están:** las 17 ocupan exactamente los ids **12878–12894**, el último bloque con datos del contenedor (`#12895` y `#12896` están vacías): 11 grandes (> 100 KB) y 6 pequeñas (6.392–28.384 B, `#12880`, `#12881`, `#12887`, `#12890`, `#12893`, `#12894`) [P: verify_pares.py/verify_grupos.py, 2026-12-19].
+
+| id | Bytes | N | `a` máx | `b` distintos | Forma | Sello |
+|---|---|---|---|---|---|---|
+| `#12878` | 14.484.512 | 1.810.563 | 4.125.659 | 409 | A | [P: verify_grupos.py, 2026-12-19] |
+| `#12879` | 14.502.648 | 1.812.830 | 4.903.300 | 774 | B | [P: verify_grupos.py, 2026-12-19] |
+| `#12880` | 15.000 | 1.874 | 48.133.634 | 14 | D | [P: verify_grupos.py, 2026-12-19] |
+| `#12881` | 6.392 | 798 | 1.171 | 33 | C | [P: verify_grupos.py, 2026-12-19] |
+| `#12882` | 14.502.648 | 1.812.830 | 4.903.304 | 774 | B | [P: verify_grupos.py, 2026-12-19] |
+| `#12883` | 14.726.648 | 1.840.830 | 4.972.296 | 774 | B | [P: verify_grupos.py, 2026-12-19] |
+| `#12884` | 14.740.984 | 1.842.622 | 4.975.624 | 774 | B | [P: verify_grupos.py, 2026-12-19] |
+| `#12885` | 14.492.976 | 1.811.621 | 4.127.891 | 418 | A | [P: verify_grupos.py, 2026-12-19] |
+| `#12886` | 14.800.736 | 1.850.091 | 4.989.836 | 787 | B | [P: verify_grupos.py, 2026-12-19] |
+| `#12887` | 12.536 | 1.566 | 1.939 | 33 | C | [P: verify_grupos.py, 2026-12-19] |
+| `#12888` | 14.513.040 | 1.814.129 | 4.656.364 | 424 | A | [P: verify_grupos.py, 2026-12-19] |
+| `#12889` | 14.931.584 | 1.866.447 | 5.797.663 | 800 | B | [P: verify_grupos.py, 2026-12-19] |
+| `#12890` | 12.552 | 1.568 | 1.944 | 35 | C | [P: verify_grupos.py, 2026-12-19] |
+| `#12891` | 14.268.664 | 1.783.582 | 4.700.836 | 431 | A | [P: verify_grupos.py, 2026-12-19] |
+| `#12892` | 15.134.496 | 1.891.811 | 5.842.934 | 822 | B | [P: verify_grupos.py, 2026-12-19] |
+| `#12893` | 28.384 | 3.547 | 48.204.661 | 27 | D | [P: verify_grupos.py, 2026-12-19] |
+| `#12894` | 12.592 | 1.573 | 1.949 | 40 | C | [P: verify_grupos.py, 2026-12-19] |
+
+- **Cuatro formas** según cómo empieza la secuencia de pares: **A** `(0, 0x66761574)`, `(1, 0x9e9c850f)`, `(17, 0x89068f5c)`, `(19, 0x9cf37b34)` → `#12878`, `#12885`, `#12888`, `#12891` (409–431 `b` distintos; los más frecuentes `0xa6df200c` y `0x3ee9591a`, 327.680 veces cada uno); **B** `(0, 0xcd331589)`, `(8, 0x18c49a26)`, `(16, 0x7111a1a9)`, `(20, 0x36439308)` → `#12879`, `#12882`, `#12883`, `#12884`, `#12886`, `#12889`, `#12892` (774–822; `0x38ecebbe` y `0xc5faee4f`, 65.536 veces cada uno); **C** `(0, 0xffa6c8f4)`, `(33, 0xf7adf8ed)`, `(49, 0x76138099)`, `(51, 0x61c6bfb6)` → `#12881`, `#12887`, `#12890`, `#12894` (33–40; 256 o 512 veces); **D** `(0, 0x17d90577)`, `(4, 0x17d90577)`, `(8, 0x17d90577)` → `#12880` y `#12893` (14 y 27; 187 veces) [P: verify_pares.py/verify_grupos.py, 2026-12-19].
+- **`#12892`** (forma B, 15.134.496 B): `N = 1.891.811`; `a` de 0 a 5.842.934 con saltos 1 (917.830), 2 (767.138), 4 (171.263), 14 (16.384), 16 (3.285), 100 (3.072), 12 (2.615), 10 (2.103); 822 `b` distintos. **`#12889`** (forma B, 14.931.584 B): `N = 1.866.447`; `a` de 0 a 5.797.663 con saltos 1 (902.949), 2 (757.490), 4 (170.430), 14 (16.384), 16 (3.285), 100 (3.072), 12 (2.615), 10 (2.103); 800 `b` distintos [P: verify_pares.py, 2026-12-19].
+- **Lo que NO son (medido):** los **1.408** valores `b` distintos de las 17 tablas no coinciden con ninguno de los 85.189 `name_hash` ni de los 25 `type_ktid` de los 31 `.fdata` (0 y 0) [P: verify_pares2.py, 2026-12-19]. **Lector en el kit: no hay**; semántica de `a` y `b` **[NP]** (candidatos descartados: textpool —`es_tabla` falla por `version≠2`— y records64 —no hay cabecera de 64 B—).
+
+### 6.6 Las familias grandes del bucket «otro» (sin lector)
+
+5.254 entradas / 73.887.870 B, de los que 6 entradas / 3.831.492 B son paquetes g1s y 3 entradas / 9.204 B modelos g1m (con lector, §6.3); quedan **5.245 entradas / 70.047.174 B** repartidas en 916 familias (809 de ellas solo con entradas de este bucket) [P: probe_esquemas.py/probe_crosstab.py, 2026-12-19]. Lo medido de las mayores:
+
+| Familia | n | Bytes | Estructura medida (solo lo comprobado) | Sello |
+|---|---|---|---|---|
+| `hex:06000000` | 479 | 23.436.588 | cabecera `u32 6`, `u32 52` en 436 de las 560 entradas de la familia (firma `0600000034000000`), luego un array de u32; la mayor `#6297` 4.315.804 B con primer valor 288.040 y `(size−288.040) % 52 == 0`; las 10 mayores suman 6.777.712 B y las otras 469 entradas reparten 16.658.876 B | [P: probe_otro.py/probe_familias.py, 2026-12-19] |
+| `hex:80800100` | 12 | 4.915.224 | 12 ficheros de exactamente 409.602 B con la misma cabecera `80800100 00040400 00000000 00000000` y **12 md5 distintos** (media 87,2 % de ceros; `#12603` 86,3 %); ids `#12603`–`#12607`, `#12614`, `#12619`, `#12637`–`#12641` | [P: probe_otro.py, 2026-12-19] |
+| `hex:00000000` | 1.132 | 3.044.326 | 564 entradas de **4 bytes a cero**; 437 de 4.200 B (`#6734`–…, 183 bytes no nulos, como u16 50 valores distintos, máx. 65.534); el resto: 131 entradas de 16 a 125.450 B (18 de 888 B, 16 de 18 B, 11 de 728 B, 10 de 1.848 B, …) | [P: probe_otro.py, 2026-12-19] |
+| `hex:e8030000` (no-textpool) | 138 | 2.961.224 | cabecera `u32 1000`, `u32 8004` y pares de u32 con el segundo creciente; ids **12670–12854**; 0 tramos ASCII ≥ 6 | [P: probe_otro.py, 2026-12-19] |
+| `3SPK1000` | 1 | 2.050.432 | `#6211`: magic `3SPK` + versión `1000` + `u32` = tamaño (2.050.432, coincide) + (20, 10, 0, 1, 116, 24, 0, 0); 61,8 % ceros; 0 magics anidados de la lista probada en `probe_anidados.py` (solo `3SPK`/`SPK` en +0) | [P: probe_otro.py/probe_anidados.py, 2026-12-19] |
+| `hex:21000000` | 841 | 1.800.940 | 839 entradas de 2.032 B con firma `210000000c000102` (campos pequeños 1, 15, 24…; 256 valores u32 distintos) | [P: probe_otro.py, 2026-12-19] |
+| `_DVS1000` | 1 | 181.636 | `#6213`: magic `_DVS1000`, 0,2 % ceros (datos densos) | [P: probe_anidados.py, 2026-12-19] |
+| `hex:0000803e` / `hex:ae47e13d` | 1 + 1 | 527.360 + 188.416 | `#6214` y `#6215`: arrays de float32 (primeros valores 0,25 / 0,11) | [P: probe_anidados.py, 2026-12-19] |
+
+### 6.7 Relación con los `.fdata` (medido) y límites
+
+Cruce por sha256 entre las 70 entradas `GT1G` del contenedor y los 31 `.fdata` del dump (`probe_cruce_fdata.py`, 2026-12-19):
+
+| Medida | Resultado | Sello |
+|---|---|---|
+| `.fdata`: g1t entradas / sha256 únicos / hashes de mip0 únicos | 16.332 / 16.206 / 15.718 | [P: probe_cruce_fdata.py, 2026-12-19] |
+| Ficheros `.g1t` del contenedor que coinciden byte a byte con alguno de `.fdata` | **0 de 70** (47 sha256 únicos) | [P: probe_cruce_fdata.py, 2026-12-19] |
+| Texturas del contenedor con mip0 idéntico a una de `.fdata` | 396 de 1.245, **todas 1×1** (`0x0b` 283, `0x0d` 113); **0 de las 819 no-1×1** | [P: probe_cruce_fdata.py, 2026-12-19] |
+| Huellas (versión, n_tex, multiconjunto formato/dim/mips) compartidas con `.fdata`, con más de una textura (`n_tex ≥ 2`) | **0 de 35** (38 entradas) | [P: probe_cruce_fdata.py, 2026-12-19] |
+| Huellas compartidas con una sola textura (`n_tex = 1`) | 2 de 5: `0x0b` 1×1 → 25 entradas del contenedor y 10 de `.fdata`; `0x0d` 1×1 → 2 y 251. Son justo las 27 entradas de 568 B del contenedor (rellenos 1×1); ninguna otra | [P: probe_cruce_fdata.py, 2026-12-19] |
+
+Conclusión medida: las 70 entradas `GT1G` del contenedor son una **capa de texturas aparte**, no copias de los g1t de los `.fdata` (no comparten ningún fichero ni ninguna textura de contenido; solo coinciden los rellenos 1×1). **No se ha demostrado** con qué los referencia el juego ni que sean «capa UI»: **[NP]** (haría falta ejecución o un consumidor en el binario; no se ha hecho aquí). Lo mismo para la semántica de las 17 tablas de pares y de las familias de §6.6: **[NP]**.
+
+## Reproducción y evidencias
+
+Todo en `informes/t_377ee5d4/`:
+
+- `fdata-entradas-3.0.0.csv` — 85.189 entradas de los 31 `.fdata` (fichero, índice, hash, type_ktid, tipo, offset, tamaño, comprimido, sin_comprimir, flags, es_comprimido).
+- `indice-completo-tablas-3.0.0.csv` — 12.897 entradas del contenedor (id, bytes, packed_size, flag, geometria, registry, kind, confidence, check, count_hdr, version_hdr, magic).
+- `no-identificadas-3.0.0.txt`, `no-identificadas-top-bytes-3.0.0.txt` — listado completo y top 100 por bytes.
+- `container-out.txt`, `fdata-out.txt`, `g1t-out.txt`, `tex-stat-out.txt`, `text-out.txt`, `text2-out.txt`, `misc-out.txt`, `pkp-info-out.txt`, `fdata-stat-out.txt` — salidas literales completas.
+- `*-summary.json` — los datos usados para las tablas; `probe_*.py` y `build_doc.py` — scripts propios; `LEEME.md` — columnas, órdenes y entorno.
+- No se ha ejecutado la suite de pruebas del kit ni se ha modificado código de producto; no se ha hecho commit, push ni release.
+
+Y el censo de familias de §6 (tarjeta `t_50aebb94`, mismos órdenes: `python informes/t_50aebb94/<script>.py` desde la raíz del kit, dump 3.0.0 solo lectura):
+
+- `probe_familias.py` → `out/familias-3.0.0.csv` (12.869 filas: id, raw, packed, flag, sig8, prefix4, fam, primeros 64 B, `fits`), `out/familias-summary.json`, `out/familias-out.txt`.
+- `probe_detalle.py` → `out/detalle-familias.json`, `out/detalle-out.txt` (tamaños, pares, `strided_top`, `textpool_ok` por familia).
+- `probe_gt1g.py` → `out/gt1g-out.txt`, `out/g1t-contenedor.json` (las 70 entradas `GT1G`: cabecera, texturas, `parse` y `rebuild`).
+- `probe_01000000.py`, `probe_grandes01.py` → `out/01000000-out.txt`, `out/familia-01000000.json`, `out/grandes01-out.txt` (familia `hex:01000000`, las 17 tablas de pares y el bloque 12870–12896).
+- `probe_esquemas.py`, `probe_crosstab.py` → `out/esquemas.json`, `out/esquemas-out.txt`, `out/crosstab.json`, `out/crosstab-out.txt` (los 5 esquemas y el cruce familia × esquema).
+- `probe_cruce_fdata.py` → `out/cruce-fdata.json`, `out/cruce-fdata-out.txt` (70 `GT1G` contra los 31 `.fdata` por sha256: ficheros, mip0, huellas).
+- `probe_g1s_pos.py`, `probe_g1s_pkg.py` → `out/g1s-pkg-out.txt` (6 paquetes g1s: cabecera `count` en +0 y `count` pares `(offset, tamaño)` desde +4, 132 shaders; `g1s.parse_package`/`pack_package` idénticos 6/6).
+- `probe_g1m_nested.py`, `probe_g1m_kit.py` → `out/g1m-nested-out.txt`, `out/g1m-kit-out.txt` (3 g1m anidados tras 12 B, `tools/modelos/g1m.py::clasificar` 3/3).
+- `probe_negativas.py` → `out/negativas-out.txt` (búsqueda de magics de audio, g1s, g1m, etc. en las 10.479).
+- `probe_otro.py`, `probe_anidados.py`, `probe_rec64_muestra.py` → `out/otro-out.txt`, `out/anidados-out.txt`, `out/rec64-muestra-out.txt` (estructura de las familias del bucket `otro`).
+- `verify_claims.py`, `verify_ejemplos.py`, `verify_pares.py`, `verify_pares2.py`, `verify_grupos.py`, `verify_fam.py` → `out/verify-*-out.txt` (recomprobación literal de las cifras citadas en §6: conteos, ejemplos, las 17 tablas de pares, duplicados y familias).

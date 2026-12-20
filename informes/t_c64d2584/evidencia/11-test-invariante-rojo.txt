@@ -1,0 +1,47 @@
+..F.                                                                     [100%]
+================================== FAILURES ===================================
+________ test_los_seis_int32_de_cada_registro_siguen_el_delta_del_pool ________
+
+par = {'raiz': 'C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs', 'copia': 'C:\\Proyectos\\dev\\contentreform-kit\\buil...\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00', ...}
+
+    def test_los_seis_int32_de_cada_registro_siguen_el_delta_del_pool(par):
+        """La invariante que falla con el artefacto roto: 0 de 3.996 registros
+        desplazados mientras el pool crece 140 B."""
+        spec = tables.get(TABLA)
+        slots_antes, _ = tables.parse_pool(spec, par["original"])
+        slots_despues, _ = tables.parse_pool(spec, par["aplicado"])
+        n = len(slots_antes)
+        deltas: list[int] = []
+        acum = 0
+        for o in range(n):
+            acum += len(slots_despues[o]) - len(slots_antes[o])
+            deltas.append(acum)
+    
+        malos = []
+        tocados = 0
+        for r in range(spec.count):
+            rec = spec.header + spec.stride * r
+            v0 = struct.unpack_from("<6i", par["original"], rec)
+            v1 = struct.unpack_from("<6i", par["aplicado"], rec)
+            # los 8 B tras los seis int32 no son offsets y no deben cambiar
+            assert par["original"][rec + 24:rec + 32] == par["aplicado"][rec + 24:rec + 32]
+            if r < tables.TEXT_FIRST_ID:
+                if v1 != v0:
+                    malos.append((r, "fila sin bloque tocada", v0, v1))
+                continue
+            for j in range(6):
+                o = tables.SLOTS_PER_BLOCK * (r - tables.TEXT_FIRST_ID) + j
+                esperado = v0[j] + (deltas[o] if o < n else deltas[-1])
+                if v1[j] != esperado:
+                    malos.append((r, j, v0[j], v1[j], esperado))
+            if v1 != v0:
+                tocados += 1
+>       assert not malos, ("%d entradas de registro no siguen el delta del pool "
+                           "(primeras: %s)" % (len(malos), malos[:10]))
+E       AssertionError: 10308 entradas de registro no siguen el delta del pool (primeras: [(2282, 0, 220231, 220231, 220235), (2282, 1, 220238, 220238, 220242), (2282, 2, 220235, 220235, 220243), (2282, 3, 220243, 220243, 220255), (2282, 4, 220250, 220250, 220262), (2282, 5, 220247, 220247, 220263), (2283, 0, 220247, 220247, 220263), (2283, 1, 220255, 220255, 220271), (2283, 2, 220252, 220252, 220268), (2283, 3, 220261, 220261, 220277)])
+E       assert not [(2282, 0, 220231, 220231, 220235), (2282, 1, 220238, 220238, 220242), (2282, 2, 220235, 220235, 220243), (2282, 3, 220243, 220243, 220255), (2282, 4, 220250, 220250, 220262), (2282, 5, 220247, 220247, 220263), ...]
+
+tests\test_banco_lote_3_0_0_no_dano.py:144: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_banco_lote_3_0_0_no_dano.py::test_los_seis_int32_de_cada_registro_siguen_el_delta_del_pool
+1 failed, 3 passed in 21.49s

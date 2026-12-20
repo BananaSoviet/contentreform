@@ -1,0 +1,16 @@
+#5409 count=354 version=2 nonempty=290 hits=5 filas=[179, 180, 210, 211, 212]
+#5410 count=354 version=2 nonempty=290 hits=5 filas=[179, 180, 210, 211, 212]
+#5411 count=354 version=2 nonempty=290 hits=0 filas=[]
+#5412 count=354 version=2 nonempty=290 hits=1 filas=[212]
+#5413 count=354 version=2 nonempty=290 hits=1 filas=[180]
+#5414 count=354 version=2 nonempty=290 hits=7 filas=[60, 179, 180, 183, 210, 211, 212]
+   [60] No puedes usar eso mientras estás camuflad<gen;-2(o,a)>.
+   [179] Esto no se puede <$cdef(27)><$spwname(21)></color>.
+   [180] Necesitas <dgt3;0(lnum1)> o más para <$cdef(27)><$spwname(21)></color> esto.
+   [183] No puedes usar Camuflaje para transformarte en esto.
+   [210] No hay nada que se pueda <$cdef(27)><$spwname(21)></color> por aquí.
+   [211] No hay nada que se pueda <$cdef(27)><$spwname(21)></color> por aquí.
+   [212] Esto ya está <$cdef(27)>pintado</color> de ese color.
+#5415 count=354 version=2 nonempty=290 hits=5 filas=[179, 180, 210, 211, 212]
+#5416 count=354 version=2 nonempty=290 hits=5 filas=[179, 180, 210, 211, 212]
+#5417 count=354 version=2 nonempty=290 hits=5 filas=[179, 180, 210, 211, 212]

@@ -1,0 +1,4 @@
+mod: guion-h0-disco@0.1.0  (4 ediciones de bytes, 44 de texto, 3 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)

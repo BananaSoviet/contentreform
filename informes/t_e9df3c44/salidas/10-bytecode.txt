@@ -1,0 +1,132 @@
+lista de entradas tomada de salidas/08-barrido.json: 36
+A) scripts de bytecode KTGL (fecha 2011-04-29T14:26:48+0900) en 3.0.0: 36
+   0x2943e4da.fdata 0x7785de87 entrada=1244 B names=5 syms=5 exts=0 tablas=[0, 4, 1] builtins=0 lits=0 bc=828 instr=151 fin_exacto=True desc=0 resto=14
+   0x2943e4da.fdata 0xd961ee6e entrada=5384 B names=23 syms=23 exts=0 tablas=[0, 8, 15] builtins=0 lits=0 bc=3992 instr=756 fin_exacto=True desc=18 resto=70
+   0x2943e4da.fdata 0x932a5e5f entrada=4296 B names=19 syms=19 exts=0 tablas=[0, 6, 13] builtins=0 lits=0 bc=3116 instr=556 fin_exacto=True desc=13 resto=60
+   0x2943e4da.fdata 0x8e041d69 entrada=10336 B names=32 syms=32 exts=0 tablas=[0, 16, 16] builtins=0 lits=0 bc=8520 instr=1587 fin_exacto=True desc=68 resto=74
+   0x2943e4da.fdata 0x608f7344 entrada=2824 B names=9 syms=9 exts=0 tablas=[0, 4, 5] builtins=0 lits=0 bc=2188 instr=445 fin_exacto=True desc=5 resto=28
+   0x2943e4da.fdata 0x422b8674 entrada=58024 B names=93 syms=93 exts=0 tablas=[0, 50, 43] builtins=0 lits=0 bc=52906 instr=11128 fin_exacto=True desc=293 resto=180
+   0x2943e4da.fdata 0x89c2f3a0 entrada=8412 B names=18 syms=18 exts=0 tablas=[0, 11, 7] builtins=0 lits=0 bc=7336 instr=1611 fin_exacto=True desc=21 resto=36
+   0x2943e4da.fdata 0xa19447f0 entrada=5768 B names=20 syms=20 exts=0 tablas=[0, 11, 9] builtins=0 lits=0 bc=4618 instr=819 fin_exacto=True desc=21 resto=44
+   0x2943e4da.fdata 0xc4453797 entrada=6848 B names=35 syms=35 exts=0 tablas=[0, 19, 16] builtins=0 lits=0 bc=4830 instr=766 fin_exacto=True desc=8 resto=72
+   0x2943e4da.fdata 0x5cda3f36 entrada=56876 B names=64 syms=64 exts=0 tablas=[0, 36, 28] builtins=0 lits=0 bc=53350 instr=11628 fin_exacto=True desc=231 resto=122
+   0x2943e4da.fdata 0xbbdd84f0 entrada=15108 B names=32 syms=32 exts=0 tablas=[0, 7, 24] builtins=1 lits=4 bc=13192 instr=3613 fin_exacto=True desc=37 resto=104
+   0x2943e4da.fdata 0x689ccf23 entrada=17092 B names=28 syms=28 exts=0 tablas=[0, 7, 20] builtins=1 lits=4 bc=15374 instr=4244 fin_exacto=True desc=44 resto=90
+   0x2943e4da.fdata 0xb208025d entrada=17092 B names=28 syms=28 exts=0 tablas=[0, 7, 20] builtins=1 lits=4 bc=15374 instr=4244 fin_exacto=True desc=44 resto=90
+   0x2943e4da.fdata 0x544af65f entrada=13232 B names=29 syms=29 exts=0 tablas=[0, 7, 21] builtins=1 lits=4 bc=11452 instr=3136 fin_exacto=True desc=32 resto=94
+   0x2943e4da.fdata 0xd601a84d entrada=8576 B names=14 syms=14 exts=0 tablas=[0, 7, 7] builtins=0 lits=0 bc=7724 instr=1646 fin_exacto=True desc=243 resto=38
+   0x2943e4da.fdata 0x68d9c686 entrada=41972 B names=24 syms=24 exts=0 tablas=[0, 17, 7] builtins=0 lits=0 bc=40696 instr=8757 fin_exacto=True desc=1938 resto=38
+   0x2943e4da.fdata 0x2b99feff entrada=15280 B names=16 syms=16 exts=0 tablas=[0, 9, 7] builtins=0 lits=0 bc=14344 instr=3068 fin_exacto=True desc=577 resto=38
+   0x2943e4da.fdata 0x9e83735d entrada=5904 B names=14 syms=14 exts=0 tablas=[0, 7, 7] builtins=0 lits=0 bc=5056 instr=906 fin_exacto=True desc=54 resto=36
+   0x2943e4da.fdata 0xc64bc098 entrada=12520 B names=16 syms=16 exts=0 tablas=[0, 9, 7] builtins=0 lits=0 bc=11576 instr=2509 fin_exacto=True desc=425 resto=38
+   0x2943e4da.fdata 0xf04e3499 entrada=15936 B names=23 syms=23 exts=0 tablas=[0, 16, 7] builtins=0 lits=0 bc=14720 instr=3087 fin_exacto=True desc=322 resto=38
+   0x4b13d561.fdata 0xd758b26f entrada=17000 B names=27 syms=27 exts=0 tablas=[0, 7, 19] builtins=1 lits=4 bc=15344 instr=4238 fin_exacto=True desc=44 resto=84
+   0x4b13d561.fdata 0x28029070 entrada=17000 B names=27 syms=27 exts=0 tablas=[0, 7, 19] builtins=1 lits=4 bc=15344 instr=4238 fin_exacto=True desc=44 resto=84
+   0x4b13d561.fdata 0x081fd658 entrada=14804 B names=30 syms=30 exts=0 tablas=[0, 7, 22] builtins=1 lits=4 bc=13004 instr=3574 fin_exacto=True desc=36 resto=98
+   0x4b13d561.fdata 0x4be065d8 entrada=12928 B names=27 syms=27 exts=0 tablas=[0, 7, 19] builtins=1 lits=4 bc=11268 instr=3086 fin_exacto=True desc=23 resto=84
+   0x52482d03.fdata 0x07d796a0 entrada=13960 B names=40 syms=40 exts=0 tablas=[0, 5, 35] builtins=0 lits=0 bc=11768 instr=2738 fin_exacto=True desc=77 resto=150
+   0x52482d03.fdata 0x34536b2c entrada=328 B names=1 syms=1 exts=0 tablas=[0, 1, 0] builtins=0 lits=0 bc=94 instr=13 fin_exacto=True desc=0 resto=8
+   0x52482d03.fdata 0xe81f5d01 entrada=10496 B names=39 syms=39 exts=0 tablas=[0, 8, 31] builtins=0 lits=0 bc=8378 instr=1963 fin_exacto=True desc=11 resto=132
+   0x52482d03.fdata 0xddd6dfdc entrada=308 B names=1 syms=1 exts=0 tablas=[0, 1, 0] builtins=0 lits=0 bc=80 instr=11 fin_exacto=True desc=0 resto=10
+   0x52482d03.fdata 0x43ca89a4 entrada=440 B names=2 syms=2 exts=0 tablas=[0, 1, 1] builtins=0 lits=0 bc=162 instr=39 fin_exacto=True desc=0 resto=12
+   0x52482d03.fdata 0x4e508572 entrada=704 B names=5 syms=5 exts=0 tablas=[0, 1, 4] builtins=0 lits=0 bc=258 instr=47 fin_exacto=True desc=0 resto=26
+   0x52482d03.fdata 0xe9505d7b entrada=308 B names=1 syms=1 exts=0 tablas=[0, 1, 0] builtins=0 lits=0 bc=80 instr=11 fin_exacto=True desc=0 resto=10
+   0x52482d03.fdata 0xdc3686cf entrada=3232 B names=12 syms=12 exts=0 tablas=[0, 2, 10] builtins=0 lits=0 bc=2458 instr=629 fin_exacto=True desc=2 resto=48
+   0x52482d03.fdata 0x5f5f9ef1 entrada=1508 B names=10 syms=10 exts=0 tablas=[0, 1, 9] builtins=0 lits=0 bc=836 instr=187 fin_exacto=True desc=0 resto=44
+   0x52482d03.fdata 0x522b350b entrada=308 B names=1 syms=1 exts=0 tablas=[0, 1, 0] builtins=0 lits=0 bc=80 instr=11 fin_exacto=True desc=0 resto=10
+   0x52482d03.fdata 0x2f853901 entrada=844 B names=2 syms=2 exts=0 tablas=[0, 1, 1] builtins=0 lits=0 bc=566 instr=144 fin_exacto=True desc=0 resto=14
+   0x52482d03.fdata 0xb754f0ad entrada=2200 B names=15 syms=15 exts=0 tablas=[0, 1, 14] builtins=0 lits=3 bc=1240 instr=312 fin_exacto=True desc=7 resto=64
+   total: 85898 instrucciones, 4638 fuera del enum (94.60% conocidas), 359 nombres de host distintos
+
+B) nombres de host (tabla names) que casan con los tokens buscados:
+   'kids::graph::CopyColorRenderTarget'  en 1 script(s)
+   'kids::graph::EnableRenderColor'  en 1 script(s)
+   coincidencias: 2 de 359 nombres distintos
+
+C) muestra de nombres de host (primeros 60, para ver el dominio):
+   'CameraRig'
+   'CameraRigUnits'
+   'EE1FolderCustomizeEngineSceneBehaviorShowReferenceModels'
+   'EE1FolderCustomizeEngineSceneBehaviorShowSpheres'
+   'RtRigEnt::Megaoasis::EyeUVAnim_NPC'
+   'RtRigEnt::Megaoasis::EyeUVAnim_NPC2'
+   'RtRigEnt::Megaoasis::EyeUVAnim_NPC_6Eyes'
+   'RtRigEnt::Megaoasis::EyeUVAnim_PC'
+   'RtRigEnt::Megaoasis::EyeUVAnim_ZENIGAME'
+   'RtRigEnt::Megaoasis::UVAnim_RotomGauge'
+   'RtRigFlw::Megaoasis::EyeUVAnim_NPC2_Motion'
+   'RtRigFlw::Megaoasis::EyeUVAnim_NPC_6Eyes_Motion'
+   'RtRigFlw::Megaoasis::EyeUVAnim_NPC_Motion'
+   'RtRigFlw::Megaoasis::EyeUVAnim_PC_Motion'
+   'RtRigFlw::Megaoasis::EyeUVAnim_ZENIGAME_Motion'
+   'RtRigFlw::Megaoasis::UVAnim_RotomGauge_Motion_Motion'
+   'RtRigFnc::Rotom_gauge_Step'
+   'kids::BaseTool::DefaultCharacterPreviewer'
+   'kids::BaseTool::DefaultCharacterPreviewerCamera'
+   'kids::BaseTool::DefaultPlayer'
+   'kids::amrig::GetBoneLocalSQT'
+   'kids::animation::GetFrameLength'
+   'kids::base::AddObjectArrayToListContainer'
+   'kids::base::AddObjectParam'
+   'kids::base::AddObjectToListContainerFromHandle'
+   'kids::base::ClearListContainer'
+   'kids::base::GetObjectArrayFromFolder'
+   'kids::base::GetObjectArraySize'
+   'kids::base::GetObjectParam'
+   'kids::base::GetObjectParamArraySize'
+   'kids::base::GetObjectParamBool'
+   'kids::base::GetObjectParamVector4Array'
+   'kids::base::GetVectorArraySize'
+   'kids::base::IsObjectArrayExist'
+   'kids::base::ObjectArrayWithCreateAsNoName'
+   'kids::base::ObjectArrayWithFind'
+   'kids::base::ObjectArrayWithFolder'
+   'kids::base::ObjectArrayWithListContainer'
+   'kids::base::ObjectArrayZero'
+   'kids::base::RandomF'
+   'kids::base::SetObjectParam'
+   'kids::base::SetObjectParamBool'
+   'kids::base::SetObjectParamVector4Array'
+   'kids::camerarig::Common'
+   'kids::camerarig::EE1CameraRigUnit_DynamicRenderingResolution'
+   'kids::camerarig::EE1CameraRigUnit_FSR1SecondUpscale'
+   'kids::camerarig::EE1CameraRigUnit_RayTracing'
+   'kids::camerarig::EE1CameraRigUnit_ReflectionProbe'
+   'kids::camerarig::EE1CameraRigUnit_SkyDomeLensFlare'
+   'kids::camerarig::EE1CameraRigUnit_VolumetricFog'
+   'kids::camerarig::FSR2'
+   'kids::camerarig::KTSS'
+   'kids::camerarig::MIO'
+   'kids::camerarig::OBORO'
+   'kids::camerarig::Occlusion'
+   'kids::camerarig::Quality'
+   'kids::camerarig::RADEN'
+   'kids::camerarig::SuperSampling'
+   'kids::camerarig::UltraMarine'
+   'kids::camerarig::VirtualShadowMap'
+
+D) literales de cadena de los 36 scripts (todos, max 20 por script):
+   0xbbdd84f0: ['%03d v4(%.06f, %.06f, %.06f, %.06f)', '%03d v3(%.06f, %.06f, %.06f)', '%03d v2(%.06f, %.06f)', '%03d v1(%.06f)']
+   0x689ccf23: ['%03d v4(%.06f, %.06f, %.06f, %.06f)', '%03d v3(%.06f, %.06f, %.06f)', '%03d v2(%.06f, %.06f)', '%03d v1(%.06f)']
+   0xb208025d: ['%03d v4(%.06f, %.06f, %.06f, %.06f)', '%03d v3(%.06f, %.06f, %.06f)', '%03d v2(%.06f, %.06f)', '%03d v1(%.06f)']
+   0x544af65f: ['%03d v4(%.06f, %.06f, %.06f, %.06f)', '%03d v3(%.06f, %.06f, %.06f)', '%03d v2(%.06f, %.06f)', '%03d v1(%.06f)']
+   0xd758b26f: ['%03d v4(%.06f, %.06f, %.06f, %.06f)', '%03d v3(%.06f, %.06f, %.06f)', '%03d v2(%.06f, %.06f)', '%03d v1(%.06f)']
+   0x28029070: ['%03d v4(%.06f, %.06f, %.06f, %.06f)', '%03d v3(%.06f, %.06f, %.06f)', '%03d v2(%.06f, %.06f)', '%03d v1(%.06f)']
+   0x081fd658: ['%03d v4(%.06f, %.06f, %.06f, %.06f)', '%03d v3(%.06f, %.06f, %.06f)', '%03d v2(%.06f, %.06f)', '%03d v1(%.06f)']
+   0x4be065d8: ['%03d v4(%.06f, %.06f, %.06f, %.06f)', '%03d v3(%.06f, %.06f, %.06f)', '%03d v2(%.06f, %.06f)', '%03d v1(%.06f)']
+   0xb754f0ad: ['fTexelSize', 'vControlParam', 'fHeightBias']
+
+E) suma de tokens en literales:
+   paint      0
+   color      0
+   special    0
+   skill      0
+   talk       0
+   dialog     0
+   skit       0
+   menu       0
+   screen     0
+   itemcolor  0
+   wheel      0
+   ui::       0
+   ::ui       0

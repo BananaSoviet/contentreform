@@ -394,7 +394,7 @@ def parse_mod(doc: dict, manifest: str, *, leer=None) -> Mod:
                   "contract", "set", "tokens", "token_context", "aoc",
                   "alias_token_names", "config", "ConfigSchema",
                   "migrate_ids", "include", "text_ops",
-                  "edit_image", "edit_map", "load"}
+                  "compiled_payload", "edit_image", "edit_map", "load"}
     for key in doc:
         if key not in known_keys:
             rep.warning("schema.unknown_key", "clave desconocida ignorada: %r" % key)
@@ -620,7 +620,7 @@ def _parse_edits(mod: Mod, doc: dict, rep: Report,
                         "la tabla #%d no tiene geometria declarada; solo se "
                         "comprobara offset+len contra el tamano del payload" % table,
                         where)
-        elif spec.kind == "text":
+        elif spec.kind in ("text", "textpool"):
             rep.warning("mod.edit_in_text_table",
                         "la tabla #%d es de texto; una edicion de bytes en su zona "
                         "de registros no tiene esquema" % table, where)
@@ -718,7 +718,7 @@ def _parse_sets(mod: Mod, doc: dict, rep: Report, *, leer) -> None:
                         "la tabla #%d no tiene geometria declarada; solo se "
                         "comprobara offset+len contra el tamano del payload" % table,
                         where)
-        elif spec.kind == "text":
+        elif spec.kind in ("text", "textpool"):
             rep.warning("mod.edit_in_text_table",
                         "la tabla #%d es de texto; una edicion de bytes en su zona "
                         "de registros no tiene esquema" % table, where)
@@ -826,7 +826,7 @@ def _parse_texts(mod: Mod, doc: dict, rep: Report,
             rep.error("schema.text.table",
                       "la tabla #%d no tiene geometria declarada" % table, where)
             continue
-        if spec.kind != "text":
+        if spec.kind not in ("text", "textpool"):
             rep.error("schema.text.table", "la tabla #%d no es de texto" % table, where)
             continue
         try:
@@ -879,7 +879,7 @@ def _parse_textops(mod: Mod, doc: dict, rep: Report) -> None:
             rep.error("schema.text_ops.target", str(exc), where)
             continue
         spec = tables.get(table)
-        if spec is None or spec.kind != "text" or spec.pool_start is None:
+        if spec is None or spec.kind not in ("text", "textpool") or spec.pool_start is None:
             rep.error("schema.text_ops.table",
                       "la tabla #%d no tiene geometria de texto declarada" % table,
                       where)

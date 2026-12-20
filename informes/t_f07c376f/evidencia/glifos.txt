@@ -1,0 +1,21 @@
+Censo de glifos en las tablas de texto declaradas de 3.0.0 (solo lectura del dump)
+U+2713 = e2 9c 93   U+266A = e2 99 aa
+#4905 textpool  282728 B  U+2713=0  U+266A=0
+#4906 textpool  184880 B  U+2713=0  U+266A=0
+#4907 textpool  200392 B  U+2713=0  U+266A=0
+#4908 textpool  190920 B  U+2713=0  U+266A=0
+#4909 textpool  198128 B  U+2713=0  U+266A=0
+#4910 textpool  193248 B  U+2713=0  U+266A=0
+#4911 textpool  168960 B  U+2713=0  U+266A=0
+#4912 textpool  189088 B  U+2713=0  U+266A=0
+#4913 textpool  163536 B  U+2713=0  U+266A=0
+#4914 text      219848 B  U+2713=0  U+266A=58
+#4915 text      354104 B  U+2713=0  U+266A=232
+#4916 text      358336 B  U+2713=0  U+266A=232
+#4917 text      359920 B  U+2713=0  U+266A=464
+#4918 text      456136 B  U+2713=0  U+266A=696
+#4919 text      356232 B  U+2713=0  U+266A=464
+#4920 text      308160 B  U+2713=0  U+266A=232
+#4921 text      339296 B  U+2713=0  U+266A=232
+#4922 text      306584 B  U+2713=0  U+266A=232
+tablas revisadas: 18  total U+2713=0  total U+266A=2842

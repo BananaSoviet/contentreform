@@ -7,7 +7,11 @@ Todo con ficheros sinteticos; ningun byte del juego. Los casos que importan:
 * la alineacion a 16 B cuando el bloque nuevo no es multiplo de 16;
 * el fichero del juego **acaba en el `entry_size` de su ultima entrada** (no
   lleva el relleno final): el repack tiene que reproducirlo byte a byte;
-* `--route slot` no escribe: o dice que no cabe, o dice que no esta resuelto.
+* `--route slot` reescribe la entrada en su misma ranura: comprimida en el
+  formato del juego (trozos de `CHUNK_SIZE`, cabecera `u16 zsize + u64
+  zchunk_checksum`, terminador `u16 0` y ceros hasta `compressed_size`), mismo
+  offset y mismo `entry_size`, crc32 de los metadatos al dia; o dice que no
+  cabe, o que la entrada es cruda y no tiene ranura.
 """
 
 from __future__ import annotations
@@ -256,32 +260,91 @@ def test_cli_inject_json_y_flags_forzados(tmp_path, capsys):
     assert doc["sha256"] == hashlib.sha256(open(str(salida), "rb").read()).hexdigest()
 
 
-def test_cli_inject_slot_que_no_cabe(tmp_path, capsys):
-    origen = _fdata_con_destino(tmp_path)
-    # la entrada de destino no esta comprimida (0x30+40+10 B): cualquier payload
-    # grande no cabe en su hueco
+def _fdata_con_ranura(tmp_path) -> str:
+    """Dos entradas: la primera comprimida con su hueco y una segunda detras.
+
+    Los 4 primeros bytes de los metadatos son el crc32 de los datos guardados,
+    como en las 7.711 entradas del `.fdata` del dump.
+    """
+    payload = b"GT1G" + bytes(range(256)) * 40
+    guardado = fdata.chunked_compress(payload)
+    meta = struct.pack("<I", zlib.crc32(guardado)) + b"\xbb" * 36
+    blob = fdata.write_entry(payload, metadata=meta, name_hash=HASH,
+                             type_ktid=G1T, entry_type=8, flags=0x400000,
+                             stored=guardado)
+    otra = fdata.write_entry(b"detras", name_hash=0x00000002, type_ktid=KSCL)
+    return contenedor(tmp_path / "ranura.fdata", [blob, otra], relleno_final=False)
+
+
+def test_zchunk_checksum_vector():
+    """Los 8 B de la cabecera del trozo: semillas + ventana sobre el trozo comprimido."""
+    assert fdata.zchunk_checksum(bytes(range(64))) == 0x1067C85853BBE318
+    assert fdata.zchunk_checksum(b"abc") == 0x5A6AA2A76F06E28E
+    assert fdata.zchunk_checksum(bytes(200)) == 0xAA4C91771E222143
+
+
+def test_chunked_compress_lleva_checksum_trozos_y_terminador():
+    payload = bytes(range(256)) * 200          # 51.200 B -> dos trozos
+    blob = fdata.chunked_compress(payload)
+    assert fdata.chunked_size(payload) == len(blob)
+    pos, salida = 0, b""
+    while True:
+        z = struct.unpack_from("<H", blob, pos)[0]
+        if z == 0:
+            break
+        cab = struct.unpack_from("<Q", blob, pos + 2)[0]
+        trozo = blob[pos + 10:pos + 10 + z]
+        assert cab == fdata.zchunk_checksum(trozo)
+        salida += zlib.decompress(trozo)
+        pos += 10 + z
+    assert salida == payload
+    assert pos + 2 == len(blob)             # el terminador cierra el blob
+
+
+def test_inject_slot_conserva_layout_y_comprime(tmp_path):
+    origen = _fdata_con_ranura(tmp_path)
+    antes = list(fdata.iter_entries(origen))
+    nuevo = b"GT1G" + bytes((i * 7) % 251 for i in range(9000))
+    salida = tmp_path / "copia.fdata"
+
+    res = fdata.inject(origen, str(salida), HASH, nuevo, route="slot")
+    despues = list(fdata.iter_entries(str(salida)))
+    assert ([(e.offset, e.entry_size) for e in despues]
+            == [(e.offset, e.entry_size) for e in antes])
+    assert os.path.getsize(origen) == os.path.getsize(str(salida))
+    assert res.entry_size == antes[0].entry_size
+    assert res.compressed_size == antes[0].compressed_size
+    e = despues[0]
+    assert e.is_compressed and fdata.read_entry_from(str(salida), e) == nuevo
+    assert fdata.read_entry_from(str(salida), despues[1]) == b"detras"
+    meta = fdata.entry_metadata(str(salida), e)
+    assert len(meta) == 40 and meta[4:] == b"\xbb" * 36
+    with open(str(salida), "rb") as fh:
+        fh.seek(e.data_offset)
+        guardado = fh.read(e.compressed_size)
+    assert struct.unpack_from("<I", meta, 0)[0] == zlib.crc32(guardado)
+    assert set(guardado[len(fdata.chunked_compress(nuevo)):]) <= {0}
+    assert e.flags == 0x400000 and e.entry_type == 8 and e.type_ktid == G1T
+
+
+def test_inject_slot_no_cabe_en_la_ranura(tmp_path, capsys):
+    origen = _fdata_con_ranura(tmp_path)
     grande = tmp_path / "grande.g1t"
-    grande.write_bytes(os.urandom(4000))
+    grande.write_bytes(os.urandom(40000))
     assert main(["fdata", "inject", origen, "--name-hash", "0xca806e59",
                  "--file", str(grande), "--out", str(tmp_path / "c.fdata"),
                  "--route", "slot"]) == 1
     assert "no cabe en la ranura" in capsys.readouterr().err
 
 
-def test_cli_inject_slot_que_cabe_pero_no_esta_resuelto(tmp_path, capsys):
-    origen = contenedor(tmp_path / "comprimido.fdata", [
-        entrada(b"GT1G" + b"\x11" * 500, ktid=G1T, name_hash=HASH,
-                metadata=b"\xbb" * 40, flags=0x400000),
-    ], relleno_final=False)
-    hueco = list(fdata.iter_entries(origen))[0].compressed_size
+def test_inject_slot_entrada_cruda_no_tiene_ranura(tmp_path, capsys):
+    origen = _fdata_con_destino(tmp_path)       # su entrada es cruda
     nuevo = tmp_path / "pequeno.g1t"
     nuevo.write_bytes(b"\x00" * 40)
-    assert fdata.chunked_size(nuevo.read_bytes()) <= hueco, "el caso de prueba tiene que caber"
     assert main(["fdata", "inject", origen, "--name-hash", "0xca806e59",
                  "--file", str(nuevo), "--out", str(tmp_path / "c.fdata"),
                  "--route", "slot"]) == 1
-    error = capsys.readouterr().err
-    assert "slot no implementada" in error and "no cabe" not in error
+    assert "no tiene ranura comprimida" in capsys.readouterr().err
 
 
 def test_cli_inject_hash_inexistente_y_fichero_que_falta(tmp_path, capsys):
@@ -315,8 +378,10 @@ def test_cli_inject_no_pisa_el_origen(tmp_path, capsys):
 
 def test_chunked_size_no_escribe_los_8_bytes_del_trozo():
     payload = b"\x00" * (3 * fdata.CHUNK_SIZE)
-    esperado = sum(10 + len(zlib.compress(payload[i:i + fdata.CHUNK_SIZE], 6))
-                   for i in range(0, len(payload), fdata.CHUNK_SIZE))
+    # por trozo: 10 B de cabecera (u16 zsize + 8 B de checksum) + el zlib; al
+    # final el terminador u16 0 del blob
+    esperado = 2 + sum(10 + len(zlib.compress(payload[i:i + fdata.CHUNK_SIZE], 6))
+                       for i in range(0, len(payload), fdata.CHUNK_SIZE))
     assert fdata.chunked_size(payload) == esperado
 
 
@@ -356,3 +421,18 @@ def test_lector_independiente_lee_lo_que_escribe_repack(tmp_path):
     assert fila["sha256"] == hashlib.sha256(b"GT1G" + b"\x33" * 77).hexdigest()
     assert fila["entry_size"] == len(nuevo)
     assert fila["flags"] == 0x400000
+
+
+def test_slot_blob_prueba_estrategias_en_orden(tmp_path):
+    """`strategies` se prueban en orden y el flujo filtrado cabe en la misma ranura."""
+    origen = _fdata_con_ranura(tmp_path)
+    e = next(iter(fdata.iter_entries(origen)))
+    payload = bytes(range(256)) * 16
+    fit = fdata.slot_blob(e, payload, levels=(6,), strategies=(zlib.Z_FILTERED,))
+    assert fit.strategy == zlib.Z_FILTERED
+    assert fit.level == 6 and len(fit.blob) == e.compressed_size
+    filtrado = fdata.chunked_compress(payload, level=6, strategy=zlib.Z_FILTERED)
+    assert set(fit.blob[len(filtrado):]) <= {0}
+    fit2 = fdata.slot_blob(e, payload, levels=(6,),
+                           strategies=(zlib.Z_DEFAULT_STRATEGY, zlib.Z_FILTERED))
+    assert fit2.strategy == zlib.Z_DEFAULT_STRATEGY

@@ -119,9 +119,16 @@ def test_texto_edita_solo_su_slot(contenedor, tmp_path):
     assert tabla["slots_changed"] and tabla["slots_changed"][0]["slot"] == 0
 
     payload_despues = helpers.read_payload(cont, helpers.TEXT_TABLE)
-    assert payload_despues[:tables.get(helpers.TEXT_TABLE).pool_start] == \
-        payload_antes[:tables.get(helpers.TEXT_TABLE).pool_start]
     slots_nuevos, _ = tables.parse_pool(tables.get(helpers.TEXT_TABLE), payload_despues)
+    # La cabecera no cambia y los registros de nombres se desplazan con el
+    # pool (banco H0 ronda 5): el prefijo ya NO es identico, es el viejo +
+    # el delta del pool hasta el fin de cada slot.
+    spec_texto = tables.get(helpers.TEXT_TABLE)
+    assert payload_despues[:64] == payload_antes[:64]
+    esperado = tables.shift_text_records(
+        spec_texto, payload_antes, slots, slots_nuevos)
+    assert payload_despues[:spec_texto.pool_start] == \
+        esperado[:spec_texto.pool_start]
     assert slots_nuevos[0] == b"HOLA"
     assert slots_nuevos[1:] == slots[1:]
     assert len(slots_nuevos) == len(slots)

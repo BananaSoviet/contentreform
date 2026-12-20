@@ -1,0 +1,15 @@
+A) contenedor: 12897 entradas
+   0x3b6a4a42 (0200_prt_itemcolor_base (es) 0x63fbda46): 1 entradas [(6222, 1721397)]
+   0x8e97a64d (Win_0200_prt_itemcolor_base 0xbaa3f21b): 0 entradas []
+   0xe38e17c7 (0200_prt_itemcolor_base 0xd0dd82e1): 0 entradas []
+B) .fdata: 31 ficheros
+   entradas recorridas: 85189
+   0x3b6a4a42 (0200_prt_itemcolor_base (es) 0x63fbda46): 2 acierto(s)
+      KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x6d011726 tipo=kidsobjdb offset=35732
+      KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x208be13a tipo=kidsobjdb offset=76288
+   0x8e97a64d (Win_0200_prt_itemcolor_base 0xbaa3f21b): 2 acierto(s)
+      KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x6d011726 tipo=kidsobjdb offset=35748
+      KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x208be13a tipo=kidsobjdb offset=28548
+   0xe38e17c7 (0200_prt_itemcolor_base 0xd0dd82e1): 2 acierto(s)
+      KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x6d011726 tipo=kidsobjdb offset=35348
+      KIDS_PLATFORM_OUNCE/0x2943e4da.fdata 0x208be13a tipo=kidsobjdb offset=58336

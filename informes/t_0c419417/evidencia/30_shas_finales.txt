@@ -1,0 +1,13 @@
+# 30_shas_finales — cierre de la ronda 2b (20-dic-2026, tras prueba de arranque PASA)
+$ sha256sum docs/GUION-BANCO-UNICO-3.0.0.md informes/t_0c419417/INFORME.md build/banco-unico-3.0.0/mod.toml build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+43feb705b2a9827ec7f7ca763574953e1a5c7ac9fe0b79b53403a94bd15ccdb3 *docs/GUION-BANCO-UNICO-3.0.0.md
+f12ca91241aabd5eb957fce04cbf838945ce72a4c661f744827915f1e3953a71 *informes/t_0c419417/INFORME.md
+7b4c16e39d0944fa137484df3141467eb1125a960758fc6749b7044e66b2cd89 *build/banco-unico-3.0.0/mod.toml
+60a4994bb4ac7f4c688d135a93400b68f6c9efac34d8a8ee8495611172d8cd08 *build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+
+$ stat -c '%s %y %n' docs/GUION-BANCO-UNICO-3.0.0.md build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+29145 2026-12-20 14:42:08.514944900 +0100 docs/GUION-BANCO-UNICO-3.0.0.md
+2864251727 2026-12-20 05:12:34.493551700 +0100 build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+
+$ sha256sum C:/games/switch2/Recompia-0.25.5/mods/banco-unico-3-0-0-0.1.0.pkmod  (instalado = entregado)
+60a4994bb4ac7f4c688d135a93400b68f6c9efac34d8a8ee8495611172d8cd08 */c/games/switch2/Recompia-0.25.5/mods/banco-unico-3-0-0-0.1.0.pkmod

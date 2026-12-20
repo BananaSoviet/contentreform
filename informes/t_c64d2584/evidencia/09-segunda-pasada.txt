@@ -1,0 +1,7 @@
+mod: banco-lote-3-0-0@0.1.0
+contenedor: C:\Proyectos\dev\contentreform-kit\build\t_c64d2584\romfs3b
+md5 antes : BIN 9f46b948c6648dde7c1e976b2c95d1b1  IDX 1962fd0757ba06a7b8e41b2d19068d90
+[ERROR] LD_C0_R.BIN: esperaba 13b92e73cb22de116762d9a838a7e4a3 (3.0.0) y encontre 9f46b948c6648dde7c1e976b2c95d1b1 — este mod se escribio para otro contenedor
+[ERROR] LI_C0_R.IDX: esperaba 4b20a3165d10e7eb672d527754a5e328 (3.0.0) y encontre 1962fd0757ba06a7b8e41b2d19068d90 — este mod se escribio para otro contenedor
+  mod rechazado: 2 error(es)
+resultado: FALLIDO

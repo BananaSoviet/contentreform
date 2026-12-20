@@ -1,0 +1,9 @@
+#6204 len=3120  cab12=(1, 12, 3108)  head12=010000000c000000240c0000
+   en +12: b'_M1G' ver=b'7300' total=3108 hdr=24 res=0 nchunks=4  == len(y)? True
+   n_chunks=4 suma=3084  == len(y) False  tags=[('FM1G', '0300', 308), ('SM1G', '2300', 80), ('MM1G', '0200', 80), ('GM1G', '4400', 2616)]
+#6205 len=2832  cab12=(1, 12, 2820)  head12=010000000c000000040b0000
+   en +12: b'_M1G' ver=b'7300' total=2820 hdr=24 res=0 nchunks=4  == len(y)? True
+   n_chunks=4 suma=2796  == len(y) False  tags=[('FM1G', '0300', 308), ('SM1G', '2300', 80), ('MM1G', '0200', 80), ('GM1G', '4400', 2328)]
+#6206 len=3252  cab12=(1, 12, 3240)  head12=010000000c000000a80c0000
+   en +12: b'_M1G' ver=b'7300' total=3240 hdr=24 res=0 nchunks=4  == len(y)? True
+   n_chunks=4 suma=3216  == len(y) False  tags=[('FM1G', '0300', 308), ('SM1G', '2300', 80), ('MM1G', '0200', 80), ('GM1G', '4400', 2748)]

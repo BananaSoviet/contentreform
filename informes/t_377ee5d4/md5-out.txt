@@ -1,0 +1,2 @@
+13b92e73cb22de116762d9a838a7e4a3 *C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs/LD_C0_R.BIN
+4b20a3165d10e7eb672d527754a5e328 *C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs/LI_C0_R.IDX

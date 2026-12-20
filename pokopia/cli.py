@@ -266,6 +266,26 @@ def cmd_row(args) -> int:
         raise UsageError("#%d no tiene geometria declarada: usa `pkp table %d`"
                          % (args.table, args.table), code="usage")
     spec, count, version = _cabecera_derivada(args, spec, blob)
+    if spec.kind == "textpool":
+        slots, terminated = tables.parse_pool(spec, blob)
+        out(sys.stdout, "#%d textos %s (textpool): count %d, pool en %d, %d filas "
+                        "(terminado=%s)"
+            % (args.table, spec.language, count, spec.pool_start, len(slots),
+               terminated))
+        if not 0 <= args.row < count:
+            raise UsageError("fila de texto %d fuera de rango (0..%d)"
+                             % (args.row, count - 1), code="usage")
+        out(sys.stdout, "fila %d -> texto %d (un solo slot por fila: +0)"
+            % (args.row, args.row))
+        data = slots[args.row]
+        out(sys.stdout, "  +0  %d B  sha256 %s"
+            % (len(data), hashlib.sha256(data).hexdigest()[:12]))
+        if getattr(args, "texto", False):
+            out(sys.stdout, "       texto: %s" % data.decode("utf-8", "replace"))
+        out(sys.stdout, "  bloque  %d B en 1 slot  sha256 %s"
+            % (len(data), tables.block_sha256(spec, slots, args.row)))
+        out(sys.stdout, "  ^ este es el valor de 'expect_sha256' (docs/MOD-FORMAT.md §3.1)")
+        return EXIT_OK
     if spec.kind == "text":
         slots, terminated = tables.parse_pool(spec, blob)
         out(sys.stdout, "#%d textos %s: count %d, pool en %d, %d slots (terminado=%s)"
@@ -565,6 +585,10 @@ def _celdas_legibles(mod) -> str:
         valores = " / ".join('"%s"' % v for v in (h.singular, h.plural) if v)
         partes.append("nombres id %d langs %s -> %s"
                       % (h.id, ",".join(h.langs), valores))
+    for op in getattr(mod, "text_ops", []):
+        detalle = ("value=%r" % op.value) if op.value else ("search=%r" % op.search)
+        partes.append("text_ops #%d id %d slot %d %s %s"
+                      % (op.table, op.id, op.slot, op.canonical, detalle))
     return "; ".join(partes) if partes else "sin celdas declaradas"
 
 
@@ -741,9 +765,16 @@ def _print_apply(result: dict, write: bool) -> None:
                 out(sys.stdout, "    slot %d  %d B -> %d B  nuevo=%r"
                     % (change["slot"], change["old_len"], change["new_len"],
                        change["new"]))
-        out(sys.stdout, "  reempaquetado: %s  prefijo de texto identico: %s"
-            % ("ok" if table.get("roundtrip_ok") else "FALLO",
-               table.get("pool_prefix_identical", "n/a")))
+        if "records_offsets_ok" in table:
+            # Nombres: el prefijo cambia a proposito (los seis int32 siguen al
+            # pool); lo que se firma es que los registros cuadran con el delta.
+            out(sys.stdout, "  reempaquetado: %s  registros de texto: %s"
+                % ("ok" if table.get("roundtrip_ok") else "FALLO",
+                   "ok" if table["records_offsets_ok"] else "FALLO"))
+        else:
+            out(sys.stdout, "  reempaquetado: %s  prefijo de texto identico: %s"
+                % ("ok" if table.get("roundtrip_ok") else "FALLO",
+                   table.get("pool_prefix_identical", "n/a")))
     print_report(_PseudoReport(result["issues"]))
     for note in result["notes"]:
         out(sys.stdout, "  %s" % note)

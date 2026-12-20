@@ -137,6 +137,7 @@ def _apply_high_texts(plan: Plan, buffers: dict[int, bytearray]) -> None:
             escritos: list[tuple[int, bytes, bytes]] = []
 
             if nuevo:
+                slots_antes = list(slots)
                 primero = tables.slot_ordinal(
                     tables.con_conteo(spec, count + 1), text.id,
                     tables.SINGULAR_SLOT)
@@ -171,10 +172,27 @@ def _apply_high_texts(plan: Plan, buffers: dict[int, bytearray]) -> None:
                     raise ModError("#%d: el pool del id nuevo no cuadra (%d B)"
                                    % (idx, len(salida)), code="mod.text.geometry",
                                    where=text.where())
+                # La fila nueva adelanta el pool 32 B: los punteros de los
+                # registros (relativos a su campo) se reapuntan desde la base
+                # vieja (`actual.pool_start`) a la nueva.
+                if spec.kind == "text" and spec.stride == 32:
+                    salida = bytearray(tables.shift_text_records(
+                        tables.con_conteo(spec, count + 1), bytes(salida),
+                        slots_antes, slots, count=count + 1,
+                        old_pool_start=actual.pool_start))
+                    # La fila nueva es clon byte a byte de la ultima: conserva
+                    # sus mismos punteros ya traducidos (no se reinterpreta un
+                    # registro sintetico a cero como inicio de chunk).
+                    fin = spec.header + (count + 1) * spec.stride
+                    salida[fin - spec.stride:fin] = \
+                        salida[fin - 2 * spec.stride:fin - spec.stride]
                 plan.growth[idx] = plan.growth.get(idx, 0) + 1
-                plan.expected_rows.setdefault(idx, {})[count] = ultima
+                plan.expected_rows.setdefault(idx, {})[count] = \
+                    bytes(salida[spec.header + count * spec.stride:
+                                   spec.header + (count + 1) * spec.stride])
                 buffers[idx] = salida
             elif idioma_de.get(idx) in text.langs:
+                slots_antes = list(slots)
                 for slot, valor in declarados:
                     ordinal = tables.slot_ordinal(actual, text.id, slot)
                     if ordinal >= len(slots):
@@ -185,7 +203,9 @@ def _apply_high_texts(plan: Plan, buffers: dict[int, bytearray]) -> None:
                     nuevo_valor = valor.encode("utf-8")
                     slots[ordinal] = nuevo_valor
                     escritos.append((ordinal, viejo, nuevo_valor))
-                buffers[idx] = bytearray(bytes(buf[:actual.pool_start])
+                con_registros = tables.shift_text_records(
+                    actual, bytes(buf), slots_antes, slots, count=count)
+                buffers[idx] = bytearray(bytes(con_registros[:actual.pool_start])
                                          + tables.build_pool(slots, terminado))
             else:
                 continue
@@ -213,7 +233,7 @@ def resolve_text_ops(ops, view: ContainerView) -> list[TextEdit]:
         tabla, id_texto, slot = key
         base = grupo[0]
         spec = tables.get(tabla)
-        if spec is None or spec.kind != "text" or spec.pool_start is None:
+        if spec is None or spec.kind not in ("text", "textpool") or spec.pool_start is None:
             raise ModError("la tabla #%d no tiene geometria de texto" % tabla,
                            code="mod.table", where=base.where())
         blob = view.payload(tabla)
@@ -418,7 +438,7 @@ def make_plan(mod: Mod, container: paths.Container,
     seen: dict[tuple[int, int, int], TextEdit] = {}
     for text in texts:
         spec = tables.get(text.table)
-        if spec is None or spec.kind != "text":
+        if spec is None or spec.kind not in ("text", "textpool"):
             raise ModError("la tabla #%d no es de texto" % text.table, code="mod.table",
                            where=text.where())
         key = (text.table, text.id, text.slot)
@@ -460,13 +480,29 @@ def make_plan(mod: Mod, container: paths.Container,
                 # no se escribe nada y el slot conserva el texto original.
                 continue
         new = new.encode("utf-8")
+        slots_antes = list(work[text.table])
         work[text.table][ordinal] = new
-        new_pool = tables.build_pool(work[text.table], terminated)
         current_count, _ = tables.check_header(
             spec, bytes(buffers[text.table]), modificado=True)
-        pool_start = tables.con_conteo(spec, current_count).pool_start
-        buffers[text.table] = bytearray(bytes(buffers[text.table])[:pool_start]
-                                        + new_pool)
+        spec_now = tables.con_conteo(spec, current_count)
+        if spec.kind == "textpool":
+            # Textpool: los registros (a, b) dependen del largo de cada cadena,
+            # asi que se reconstruye todo el payload (registros + pool + cola).
+            buffers[text.table] = bytearray(tables.rebuild_textpool(
+                spec_now, bytes(buffers[text.table]), work[text.table],
+                changed=[ordinal]))
+        else:
+            # Nombres: los seis int32 del registro de cada id apuntan a la zona
+            # de texto; si el slot cambia de largo, se desplazan con el pool
+            # (regla de canon 18 §2, banco H0 ronda 5). Sin esto, el resto de
+            # ids se lee en offsets viejos (banco H0 ronda 3).
+            new_pool = tables.build_pool(work[text.table], terminated)
+            pool_start = spec_now.pool_start
+            con_registros = tables.shift_text_records(
+                spec_now, bytes(buffers[text.table]), slots_antes,
+                work[text.table], count=current_count)
+            buffers[text.table] = bytearray(con_registros[:pool_start]
+                                            + new_pool)
         plan.writes.append(Write("text", text.table, old, new, text, slot=ordinal))
 
     if highs:
@@ -518,7 +554,7 @@ def make_plan(mod: Mod, container: paths.Container,
                     if bytes(b) != plan.original[t]}
     for table in plan.original:
         spec = tables.get(table)
-        if spec is not None and spec.kind == "text" and table in plan.updated:
+        if spec is not None and spec.kind in ("text", "textpool") and table in plan.updated:
             c0, _ = tables.check_header(spec, plan.original[table], modificado=True)
             c1, _ = tables.check_header(spec, plan.updated[table], modificado=True)
             old_slots, term = tables.parse_pool(tables.con_conteo(spec, c0),
@@ -657,14 +693,60 @@ def verify_plan(plan: Plan, view: ContainerView) -> dict:
             slots_old, slots_new, _ = plan.text_slots.get(
                 table, (tables.parse_pool(spec, comp_old)[0],
                         tables.parse_pool(spec, comp_new)[0], True))
-            prefix_ok = comp_new[:spec.pool_start] == comp_old[:spec.pool_start]
+            if spec.kind == "textpool":
+                # En un textpool el area de registros cambia a proposito: los
+                # `a` de las filas posteriores se desplazan con el largo nuevo y
+                # las filas escritas fijan `b`. Lo invariante es la cabecera y
+                # que `b` solo cambie en las filas declaradas.
+                prefix_ok = comp_new[:spec.header] == comp_old[:spec.header]
+            elif spec.kind == "text":
+                # Nombres: los seis int32 de cada registro son punteros
+                # relativos a su campo (`campo + int32` = inicio del texto) y
+                # deben caer en el inicio del mismo chunk que antes (canon 18
+                # §2; modelo de PokoHex verificado en `shift_text_records`).
+                c0_texto, _ = tables.check_header(spec, comp_old, modificado=True)
+                spec_old = tables.con_conteo(spec, c0_texto)
+                if growth:
+                    spec_new = tables.con_conteo(spec, c0_texto + growth)
+                    esperado = bytearray(tables.shift_text_records(
+                        spec_new, comp_old, slots_old, slots_new,
+                        count=c0_texto,
+                        old_pool_start=spec_old.pool_start))
+                    # Las filas nuevas son copias byte a byte de la ultima: sus
+                    # punteros (relativos a su campo) salen igual que los de
+                    # ella ya traducidos.
+                    for r in range(c0_texto, c0_texto + growth):
+                        ini = spec_new.header + r * spec_new.stride
+                        esperado[ini:ini + spec_new.stride] = \
+                            esperado[ini - spec_new.stride:ini]
+                    fin_rec = spec_new.header + spec_new.stride * (c0_texto + growth)
+                    prefix_ok = (
+                        new_payload[4:spec.header] == comp_old[4:spec.header]
+                        and new_payload[spec.header:fin_rec]
+                        == bytes(esperado[spec.header:fin_rec]))
+                else:
+                    esperado = tables.shift_text_records(
+                        spec_old, comp_old, slots_old, slots_new, count=c0_texto)
+                    prefix_ok = (
+                        comp_new[:spec.header] == comp_old[:spec.header]
+                        and comp_new[:spec_old.pool_start]
+                        == esperado[:spec_old.pool_start])
+                info["records_offsets_ok"] = prefix_ok
+            else:
+                prefix_ok = comp_new[:spec.pool_start] == comp_old[:spec.pool_start]
             escritos = {w.slot for w in text_writes}
+            # Lo compuesto por `text_ops` parte de la celda del dump: su valor
+            # final puede llevar texto del juego, y el informe solo da longitudes,
+            # hashes e ids (D-020, misma regla que los clones).
+            compuestos = {w.slot for w in text_writes
+                          if str(getattr(w.edit, "why", "")).startswith("text_ops:")}
             changed = [{"slot": i, "old_len": len(a), "new_len": len(b),
                         "old_sha256": hashlib.sha256(a).hexdigest()[:12],
                         # los slots clonados pueden contener texto del juego:
                         # nunca se vuelcan a un informe (norma de contenido)
                         "new": ("<clon del id fuente>" if i in copiados
                                 and i not in escritos
+                                else "<valor compuesto por text_ops>" if i in compuestos
                                 else b.decode("utf-8", "replace")[:80])}
                        for i, (a, b) in enumerate(zip(slots_old, slots_new)) if a != b]
             info["pool_prefix_identical"] = prefix_ok
@@ -682,6 +764,23 @@ def verify_plan(plan: Plan, view: ContainerView) -> dict:
                     "%d->%d (+%d esperados) inesperados=%s)"
                     % (table, prefix_ok, len(slots_old), len(slots_new),
                        growth_slots, sorted(unexpected)))
+            if spec.kind == "textpool":
+                # `b` solo puede cambiar en las filas declaradas (la escritura
+                # la fija a 1 si el texto queda no vacio).
+                flags_old = [struct.unpack_from("<I", comp_old,
+                                                spec.header + r * spec.stride + 4)[0]
+                             for r in range(spec.count)]
+                flags_new = [struct.unpack_from("<I", comp_new,
+                                                spec.header + r * spec.stride + 4)[0]
+                             for r in range(spec.count)]
+                ajenas = [r for r in range(spec.count)
+                          if flags_old[r] != flags_new[r] and r not in expected_slots]
+                info["textpool_flags_ok"] = not ajenas
+                if ajenas:
+                    res["ok"] = False
+                    res["errors"].append(
+                        "#%d: flags b cambiados fuera de lo declarado: %s"
+                        % (table, ajenas[:10]))
         if not info.get("roundtrip_ok", False):
             res["ok"] = False
             res["errors"].append("#%d: el payload reempaquetado no se relee igual" % table)

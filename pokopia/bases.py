@@ -33,8 +33,8 @@ class BaseSpec:
     text_desc_start: int
     text_names_start: int
     text_count: int
-    text_pool_desc: int
-    text_pool_names: int
+    text_pool_desc: int      # textpool de descripciones: 64 + 8*text_count
+    text_pool_names: int     # pool de nombres (6 slots/bloque): 64 + 32*text_count + 6
     text_version: int
     # Tablas de estructuras (mapeo de ids propios de la base)
     pieces_table: int
@@ -69,7 +69,7 @@ BASES: dict[str, BaseSpec] = {
         bin_md5="358a672d506ce2b0399149ede64a6760",
         item_table=983, item_stride=68, item_count=4600,
         text_desc_start=4636, text_names_start=4645, text_count=3001,
-        text_pool_desc=96096, text_pool_names=96102, text_version=2,
+        text_pool_desc=24072, text_pool_names=96102, text_version=2,
         pieces_table=40, variations_table=41, dimensions_table=42,
         table43=43, aspect_table=44, lote_tables=(40, 41, 43, 44),
         new_tables=(),
@@ -87,7 +87,7 @@ BASES: dict[str, BaseSpec] = {
         bin_md5="13b92e73cb22de116762d9a838a7e4a3",
         item_table=1097, item_stride=56, item_count=6000,
         text_desc_start=4905, text_names_start=4914, text_count=4000,
-        text_pool_desc=128064, text_pool_names=128070, text_version=2,
+        text_pool_desc=32064, text_pool_names=128070, text_version=2,
         pieces_table=44, variations_table=45, dimensions_table=46,
         table43=47, aspect_table=48, lote_tables=(44, 45, 47, 48),
         new_tables=(40, 41, 42, 43),

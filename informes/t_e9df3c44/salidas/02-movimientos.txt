@@ -1,0 +1,87 @@
+== A) nombres de movimiento #5220-#5228 (count=61, stride 8 B)
+#5220 count=61 version=2 nonempty=11 filas=[1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13]
+#5221 count=61 version=2 nonempty=11 filas=[1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13]
+#5222 count=61 version=2 nonempty=11 filas=[1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13]
+#5223 count=61 version=2 nonempty=11 filas=[1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13]
+#5224 count=61 version=2 nonempty=11 filas=[1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13]
+#5225 count=61 version=2 nonempty=11 filas=[1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13]
+#5226 count=61 version=2 nonempty=11 filas=[1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13]
+#5227 count=61 version=2 nonempty=11 filas=[1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13]
+#5228 count=61 version=2 nonempty=11 filas=[1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13]
+  ES #5225 fila 1 flags=256
+  ES #5225 fila 2 flags=258
+  ES #5225 fila 3 flags=256
+  ES #5225 fila 4 flags=256
+  ES #5225 fila 5 flags=256
+  ES #5225 fila 6 flags=256
+  ES #5225 fila 7 flags=258
+  ES #5225 fila 10 flags=256
+  ES #5225 fila 11 flags=256
+  ES #5225 fila 12 flags=256
+  ES #5225 fila 13 flags=256
+
+== B) registros #1187 count=61 x 48 B (24 u16): filas con algo != 0/3709
+  fila  1: 0 0 0 0 0 0 0 0 37 596 524 3766 254 268 878 2 768 5 768 1 1 5125 157 0
+  fila  2: 0 0 0 0 0 0 0 0 46 527 526 3709 255 269 879 5 0 256 771 2 1 5129 159 0
+  fila  3: 0 0 0 0 0 0 0 0 34 523 522 3738 256 270 880 1 0 512 770 3 1 3075 159 0
+  fila  4: 0 0 0 0 0 0 0 0 43 519 518 3709 257 271 881 4 8 0 1024 772 1 775 159 0
+  fila  5: 0 0 0 0 0 0 0 0 40 521 520 3709 260 274 883 3 8 256 1028 773 1 2561 159 0
+  fila  6: 0 0 0 0 0 0 0 0 51 532 531 3709 259 273 910 6 0 0 512 6 1 1 142 0
+  fila  7: 0 0 0 0 0 0 0 0 0 0 799 3709 255 269 844 0 0 0 512 7 1 5129 15 0
+  fila 10: 0 0 0 0 0 0 0 0 48 536 535 4227 261 275 887 0 0 0 512 10 256 3 0 0
+  fila 11: 0 0 0 0 0 0 0 0 53 538 537 3753 264 278 893 0 0 0 512 11 256 10 0 0
+  fila 12: 0 0 0 0 0 0 0 0 52 540 539 3709 265 279 898 7 0 0 512 12 256 13 156 0
+  fila 13: 0 0 0 0 0 0 0 0 50 542 541 3709 266 280 990 8 0 0 512 1293 256 4 136 0
+  fila 20: 0 0 35 0 980 981 982 970 39 597 593 3767 254 268 970 1 768 7 768 0 1 5125 29 0
+  fila 21: 0 0 20 0 977 978 979 969 35 1061 1060 3768 256 270 969 2 0 512 774 0 1 3843 31 0
+  fila 22: 0 0 0 0 0 0 0 0 45 1065 1064 3769 257 271 938 4 8 0 1024 1024 1 775 31 0
+  fila 23: 0 0 0 0 0 0 0 0 42 1063 1062 3770 260 274 937 3 8 256 1028 1024 1 2561 31 0
+  fila 24: 0 0 0 0 0 0 0 0 0 536 535 4760 261 275 887 0 0 0 512 0 256 3 16 0
+  fila 32: 0 0 0 0 0 0 0 0 45 519 518 3754 257 271 968 4 8 0 1024 1280 1 775 31 0
+  max u16 en #1187: 5129  (hay hashes/ punteros de 32 bits?: no, todos u16)
+
+== C) busqueda exacta de nombres de movimiento en todas las tablas textpool
+  #2539[123] count=254 nodo_exacto
+  #2540[123] count=254 nodo_exacto
+  #2541[123] count=254 nodo_exacto
+  #2543[117] count=254 nodo_exacto
+  #2543[118] count=254 nodo_exacto
+  #2543[119] count=254 nodo_exacto
+  #2543[120] count=254 nodo_exacto
+  #2543[121] count=254 nodo_exacto
+  #2543[122] count=254 nodo_exacto
+  #2543[123] count=254 nodo_exacto
+  #2543[124] count=254 nodo_exacto
+  #2543[125] count=254 nodo_exacto
+  #2543[126] count=254 nodo_exacto
+  #4879[525] count=801 nodo_exacto
+  #4880[525] count=801 nodo_exacto
+  #4881[525] count=801 nodo_exacto
+  #4883[525] count=801 nodo_exacto
+  #4883[526] count=801 nodo_exacto
+  #4901[71] count=101 nodo_exacto
+  #4924[73] count=401 nodo_exacto
+  #4925[73] count=401 nodo_exacto
+  #4926[73] count=401 nodo_exacto
+  #4928[73] count=401 nodo_exacto
+  #4928[74] count=401 nodo_exacto
+  #4928[108] count=401 nodo_exacto
+  #5220[6] count=61 nodo_exacto
+  #5221[6] count=61 nodo_exacto
+  #5221[10] count=61 nodo_exacto
+  #5222[10] count=61 nodo_exacto
+  #5223[10] count=61 nodo_exacto
+  #5225[1] count=61 nodo_exacto
+  #5225[2] count=61 nodo_exacto
+  #5225[3] count=61 nodo_exacto
+  #5225[4] count=61 nodo_exacto
+  #5225[5] count=61 nodo_exacto
+  #5225[6] count=61 nodo_exacto
+  #5225[7] count=61 nodo_exacto
+  #5225[10] count=61 nodo_exacto
+  #5225[11] count=61 nodo_exacto
+  #5225[12] count=61 nodo_exacto
+  #5225[13] count=61 nodo_exacto
+  #5378[19] count=128 nodo_exacto
+  #5468[249] count=501 nodo_exacto
+  #5468[251] count=501 nodo_exacto

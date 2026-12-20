@@ -1,0 +1,26 @@
+banco unico -> C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0
+id: banco-unico-3-0-0@0.1.0  game: ['3.0.0']  contract: 1
+edits: 6 (lote 2 + H0 4)  celdas disjuntas: si
+text: 54 (lote 10 + H0 44)  celdas disjuntas: si
+text_ops: 4 (lote); no pisa ningun text: si
+romfs: 5
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file <- audio/0x272c6efb.file (954356408 B, sha 74719646cebf…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata <- audio/0x05d525ae.fdata (918225824 B, sha 60dca3389427…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb <- audio/root.rdb (6156592 B, sha 8431a50a8507…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata <- gyarados/0x738d2a35.fdata (719767549 B, sha 5f0a8d08e8a7…, original d7103a512d17…)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata <- gyarados/0x00011c54.fdata (142246378 B, sha 352787a43c34…, original 7f2dc33958b0…)
+mod.toml: 21830 B sha256 7b4c16e39d0944fa137484df3141467eb1125a960758fc6749b7044e66b2cd89
+---
+banco unico -> C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0
+id: banco-unico-3-0-0@0.1.0  game: ['3.0.0']  contract: 1
+edits: 6 (lote 2 + H0 4)  celdas disjuntas: si
+text: 54 (lote 10 + H0 44)  celdas disjuntas: si
+text_ops: 4 (lote); no pisa ningun text: si
+romfs: 5
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file <- audio/0x272c6efb.file (954356408 B, sha 74719646cebf…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata <- audio/0x05d525ae.fdata (918225824 B, sha 60dca3389427…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb <- audio/root.rdb (6156592 B, sha 8431a50a8507…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata <- gyarados/0x738d2a35.fdata (719767549 B, sha 5f0a8d08e8a7…, original d7103a512d17…)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata <- gyarados/0x00011c54.fdata (142246378 B, sha 352787a43c34…, original 7f2dc33958b0…)
+mod.toml: 21830 B sha256 7b4c16e39d0944fa137484df3141467eb1125a960758fc6749b7044e66b2cd89
+EXIT=0

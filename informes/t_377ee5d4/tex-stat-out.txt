@@ -1,0 +1,20 @@
+romfs      : C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+entradas   : 16332 g1t (de los .fdata del romfs)
+texturas   : 16660 (ilegibles: 0)
+versiones  : {'0600': 15595, '0500': 10, '1600': 725, '2600': 2}
+plataformas: {'0x18': 16332}
+  code   nombre     texturas        %   decodif. escribible
+  0x60   dxt1           4808   28.86%         si         si
+  0x62   dxt5           3928   23.58%         si         si
+  0x66   bc7            3581   21.49%         si         si
+  0x64   bc5            2704   16.23%         si         si
+  0x63   bc4            1101    6.61%         si         si
+  0x0d   rgba32f         277    1.66%         si         si
+  0x0a   bgra8           188    1.13%         si         si
+  0x0c   rg8              35    0.21%         si         si
+  0x65   bc6h             23    0.14%         si         no
+  0x0b   r32f             10    0.06%         si         si
+  0x10   dxt1              2    0.01%         si         si
+  0x01   rgba8             2    0.01%         si         si
+  0x12   dxt5              1    0.01%         si         si
+escribibles: 16637 de 16660 (99.86 %)

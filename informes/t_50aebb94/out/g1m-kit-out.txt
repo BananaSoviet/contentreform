@@ -1,0 +1,6 @@
+#6204 parse_g1m ok keys=['base', 'chunks', 'n_chunks', 'offset_primer_chunk', 'problemas', 'reservado', 'tamano', 'version'] problemas=[]
+   clasificar(blob entero): {'tipo': 'g1m', 'offset': 12, 'envoltorio': 12, 'envoltorio_hex': '010000000c000000240c0000'}
+#6205 parse_g1m ok keys=['base', 'chunks', 'n_chunks', 'offset_primer_chunk', 'problemas', 'reservado', 'tamano', 'version'] problemas=[]
+   clasificar(blob entero): {'tipo': 'g1m', 'offset': 12, 'envoltorio': 12, 'envoltorio_hex': '010000000c000000040b0000'}
+#6206 parse_g1m ok keys=['base', 'chunks', 'n_chunks', 'offset_primer_chunk', 'problemas', 'reservado', 'tamano', 'version'] problemas=[]
+   clasificar(blob entero): {'tipo': 'g1m', 'offset': 12, 'envoltorio': 12, 'envoltorio_hex': '010000000c000000a80c0000'}

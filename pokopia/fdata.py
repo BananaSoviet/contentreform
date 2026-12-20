@@ -617,19 +617,180 @@ def write_entry(payload: bytes, *, metadata: bytes = b"", entry_type: int = 0,
             + datos)
 
 
-def chunked_size(payload: bytes, *, level: int = CHUNK_ZLIB_LEVEL,
-                 chunk: int = CHUNK_SIZE, header_size: int = 10) -> int:
-    """Cuanto ocuparia `payload` en la forma comprimida del juego.
+#: Semillas del checksum de trozo (32 palabras de 64 bits). Publicadas por
+#: `eArmada8/yumia_fdata_tools` -> `yumia_mod_lib.py::zchunk_checksum` (GPL-3.0,
+#: la misma licencia que este repositorio) y contrastadas aqui contra el dump:
+#: de los 178.795 trozos que hay en las 7.678 entradas comprimidas de
+#: `0x738d2a35.fdata` (3.0.0), 178.795 dan el valor que lleva su cabecera.
+ZCHUNK_SEEDS = struct.unpack("<32Q", bytes.fromhex(
+    "d0976d0204710db3f564b89d4faf15d97786d3ff495737578ee2066fa7a26a5a"
+    "40f55496ed8b85ef33571d405a987947faf12fa86af7682d0a96a7ff5666ff73"
+    "4321221e77914caaf3c8bb18416f2111aad75d6c1cb92c555c09be2a6057c0bd"
+    "a4c6a44026d4afa6850c498e70fa2475243f03ea4ee28750dbdffe2179647ecd"
+    "9741fac8fa38997d0ddf42cf383bcba649c292e87ceac0f0a58c0bc297f25fa1"
+    "151c5bab14000fa0305490a7d7d98ea68e06903172b6ccf4ec4df696897f8d9a"
+    "836926573a207a855ca7ba81dbe1a87eee0fd5be99dbf9e0a7d905e50990cb96"
+    "7d870d7e3ed1e7841fb57880caaab3b1acdfc5ebe8e864aae98391f1fa3986e7"))
 
-    Sirve para presupuesto (¿cabe en el hueco?), no para escribir: la cabecera
-    de trozo tiene 8 B cuyo contenido **no** esta resuelto (`docs/ESCRITURA-FDATA.md`).
+
+def zchunk_checksum(datos: bytes) -> int:
+    """Los 8 B que la cabecera de un trozo lleva detras del `u16 zsize`.
+
+    No es un hash del trozo entero: las semillas eligen, con las dos primeras
+    palabras del **trozo comprimido**, una ventana de 0, 8, 16 o 24 B alineada a
+    8 dentro del propio trozo, y el valor es la semilla mas la suma de las
+    palabras de 64 bits de esa ventana (mod 2**64). Reproduce los 178.795 trozos
+    del dump (ver `ZCHUNK_SEEDS`). Se calcula sobre los bytes **comprimidos**.
+    """
+    n = len(datos)
+    seed = ZCHUNK_SEEDS[n & 31]
+    if n < 16:
+        largo = n & ~7
+        if n < 8:
+            inicio = 0
+        else:
+            inicio = (seed ^ struct.unpack_from("<Q", datos, 0)[0]) % n
+    else:
+        v = (seed ^ struct.unpack_from("<Q", datos, 8)[0]) & 31
+        largo = (v if v < n else n) & ~7
+        inicio = (seed ^ struct.unpack_from("<Q", datos, 0)[0]) % n
+    inicio &= ~7
+    if inicio + largo > n:
+        inicio = 0
+    h = seed
+    for i in range(inicio, inicio + largo, 8):
+        h = (h + struct.unpack_from("<Q", datos, i)[0]) % (1 << 64)
+    return h
+
+
+def chunked_compress(payload: bytes, *, level: int = CHUNK_ZLIB_LEVEL,
+                     chunk: int = CHUNK_SIZE,
+                     strategy: int = zlib.Z_DEFAULT_STRATEGY) -> bytes:
+    """El payload en la forma comprimida del juego (modo normal, `cmp_flag` 4).
+
+    Por cada trozo de `chunk` B: `u16 len(zlib)`, `u64 zchunk_checksum(zlib)` y
+    los bytes de zlib; al final el terminador `u16 0`. Medido: con zlib stock
+    (1.3.2) y nivel 6 esto reproduce **byte a byte** los 43 trozos de las 5
+    entradas g1t del dump en las que se apoya el piloto Shinydex; con zlib-ng
+    los flujos son validos pero el tamano cambia (por eso `inject(route="slot")`
+    prueba tambien nivel 9 antes de darse por vencido).
+    """
+    payload = bytes(payload)
+    if chunk <= 0:
+        raise FdataWriteError("trozo de %d B" % chunk)
+    salida = bytearray()
+    for inicio in range(0, len(payload), chunk):
+        co = zlib.compressobj(level, zlib.DEFLATED, 15, 8, strategy)
+        z = co.compress(payload[inicio:inicio + chunk]) + co.flush()
+        salida += struct.pack("<HQ", len(z), zchunk_checksum(z)) + z
+    salida += struct.pack("<H", 0)
+    return bytes(salida)
+
+
+def chunked_size(payload: bytes, *, level: int = CHUNK_ZLIB_LEVEL,
+                 chunk: int = CHUNK_SIZE, header_size: int = 10,
+                 strategy: int = zlib.Z_DEFAULT_STRATEGY) -> int:
+    """Cuanto ocupa `payload` en la forma comprimida del juego (con terminador).
+
+    Es `len(chunked_compress(payload))`; se deja aparte porque el censo suma sin
+    construir el blob. `header_size` es 10 (modo normal) o 4 (modo FETH).
     """
     if chunk <= 0:
         raise FdataWriteError("trozo de %d B" % chunk)
-    total = 0
+    if header_size not in (4, 10):
+        raise FdataWriteError("cabecera de trozo de %d B: no existe" % header_size)
+    total = 2
     for inicio in range(0, len(payload), chunk):
-        total += header_size + len(zlib.compress(payload[inicio:inicio + chunk], level))
+        co = zlib.compressobj(level, zlib.DEFLATED, 15, 8, strategy)
+        total += header_size + len(co.compress(payload[inicio:inicio + chunk]) + co.flush())
     return total
+
+
+@dataclass(frozen=True)
+class SlotFit:
+    """Como queda un payload comprimido dentro del hueco de una entrada."""
+
+    blob: bytes
+    level: int
+    chunks: int
+    relleno: int
+    strategy: int = zlib.Z_DEFAULT_STRATEGY
+
+
+def slot_blob(entry: Entry, payload: bytes, *,
+              levels: tuple[int, ...] = (CHUNK_ZLIB_LEVEL, 9),
+              strategies: tuple[int, ...] = (zlib.Z_DEFAULT_STRATEGY,)) -> SlotFit:
+    """El blob comprimido de `payload` que cabe en `entry.compressed_size`.
+
+    Prueba los niveles de zlib en `levels` de menor a mayor y devuelve el primero
+    que cabe, relleno de ceros hasta el hueco exacto: asi la entrada conserva su
+    `entry_size` (y con el el offset de todas las que van detras, que es lo que
+    `root.rdb` y `root.rdx`). El terminador `u16 0` va antes del relleno:
+    el lector del juego para al llenar `uncompressed_size` y el relleno sobra.
+    `strategies` (constantes `zlib.Z_*`) se prueban en orden por cada nivel; por
+    defecto solo la estandar, que es la que reproduce los flujos del juego.
+    """
+    if not entry.is_compressed:
+        raise FdataWriteError(
+            "la entrada 0x%08x es cruda: no tiene ranura comprimida donde meterse"
+            % entry.name_hash)
+    if entry.flags & FETH_FLAG:
+        raise FdataWriteError(
+            "0x%08x: `flags & 0x100000` (modo FETH, cabecera de trozo de 4 B) no "
+            "esta implementado; solo el modo normal (10 B)" % entry.name_hash)
+    minimo: tuple[int, int] | None = None
+    for strategy in strategies:
+        for level in levels:
+            blob = chunked_compress(payload, level=level, strategy=strategy)
+            if len(blob) <= entry.compressed_size:
+                relleno = entry.compressed_size - len(blob)
+                return SlotFit(blob + b"\x00" * relleno, level,
+                               (len(payload) + CHUNK_SIZE - 1) // CHUNK_SIZE, relleno,
+                               strategy)
+            if minimo is None or len(blob) < minimo[1]:
+                minimo = (level, len(blob))
+    if minimo is None:
+        raise FdataWriteError("sin niveles de zlib que probar")
+    raise FdataWriteError(
+        "no cabe en la ranura: el payload nuevo ocuparia %d B comprimido (nivel "
+        "%d, trozos de %d B) y el hueco de 0x%08x son %d B; faltan %d B"
+        % (minimo[1], minimo[0], CHUNK_SIZE, entry.name_hash,
+           entry.compressed_size, minimo[1] - entry.compressed_size))
+
+
+def slot_entry(origen: str, entry: Entry, payload: bytes, *,
+               levels: tuple[int, ...] = (CHUNK_ZLIB_LEVEL, 9),
+               strategies: tuple[int, ...] = (zlib.Z_DEFAULT_STRATEGY,)) -> bytes:
+    """Bytes de la entrada `entry` reescrita **en su misma ranura**.
+
+    Mismo `offset` y mismo `entry_size` que en `origen`: la cabecera, los
+    metadatos y `flags` se conservan, los datos pasan a ser el blob comprimido
+    de `payload` relleno hasta `entry.compressed_size`. Si los 4 primeros bytes
+    de los metadatos son el crc32 de los datos viejos (es lo que llevan las
+    7.711 entradas de `0x738d2a35.fdata` y las 33 crudas), se ponen al dia.
+    """
+    payload = bytes(payload)
+    if not payload:
+        raise FdataWriteError("payload vacio: una entrada sin datos no es valida")
+    with open(origen, "rb", buffering=0) as fh:
+        fh.seek(entry.data_offset)
+        viejo = fh.read(entry.compressed_size)
+    if len(viejo) != entry.compressed_size:
+        raise FdataTruncatedError(
+            "entrada 0x%08x en 0x%x: se esperaban %d B de datos y hay %d"
+            % (entry.name_hash, entry.offset, entry.compressed_size, len(viejo)))
+    fit = slot_blob(entry, payload, levels=levels, strategies=strategies)
+    meta = entry_metadata(origen, entry)
+    if len(meta) >= 4 and struct.unpack_from("<I", meta, 0)[0] == zlib.crc32(viejo):
+        meta = struct.pack("<I", zlib.crc32(fit.blob)) + meta[4:]
+    blob = write_entry(payload, metadata=meta, entry_type=entry.entry_type,
+                       name_hash=entry.name_hash, type_ktid=entry.type_ktid,
+                       flags=entry.flags, stored=fit.blob)
+    if len(blob) != entry.entry_size:
+        raise FdataWriteError(
+            "0x%08x: la entrada reescrita mide %d B y la original %d B"
+            % (entry.name_hash, len(blob), entry.entry_size))
+    return blob
 
 
 def find_entry(path: str, name_hash: int) -> Entry:
@@ -769,42 +930,46 @@ def repack(origen: str, destino: str,
 
 
 def inject(origen: str, destino: str, name_hash: int, payload: bytes, *,
-           route: str = "raw", flags: int | None = None) -> InjectResult:
+           route: str = "raw", flags: int | None = None,
+           strategies: tuple[int, ...] = (zlib.Z_DEFAULT_STRATEGY,)) -> InjectResult:
     """Mete `payload` en la entrada `name_hash` y escribe `destino`.
 
-    `route="raw"` (la recomendada y la unica implementada): entrada cruda, con
-    `compressed_size == uncompressed_size == len(payload)`, los metadatos y los
-    campos `entry_type`/`name_hash`/`type_ktid` copiados del original y los
-    `flags` tambien: en el dump **las 123 entradas crudas llevan 0x400000**, los
-    mismos que las comprimidas, asi que conservarlos es lo medido (se puede
-    forzar otro valor con `flags=`).
+    `route="slot"` (la que conserva el layout): la entrada se reescribe **en su
+    misma ranura**, comprimida en el formato del juego (trozos de `CHUNK_SIZE` B,
+    zlib, cabecera `u16 zsize + u64 zchunk_checksum`, terminador `u16 0` y ceros
+    hasta `compressed_size`), con el mismo `offset`, el mismo `entry_size` y el
+    crc32 de los metadatos al dia. Es la forma que usan las 7.678 entradas
+    comprimidas del dump y la que deja `root.rdb` valido: el `.rdb` guarda el
+    `fdata_offset` y el `entry_size` de cada entrada, y un `repack` que mueva las
+    entradas los invalida (medido: 3.692 de las 7.711 entradas de
+    `0x738d2a35.fdata` dejan de coincidir y el juego se cuelga en la carga).
 
-    `route="slot"`: parche en sitio sin desplazar nada. **No implementada**: solo
-    comprueba el presupuesto y explica el motivo medido (los 8 B de la cabecera
-    del trozo siguen sin resolver).
+    `route="raw"`: entrada cruda, con `compressed_size == uncompressed_size ==
+    len(payload)`, los metadatos y los campos `entry_type`/`name_hash`/
+    `type_ktid` copiados del original y los `flags` tambien (en el dump las 123
+    entradas crudas llevan 0x400000, los mismos que las comprimidas; se puede
+    forzar otro valor con `flags=`). **Desplaza las entradas que van detras** si
+    el tamano cambia: vale para un `.fdata` que no indexe `root.rdb`.
     """
     if route not in ("raw", "slot"):
         raise FdataWriteError("ruta desconocida: %r (raw|slot)" % (route,))
     payload = bytes(payload)
     entry = find_entry(origen, name_hash)
     if route == "slot":
-        ocuparia = chunked_size(payload)
-        if ocuparia > entry.compressed_size:
+        if flags is not None and flags != entry.flags:
             raise FdataWriteError(
-                "no cabe en la ranura: el payload nuevo ocuparia %d B "
-                "comprimido (nivel %d, trozos de %d B) y el hueco de 0x%08x "
-                "son %d B; faltan %d B"
-                % (ocuparia, CHUNK_ZLIB_LEVEL, CHUNK_SIZE, name_hash,
-                   entry.compressed_size, ocuparia - entry.compressed_size))
-        raise FdataWriteError(
-            "ruta slot no implementada: cabe (%d de %d B) pero cada trozo "
-            "lleva 8 B en su cabecera que no son ninguna de las funciones "
-            "probadas (crc32, crc32c, adler32, md5, sha1, sha256, blake2b, "
-            "xxh64) ni funcion de solo el contenido del trozo (medido: dos "
-            "trozos distintos comparten los mismos 8 B). Escribirlos a cero es "
-            "una apuesta, no una medida: usa --route raw. Ver "
-            "docs/ESCRITURA-FDATA.md"
-            % (ocuparia, entry.compressed_size))
+                "route slot conserva los flags de la entrada (0x%08x): no se "
+                "pueden forzar a 0x%08x" % (entry.flags, flags))
+        blob = slot_entry(origen, entry, payload, strategies=strategies)
+        resultado = repack(origen, destino, {name_hash: blob})
+        return InjectResult(
+            origen, destino, route, entry,
+            entry_size=len(blob),
+            compressed_size=entry.compressed_size,
+            uncompressed_size=len(payload),
+            metadata_size=entry.metadata_size,
+            flags=entry.flags,
+            repack=resultado)
 
     blob = write_entry(payload,
                        metadata=entry_metadata(origen, entry),
@@ -845,7 +1010,10 @@ __all__ = [
     "RepackResult",
     "ScanResult",
     "TypeCount",
+    "ZCHUNK_SEEDS",
+    "SlotFit",
     "align_up",
+    "chunked_compress",
     "chunked_size",
     "entry_metadata",
     "extract",
@@ -858,6 +1026,9 @@ __all__ = [
     "read_entry_from",
     "repack",
     "scan",
+    "slot_blob",
+    "slot_entry",
     "type_name",
     "write_entry",
+    "zchunk_checksum",
 ]

@@ -1,0 +1,18 @@
+# Overlays extra del banco único 3.0.0 (se suman a los de H0 y Gyarados).
+#
+# `file` es relativo a la raíz del kit. Si el fichero no existe, componer lo
+# reporta como PENDIENTE y no entra en el manifiesto: soltar el fichero en su
+# ruta y volver a lanzar componer + `pkp mod compile` basta, sin tocar código.
+#
+# Sin entradas activas: los iconos de Gyarados (`0x00011c54.fdata`, t_1250f4f0)
+# ya llegan desde `build/shinydex-gyarados/mod.toml` como segundo `[[romfs]]`
+# (el componedor copia todos los romfs del Shinydex a `gyarados/`), así que
+# declararlo aquí duplicaría el `romfs[].path`. Para un overlay futuro que no
+# venga de ninguno de los tres orígenes, añadir aquí su `[[romfs]]`:
+#
+# [[romfs]]
+# file = "build/banco-unico-3.0.0/extra/<hash>.fdata"
+# path = "motor_asset_re/KIDS_PLATFORM_OUNCE/<hash>.fdata"
+# why = "<qué cambia; tarjeta de origen>"
+# size = <bytes>
+# sha256 = "<sha256 del fichero>"

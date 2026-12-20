@@ -1,0 +1,10 @@
+#6734 len 4200 no nulos 183 u16 distintos 50 max 65534
+#6211 len 2050432 ceros 61.8%
+#6213 len 181636 ceros 0.2%
+#6214 len 527360 float0 0.2500
+#6215 len 188416 float0 0.1100
+#6297 len 4315804 c0 6 c1 52 primer u32 tras cab 288040 (len-o0)%%c1 0
+csv cols: ['id', 'raw', 'packed', 'flag', 'sig8', 'prefix4', 'fam', 'first64', 'fits']
+hex:06000000 top10 suma 6777712 total 23445404
+f6 con sig8 0600000034000000: 0 de 560
+210000000c000102 de 2032 B: 839 u32 distintos: 256

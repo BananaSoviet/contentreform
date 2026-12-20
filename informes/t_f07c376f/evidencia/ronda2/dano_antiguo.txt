@@ -1,0 +1,7 @@
+artefacto VIEJO: registros #4919 con nombre distinto en algun slot: 13 de 4000
+  de ellos, usados como nameIndex por alguna fila de #1097 (pristino o aplicado): 12
+  rango: min 158 max 2966
+  registros con los 6 slots distintos: 8
+  registros solo con slot 0 distinto: 0
+  filas de #1097 que usan un nameIndex danado: [54, 61, 63, 63, 64, 64, 2384, 2385, 2386, 4154, 4155, 4156]
+  registros danados: [158, 159, 160, 161, 2279, 2280, 2281, 2282, 2962, 2963, 2964, 2965, 2966]

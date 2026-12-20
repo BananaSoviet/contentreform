@@ -492,3 +492,59 @@ Edu entregó dos capturas. **Canal 1, icono en inventario** [PROBADO: leída con
 **Canal 2, modelo en mano / en el suelo** [FUENTE: descripción de la captura adjunta por Edu; el análisis con visión falló por límite de cuota de OpenCode, 429, sin reintento]: personaje verde con casco blanco, etiqueta de nombre `♪H0-NUEVO♪` sobre él y disco azul-violeta en el suelo delante. No se afirma más de lo que la captura muestra.
 
 Consecuencia: el criterio 13 de `SPEC-MOD-DISCOS-P2.md` (modelo comprobado en **icono de inventario y modelo 3D en mano/suelo**) queda cubierto para H0 **con modelos e iconos del juego**, no nuevos. No se registra como trofeo de Recompia: el contador sigue a 0 por la regla anterior. Las rutas de las capturas son `native-inputs/8bc2c9c4…/dashboard_20261123_002418_06dc774a_Captura_3a9981.jpg` y `native-inputs/d7fa5a10…/dashboard_20261123_002418_e94e2470_Captura_be90af.jpg`.
+
+---
+
+## Firma — EditData 3.0.0 en el juego (Recompia 0.25.7) — 19-dic-2026 15:41
+
+Edu, con el `.pkmod` `editdata-nombre-es-0.1.0.pkmod` instalado en `C:/games/switch2/Recompia-0.25.5/` (ya 0.25.7, base 3.0.0, `game = ["3.0.0"]`), firma: **«el mod cargó correctamente y funcionó correctamente»**. Captura adjunta (`native-inputs/4f068e63…/dashboard_20261219_154111_4dd125a4_prueba_0167dc.jpg`): la bolsa con el resto de nombres intactos (hueco resaltado «Baya safre», 10 u.).
+
+**Condiciones medidas antes:** 18-dic `pkp mod try` dejó el `.pkmod` (150.271.465 B, sha256 `f672e473d84e…`) y `modtopia.toml` `order = ["editdata-nombre-es", "community_achievements"]`, `disabled = []`; dump `LD_C0_R.BIN` md5 `13b92e73cb22de116762d9a838a7e4a3`, `LI_C0_R.IDX` `4b20a3165d10e7eb672d527754a5e328` = `container_md5` del mod [P: `md5sum`, 19-dic]. La copia de `save/` y `profiles*` para el launcher de la 0.25.7 se hizo el 19-dic (485 MB, 129 archivos, 0 errores) [P: robocopy].
+
+**Veredicto: EditData en 3.0.0 = ✅, primera fila demostrada de punta a punta en el juego.** Cerrada: no se pide esta firma otra vez.
+
+---
+
+## Banco en lote 3.0.0 — 19-dic-2026 17:2x — descripción SÍ; nombres NO (daño colateral, como H0 ronda 3)
+
+Mod `banco-lote-3-0-0@0.1.0` (`.pkmod` sha256 `6f2c55640c23…`), Recompia 0.25.7, base 3.0.0, partida `save/account/020000000000000070636552484e4341/G00`.
+
+**Firma de Edu — frase literal:** «R1 Nombre incorrecto(Se rompieron todos los nombres de los demas objetos) y la descripcion es correcta. R2 igual, nombre incorrecto y descripcion correcta R3: No hay ✓ en el nombre. La descripcion es correcta.»
+
+- **Descripción por textpool (`#4910`, fila = `nameIndex`) = SÍ en 3.0.0**: R1 «Descripción de prueba» y R2 «Descripción de prueba 2» correctas en pantalla; R3 conserva su descripción. Primera vez que se ve en el juego con 3.0.0.
+- **Nombres (`#4919`) = NO, con daño colateral en todos los demás objetos**: mismo síntoma que H0 ronda 3 (22-nov: «el resto de nombres... se han roto en texto sin sentido»), causa medida entonces: desplazamiento del pool; arreglo en `4cf77b1` + `aa2c161` (t_0fee3fe3): «nombre en el id libre 2966 y descripción en la celda 2963, sin crear id» y «recalcular los seis int32 de los registros de nombres». R2 (id 2965) y R3 (`text_ops` Append « ✓» en `#4919` id 2282) también NO.
+- **APTO del revisor (`t_c4ec96ba`, 17:05) incompleto**: comprobó `textpool.validar=0`, `mod validate` 0/0, dry-run y relectura, pero no la invariante de no-daño a los demás ids (el mismo APTO incompleto de `t_e39f4506` el 22-nov, que se revirtió).
+- **Arreglo y re-banco**: `t_c64d2584` APTO (ronda 2: la ronda 1 auditó por error `pokopia-tools`): `tables.shift_text_records` recalcula los seis int32 de cada registro con el delta del pool, en `[[text]]`, `text_ops`, `_apply_high_texts` y `copy`; test nuevo `tests/test_banco_lote_3_0_0_no_dano.py` (rojo con el artefacto viejo: 10.308 registros malos → 0 con el arreglo). Banco recompilado e instalado (150.271.971 B, sha256 `a0938a7a33c5…`); arranque hasta el título probado por el asistente con solo ese banco (`past the title` a 25,85 s). **Re-firma pendiente**.
+
+---
+
+## Banco Shinydex Gyarados 3.0.0 — 19-dic-2026 19:32-19:35 — NO: el juego no arranca con el `.pkmod`
+
+Edu abrió Recompia con `shinydex-gyarados-0.1.0.pkmod` (712.286.077 B, sha256 `eb8014ef0d12…`) y `banco-lote-3-0-0` (arreglado) instalados: «se queda todo el rato en el loop de la pantalla en negro de carga con el ditto antes del menú principal. No tarda ni 5 seg de normal en pasar esto.»
+
+**Evidencia** [P: `pkp-loop-shinydex-1935.log`]: 189 s de ejecución, `j.travel: solo past the title` = **0** ocurrencias; ~50 fps sostenidos con hilos guest al 300 %; sin errores. Control del asistente (19:39-19:41) con **solo** `banco-lote-3-0-0` arreglado: `past the title` a 25,85 s, título estable; `save/account/0200…/G00/CMNDAT.BIN` md5 `c746b80d…` igual antes y después.
+
+**Veredicto: Shinydex piloto (Gyarados) = NO — cuelga el arranque antes del título.** Causa: el `.fdata` `0x738d2a35` sustituido con 5 `g1t` en crudo (`route raw`) y +3.046.784 B; el propio guion lo tenía como `[NP]` («el loader no acepta entradas crudas o el `.fdata` reempaquetado»). Los tres perfiles (worker, revisor, asistente) validaron en frío (validate/dry-run/diff) y ninguno arrancó el juego. Arreglo en `t_f6fb45e7`.
+
+---
+
+## Banco único 3.0.0 — 19-dic-2026 22:45 — NO: T2, G3, N1 y R sí; T1, T3, G1, G2 no; D1/D2 sin probar
+
+Edu jugó el banco único (1.967.159.046 B, `f1c6cf19a44e…`, 7 overlays) **con su guardado real** (no con la copia): capturas T1, T2, G1, G2, G3. Texto literal:
+- **T1 (hueco 0)**: nombre **«E prueba 2»** (NO; descripción «Descripción de prueba» correcta).
+- **T2 (hueco 1)**: «Baya de prueba 2» / «Descripción de prueba 2» **SÍ** (nota de Edu: el juego no pone el plural en el nombre aunque tengas varios).
+- **T3 (hueco 2, `text_ops` Append)**: el «✓» sigue sin aparecer (duda de Edu: ¿puede el juego mostrar ese glifo?; pide probar uno vanilla como las corcheas ♪ de los discos).
+- **D1/D2**: no vio el disco en el inventario → no probados. Causa medida: jugó con su guardado real (`G00/CMNDAT.BIN` mtime 22:45, md5 `90d86e8b…`), la copia con el hueco 117 (`save-copia`, md5 `eb609119…`) intacta. Además Edu pide para la pista la **canción real «Pasa el canutito» (2 versiones de su PC ya usadas)**, no una melodía sintética.
+- **G1 (mundo)**: cabeza de otro tono que el cuerpo (la corona de tres puntas, más oscura, se filtró a la cabeza entera y luego se oscureció más la corona) y vientre/escamas sin definición (píxeles) = **NO**.
+- **G2 (Pokodex ficha)**: el mismo fallo = **NO**. **G3 (icono Pokodex)**: correcto = **SÍ** (la cabeza tiene el color del cuerpo; la falta de definición no se nota a tamaño icono).
+- **N1**: nada parecía roto el rato que jugó = **SÍ**. **R**: desactivó (no desinstaló) y todo volvió a lo normal = **SÍ**.
+- Correcciones abiertas: `t_7c2d6e45` (color/receta), `t_f07c376f` (texto hueco 0 + glifo), `t_fb09fd5c` (disco real + copia de guardado), ronda 2 del banco `t_0c419417`.
+
+---
+
+## Banco único 3.0.0 ronda 2 — 20-dic-2026 15:00 — casi: T1, T2, T3, D1, D2, G3, N1 y R SÍ; G1 y G2 NO (color)
+
+Abierto por el asistente con la copia (`save-copia`, hueco 117) y el único r2b instalado (2.864.251.727 B, sha256 `60a4994bb4ac…cd08`; ZIP clásico 32 bits, `RomFS 7 of 53 replace`, `past the title` 64,09 s). Texto literal de Edu:
+- «T1: si T2: si T3: si D1: si D2: si G1: no, el cuerpo se ve mejor pero sigue teniendo pixeles sin colorear correctamente. Es lo unico que mejoro, la cabeza y punta de la cola siguen en exactamente igual que antes, adjunto captura. G2: igual que g1 G3: si N1: en 5 min de testing no vi nada roto R Si».
+- Captura `C:/Users/eduar/Pictures/g1b.JPG`: cabeza carmesí oscura (corona burdeos casi negra) de otro tono que el cuerpo; punta de cola carmesí oscura con membrana gris pizarra; aletas dorsales grises; cuerpo rojo escarlata con manchas crema. (Cruzado: `T3` con «♪»; `D2` = las dos versiones reales de «Pasa el canutito», v1 ~213 s y v2 ~218 s.)
+- Arreglo: `t_130cbd5b` (color ronda 3: clasificación por g1t/texel, cabeza=cuerpo, corona por sombreado, punta/aletas blancas, píxeles sin colorear a cero, gate que falle si quedan azules) → ronda 3 del banco `t_a8f6fa17`.

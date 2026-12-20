@@ -1,0 +1,188 @@
+# banco-lote-3.0.0 — banco en lote sobre la base 3.0.0 (un arranque, tres filas).
+#
+# Todas las ediciones son celdas distintas y disjuntas; el mod parte del
+# contenedor prístino (LD_C0_R.BIN md5 13b92e73cb22de116762d9a838a7e4a3,
+# LI_C0_R.IDX md5 4b20a3165d10e7eb672d527754a5e328).
+#
+# R1 · Descripción del hueco 0 (id 63) + su nombre (mismo sitio que ya probó
+#      ejemplos/editdata-nombre-es):
+#        #1097 fila 63, +34 u16 nameIndex 2281 -> 2963
+#        nombre   #4919 id 2966 (nameIndex + 3), slots 0/2/3/5
+#        desc     #4910 fila 2963 (= nameIndex), textpool de 1 texto por fila
+# R2 · Segundo objeto (hueco 1, id 64):
+#        #1097 fila 64, +34 u16 nameIndex 2282 -> 2962
+#        nombre   #4919 id 2965 (2962 + 3), slots 0/2/3/5
+#        desc     #4910 fila 2962, textpool
+#      (2962 es libre: ninguna fila de #1097 lo usa, su bloque de nombre 2965 y
+#       su fila de descripción 2962 están vacíos. 2964 NO sirve: lo usa la fila
+#       2384 y su texto 2967 está poblado.)
+# R3 · [[text_ops]] Append « ♪» sobre el nombre ES del hueco 2 (id 61),
+#      #4919 id 2282 (= nameIndex 2279 + 3), slots 0/2/3/5.
+#
+# Los valores son propios; ningún texto del juego va aquí (D-020).
+id = "banco-lote-3-0-0"
+version = "0.1.0"
+name = "Banco en lote 3.0.0: descripción, segundo objeto, text_ops"
+authors = ["ContentReForm"]
+description = "Banco en lote 3.0.0: hueco 0 con descripción propia, hueco 1 con nombre y descripción propios, y sufijo « ♪» por text_ops en el hueco 2."
+license = "GPL-3.0-or-later"
+game = ["3.0.0"]
+mod_format = 1
+title = "pokopia"
+container_md5 = { "LD_C0_R.BIN" = "13b92e73cb22de116762d9a838a7e4a3", "LI_C0_R.IDX" = "4b20a3165d10e7eb672d527754a5e328" }
+contract = "1"
+
+# --- R1 · hueco 0 (id 63): nameIndex 2281 -> 2963 -------------------------
+
+[[edits]]
+table = 1097
+row = 63
+offset = 34
+type = "u16"
+expect = "2281"
+value = 2963
+why = "nameIndex de la fila 63 (objeto del hueco 0 de la bolsa): 2281 -> 2963; su nombre es #4919 id 2966 y su descripción es #4910 fila 2963 (la fila del textpool es el nameIndex, no nameIndex+3)"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2966
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Baya de prueba"
+why = "slot +0 (singular) del bloque 6*(2966-4)=17772..17777 de #4919 (nombres es, 3.0.0); el bloque está vacío en esta base"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2966
+slot = 2
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Bayas de prueba"
+why = "slot +2 (plural) del mismo bloque de #4919"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2966
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Baya de prueba"
+why = "slot +3 (singular del segundo grupo) del mismo bloque de #4919"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2966
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Bayas de prueba"
+why = "slot +5 (plural del segundo grupo) del mismo bloque de #4919"
+confidence = "verified"
+
+[[text]]
+table = 4910
+id = 2963
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Descripción de prueba"
+why = "fila 2963 del textpool #4910 (descripciones es, 3.0.0): una sola cadena por fila; es la descripción del objeto del hueco 0 tras apuntar su nameIndex a 2963. Fila vacía en esta base; al escribir se le pone b=1"
+confidence = "verified"
+
+# --- R2 · hueco 1 (id 64): nameIndex 2282 -> 2962 -------------------------
+
+[[edits]]
+table = 1097
+row = 64
+offset = 34
+type = "u16"
+expect = "2282"
+value = 2962
+why = "nameIndex de la fila 64 (objeto del hueco 1 de la bolsa, 10 u.): 2282 -> 2962; 2962 es libre (ninguna fila de #1097 lo usa), su nombre es #4919 id 2965 y su descripción #4910 fila 2962"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2965
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Baya de prueba 2"
+why = "slot +0 (singular) del bloque 6*(2965-4)=17766..17771 de #4919 (nombres es, 3.0.0); el bloque está vacío en esta base"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2965
+slot = 2
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Bayas de prueba 2"
+why = "slot +2 (plural) del mismo bloque de #4919"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2965
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Baya de prueba 2"
+why = "slot +3 (singular del segundo grupo) del mismo bloque de #4919"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2965
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Bayas de prueba 2"
+why = "slot +5 (plural del segundo grupo) del mismo bloque de #4919"
+confidence = "verified"
+
+[[text]]
+table = 4910
+id = 2962
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Descripción de prueba 2"
+why = "fila 2962 del textpool #4910 (descripciones es, 3.0.0): es la descripción del objeto del hueco 1 tras apuntar su nameIndex a 2962. Fila vacía en esta base; al escribir se le pone b=1"
+confidence = "verified"
+
+# --- R3 · hueco 2 (id 61): sufijo « ♪» por text_ops -----------------------
+# nameIndex de la fila 61 = 2279 -> texto 2282 de #4919 (poblado, bloque de
+# 42 B, sha256 7c697f55…f952). Se añade a los 4 slots con texto (+0/+2/+3/+5)
+# para que el sufijo salga se pinte el grupo que se pinte.
+
+[[text_ops]]
+operation = "Append"
+target = "4919.2282.singular"
+value = "♪"
+delimiter = " "
+expect_sha256 = "7c697f551f2161134d305d256d08357c68ac6bfcc51f50bec367d4129e5ef952"
+why = "nombre ES del objeto del hueco 2 (id 61, fila 61 de #1097 con nameIndex 2279 -> texto 2282): Append de « ♪» (delimiter espacio, value ♪ = U+266A, glifo vanilla de los discos; ✓ U+2713 no aparece en los textos vanilla (0 usos; cobertura de la fuente [NP], no probada)); idempotente: una segunda pasada ve el sufijo y no escribe"
+confidence = "verified"
+
+[[text_ops]]
+operation = "Append"
+target = "4919.2282.plural"
+value = "♪"
+delimiter = " "
+expect_sha256 = "7c697f551f2161134d305d256d08357c68ac6bfcc51f50bec367d4129e5ef952"
+why = "mismo Append sobre el slot +2 (plural) del bloque 2282 de #4919"
+confidence = "verified"
+
+[[text_ops]]
+operation = "Append"
+target = [4919, 2282, 3]
+value = "♪"
+delimiter = " "
+expect_sha256 = "7c697f551f2161134d305d256d08357c68ac6bfcc51f50bec367d4129e5ef952"
+why = "mismo Append sobre el slot +3 (singular del segundo grupo) del bloque 2282 de #4919"
+confidence = "verified"
+
+[[text_ops]]
+operation = "Append"
+target = [4919, 2282, 5]
+value = "♪"
+delimiter = " "
+expect_sha256 = "7c697f551f2161134d305d256d08357c68ac6bfcc51f50bec367d4129e5ef952"
+why = "mismo Append sobre el slot +5 (plural del segundo grupo) del bloque 2282 de #4919"
+confidence = "verified"

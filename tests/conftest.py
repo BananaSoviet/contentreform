@@ -37,6 +37,7 @@ _MODULOS_CON_TOOLS = frozenset({
     "test_recetas.py",
     "test_romfs_img.py",
     "test_scripts_mud.py",
+    "test_shinificar_regresion.py",
 })
 
 if _EN_ARTEFACTO:

@@ -1,0 +1,42 @@
+kscl (ktid 0x5599aa51): 374
+A) firmas: {'LCSK2600': 373, 'LCSK1600': 1}
+   invariantes: mosaico_hasta_el_fin=374/374  total=28+dict+tabla=374/374
+B) secciones por tipo (n, itemcount):
+   0x00 TextureStage     secciones=374  items=1800
+   0x01 Pane             secciones=374  items=6547
+   0x02 Group            secciones=331  items=8673
+   0x03 ViewInfo         secciones=374  items=693
+   0x04 TextureStageDict secciones=374  items=2376
+   0x05 Unknown5         secciones=374  items=374
+   0x09 AnimTag          secciones=346  items=5162
+C) marcas de codigo ejecutable en los 374 kscl:
+   fecha bytecode VM '2011-04-29T14:26:48+0900' presente en: 0
+   'kids::' en: 0   'mud::' en: 0
+   seccion TextData (0x06): 0   seccion FCurve (0x08): 0
+D) kscl con cadena 'itemcolor': 3
+   \KIDS_PLATFORM_OUNCE\MountPoint_1\0x00176283.fdata name_hash=0xd0dd82e1 bytes=8776 secciones=[('TextureStage', 2), ('Pane', 14), ('ViewInfo', 2), ('TextureStageDict', 10), ('Unknown5', 1), ('AnimTag', 15), ('Group', 16)]
+     cadenas totales=48  relacionadas=2
+       '0200_prt_itemcolor_base'
+       'itemcolor_base'
+   \KIDS_PLATFORM_OUNCE\MountPoint_3\0x00184b41.fdata name_hash=0x63fbda46 bytes=26408 secciones=[('TextureStage', 18), ('Pane', 64), ('ViewInfo', 3), ('TextureStageDict', 7), ('Unknown5', 1), ('AnimTag', 13), ('Group', 21)]
+     cadenas totales=103  relacionadas=16
+       '0200_prt_editing_pattern'
+       '0200_prt_itemcolor_base'
+       '0200_prt_editing_pattern'
+       'CL_04_0200_parts_sticker_list'
+       'Null_sticker'
+       'Win_0200_prt_itemcolor_base('
+       'CL_04_0200_parts_list_sticker_cell_s_0000)'
+       'CL_04_0200_parts_list_sticker_cell_s_0001)'
+       'CL_04_0200_parts_list_sticker_cell_s_0002)'
+       'CL_04_0200_parts_list_sticker_cell_s_0003)'
+       'CL_04_0200_parts_list_sticker_cell_s_0004)'
+       'CL_04_0200_parts_list_sticker_cell_s_0005)'
+       'CL_04_0200_parts_list_sticker_cell_s_0006)'
+       'CL_04_0200_parts_list_sticker_cell_s_0007)'
+       'CL_04_0200_parts_list_sticker_cell_s_0008)'
+       'CL_04_0200_parts_list_sticker_cell_s_0009'
+   \KIDS_PLATFORM_OUNCE\MountPoint_3\0x00184b41.fdata name_hash=0xbaa3f21b bytes=6049 secciones=[('TextureStage', 1), ('Pane', 24), ('ViewInfo', 1), ('TextureStageDict', 3), ('Unknown5', 1), ('AnimTag', 2), ('Group', 3)]
+     cadenas totales=37  relacionadas=2
+       '0200_prt_itemcolor_base'
+       'Win_0200_prt_itemcolor_base'

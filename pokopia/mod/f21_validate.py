@@ -584,7 +584,7 @@ def _celdas_de(mod) -> list[dict]:
             override_celda = bool(item.get("override")) if isinstance(item, dict) else False
         celdas.append({
             "table": edit.table, "row": edit.row, "offset": edit.offset,
-            "type": edit.type, "where": edit.where(),
+            "type": edit.type, "value": edit.value, "where": edit.where(),
             "override": override_mod or override_celda or bool(getattr(edit, "override", False)),
         })
     return celdas
@@ -632,6 +632,9 @@ def doctor_paquetes(paquetes: list[str], dump: str | None = None) -> dict:
 
     por_celda: dict[tuple, dict[str, bool]] = {}
     nombres: list[str] = []
+    # Largo del payload leido del dump, por tabla: la celda tambien tiene
+    # que caber en el (mismo limite que `apply` contra el buffer).
+    lon_payload: dict[int, int] = {}
 
     for ruta in paquetes:
         try:
@@ -659,6 +662,7 @@ def doctor_paquetes(paquetes: list[str], dump: str | None = None) -> dict:
                 continue
             try:
                 blob = view.payload(tabla)
+                lon_payload[tabla] = len(blob)
                 count, version = tables.check_header(spec, blob)
                 ok = spec.records_end <= len(blob)
                 detalle = ("mod '%s': tabla #%d count %d, version %d, stride %d B, "
@@ -687,7 +691,23 @@ def doctor_paquetes(paquetes: list[str], dump: str | None = None) -> dict:
                        "mod '%s': %s fuera de rango (0..%d) de la tabla #%d"
                        % (nombre, direccion, spec.count - 1, tabla))
                 continue
-            size = mt.type_size(celda["type"]) if isinstance(celda["type"], str) else None
+            typ = celda["type"] if isinstance(celda["type"], str) else None
+            if typ == "bytes":
+                # `types.type_size("bytes")` es None a proposito: el largo lo
+                # declara el `value` (hex). Se mide con el mismo decodificador
+                # que `apply` para que doctor y aplicacion cuenten igual.
+                try:
+                    size = len(mt.parse_hex(celda.get("value")))
+                except mt.TypeError_ as exc:
+                    apunta(etiqueta, False,
+                           "mod '%s': %s tiene un value que no es hex valido para bytes: %s"
+                           % (nombre, direccion, exc))
+                    continue
+            else:
+                try:
+                    size = mt.type_size(typ) if typ is not None else None
+                except mt.TypeError_:
+                    size = None
             if size is None:
                 apunta(etiqueta, False,
                        "mod '%s': %s tiene un tipo no admitido"
@@ -697,6 +717,11 @@ def doctor_paquetes(paquetes: list[str], dump: str | None = None) -> dict:
                 apunta(etiqueta, False,
                        "mod '%s': %s cruza el stride de %d B de la tabla #%d"
                        % (nombre, direccion, spec.stride, tabla))
+                continue
+            if tabla in lon_payload and spec.row_offset(fila) + offset + size > lon_payload[tabla]:
+                apunta(etiqueta, False,
+                       "mod '%s': %s queda fuera del payload de %d B de la tabla #%d"
+                       % (nombre, direccion, lon_payload[tabla], tabla))
                 continue
             clave = (tabla, fila, offset)
             por_mod = por_celda.setdefault(clave, {})

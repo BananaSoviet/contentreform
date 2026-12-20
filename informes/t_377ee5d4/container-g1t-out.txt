@@ -1,0 +1,4 @@
+entradas GT1G contenedor 70 ok 70 bad 0 texturas 1245
+formatos [('0x60', 'dxt1', 477, True, True), ('0x0b', 'r32f', 283, True, False), ('0x66', 'bc7', 180, True, True), ('0x10', 'dxt1', 129, True, True), ('0x0d', 'rgba32f', 123, True, False), ('0x0a', 'bgra8', 20, True, False), ('0x12', 'dxt5', 15, True, True), ('0x63', 'bc4', 13, True, True), ('0x5f', 'bc7', 5, True, True)]
+dimensiones top [('1024x512', 670), ('1x1', 426), ('512x256', 100), ('256x256', 13), ('4x4', 9), ('128x128', 7), ('512x512', 5), ('1280x720', 5), ('1024x1024', 3), ('32x32', 2), ('256x128', 2), ('16x16', 1), ('64x64', 1), ('256x512', 1)]
+writable encodable 1245 / 1245 100.0 %; ENCODABLE_BC 819 / 1245 65.78

@@ -1,0 +1,74 @@
+== #4919 spec: header=64 stride=32 count=4000 pool_start=128070
+pristino #1097 fila 61: +3514 u16 nameIndex = 2279
+pristino #1097 fila 63: +3626 u16 nameIndex = 2281
+pristino #1097 fila 64: +3682 u16 nameIndex = 2282
+pristino #4919: 23995 chunks, terminado=True, fin pool=356232, len=356232
+id 2966 -> ordinal 17772 -> registro 2963 (campo 94880): int32[0]=242150 -> abs 337030 = inicio chunk 17772 (0 B)
+id 2965 -> ordinal 17766 -> registro 2962 (campo 94848): int32[0]=242176 -> abs 337024 = inicio chunk 17766 (0 B)
+id 2282 -> ordinal 13668 -> registro 2279 (campo 72992): int32[0]=220221 -> abs 293213 = inicio chunk 13668 (10 B)
+== artefacto VIEJO (codigo anterior, build/t_f07c376f/copia) #4919 len=356428
+registro 2963 (campo 94880):
+  slot 0: int32=242222 abs=337102..337112  'e prueba 2' (10 B)
+  slot 1: int32=242219 abs=337103..337112  <texto del juego: 9 B, sha256 bf1e9b3b5c9b>
+  slot 2: int32=242216 abs=337104..337112  <texto del juego: 8 B, sha256 cd19313ec1ad>
+  slot 3: int32=242213 abs=337105..337112  <texto del juego: 7 B, sha256 62844a9b7708>
+  slot 4: int32=242210 abs=337106..337112  <texto del juego: 6 B, sha256 f451ec6088b0>
+  slot 5: int32=242207 abs=337107..337112  <texto del juego: 5 B, sha256 c816f26c6def>
+registro 2962 (campo 94848):
+  slot 0: int32=242248 abs=337096..337112  'Baya de prueba 2' (16 B)
+  slot 1: int32=242245 abs=337097..337112  <texto del juego: 15 B, sha256 16415c6cb536>
+  slot 2: int32=242242 abs=337098..337112  <texto del juego: 14 B, sha256 bf3a96520ea2>
+  slot 3: int32=242239 abs=337099..337112  <texto del juego: 13 B, sha256 7817ec05b6df>
+  slot 4: int32=242236 abs=337100..337112  <texto del juego: 12 B, sha256 5c54dede7181>
+  slot 5: int32=242233 abs=337101..337112  <texto del juego: 11 B, sha256 6c35a34a2588>
+registro 2279 (campo 72992):
+  slot 0: int32=220277 abs=293269..293283  <texto del juego: 14 B, sha256 004925bbe7d9>
+  slot 1: int32=220284 abs=293280..293283  <texto del juego: 3 B, sha256 1dabba21cdad>
+  slot 2: int32=220281 abs=293281..293283  <texto del juego: 2 B, sha256 2b3866a116f0>
+  slot 3: int32=220289 abs=293293..293300  <texto del juego: 7 B, sha256 95f852f03ff3>
+  slot 4: int32=220296 abs=293304..293315  <texto del juego: 11 B, sha256 fb4f04e5424a>
+  slot 5: int32=220293 abs=293305..293315  <texto del juego: 10 B, sha256 26f803dd8887>
+  -> slot 0 del registro 2963: 10 B en 337102..337112 = 'e prueba 2' (10 B)
+  comparacion: 'Baya de prueba 2' ocupa 337096..337112 (16 B)
+== artefacto ARREGLADO (build/t_f07c376f/copia3) #4919 len=356372
+registro 2963 (campo 94880):
+  slot 0: int32=242232 abs=337112..337126  'Baya de prueba' (14 B)
+  slot 1: int32=242243 abs=337127..337128  '' (0 B)
+  slot 2: int32=242240 abs=337128..337143  'Bayas de prueba' (15 B)
+  slot 3: int32=242252 abs=337144..337158  'Baya de prueba' (14 B)
+  slot 4: int32=242263 abs=337159..337160  '' (0 B)
+  slot 5: int32=242260 abs=337160..337175  'Bayas de prueba' (15 B)
+registro 2962 (campo 94848):
+  slot 0: int32=242192 abs=337040..337056  'Baya de prueba 2' (16 B)
+  slot 1: int32=242205 abs=337057..337058  '' (0 B)
+  slot 2: int32=242202 abs=337058..337075  'Bayas de prueba 2' (17 B)
+  slot 3: int32=242216 abs=337076..337092  'Baya de prueba 2' (16 B)
+  slot 4: int32=242229 abs=337093..337094  '' (0 B)
+  slot 5: int32=242226 abs=337094..337111  'Bayas de prueba 2' (17 B)
+registro 2279 (campo 72992):
+  slot 0: int32=220221 abs=293213..293227  <texto del juego: 14 B, sha256 f00b4c7a9e9d>
+  slot 1: int32=220232 abs=293228..293229  '' (0 B)
+  slot 2: int32=220229 abs=293229..293244  <texto del juego: 15 B, sha256 195460f929f5>
+  slot 3: int32=220241 abs=293245..293259  <texto del juego: 14 B, sha256 f00b4c7a9e9d>
+  slot 4: int32=220252 abs=293260..293261  '' (0 B)
+  slot 5: int32=220249 abs=293261..293276  <texto del juego: 15 B, sha256 195460f929f5>
+== censo de glifos (18 tablas de texto de 3.0.0, dump pristino)
+#4905 textpool  282728 B  U+2713=0  U+266A=0
+#4906 textpool  184880 B  U+2713=0  U+266A=0
+#4907 textpool  200392 B  U+2713=0  U+266A=0
+#4908 textpool  190920 B  U+2713=0  U+266A=0
+#4909 textpool  198128 B  U+2713=0  U+266A=0
+#4910 textpool  193248 B  U+2713=0  U+266A=0
+#4911 textpool  168960 B  U+2713=0  U+266A=0
+#4912 textpool  189088 B  U+2713=0  U+266A=0
+#4913 textpool  163536 B  U+2713=0  U+266A=0
+#4914 text      219848 B  U+2713=0  U+266A=58
+#4915 text      354104 B  U+2713=0  U+266A=232
+#4916 text      358336 B  U+2713=0  U+266A=232
+#4917 text      359920 B  U+2713=0  U+266A=464
+#4918 text      456136 B  U+2713=0  U+266A=696
+#4919 text      356232 B  U+2713=0  U+266A=464
+#4920 text      308160 B  U+2713=0  U+266A=232
+#4921 text      339296 B  U+2713=0  U+266A=232
+#4922 text      306584 B  U+2713=0  U+266A=232
+tablas revisadas: 18  total U+2713=0  total U+266A=2842

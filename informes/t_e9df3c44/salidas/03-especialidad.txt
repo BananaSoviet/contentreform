@@ -1,0 +1,136 @@
+== A) especialidades #5355-#5363 (count=64, stride 8 B)
+#5355 count=64 version=2 nonempty=34 fila21='ペイント'
+#5356 count=64 version=2 nonempty=34 fila21='paint'
+#5357 count=64 version=2 nonempty=34 fila21='peinture'
+#5358 count=64 version=2 nonempty=34 fila21='pittura'
+#5359 count=64 version=2 nonempty=34 fila21='Anmalen'
+#5360 count=64 version=2 nonempty=34 fila21='pintar'
+#5361 count=64 version=2 nonempty=34 fila21='彩繪'
+#5362 count=64 version=2 nonempty=34 fila21='페인팅'
+#5363 count=64 version=2 nonempty=34 fila21='彩绘'
+ES #5360 filas no vacias: [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+
+== B) textpool con 'pintar'/'Pintar' (id, fila, count; sin texto)
+  #2865[21] count=148 len=251
+  #3290[45] count=227 len=127
+  #3290[59] count=227 len=203
+  #3506[266] count=399 len=634
+  #3506[267] count=399 len=634
+  #5027[4] count=64 len=114
+  #5027[5] count=64 len=114
+  #5027[6] count=64 len=114
+  #5027[7] count=64 len=114
+  #5027[8] count=64 len=114
+  #5027[9] count=64 len=114
+  #5027[10] count=64 len=114
+  #5027[11] count=64 len=114
+  #5027[12] count=64 len=114
+  #5027[13] count=64 len=114
+  #5360[21] count=64 len=6
+  #5441[379] count=1701 len=258
+  #5441[478] count=1701 len=258
+  #5477[167] count=251 len=65
+
+== C) macros $spw*/$skl* por argumento (tablas distintas que las usan)
+  $spwfull(1): 331 tablas
+  $spwicon(1): 76 tablas
+  $spwname(1): 92 tablas
+  $spwfull(4): 27 tablas
+  $spwname(4): 9 tablas
+  $spwfull(5): 34 tablas
+  $spwicon(5): 5 tablas
+  $spwname(5): 25 tablas
+  $spwfull(6): 17 tablas
+  $spwicon(6): 1 tablas
+  $spwname(6): 8 tablas
+  $spwfull(8): 27 tablas
+  $spwicon(8): 1 tablas
+  $spwname(8): 27 tablas
+  $spwfull(9): 59 tablas
+  $spwicon(9): 7 tablas
+  $spwname(9): 35 tablas
+  $spwfull(10): 45 tablas
+  $spwname(10): 27 tablas
+  $spwfull(11): 45 tablas
+  $spwicon(11): 1 tablas
+  $spwname(11): 36 tablas
+  $spwfull(12): 191 tablas
+  $spwicon(12): 44 tablas
+  $spwname(12): 43 tablas
+  $spwfull(13): 18 tablas
+  $spwname(13): 18 tablas
+  $spwfull(14): 27 tablas
+  $spwicon(14): 1 tablas
+  $spwname(14): 45 tablas
+  $spwfull(15): 27 tablas
+  $spwname(15): 25 tablas
+  $spwfull(16): 27 tablas
+  $spwname(16): 18 tablas
+  $spwfull(17): 96 tablas
+  $spwicon(17): 16 tablas
+  $spwname(17): 25 tablas
+  $spwfull(19): 14 tablas
+  $spwicon(19): 2 tablas
+  $spwname(19): 1 tablas
+  $spwfull(21): 58 tablas
+  $spwicon(21): 20 tablas
+  $spwname(21): 48 tablas
+  $spwfull(22): 18 tablas
+  $spwicon(22): 1 tablas
+  $spwname(22): 9 tablas
+  $spwfull(23): 41 tablas
+  $spwicon(23): 5 tablas
+  $spwname(23): 9 tablas
+  $spwfull(24): 27 tablas
+  $spwname(24): 9 tablas
+  $spwfull(25): 75 tablas
+  $spwicon(25): 27 tablas
+  $spwname(25): 15 tablas
+  $spwfull(26): 16 tablas
+  $spwicon(26): 2 tablas
+  $spwname(26): 8 tablas
+  $spwfull(27): 26 tablas
+  $spwicon(27): 1 tablas
+  $spwname(27): 9 tablas
+  $spwfull(28): 9 tablas
+  $spwname(28): 18 tablas
+  $spwfull(29): 18 tablas
+  $spwname(29): 9 tablas
+  $spwname(30): 25 tablas
+  $spwfull(31): 9 tablas
+  $spwname(31): 18 tablas
+  $spwfull(32): 27 tablas
+  $spwname(32): 9 tablas
+  $spwfull(33): 83 tablas
+  $spwicon(33): 10 tablas
+  $spwname(33): 18 tablas
+  $spwfull(34): 9 tablas
+  $spwname(34): 18 tablas
+  $spwfull(35): 124 tablas
+  $spwicon(35): 54 tablas
+  $spwname(35): 17 tablas
+  $spwfull(36): 142 tablas
+  $spwicon(36): 53 tablas
+  $spwfull(37): 18 tablas
+  $spwicon(37): 10 tablas
+  $spwname(37): 18 tablas
+  $spwfull(38): 18 tablas
+  $sklfull(1): 63 tablas
+  $sklname(1): 19 tablas
+  $sklfull(2): 45 tablas
+  $sklname(2): 18 tablas
+  $sklfull(3): 135 tablas
+  $sklname(3): 37 tablas
+  $sklfull(4): 63 tablas
+  $sklname(4): 54 tablas
+  $sklfull(5): 54 tablas
+  $sklname(5): 18 tablas
+  $sklfull(6): 45 tablas
+  $sklname(6): 27 tablas
+  $sklfull(10): 54 tablas
+  $sklname(10): 18 tablas
+  $sklfull(11): 36 tablas
+  $sklname(11): 17 tablas
+  $sklfull(12): 18 tablas
+  $sklfull(13): 27 tablas
+  $sklname(13): 9 tablas

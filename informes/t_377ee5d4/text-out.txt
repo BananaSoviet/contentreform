@@ -1,0 +1,45 @@
+base 3.0.0 bases.py: desc 4905 names 4914 count 4000 pool_desc 128064 pool_names 128070 version 2
+NAMES_LANGS ['jp', 'en', 'fr', 'it', 'de', 'es', 'zh-TW', 'kr', 'zh-CN'] es index 5 => desc es 4910 names es 4919
+
+== familia desc ids [4905, 4906, 4907, 4908, 4909, 4910, 4911, 4912, 4913] == desc/names pool_start 128064
+desc #4905 jp    payload=282728 count=4000 ver=2 pool_start=128064 pool=154664 slots=2781 nonempty=1097 bytes=151883 chars=62524
+    scripts {'non_utf8': 1, 'hiragana': 27987, 'ascii': 17921, 'cjk': 5983, 'latin_nonascii': 4268, 'katakana': 6365}
+desc #4906 en    payload=184880 count=4000 ver=2 pool_start=128064 pool=56816 slots=2153 nonempty=681 bytes=54663 chars=54305
+    scripts {'ascii': 54073, 'latin_nonascii': 232, 'it_marca': 106}
+desc #4907 fr    payload=200392 count=4000 ver=2 pool_start=128064 pool=72328 slots=2320 nonempty=768 bytes=70008 chars=68180
+    scripts {'ascii': 66352, 'latin_nonascii': 1828, 'it_marca': 1515, 'fr_marca': 16}
+desc #4908 it    payload=190920 count=4000 ver=2 pool_start=128064 pool=62856 slots=2179 nonempty=702 bytes=60677 chars=60211
+    scripts {'ascii': 59745, 'latin_nonascii': 466, 'it_marca': 408}
+desc #4909 de    payload=198128 count=4000 ver=2 pool_start=128064 pool=70064 slots=2227 nonempty=748 bytes=67837 chars=66665
+    scripts {'ascii': 65502, 'latin_nonascii': 1163, 'de_marca': 1045, 'it_marca': 109}
+desc #4910 es    payload=193248 count=4000 ver=2 pool_start=128064 pool=65184 slots=2197 nonempty=720 bytes=62987 chars=61782
+    scripts {'ascii': 60577, 'latin_nonascii': 1205, 'it_marca': 641, 'es_marca': 175}
+desc #4911 zh-TW payload=168960 count=4000 ver=2 pool_start=128064 pool=40896 slots=1861 nonempty=547 bytes=39035 chars=14655
+    scripts {'cjk': 10858, 'latin_nonascii': 1332, 'ascii': 2465}
+desc #4912 kr    payload=189088 count=4000 ver=2 pool_start=128064 pool=61024 slots=2164 nonempty=694 bytes=58860 chars=25948
+    scripts {'hangul': 16453, 'ascii': 9492, 'latin_nonascii': 3}
+desc #4913 zh-CN payload=163536 count=4000 ver=2 pool_start=128064 pool=35472 slots=1688 nonempty=497 bytes=33784 chars=12756
+    scripts {'non_utf8': 1, 'cjk': 9278, 'latin_nonascii': 1223, 'ascii': 2255}
+RESUMEN desc {'start': 4905, 'ids': [4905, 4906, 4907, 4908, 4909, 4910, 4911, 4912, 4913], 'tables': 9, 'records': 36000, 'pool_starts': [128064], 'pool_bytes_total': 619304, 'slots': 19570, 'nonempty': 6454, 'bytes_nonempty_no_nul': 599734, 'bytes_nonempty_with_nul': 606188}
+
+== familia names ids [4914, 4915, 4916, 4917, 4918, 4919, 4920, 4921, 4922] == desc/names pool_start 128070
+names #4914 jp    payload=219848 count=4000 ver=2 pool_start=128070 pool=91778 slots=23994 nonempty=2515 bytes=67784 chars=23588
+    scripts {'katakana': 9703, 'hiragana': 11433, 'latin_nonascii': 294, 'ascii': 1490, 'cjk': 668}
+names #4915 en    payload=354104 count=4000 ver=2 pool_start=128070 pool=226034 slots=24000 nonempty=10060 bytes=202034 chars=196170
+    scripts {'ascii': 193090, 'latin_nonascii': 3080, 'it_marca': 296}
+names #4916 fr    payload=358336 count=4000 ver=2 pool_start=128070 pool=230266 slots=23999 nonempty=10060 bytes=206267 chars=200331
+    scripts {'ascii': 194627, 'latin_nonascii': 5704, 'it_marca': 4632, 'fr_marca': 68}
+names #4917 it    payload=359920 count=4000 ver=2 pool_start=128070 pool=231850 slots=23995 nonempty=10060 bytes=207855 chars=206299
+    scripts {'ascii': 205223, 'latin_nonascii': 1076, 'it_marca': 448}
+names #4918 de    payload=456136 count=4000 ver=2 pool_start=128070 pool=328066 slots=23999 nonempty=15090 bytes=304067 chars=297948
+    scripts {'ascii': 292549, 'latin_nonascii': 5399, 'de_marca': 4259, 'it_marca': 408}
+names #4919 es    payload=356232 count=4000 ver=2 pool_start=128070 pool=228162 slots=23995 nonempty=10060 bytes=204167 chars=200217
+    scripts {'ascii': 196731, 'latin_nonascii': 3486, 'es_marca': 460, 'it_marca': 1752}
+names #4920 zh-TW payload=308160 count=4000 ver=2 pool_start=128070 pool=180090 slots=24001 nonempty=10060 bytes=156089 chars=52707
+    scripts {'cjk': 48899, 'latin_nonascii': 2792, 'ascii': 1016}
+names #4921 kr    payload=339296 count=4000 ver=2 pool_start=128070 pool=211226 slots=23998 nonempty=10060 bytes=187228 chars=71708
+    scripts {'hangul': 57528, 'ascii': 13948, 'latin_nonascii': 232}
+names #4922 zh-CN payload=306584 count=4000 ver=2 pool_start=128070 pool=178514 slots=23998 nonempty=10060 bytes=154516 chars=52180
+    scripts {'cjk': 48388, 'latin_nonascii': 2768, 'ascii': 1012, 'katakana': 12}
+RESUMEN names {'start': 4914, 'ids': [4914, 4915, 4916, 4917, 4918, 4919, 4920, 4921, 4922], 'tables': 9, 'records': 36000, 'pool_starts': [128070], 'pool_bytes_total': 1905986, 'slots': 215979, 'nonempty': 88025, 'bytes_nonempty_no_nul': 1690007, 'bytes_nonempty_with_nul': 1778032}
+elapsed 0.94

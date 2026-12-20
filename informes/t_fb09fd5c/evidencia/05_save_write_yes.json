@@ -1,0 +1,35 @@
+{
+  "page": "G00",
+  "target": "C:\\Proyectos\\dev\\contentreform-kit\\build\\h0-banco-3.0.0\\save-copia\\account\\020000000000000070636552484e4341\\G00\\CMNDAT.BIN",
+  "dry_run": false,
+  "wrote": true,
+  "backup": "C:\\Proyectos\\dev\\contentreform-kit\\build\\backups\\20261219-233055-G00-CMNDAT.BIN",
+  "manifest": "C:\\Proyectos\\dev\\contentreform-kit\\build\\backups\\20261219-233055-G00-CMNDAT.BIN.json",
+  "md5_before": "90d86e8bfbeb4f0c8cc5d7069772cc1f",
+  "md5_after": "6131104cf881174b323f2966f2d9ab9b",
+  "payload_diff": 2,
+  "payload_offsets": [
+    4693227,
+    4693231
+  ],
+  "file_diff": 396,
+  "roundtrip_ok": true,
+  "unchanged": false,
+  "stream_identical": false,
+  "undo": [
+    "pkp save undo C:\\Proyectos\\dev\\contentreform-kit\\build\\backups\\20261219-233055-G00-CMNDAT.BIN --yes",
+    "  (o a mano: copiar C:\\Proyectos\\dev\\contentreform-kit\\build\\backups\\20261219-233055-G00-CMNDAT.BIN sobre C:\\Proyectos\\dev\\contentreform-kit\\build\\h0-banco-3.0.0\\save-copia\\account\\020000000000000070636552484e4341\\G00\\CMNDAT.BIN)"
+  ],
+  "notes": [
+    "el fichero cambia de tamano: 80894 -> 80900 B (al recomprimir con el mismo zlib del juego el flujo puede salir de otra longitud; se reescribe la longitud declarada)"
+  ],
+  "cambio": {
+    "slot": 117,
+    "id_antes": 0,
+    "id_despues": 54,
+    "cantidad_antes": 0,
+    "cantidad_despues": 1,
+    "nombre_antes": "<sin nombre>",
+    "nombre_despues": "♪H0-NUEVO♪"
+  }
+}

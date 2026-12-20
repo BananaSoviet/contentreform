@@ -1,0 +1,19 @@
+nameIndex #1097 pristino: {54: 0, 61: 2279, 63: 2281, 64: 2282}
+nameIndex #1097 aplicado: {54: 158, 61: 2279, 63: 2963, 64: 2962}
+nameIndex esperados (54=158, 63=2963, 64=2962, 61 sin tocar): OK
+#4919 pristino 356232 B, aplicado 356428 B (delta +196)
+hueco 0 (fila 63) -> registro 2963 -> ["'Baya de prueba'", "''", "'Bayas de prueba'", "'Baya de prueba'", "''", "'Bayas de prueba'"]
+  predicción literal: OK
+hueco 1 (fila 64) -> registro 2962 -> ["'Baya de prueba 2'", "''", "'Bayas de prueba 2'", "'Baya de prueba 2'", "''", "'Bayas de prueba 2'"]
+  predicción literal: OK
+hueco 2 (fila 61) registro 2279: slots 0/2/3/5 = pristino + ' ♪' (4 B), slots 1/4 iguales: OK
+  longitudes pristino/aplicado: [10, 0, 11, 10, 0, 11] -> [14, 0, 15, 14, 0, 15]
+  contenido por slot (solo propio o resumen): ['<ajeno> + 4 B', "''", '<ajeno> + 4 B', '<ajeno> + 4 B', "''", '<ajeno> + 4 B']
+#4919 aplicado: punteros al inicio del chunk 6*(r-1)+j: 23994/23994
+#537[75] = 6b026c0200006b026c0200006b026c020000020000000000 (esperado 6b026c0200006b026c0200006b026c020000020000000000)
+#23[619] = 01eeffc0d500000000010000 (esperado 01eeffc0d500000000010000)
+#23[620] = 02eeffc0da00000000010000 (esperado 02eeffc0da00000000010000)
+celdas H0 (2 versiones): OK
+#1097 fila 54: nameIndex=158 +38=19206 +39=75
+RESULTADO: OK (0 fallo(s))
+EXIT=0

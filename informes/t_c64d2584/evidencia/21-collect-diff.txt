@@ -1,0 +1,11 @@
+working tree collected: 1064
+git archive HEAD collected: 1057
+working-only:
+  + tests/test_banco_lote_3_0_0_no_dano.py::test_el_pool_sigue_siendo_parseable_y_con_los_mismos_slots
+  + tests/test_banco_lote_3_0_0_no_dano.py::test_los_seis_int32_de_cada_registro_siguen_el_delta_del_pool
+  + tests/test_banco_lote_3_0_0_no_dano.py::test_segunda_pasada_no_cambia_ni_un_byte
+  + tests/test_banco_lote_3_0_0_no_dano.py::test_solo_los_ids_declarados_cambian_de_texto
+  + tests/test_mod_validate.py::test_ejemplos_del_repo_validan[banco-lote-3.0.0]
+  + tests/test_modelos_g1m.py::test_las_herramientas_de_modelos_no_llevan_rutas_de_esta_maquina[personajes.py]
+  + tests/test_modelos_g1m.py::test_las_herramientas_de_modelos_no_llevan_rutas_de_esta_maquina[shinificar.py]
+HEAD-only:

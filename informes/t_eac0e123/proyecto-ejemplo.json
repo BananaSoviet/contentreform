@@ -1,0 +1,26 @@
+{
+  "mod_id": "gbsound-mixtapes-pack",
+  "mod_name": "GBSound Mixtapes 1.0 — Mixtape del canutito",
+  "version": "0.1.0",
+  "authors": [
+    "Edu"
+  ],
+  "descripcion": "Disco nuevo de ejemplo con las dos versiones del canutito (Pasa el canutito y Turbocanuto)",
+  "discos": [
+    {
+      "nombre": "♪Mixtape del canutito♪",
+      "descripcion": "CD de música propio: Pasa el canutito (completa) y telemist - EL TURBOCANUTO (completo). Hecho con el builder GBSound Mixtapes 1.0.",
+      "apariencia": 3674,
+      "versiones": [
+        {
+          "titulo": "Pasa el canutito (completa)",
+          "ruta": "build/guion-h0-disco-3.0.0/entrada/pasa-canutito-completa.wav"
+        },
+        {
+          "titulo": "telemist - EL TURBOCANUTO (completo)",
+          "ruta": "build/guion-h0-disco-3.0.0/entrada/turbocanuto-canal2.wav"
+        }
+      ]
+    }
+  ]
+}

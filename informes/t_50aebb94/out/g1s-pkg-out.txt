@@ -1,0 +1,7 @@
+#6207 size=1869324 count=90 shaders=90 ident=True
+#6209 size=1078244 count=23 shaders=23 ident=True
+#6291 size=674704 count=13 shaders=13 ident=True
+#6292 size=147020 count=3 shaders=3 ident=True
+#6294 size=16100 count=2 shaders=2 ident=True
+#6295 size=46100 count=1 shaders=1 ident=True
+paquetes ok 6 shaders 132 pack identico 6

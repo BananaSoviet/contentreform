@@ -1,0 +1,39 @@
+#12878 len=14484512 N=1810563 a0=0 amax=4125659 crescente=True dist_b=409 top_b=[(2799640588, 327680), (1055480090, 327680)]
+   prefijo: [(0, '0x66761574'), (1, '0x9e9c850f'), (17, '0x89068f5c'), (19, '0x9cf37b34')]
+#12879 len=14502648 N=1812830 a0=0 amax=4903300 crescente=True dist_b=774 top_b=[(955050942, 65536), (3321556559, 65536)]
+   prefijo: [(0, '0xcd331589'), (8, '0x18c49a26'), (16, '0x7111a1a9'), (20, '0x36439308')]
+#12880 len=15000 N=1874 a0=0 amax=48133634 crescente=True dist_b=14 top_b=[(400098679, 187), (495572059, 187)]
+#12881 len=6392 N=798 a0=0 amax=1171 crescente=True dist_b=33 top_b=[(4289120500, 256), (4155373805, 256)]
+#12882 len=14502648 N=1812830 a0=0 amax=4903304 crescente=True dist_b=774 top_b=[(955050942, 65536), (3321556559, 65536)]
+   prefijo: [(0, '0xcd331589'), (8, '0x18c49a26'), (16, '0x7111a1a9'), (20, '0x36439308')]
+#12883 len=14726648 N=1840830 a0=0 amax=4972296 crescente=True dist_b=774 top_b=[(955050942, 65536), (3321556559, 65536)]
+   prefijo: [(0, '0xcd331589'), (8, '0x18c49a26'), (16, '0x7111a1a9'), (20, '0x36439308')]
+#12884 len=14740984 N=1842622 a0=0 amax=4975624 crescente=True dist_b=774 top_b=[(955050942, 65536), (3321556559, 65536)]
+   prefijo: [(0, '0xcd331589'), (8, '0x18c49a26'), (16, '0x7111a1a9'), (20, '0x36439308')]
+#12885 len=14492976 N=1811621 a0=0 amax=4127891 crescente=True dist_b=418 top_b=[(2799640588, 327680), (1055480090, 327680)]
+   prefijo: [(0, '0x66761574'), (1, '0x9e9c850f'), (17, '0x89068f5c'), (19, '0x9cf37b34')]
+#12886 len=14800736 N=1850091 a0=0 amax=4989836 crescente=True dist_b=787 top_b=[(955050942, 65536), (3321556559, 65536)]
+   prefijo: [(0, '0xcd331589'), (8, '0x18c49a26'), (16, '0x7111a1a9'), (20, '0x36439308')]
+#12887 len=12536 N=1566 a0=0 amax=1939 crescente=True dist_b=33 top_b=[(4289120500, 512), (4155373805, 512)]
+#12888 len=14513040 N=1814129 a0=0 amax=4656364 crescente=True dist_b=424 top_b=[(2799640588, 327680), (1055480090, 327680)]
+   prefijo: [(0, '0x66761574'), (1, '0x9e9c850f'), (17, '0x89068f5c'), (19, '0x9cf37b34')]
+#12889 len=14931584 N=1866447 a0=0 amax=5797663 crescente=True dist_b=800 top_b=[(955050942, 65536), (3321556559, 65536)]
+   deltas: [(1, 902949), (2, 757490), (4, 170430), (14, 16384), (16, 3285), (100, 3072), (12, 2615), (10, 2103)]  primeras: (0, 8, 16, 20, 24) 0xcd331589 0x18c49a26
+#12890 len=12552 N=1568 a0=0 amax=1944 crescente=True dist_b=35 top_b=[(4289120500, 512), (4155373805, 512)]
+#12891 len=14268664 N=1783582 a0=0 amax=4700836 crescente=True dist_b=431 top_b=[(2799640588, 327680), (1055480090, 327680)]
+   prefijo: [(0, '0x66761574'), (1, '0x9e9c850f'), (17, '0x89068f5c'), (19, '0x9cf37b34')]
+#12892 len=15134496 N=1891811 a0=0 amax=5842934 crescente=True dist_b=822 top_b=[(955050942, 65536), (3321556559, 65536)]
+   deltas: [(1, 917830), (2, 767138), (4, 171263), (14, 16384), (16, 3285), (100, 3072), (12, 2615), (10, 2103)]  primeras: (0, 8, 16, 20, 24) 0xcd331589 0x18c49a26
+#12893 len=28384 N=3547 a0=0 amax=48204661 crescente=True dist_b=27 top_b=[(400098679, 187), (495572059, 187)]
+#12894 len=12592 N=1573 a0=0 amax=1949 crescente=True dist_b=40 top_b=[(4289120500, 512), (4155373805, 512)]
+b distintos union 11 grandes: 1408
+#12893 N=3547 a=(0, 4, 8, 12) b=[2007083524, 4172479749, 3883791113]
+ficheros de 568 B: 34 [1151, 1246, 2396, 2397]
+Traceback (most recent call last):
+  File "C:\Proyectos\dev\contentreform-kit\informes\t_50aebb94\verify_pares.py", line 30, in <module>
+    x=g(ids568[0]); doc=g1t.parse(x); t=doc.textures[0]
+                        ~~~~~~~~~^^^
+  File "C:\Proyectos/dev/contentreform-kit\pokopia\g1t.py", line 493, in parse
+    raise G1TError("%s: no empieza por GT1G (empieza por %r)"
+                   % (source_name or "g1t", data[:4]))
+pokopia.g1t.G1TError: g1t: no empieza por GT1G (empieza por b'?\x00\x00\x00')

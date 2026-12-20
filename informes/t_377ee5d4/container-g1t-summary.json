@@ -1,0 +1,89 @@
+{
+  "entradas": 70,
+  "ok": 70,
+  "bad": 0,
+  "texturas": 1245,
+  "formatos": [
+    {
+      "code": "0x60",
+      "nombre": "dxt1",
+      "texturas": 477,
+      "writable_encodable": true,
+      "writable_bc": true
+    },
+    {
+      "code": "0x0b",
+      "nombre": "r32f",
+      "texturas": 283,
+      "writable_encodable": true,
+      "writable_bc": false
+    },
+    {
+      "code": "0x66",
+      "nombre": "bc7",
+      "texturas": 180,
+      "writable_encodable": true,
+      "writable_bc": true
+    },
+    {
+      "code": "0x10",
+      "nombre": "dxt1",
+      "texturas": 129,
+      "writable_encodable": true,
+      "writable_bc": true
+    },
+    {
+      "code": "0x0d",
+      "nombre": "rgba32f",
+      "texturas": 123,
+      "writable_encodable": true,
+      "writable_bc": false
+    },
+    {
+      "code": "0x0a",
+      "nombre": "bgra8",
+      "texturas": 20,
+      "writable_encodable": true,
+      "writable_bc": false
+    },
+    {
+      "code": "0x12",
+      "nombre": "dxt5",
+      "texturas": 15,
+      "writable_encodable": true,
+      "writable_bc": true
+    },
+    {
+      "code": "0x63",
+      "nombre": "bc4",
+      "texturas": 13,
+      "writable_encodable": true,
+      "writable_bc": true
+    },
+    {
+      "code": "0x5f",
+      "nombre": "bc7",
+      "texturas": 5,
+      "writable_encodable": true,
+      "writable_bc": true
+    }
+  ],
+  "dimensiones": {
+    "1024x512": 670,
+    "1x1": 426,
+    "512x256": 100,
+    "256x256": 13,
+    "4x4": 9,
+    "128x128": 7,
+    "512x512": 5,
+    "1280x720": 5,
+    "1024x1024": 3,
+    "32x32": 2,
+    "256x128": 2,
+    "16x16": 1,
+    "64x64": 1,
+    "256x512": 1
+  },
+  "writable_encodable": 1245,
+  "writable_bc": 819
+}

@@ -377,6 +377,7 @@ def new_text_payload(spec, blob: bytes, source_id: int, new_id: int,
     derived = tables.con_conteo(spec, count + 1)
     records_end = spec.header + count * stride
     slots, terminated = tables.parse_pool(current, blob)
+    slots_old = list(slots)
     source = tables.block_slots(current, slots, source_id)
     ordinal = tables.slot_ordinal(derived, new_id, 0)
     if ordinal >= len(slots):
@@ -406,4 +407,17 @@ def new_text_payload(spec, blob: bytes, source_id: int, new_id: int,
                        % (spec.index, len(out) - start, len(new_pool)),
                        code="mod.text.geometry")
     out[start:] = new_pool
+    # El texto copiado cambia largos de slot: los seis int32 de cada registro
+    # de la tabla de nombres se desplazan con el pool (canon 18 §2, H0 r5).
+    if spec.kind == "text" and spec.stride == 32:
+        # La fila nueva son 32 B mas antes del pool: los punteros de `out`
+        # todavia se miden desde `current.pool_start` (la base vieja).
+        out = bytearray(tables.shift_text_records(
+            derived, bytes(out), slots_old, slots, count=count + 1,
+            old_pool_start=current.pool_start))
+        # La fila nueva es copia byte a byte de la ultima: conserva sus mismos
+        # punteros ya traducidos (no se reinterpreta un registro sintetico a
+        # cero como inicio de chunk).
+        fin = derived.header + (count + 1) * spec.stride
+        out[fin - spec.stride:fin] = out[fin - 2 * spec.stride:fin - spec.stride]
     return bytes(out), touched

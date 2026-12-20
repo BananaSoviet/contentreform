@@ -1,0 +1,79 @@
+........................................................ssss............ [  6%]
+........................................................................ [ 13%]
+..............................s.............s.................ssssss.... [ 20%]
+......s................................................................. [ 27%]
+...........s.sssssssssssssssssssssss...........s........sss............. [ 33%]
+............................ss.........s.....s.......................... [ 40%]
+........................................................................ [ 47%]
+.......................................................s................ [ 54%]
+...............................................FFF...................... [ 60%]
+.....sssssssssss........................................................ [ 67%]
+....................................................s....s...ssss....... [ 74%]
+........................................................................ [ 81%]
+........................................................................ [ 88%]
+........................................................................ [ 94%]
+.......................................................                  [100%]
+================================== FAILURES ===================================
+__________________ test_try_instala_en_mods_y_es_idempotente __________________
+
+tmp_path = WindowsPath('C:/Proyectos/dev/contentreform-kit/build/t_c64d2584/basetemp-s2/test_try_instala_en_mods_y_es_0')
+
+    def test_try_instala_en_mods_y_es_idempotente(tmp_path):
+        with _montaje(tmp_path) as (recompia, mod):
+            paquetes = str(tmp_path / "pkgs")
+            trabajo = str(tmp_path / "work")
+            argv = ["mod", "try", mod, "--recompia", recompia, "-o", paquetes, "--work", trabajo]
+    
+            codigo, salida = _correr(argv)
+>           assert codigo == 0, salida
+E           AssertionError: 
+E           assert 2 == 0
+
+tests\test_mod_try.py:108: AssertionError
+---------------------------- Captured stderr call -----------------------------
+ERROR: Recompia o el juego estan en marcha (recompia.exe): cierra el juego antes de tocar mods/ (se lee al arrancar; con el juego abierto no se aplica)
+___________________ test_uninstall_recompia_dry_run_no_toca ___________________
+
+tmp_path = WindowsPath('C:/Proyectos/dev/contentreform-kit/build/t_c64d2584/basetemp-s2/test_uninstall_recompia_dry_ru0')
+
+    def test_uninstall_recompia_dry_run_no_toca(tmp_path):
+        """--recompia con dry-run dice que moveria y no toca mods/."""
+        with _montaje(tmp_path) as (recompia, mod):
+            _correr(["mod", "try", mod, "--recompia", recompia,
+                     "-o", str(tmp_path / "pkgs"), "--work", str(tmp_path / "work")])
+            mods = os.path.join(recompia, "mods")
+            antes = _ficheros(mods)
+            codigo, salida = _correr(["mod", "uninstall", "prueba-try", "--recompia", recompia,
+                                      "--dry-run"])
+>           assert codigo == 0 and "[dry-run]" in salida
+E           assert (1 == 0)
+
+tests\test_mod_try.py:152: AssertionError
+---------------------------- Captured stderr call -----------------------------
+ERROR: Recompia o el juego estan en marcha (recompia.exe): cierra el juego antes de tocar mods/ (se lee al arrancar; con el juego abierto no se aplica)
+____________________ test_try_paquete_existente_se_instala ____________________
+
+tmp_path = WindowsPath('C:/Proyectos/dev/contentreform-kit/build/t_c64d2584/basetemp-s2/test_try_paquete_existente_se_0')
+
+    def test_try_paquete_existente_se_instala(tmp_path):
+        """Un .pkmod dado a `try` se valida contra Recompia y se instala tal cual."""
+        with _montaje(tmp_path) as (recompia, mod):
+            _correr(["mod", "try", mod, "--recompia", recompia,
+                     "-o", str(tmp_path / "pkgs"), "--work", str(tmp_path / "work")])
+            origen = os.path.join(recompia, "mods", "prueba-try-0.1.0.pkmod")
+            copia = str(tmp_path / "prueba-try-0.1.0.pkmod")
+>           with open(origen, "rb") as src, open(copia, "wb") as dst:
+                 ^^^^^^^^^^^^^^^^^^
+E           FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Proyectos\\dev\\contentreform-kit\\build\\t_c64d2584\\basetemp-s2\\test_try_paquete_existente_se_0\\recompia-falsa\\mods\\prueba-try-0.1.0.pkmod'
+
+tests\test_mod_try.py:163: FileNotFoundError
+---------------------------- Captured stderr call -----------------------------
+ERROR: Recompia o el juego estan en marcha (recompia.exe): cierra el juego antes de tocar mods/ (se lee al arrancar; con el juego abierto no se aplica)
+=========================== short test summary info ===========================
+FAILED tests/test_mod_try.py::test_try_instala_en_mods_y_es_idempotente - Ass...
+FAILED tests/test_mod_try.py::test_uninstall_recompia_dry_run_no_toca - asser...
+FAILED tests/test_mod_try.py::test_try_paquete_existente_se_instala - FileNot...
+3 failed, 997 passed, 64 skipped in 369.98s (0:06:09)
+interprete : python 3.11.15 | zlib 1.3.2 (compilado 1.3.2)
+declarado  : requires-python >=3.11,<3.12 | zlib 1.3.2
+cwd        : C:\Proyectos\dev\contentreform-kit

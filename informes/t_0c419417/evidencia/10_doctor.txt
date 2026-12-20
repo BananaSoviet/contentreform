@@ -1,0 +1,7 @@
+ok    doctor.dump                                    C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+ok    doctor.paquete.banco-unico-3-0-0               build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+ok    tabla.#23                                      mod 'banco-unico-3-0-0': tabla #23 count 1001, version 2, stride 12 B, payload 12080 B
+ok    tabla.#537                                     mod 'banco-unico-3-0-0': tabla #537 count 201, version 0, stride 24 B, payload 4888 B
+ok    tabla.#1097                                    mod 'banco-unico-3-0-0': tabla #1097 count 6000, version 3, stride 56 B, payload 336064 B
+resultado: sano (0 fallo(s), 0 aviso(s))
+EXIT=0

@@ -1,0 +1,1193 @@
+{
+  "path": "C:\\Proyectos\\dev\\contentreform-kit\\build\\h0-banco-3.0.0\\save-copia\\account\\020000000000000070636552484e4341\\G00\\CMNDAT.BIN",
+  "page": "G00",
+  "md5": "6131104cf881174b323f2966f2d9ab9b",
+  "bytes": 80900,
+  "version": "0x02000258",
+  "game": "3.0.0",
+  "declared_length": 80794,
+  "payload": 4700837,
+  "regions": [
+    {
+      "name": "inventory",
+      "offset": 4692642,
+      "count": 130,
+      "stride": 5,
+      "confidence": "measured"
+    }
+  ],
+  "items": [
+    {
+      "slot": 0,
+      "id": 63,
+      "count": 9,
+      "variant": 0,
+      "raw": "3f00000009",
+      "occupied": true,
+      "nombre": "baya atania"
+    },
+    {
+      "slot": 1,
+      "id": 64,
+      "count": 10,
+      "variant": 0,
+      "raw": "400000000a",
+      "occupied": true,
+      "nombre": "baya safre"
+    },
+    {
+      "slot": 2,
+      "id": 61,
+      "count": 4,
+      "variant": 0,
+      "raw": "3d00000004",
+      "occupied": true,
+      "nombre": "baya meloc"
+    },
+    {
+      "slot": 3,
+      "id": 67,
+      "count": 9,
+      "variant": 0,
+      "raw": "4300000009",
+      "occupied": true,
+      "nombre": "baya ziuela"
+    },
+    {
+      "slot": 4,
+      "id": 708,
+      "count": 66,
+      "variant": 0,
+      "raw": "c402000042",
+      "occupied": true,
+      "nombre": "manzana melosa"
+    },
+    {
+      "slot": 5,
+      "id": 14,
+      "count": 255,
+      "variant": 0,
+      "raw": "0e000000ff",
+      "occupied": true,
+      "nombre": "haba"
+    },
+    {
+      "slot": 6,
+      "id": 14,
+      "count": 73,
+      "variant": 0,
+      "raw": "0e00000049",
+      "occupied": true,
+      "nombre": "haba"
+    },
+    {
+      "slot": 7,
+      "id": 8,
+      "count": 255,
+      "variant": 0,
+      "raw": "08000000ff",
+      "occupied": true,
+      "nombre": "tomate"
+    },
+    {
+      "slot": 8,
+      "id": 8,
+      "count": 23,
+      "variant": 0,
+      "raw": "0800000017",
+      "occupied": true,
+      "nombre": "tomate"
+    },
+    {
+      "slot": 9,
+      "id": 20,
+      "count": 255,
+      "variant": 0,
+      "raw": "14000000ff",
+      "occupied": true,
+      "nombre": "trigo"
+    },
+    {
+      "slot": 10,
+      "id": 20,
+      "count": 84,
+      "variant": 0,
+      "raw": "1400000054",
+      "occupied": true,
+      "nombre": "trigo"
+    },
+    {
+      "slot": 11,
+      "id": 21,
+      "count": 255,
+      "variant": 0,
+      "raw": "15000000ff",
+      "occupied": true,
+      "nombre": "patata"
+    },
+    {
+      "slot": 12,
+      "id": 21,
+      "count": 66,
+      "variant": 0,
+      "raw": "1500000042",
+      "occupied": true,
+      "nombre": "patata"
+    },
+    {
+      "slot": 13,
+      "id": 2035,
+      "count": 52,
+      "variant": 0,
+      "raw": "f307000034",
+      "occupied": true,
+      "nombre": "zanahoria madura"
+    },
+    {
+      "slot": 14,
+      "id": 7,
+      "count": 56,
+      "variant": 0,
+      "raw": "0700000038",
+      "occupied": true,
+      "nombre": "algas"
+    },
+    {
+      "slot": 15,
+      "id": 519,
+      "count": 12,
+      "variant": 0,
+      "raw": "070200000c",
+      "occupied": true,
+      "nombre": "uvas de mar"
+    },
+    {
+      "slot": 16,
+      "id": 6,
+      "count": 22,
+      "variant": 0,
+      "raw": "0600000016",
+      "occupied": true,
+      "nombre": "setas de penumbra"
+    },
+    {
+      "slot": 17,
+      "id": 36,
+      "count": 2,
+      "variant": 0,
+      "raw": "2400000002",
+      "occupied": true,
+      "nombre": "pan con sopa ardiente"
+    },
+    {
+      "slot": 18,
+      "id": 91,
+      "count": 36,
+      "variant": 0,
+      "raw": "5b00000024",
+      "occupied": true,
+      "nombre": "agua fresca"
+    },
+    {
+      "slot": 19,
+      "id": 77,
+      "count": 1,
+      "variant": 0,
+      "raw": "4d00000001",
+      "occupied": true,
+      "nombre": "refresco"
+    },
+    {
+      "slot": 20,
+      "id": 78,
+      "count": 1,
+      "variant": 0,
+      "raw": "4e00000001",
+      "occupied": true,
+      "nombre": "café con leche Mu-mu"
+    },
+    {
+      "slot": 21,
+      "id": 79,
+      "count": 1,
+      "variant": 0,
+      "raw": "4f00000001",
+      "occupied": true,
+      "nombre": "té Roserade"
+    },
+    {
+      "slot": 22,
+      "id": 80,
+      "count": 12,
+      "variant": 0,
+      "raw": "500000000c",
+      "occupied": true,
+      "nombre": "salsa picante"
+    },
+    {
+      "slot": 23,
+      "id": 107,
+      "count": 14,
+      "variant": 0,
+      "raw": "6b0000000e",
+      "occupied": true,
+      "nombre": "hierro"
+    },
+    {
+      "slot": 24,
+      "id": 205,
+      "count": 3,
+      "variant": 0,
+      "raw": "cd00000003",
+      "occupied": true,
+      "nombre": "semillas de flor rocosa"
+    },
+    {
+      "slot": 25,
+      "id": 202,
+      "count": 15,
+      "variant": 0,
+      "raw": "ca0000000f",
+      "occupied": true,
+      "nombre": "semilla de arbusto delicado"
+    },
+    {
+      "slot": 26,
+      "id": 2558,
+      "count": 2,
+      "variant": 0,
+      "raw": "fe09000002",
+      "occupied": true,
+      "nombre": "hierba alta amarilla"
+    },
+    {
+      "slot": 27,
+      "id": 1214,
+      "count": 1,
+      "variant": 0,
+      "raw": "be04000001",
+      "occupied": true,
+      "nombre": "flores costeras"
+    },
+    {
+      "slot": 28,
+      "id": 1220,
+      "count": 2,
+      "variant": 0,
+      "raw": "c404000002",
+      "occupied": true,
+      "nombre": "tronco varado"
+    },
+    {
+      "slot": 29,
+      "id": 1205,
+      "count": 1,
+      "variant": 0,
+      "raw": "b504000001",
+      "occupied": true,
+      "nombre": "setas de penumbra"
+    },
+    {
+      "slot": 30,
+      "id": 1322,
+      "count": 6,
+      "variant": 0,
+      "raw": "2a05000006",
+      "occupied": true,
+      "nombre": "piedra"
+    },
+    {
+      "slot": 31,
+      "id": 1323,
+      "count": 7,
+      "variant": 0,
+      "raw": "2b05000007",
+      "occupied": true,
+      "nombre": "pedrusco"
+    },
+    {
+      "slot": 32,
+      "id": 1320,
+      "count": 1,
+      "variant": 0,
+      "raw": "2805000001",
+      "occupied": true,
+      "nombre": "roca Fuerza"
+    },
+    {
+      "slot": 33,
+      "id": 1333,
+      "count": 1,
+      "variant": 1236992,
+      "raw": "35e5120001",
+      "occupied": true,
+      "nombre": "armario natural"
+    },
+    {
+      "slot": 34,
+      "id": 1515,
+      "count": 1,
+      "variant": 0,
+      "raw": "eb05000001",
+      "occupied": true,
+      "nombre": "armario antiguo"
+    },
+    {
+      "slot": 35,
+      "id": 1364,
+      "count": 1,
+      "variant": 0,
+      "raw": "5405000001",
+      "occupied": true,
+      "nombre": "estantería de oficina"
+    },
+    {
+      "slot": 36,
+      "id": 2048,
+      "count": 1,
+      "variant": 0,
+      "raw": "0008000001",
+      "occupied": true,
+      "nombre": "mesa de jardín"
+    },
+    {
+      "slot": 37,
+      "id": 1528,
+      "count": 2,
+      "variant": 0,
+      "raw": "f805000002",
+      "occupied": true,
+      "nombre": "expositor"
+    },
+    {
+      "slot": 38,
+      "id": 1324,
+      "count": 1,
+      "variant": 606208,
+      "raw": "2c45090001",
+      "occupied": true,
+      "nombre": "mesa natural"
+    },
+    {
+      "slot": 39,
+      "id": 1841,
+      "count": 1,
+      "variant": 876544,
+      "raw": "31670d0001",
+      "occupied": true,
+      "nombre": "sofá modular"
+    },
+    {
+      "slot": 40,
+      "id": 1681,
+      "count": 1,
+      "variant": 671744,
+      "raw": "91460a0001",
+      "occupied": true,
+      "nombre": "silla chic"
+    },
+    {
+      "slot": 41,
+      "id": 2046,
+      "count": 1,
+      "variant": 0,
+      "raw": "fe07000001",
+      "occupied": true,
+      "nombre": "silla de jardín"
+    },
+    {
+      "slot": 42,
+      "id": 1864,
+      "count": 1,
+      "variant": 532480,
+      "raw": "4827080001",
+      "occupied": true,
+      "nombre": "cama de resort"
+    },
+    {
+      "slot": 43,
+      "id": 464,
+      "count": 1,
+      "variant": 950272,
+      "raw": "d0810e0001",
+      "occupied": true,
+      "nombre": "cama oriental"
+    },
+    {
+      "slot": 44,
+      "id": 1393,
+      "count": 1,
+      "variant": 417792,
+      "raw": "7165060001",
+      "occupied": true,
+      "nombre": "silla de playa"
+    },
+    {
+      "slot": 45,
+      "id": 655,
+      "count": 1,
+      "variant": 778240,
+      "raw": "8fe20b0001",
+      "occupied": true,
+      "nombre": "cama acolchada"
+    },
+    {
+      "slot": 46,
+      "id": 1341,
+      "count": 1,
+      "variant": 925696,
+      "raw": "3d250e0001",
+      "occupied": true,
+      "nombre": "hamaca de resort"
+    },
+    {
+      "slot": 47,
+      "id": 1588,
+      "count": 1,
+      "variant": 925696,
+      "raw": "34260e0001",
+      "occupied": true,
+      "nombre": "cama de camarote"
+    },
+    {
+      "slot": 48,
+      "id": 1355,
+      "count": 1,
+      "variant": 638976,
+      "raw": "4bc5090001",
+      "occupied": true,
+      "nombre": "cama lujosa"
+    },
+    {
+      "slot": 49,
+      "id": 1551,
+      "count": 1,
+      "variant": 393216,
+      "raw": "0f06060001",
+      "occupied": true,
+      "nombre": "cama gaming"
+    },
+    {
+      "slot": 50,
+      "id": 1531,
+      "count": 1,
+      "variant": 0,
+      "raw": "fb05000001",
+      "occupied": true,
+      "nombre": "planta de hojas pencas"
+    },
+    {
+      "slot": 51,
+      "id": 1532,
+      "count": 1,
+      "variant": 0,
+      "raw": "fc05000001",
+      "occupied": true,
+      "nombre": "arbolito enroscado"
+    },
+    {
+      "slot": 52,
+      "id": 1763,
+      "count": 1,
+      "variant": 0,
+      "raw": "e306000001",
+      "occupied": true,
+      "nombre": "tambor grande"
+    },
+    {
+      "slot": 53,
+      "id": 1590,
+      "count": 1,
+      "variant": 0,
+      "raw": "3606000001",
+      "occupied": true,
+      "nombre": "cajas de cartón"
+    },
+    {
+      "slot": 54,
+      "id": 1259,
+      "count": 2,
+      "variant": 0,
+      "raw": "eb04000002",
+      "occupied": true,
+      "nombre": "estatua extraña"
+    },
+    {
+      "slot": 55,
+      "id": 1270,
+      "count": 1,
+      "variant": 0,
+      "raw": "f604000001",
+      "occupied": true,
+      "nombre": "peluche de Clefairy"
+    },
+    {
+      "slot": 56,
+      "id": 1682,
+      "count": 1,
+      "variant": 0,
+      "raw": "9206000001",
+      "occupied": true,
+      "nombre": "peluche de Dragonite"
+    },
+    {
+      "slot": 57,
+      "id": 1506,
+      "count": 1,
+      "variant": 0,
+      "raw": "e205000001",
+      "occupied": true,
+      "nombre": "peluche de Ditto"
+    },
+    {
+      "slot": 58,
+      "id": 1508,
+      "count": 2,
+      "variant": 0,
+      "raw": "e405000002",
+      "occupied": true,
+      "nombre": "peluche de sustituto"
+    },
+    {
+      "slot": 59,
+      "id": 1778,
+      "count": 1,
+      "variant": 0,
+      "raw": "f206000001",
+      "occupied": true,
+      "nombre": "brasero exterior"
+    },
+    {
+      "slot": 60,
+      "id": 1410,
+      "count": 5,
+      "variant": 0,
+      "raw": "8205000005",
+      "occupied": true,
+      "nombre": "jardinera"
+    },
+    {
+      "slot": 61,
+      "id": 1392,
+      "count": 1,
+      "variant": 475136,
+      "raw": "7045070001",
+      "occupied": true,
+      "nombre": "sombrilla de playa"
+    },
+    {
+      "slot": 62,
+      "id": 2061,
+      "count": 1,
+      "variant": 0,
+      "raw": "0d08000001",
+      "occupied": true,
+      "nombre": "cartel de pie"
+    },
+    {
+      "slot": 63,
+      "id": 1849,
+      "count": 1,
+      "variant": 0,
+      "raw": "3907000001",
+      "occupied": true,
+      "nombre": "generador pequeño"
+    },
+    {
+      "slot": 64,
+      "id": 1471,
+      "count": 6,
+      "variant": 0,
+      "raw": "bf05000006",
+      "occupied": true,
+      "nombre": "cámara de seguridad"
+    },
+    {
+      "slot": 65,
+      "id": 1521,
+      "count": 1,
+      "variant": 0,
+      "raw": "f105000001",
+      "occupied": true,
+      "nombre": "farola chic"
+    },
+    {
+      "slot": 66,
+      "id": 2108,
+      "count": 10,
+      "variant": 0,
+      "raw": "3c0800000a",
+      "occupied": true,
+      "nombre": "cable"
+    },
+    {
+      "slot": 67,
+      "id": 1522,
+      "count": 1,
+      "variant": 0,
+      "raw": "f205000001",
+      "occupied": true,
+      "nombre": "puerta metálica"
+    },
+    {
+      "slot": 68,
+      "id": 1808,
+      "count": 1,
+      "variant": 294912,
+      "raw": "1087040001",
+      "occupied": true,
+      "nombre": "cortina sencilla izquierda"
+    },
+    {
+      "slot": 69,
+      "id": 1391,
+      "count": 1,
+      "variant": 761856,
+      "raw": "6fa50b0001",
+      "occupied": true,
+      "nombre": "toldo satinado"
+    },
+    {
+      "slot": 70,
+      "id": 1002,
+      "count": 18,
+      "variant": 0,
+      "raw": "ea03000012",
+      "occupied": true,
+      "nombre": "césped de prado"
+    },
+    {
+      "slot": 71,
+      "id": 1089,
+      "count": 6,
+      "variant": 0,
+      "raw": "4104000006",
+      "occupied": true,
+      "nombre": "césped de costa"
+    },
+    {
+      "slot": 72,
+      "id": 1037,
+      "count": 64,
+      "variant": 0,
+      "raw": "0d04000040",
+      "occupied": true,
+      "nombre": "césped de montaña"
+    },
+    {
+      "slot": 73,
+      "id": 1039,
+      "count": 5,
+      "variant": 0,
+      "raw": "0f04000005",
+      "occupied": true,
+      "nombre": "césped celestial"
+    },
+    {
+      "slot": 74,
+      "id": 1036,
+      "count": 13,
+      "variant": 0,
+      "raw": "0c0400000d",
+      "occupied": true,
+      "nombre": "tierra rayada"
+    },
+    {
+      "slot": 75,
+      "id": 3100,
+      "count": 1,
+      "variant": 0,
+      "raw": "1c0c000001",
+      "occupied": true,
+      "nombre": "zahorí"
+    },
+    {
+      "slot": 76,
+      "id": 3998,
+      "count": 5,
+      "variant": 0,
+      "raw": "9e0f000005",
+      "occupied": true,
+      "nombre": "reliquia pequeña"
+    },
+    {
+      "slot": 77,
+      "id": 3768,
+      "count": 1,
+      "variant": 0,
+      "raw": "b80e000001",
+      "occupied": true,
+      "nombre": "♪Ciudad Iris♪"
+    },
+    {
+      "slot": 78,
+      "id": 100,
+      "count": 1,
+      "variant": 0,
+      "raw": "6400000001",
+      "occupied": true,
+      "nombre": "pluma arcoíris"
+    },
+    {
+      "slot": 79,
+      "id": 1250,
+      "count": 1,
+      "variant": 0,
+      "raw": "e204000001",
+      "occupied": true,
+      "nombre": "madera de poca calidad"
+    },
+    {
+      "slot": 80,
+      "id": 2546,
+      "count": 1,
+      "variant": 0,
+      "raw": "f209000001",
+      "occupied": true,
+      "nombre": "fragmentos de piedra"
+    },
+    {
+      "slot": 81,
+      "id": 2011,
+      "count": 1,
+      "variant": 1261568,
+      "raw": "db47130001",
+      "occupied": true,
+      "nombre": "alfombra cuadrada pequeña"
+    },
+    {
+      "slot": 82,
+      "id": 2018,
+      "count": 1,
+      "variant": 778240,
+      "raw": "e2e70b0001",
+      "occupied": true,
+      "nombre": "alfombra ovalada"
+    },
+    {
+      "slot": 83,
+      "id": 1901,
+      "count": 1,
+      "variant": 0,
+      "raw": "6d07000001",
+      "occupied": true,
+      "nombre": "cráneo de fósil alado"
+    },
+    {
+      "slot": 84,
+      "id": 1902,
+      "count": 3,
+      "variant": 0,
+      "raw": "6e07000003",
+      "occupied": true,
+      "nombre": "ala derecha de fósil alado"
+    },
+    {
+      "slot": 85,
+      "id": 1903,
+      "count": 1,
+      "variant": 0,
+      "raw": "6f07000001",
+      "occupied": true,
+      "nombre": "ala izquierda de fósil alado"
+    },
+    {
+      "slot": 86,
+      "id": 1904,
+      "count": 4,
+      "variant": 0,
+      "raw": "7007000004",
+      "occupied": true,
+      "nombre": "tronco de fósil alado"
+    },
+    {
+      "slot": 87,
+      "id": 1908,
+      "count": 1,
+      "variant": 0,
+      "raw": "7407000001",
+      "occupied": true,
+      "nombre": "cola de fósil cabezazo"
+    },
+    {
+      "slot": 88,
+      "id": 1710,
+      "count": 3,
+      "variant": 0,
+      "raw": "ae06000003",
+      "occupied": true,
+      "nombre": "cráneo de fósil escudo"
+    },
+    {
+      "slot": 89,
+      "id": 1713,
+      "count": 2,
+      "variant": 0,
+      "raw": "b106000002",
+      "occupied": true,
+      "nombre": "cráneo de fósil tirano"
+    },
+    {
+      "slot": 90,
+      "id": 1715,
+      "count": 3,
+      "variant": 0,
+      "raw": "b306000003",
+      "occupied": true,
+      "nombre": "patas de fósil tirano"
+    },
+    {
+      "slot": 91,
+      "id": 1716,
+      "count": 1,
+      "variant": 0,
+      "raw": "b406000001",
+      "occupied": true,
+      "nombre": "cola de fósil tirano"
+    },
+    {
+      "slot": 92,
+      "id": 110,
+      "count": 16,
+      "variant": 0,
+      "raw": "6e00000010",
+      "occupied": true,
+      "nombre": "hilo"
+    },
+    {
+      "slot": 93,
+      "id": 3997,
+      "count": 1,
+      "variant": 0,
+      "raw": "9d0f000001",
+      "occupied": true,
+      "nombre": "reliquia grande"
+    },
+    {
+      "slot": 94,
+      "id": 113,
+      "count": 3,
+      "variant": 0,
+      "raw": "7100000003",
+      "occupied": true,
+      "nombre": "oro"
+    },
+    {
+      "slot": 95,
+      "id": 3764,
+      "count": 1,
+      "variant": 0,
+      "raw": "b40e000001",
+      "occupied": true,
+      "nombre": "♪Guarida del Team Rocket♪"
+    },
+    {
+      "slot": 96,
+      "id": 1905,
+      "count": 1,
+      "variant": 0,
+      "raw": "7107000001",
+      "occupied": true,
+      "nombre": "cola de fósil alado"
+    },
+    {
+      "slot": 97,
+      "id": 1712,
+      "count": 1,
+      "variant": 0,
+      "raw": "b006000001",
+      "occupied": true,
+      "nombre": "cola de fósil escudo"
+    },
+    {
+      "slot": 98,
+      "id": 3751,
+      "count": 1,
+      "variant": 0,
+      "raw": "a70e000001",
+      "occupied": true,
+      "nombre": "♪Pantalla del título♪"
+    },
+    {
+      "slot": 99,
+      "id": 195,
+      "count": 3,
+      "variant": 0,
+      "raw": "c300000003",
+      "occupied": true,
+      "nombre": "semillas de flor elegante"
+    },
+    {
+      "slot": 100,
+      "id": 95,
+      "count": 1,
+      "variant": 0,
+      "raw": "5f00000001",
+      "occupied": true,
+      "nombre": "kit \"choza de hojas\""
+    },
+    {
+      "slot": 101,
+      "id": 161,
+      "count": 3,
+      "variant": 0,
+      "raw": "a100000003",
+      "occupied": true,
+      "nombre": "semillas de flor silvestre"
+    },
+    {
+      "slot": 102,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 103,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 104,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 105,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 106,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 107,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 108,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 109,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 110,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 111,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 112,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 113,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 114,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 115,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 116,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 117,
+      "id": 54,
+      "count": 1,
+      "variant": 0,
+      "raw": "3600000001",
+      "occupied": true,
+      "nombre": "♪H0-NUEVO♪"
+    },
+    {
+      "slot": 118,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 119,
+      "id": 0,
+      "count": 0,
+      "variant": 0,
+      "raw": "0000000000",
+      "occupied": false,
+      "nombre": "<sin nombre>"
+    },
+    {
+      "slot": 120,
+      "id": 2340,
+      "count": 29,
+      "variant": 0,
+      "raw": "240900001d",
+      "occupied": true,
+      "nombre": "baya zanama"
+    },
+    {
+      "slot": 121,
+      "id": 22,
+      "count": 8,
+      "variant": 0,
+      "raw": "1600000008",
+      "occupied": true,
+      "nombre": "ensalada básica"
+    },
+    {
+      "slot": 122,
+      "id": 27,
+      "count": 9,
+      "variant": 0,
+      "raw": "1b00000009",
+      "occupied": true,
+      "nombre": "sopa básica"
+    },
+    {
+      "slot": 123,
+      "id": 3994,
+      "count": 108,
+      "variant": 0,
+      "raw": "9a0f00006c",
+      "occupied": true,
+      "nombre": "miel"
+    },
+    {
+      "slot": 124,
+      "id": 39,
+      "count": 5,
+      "variant": 0,
+      "raw": "2700000005",
+      "occupied": true,
+      "nombre": "hamburguesa con patatas"
+    },
+    {
+      "slot": 125,
+      "id": 37,
+      "count": 4,
+      "variant": 0,
+      "raw": "2500000004",
+      "occupied": true,
+      "nombre": "hamburguesa simple"
+    },
+    {
+      "slot": 126,
+      "id": 396,
+      "count": 10,
+      "variant": 0,
+      "raw": "8c0100000a",
+      "occupied": true,
+      "nombre": "pan zanama"
+    },
+    {
+      "slot": 127,
+      "id": 564,
+      "count": 36,
+      "variant": 0,
+      "raw": "3402000024",
+      "occupied": true,
+      "nombre": "tejado acanalado inclinado"
+    },
+    {
+      "slot": 128,
+      "id": 1832,
+      "count": 5,
+      "variant": 0,
+      "raw": "2807000005",
+      "occupied": true,
+      "nombre": "marco"
+    },
+    {
+      "slot": 129,
+      "id": 1922,
+      "count": 12,
+      "variant": 0,
+      "raw": "820700000c",
+      "occupied": true,
+      "nombre": "repetidor eléctrico"
+    }
+  ],
+  "occupied": 113,
+  "distinct_ids": 109
+}

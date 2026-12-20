@@ -1,0 +1,5 @@
+3636ace3976f2c52dcf3b8dbe99c6c99b16b4201dff3cbeba8ab5ba0d7d05942 *ejemplos/banco-lote-3.0.0/mod.toml
+ce38849e8e1606ded13bf4080dbcfa59ac6ba8c3fc36cb78d4bb40c4fbcad5e8 *build/guion-h0-disco-3.0.0/mod.toml
+e0476a2f620c3a5ab1b3104661a3225b7b56e1c097422892aa8ef6b020f72954 *build/shinydex-gyarados/mod.toml
+ead4e16bbd8c4c8c3be43734968dae35ad27c55df1db0dac2dbfe70d7e2e637b *build/banco-unico-3.0.0/mod.toml
+f1c6cf19a44e417397425c9ab413b01147259054f1884c62074c9ee328960dd1 *build/pkmod/banco-unico-3-0-0-0.1.0.pkmod

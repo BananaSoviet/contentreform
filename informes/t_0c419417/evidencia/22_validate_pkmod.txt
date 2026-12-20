@@ -1,0 +1,5 @@
+mod: banco-unico-3-0-0@0.1.0  (6 ediciones de bytes, 54 de texto, 7 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)
+EXIT=0
