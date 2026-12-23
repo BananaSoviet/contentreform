@@ -1,0 +1,12 @@
+dump: 12897 entradas; md5 bin 13b92e73cb22de116762d9a838a7e4a3
+g1s #6207 blob=1869324 shaders=90 roundtrip=True problemas=0
+g1s #6209 blob=1078244 shaders=23 roundtrip=True problemas=0
+g1s #6291 blob=674704 shaders=13 roundtrip=True problemas=0
+g1s #6292 blob=147020 shaders=3 roundtrip=True problemas=0
+g1s #6294 blob=16100 shaders=2 roundtrip=True problemas=0
+g1s #6295 blob=46100 shaders=1 roundtrip=True problemas=0
+g1s: 6/6 identicos, 3831492 B
+g1m #6204 blob=3120 chunks=4 geometria=(v=38 i=76 tris=32) roundtrip=True problemas=[]
+g1m #6205 blob=2832 chunks=4 geometria=(v=33 i=62 tris=30) roundtrip=True problemas=[]
+g1m #6206 blob=3252 chunks=4 geometria=(v=57 i=114 tris=56) roundtrip=True problemas=[]
+g1m: 3/3 identicos, 9204 B

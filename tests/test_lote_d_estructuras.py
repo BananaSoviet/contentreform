@@ -14,7 +14,8 @@ import pytest
 from pokopia import bases, paths, tables
 from pokopia.container import compare_payloads, read_container, unpack_entry, verify, write_container
 from pokopia.estructuras import read_property, variation_chain, write_property
-from pokopia.g1s import Package, pack_package, parse_package, set_shader_name
+from pokopia.g1s import (G1sError, Package, pack_package, parse_package,
+                         set_shader_name, validar)
 
 _B = bases.current()
 ITEM = _B.item_table
@@ -122,6 +123,31 @@ def test_g1s_rechaza_payload_que_no_es_shader():
         parse_package(_paquete([b"NO-SOY-SHADER"]).replace(b"_S2G", b"XXXX", 1))
 
 
+def test_g1s_escritor_conserva_flags_y_valida_el_modelo():
+    blob = _paquete([b"Uno", b"Dos"])
+    paquete = parse_package(blob)
+    assert pack_package(paquete) == blob
+    assert validar(paquete) == []
+    # flags (u32 en +0x0c) y relleno del nombre se conservan: no se fijan a un valor
+    raw = bytearray(blob)
+    struct.pack_into("<I", raw, 4 + 8 * 2 + 0x0C, 0x00100003)
+    paquete = parse_package(bytes(raw))
+    assert paquete.shaders[0].flags == 0x00100003
+    assert pack_package(paquete) == bytes(raw)
+    # el modelo invalido se detecta antes de emitir bytes
+    paquete.shaders[0].name = b"corto"
+    assert validar(paquete)
+    with pytest.raises(G1sError, match="nombre"):
+        pack_package(paquete)
+    paquete = parse_package(blob)
+    paquete.shaders[0].name = b"Uno" + b"\x00" * 28 + b"X"
+    assert any("NUL" in p for p in validar(paquete))
+    with pytest.raises(G1sError, match="NUL"):
+        set_shader_name(paquete, 0, b"A\x00B")
+    with pytest.raises(G1sError, match="32"):
+        set_shader_name(paquete, 0, b"X" * 33)
+
+
 _ROMFS = None
 try:
     _ROMFS = paths.resolve_container(must_exist=False)
@@ -168,3 +194,22 @@ def test_copia_real_edita_propiedad_y_nombre_g1s(tmp_path):
     assert parse_package(leido5947).shaders[0].name.startswith(b"LOTE-D-TEST")
     assert {paths.IDX_NAME: paths.md5_file(romfs.idx),
             paths.BIN_NAME: paths.md5_file(romfs.bin)} == antes
+
+
+@pytest.mark.skipif(not _LISTO, reason="sin PKP_ROMFS: no hay copia real que verificar")
+def test_g1s_los_6_paquetes_reales_reconstruyen_identicos():
+    """Escritor g1s contra el dump 3.0.0: 6/6 paquetes, 3.831.492 B, 132 shaders."""
+    if _B.name != "3.0.0":
+        pytest.skip("la medicion de 6 paquetes g1s es del contenedor 3.0.0")
+    romfs = _ROMFS
+    entries, data = read_container(romfs.idx, romfs.bin)
+    total = 0
+    shaders = 0
+    for entry_id in (6207, 6209, 6291, 6292, 6294, 6295):
+        blob = unpack_entry(data, entries[entry_id], index=entry_id)
+        paquete = parse_package(blob)
+        assert validar(paquete) == [], entry_id
+        assert pack_package(paquete) == blob, entry_id
+        total += len(blob)
+        shaders += len(paquete.shaders)
+    assert total == 3831492 and shaders == 132

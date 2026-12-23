@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""g1m.py - lector minimo e independiente de `G1M` (modelo) y `G1T` (textura) de KTGL.
+"""g1m.py - lector y escritor minimo e independiente de `G1M` (modelo) y `G1T` (textura) de KTGL.
 
 **Que es.** La capa de *formato* de `tools/modelos/`: abre un `.g1m` o un `.g1t`
 suelto y devuelve la estructura (cabecera, chunks, secciones) y las cifras de
-malla (vertices, indices, triangulos). No escribe: el que reempaqueta es la
-herramienta de la comunidad (ver `pkp_modelo.py`).
+malla (vertices, indices, triangulos). Para `G1M` incluye **escritor** desde el
+modelo (`parse_g1m_modelo`/`reconstruir_g1m` y `parse_entrada_g1m`/
+`reconstruir_entrada_g1m`): reconstruye byte a byte el fichero y el envoltorio
+de 12 B del contenedor, con validacion previa (`validar_*`). El reempaquetado
+completo de malla (edicion de buffers) sigue siendo el de la herramienta de la
+comunidad (ver `pkp_modelo.py`).
 
 **Por que existe si ya hay herramientas.** Dos razones:
 
@@ -44,6 +48,7 @@ repo. La dependencia de las herramientas se declara en `tools/modelos/README.md`
 from __future__ import annotations
 
 import struct
+from dataclasses import dataclass
 
 MAGIC_G1M = b"_M1G"          # constante 0x47314D5F escrita little-endian ("G1M_")
 MAGIC_G1T = b"GT1G"          # constante 0x47315447 escrita little-endian ("G1TG")
@@ -87,6 +92,327 @@ VERSION_BUFFER_CON_EXTRA = 0x30303430
 
 class FormatoG1M(ValueError):
     """El fichero no tiene la estructura que el formato exige."""
+
+
+# ---------------------------------------------------------------------------
+# Modelo de datos y escritor de G1M (round-trip byte a byte)
+# ---------------------------------------------------------------------------
+
+G1M_HEADER = 24
+CHUNK_HEADER = 12
+GM1G_HEADER = 48
+SECCION_HEADER = 12
+#: El unico envoltorio medido en el contenedor 3.0.0 (`#6204`-`#6206`) es de
+#: 12 B: `u32 version=1 | u32 offset=12 | u32 tamano`. Otros offsets que
+#: `clasificar()` acepta (4, 16) no tienen aqui layout medido: se rechazan.
+ENTRADA_OFFSET_MEDIDO = 12
+ENTRADA_VERSION_MEDIDA = 1
+
+
+@dataclass
+class SeccionG1MG:
+    """Seccion de un chunk GM1G: cabecera de 12 B y datos opacos."""
+
+    magic: int
+    count: int
+    datos: bytes
+
+    @property
+    def tipo(self) -> str:
+        return NOMBRES_SECCION.get(self.magic, "0x%08X" % self.magic)
+
+    @property
+    def tamano(self) -> int:
+        return SECCION_HEADER + len(self.datos)
+
+    def to_bytes(self) -> bytes:
+        return struct.pack("<III", self.magic, self.tamano, self.count) + self.datos
+
+
+@dataclass
+class G1MG:
+    """Chunk GM1G entero: cabecera de 48 B y sus secciones."""
+
+    magic: bytes
+    version: int
+    plataforma: bytes
+    reservado: int
+    caja: tuple[float, float, float, float, float, float]
+    secciones: list[SeccionG1MG]
+
+    @property
+    def tamano(self) -> int:
+        return GM1G_HEADER + sum(s.tamano for s in self.secciones)
+
+    def to_bytes(self) -> bytes:
+        cuerpo = b"".join(s.to_bytes() for s in self.secciones)
+        return (self.magic + struct.pack("<II", self.version, GM1G_HEADER + len(cuerpo))
+                + self.plataforma + struct.pack("<I", self.reservado)
+                + struct.pack("<6f", *self.caja)
+                + struct.pack("<I", len(self.secciones)) + cuerpo)
+
+
+@dataclass
+class ChunkG1M:
+    """Chunk de 12 B de cabecera; `g1mg` va poblado si el magic es GM1G/G1MG."""
+
+    magic: bytes
+    version: bytes
+    datos: bytes = b""
+    g1mg: G1MG | None = None
+
+    @property
+    def tamano(self) -> int:
+        if self.g1mg is not None:
+            return self.g1mg.tamano
+        return CHUNK_HEADER + len(self.datos)
+
+    def to_bytes(self) -> bytes:
+        if self.g1mg is not None:
+            return self.g1mg.to_bytes()
+        return (self.magic + self.version
+                + struct.pack("<I", CHUNK_HEADER + len(self.datos)) + self.datos)
+
+
+@dataclass
+class G1M:
+    """Fichero G1M: cabecera de 24 B, relleno opcional hasta el primer chunk y chunks."""
+
+    version: bytes
+    reservado: int
+    offset_primer_chunk: int
+    chunks: list[ChunkG1M]
+    relleno_cabecera: bytes = b""
+
+    @property
+    def tamano(self) -> int:
+        return self.offset_primer_chunk + sum(c.tamano for c in self.chunks)
+
+    def to_bytes(self) -> bytes:
+        if len(self.version) != 4:
+            raise FormatoG1M("version G1M de %d B, esperaba 4" % len(self.version))
+        if self.offset_primer_chunk < G1M_HEADER:
+            raise FormatoG1M("offset_primer_chunk %d < %d"
+                             % (self.offset_primer_chunk, G1M_HEADER))
+        if len(self.relleno_cabecera) != self.offset_primer_chunk - G1M_HEADER:
+            raise FormatoG1M("relleno de cabecera de %d B, esperaba %d"
+                             % (len(self.relleno_cabecera),
+                                self.offset_primer_chunk - G1M_HEADER))
+        cuerpo = b"".join(c.to_bytes() for c in self.chunks)
+        cabecera = (MAGIC_G1M + self.version
+                    + struct.pack("<IIII", self.offset_primer_chunk + len(cuerpo),
+                                  self.offset_primer_chunk, self.reservado,
+                                  len(self.chunks)))
+        return cabecera + self.relleno_cabecera + cuerpo
+
+
+@dataclass
+class EntradaG1M:
+    """Modelo envuelto tal como vive en el contenedor (envoltorio medido de 12 B)."""
+
+    version: int
+    offset: int
+    g1m: G1M
+
+    def to_bytes(self) -> bytes:
+        if self.offset != ENTRADA_OFFSET_MEDIDO:
+            raise FormatoG1M("envoltorio con offset %d: solo se escribe el medido de %d B"
+                             % (self.offset, ENTRADA_OFFSET_MEDIDO))
+        cuerpo = self.g1m.to_bytes()
+        return struct.pack("<III", self.version, self.offset, len(cuerpo)) + cuerpo
+
+
+def parse_g1mg_modelo(datos: bytes) -> G1MG:
+    """Lee un GM1G entero (cabecera de 48 B + secciones) a modelo tipado."""
+    if len(datos) < GM1G_HEADER or datos[:4] not in (b"GM1G", b"G1MG"):
+        raise FormatoG1M("no es un GM1G de al menos %d B" % GM1G_HEADER)
+    version, tamano = struct.unpack_from("<II", datos, 4)
+    if tamano != len(datos):
+        raise FormatoG1M("GM1G declara tamano %d y mide %d B" % (tamano, len(datos)))
+    plataforma = bytes(datos[12:16])
+    reservado = struct.unpack_from("<I", datos, 16)[0]
+    caja = struct.unpack_from("<6f", datos, 20)
+    n = struct.unpack_from("<I", datos, 44)[0]
+    pos = GM1G_HEADER
+    secciones: list[SeccionG1MG] = []
+    for i in range(n):
+        if pos + SECCION_HEADER > len(datos):
+            raise FormatoG1M("seccion %d se sale del GM1G" % i)
+        magic, size, count = struct.unpack_from("<III", datos, pos)
+        if size < SECCION_HEADER or pos + size > len(datos):
+            raise FormatoG1M("seccion %d: tamano %d no cabe en %d B"
+                             % (i, size, len(datos) - pos))
+        secciones.append(SeccionG1MG(magic=magic, count=count,
+                                     datos=bytes(datos[pos + SECCION_HEADER:pos + size])))
+        pos += size
+    if pos != len(datos):
+        raise FormatoG1M("las secciones acaban en %d y el GM1G mide %d"
+                         % (pos - GM1G_HEADER, tamano - GM1G_HEADER))
+    return G1MG(magic=bytes(datos[:4]), version=version, plataforma=plataforma,
+                reservado=reservado, caja=tuple(caja), secciones=secciones)
+
+
+def reconstruir_g1mg(modelo: G1MG) -> bytes:
+    return modelo.to_bytes()
+
+
+def parse_g1m_modelo(buf: bytes, base: int = 0) -> G1M:
+    """Lee un G1M completo a modelo tipado; exige que los chunks cubran el tamano."""
+    if len(buf) < base + G1M_HEADER or bytes(buf[base:base + 4]) != MAGIC_G1M:
+        raise FormatoG1M("no empieza por _M1G en %d" % base)
+    version = bytes(buf[base + 4:base + 8])
+    tamano, primer, reservado, n = struct.unpack_from("<IIII", buf, base + 8)
+    if base + tamano != len(buf):
+        raise FormatoG1M("G1M declara tamano %d y hay %d B" % (tamano, len(buf) - base))
+    if primer < G1M_HEADER or primer > tamano:
+        raise FormatoG1M("offset_primer_chunk %d fuera de [%d, %d]"
+                         % (primer, G1M_HEADER, tamano))
+    chunks: list[ChunkG1M] = []
+    pos = base + primer
+    for i in range(n):
+        if pos + CHUNK_HEADER > base + tamano:
+            raise FormatoG1M("chunk %d se sale del G1M" % i)
+        magic = bytes(buf[pos:pos + 4])
+        ver = bytes(buf[pos + 4:pos + 8])
+        size = struct.unpack_from("<I", buf, pos + 8)[0]
+        if size < CHUNK_HEADER or pos + size > base + tamano:
+            raise FormatoG1M("chunk %d: tamano %d no cabe" % (i, size))
+        if magic in (b"GM1G", b"G1MG"):
+            gmg = parse_g1mg_modelo(bytes(buf[pos:pos + size]))
+            chunks.append(ChunkG1M(magic=gmg.magic,
+                                   version=struct.pack("<I", gmg.version),
+                                   g1mg=gmg))
+        else:
+            chunks.append(ChunkG1M(magic=magic, version=ver,
+                                   datos=bytes(buf[pos + CHUNK_HEADER:pos + size])))
+        pos += size
+    if pos != base + tamano:
+        raise FormatoG1M("los chunks acaban en %d y el G1M declara %d"
+                         % (pos - base, tamano))
+    relleno = bytes(buf[base + G1M_HEADER:base + primer])
+    return G1M(version=version, reservado=reservado, offset_primer_chunk=primer,
+               chunks=chunks, relleno_cabecera=relleno)
+
+
+def reconstruir_g1m(modelo: G1M) -> bytes:
+    return modelo.to_bytes()
+
+
+def parse_entrada_g1m(blob: bytes) -> EntradaG1M:
+    """Lee una entrada del contenedor con el envoltorio medido de 12 B."""
+    if len(blob) < 12 + G1M_HEADER:
+        raise FormatoG1M("entrada de %d B, demasiado corta" % len(blob))
+    version, offset, tamano = struct.unpack_from("<III", blob, 0)
+    if offset != ENTRADA_OFFSET_MEDIDO or version != ENTRADA_VERSION_MEDIDA:
+        raise FormatoG1M("envoltorio version=%d offset=%d no medido (medido: %d/%d)"
+                         % (version, offset, ENTRADA_VERSION_MEDIDA, ENTRADA_OFFSET_MEDIDO))
+    if tamano != len(blob) - 12:
+        raise FormatoG1M("envoltorio declara tamano %d y el cuerpo mide %d"
+                         % (tamano, len(blob) - 12))
+    return EntradaG1M(version=version, offset=offset,
+                      g1m=parse_g1m_modelo(blob, base=12))
+
+
+def reconstruir_entrada_g1m(entrada: EntradaG1M) -> bytes:
+    return entrada.to_bytes()
+
+
+def validar_g1mg(modelo: G1MG) -> list[str]:
+    """Problemas estructurales del modelo GM1G; lista vacia = valido."""
+    problemas: list[str] = []
+    if modelo.magic not in (b"GM1G", b"G1MG"):
+        problemas.append("magic GM1G desconocido: %r" % (modelo.magic,))
+    if not 0 <= modelo.version <= 0xFFFFFFFF:
+        problemas.append("version fuera de u32: %r" % (modelo.version,))
+    if len(modelo.plataforma) != 4:
+        problemas.append("plataforma de %d B, esperaba 4" % len(modelo.plataforma))
+    if len(modelo.caja) != 6:
+        problemas.append("caja de %d floats, esperaba 6" % len(modelo.caja))
+    for i, sec in enumerate(modelo.secciones):
+        if not 0 <= sec.magic <= 0xFFFFFFFF:
+            problemas.append("seccion %d magic fuera de u32" % i)
+        if not 0 <= sec.count <= 0xFFFFFFFF:
+            problemas.append("seccion %d count fuera de u32" % i)
+        if not isinstance(sec.datos, (bytes, bytearray)):
+            problemas.append("seccion %d datos no son bytes" % i)
+    try:
+        reconstruido = modelo.to_bytes()
+    except Exception as exc:  # StructError / FormatoG1M del propio to_bytes
+        problemas.append("no se puede reconstruir: %r" % exc)
+        return problemas
+    try:
+        leido = parse_g1mg(reconstruido)
+    except FormatoG1M as exc:
+        problemas.append("relectura: %s" % exc)
+        return problemas
+    for p in leido["problemas"]:
+        if p not in problemas:
+            problemas.append(p)
+    for sec in leido["secciones"]:
+        for campo in ("buffers", "submeshes"):
+            if campo in sec and len(sec[campo]) != sec["count"]:
+                problemas.append("seccion %s: %d %s para count=%d"
+                                 % (sec["tipo"], len(sec[campo]), campo, sec["count"]))
+    return problemas
+
+
+def validar_g1m(modelo: G1M) -> list[str]:
+    """Problemas estructurales del modelo G1M (y de su GM1G si lo lleva)."""
+    fallos: list[str] = []
+    if len(modelo.version) != 4:
+        fallos.append("version de %d B, esperaba 4" % len(modelo.version))
+    if modelo.offset_primer_chunk < G1M_HEADER:
+        fallos.append("offset_primer_chunk %d < %d"
+                      % (modelo.offset_primer_chunk, G1M_HEADER))
+    elif len(modelo.relleno_cabecera) != modelo.offset_primer_chunk - G1M_HEADER:
+        fallos.append("relleno de cabecera de %d B, esperaba %d"
+                      % (len(modelo.relleno_cabecera),
+                         modelo.offset_primer_chunk - G1M_HEADER))
+    if not modelo.chunks:
+        fallos.append("G1M sin chunks")
+    for i, chunk in enumerate(modelo.chunks):
+        if chunk.magic not in CHUNKS_G1M:
+            fallos.append("chunk %d con magic desconocido %r" % (i, chunk.magic))
+        if len(chunk.version) != 4:
+            fallos.append("chunk %d: version de %d B" % (i, len(chunk.version)))
+        if chunk.g1mg is not None:
+            if chunk.magic != chunk.g1mg.magic:
+                fallos.append("chunk %d: magic %r != g1mg.magic %r"
+                              % (i, chunk.magic, chunk.g1mg.magic))
+            if chunk.version != struct.pack("<I", chunk.g1mg.version):
+                fallos.append("chunk %d: version no coincide con g1mg.version" % i)
+            for p in validar_g1mg(chunk.g1mg):
+                fallos.append("g1mg: %s" % p)
+    try:
+        reconstruido = modelo.to_bytes()
+    except Exception as exc:
+        fallos.append("no se puede reconstruir: %r" % exc)
+        return fallos
+    try:
+        leido = parse_g1m(reconstruido)
+    except FormatoG1M as exc:
+        fallos.append("relectura: %s" % exc)
+        return fallos
+    for p in leido["problemas"]:
+        if p not in fallos:
+            fallos.append(p)
+    for p in problemas(reconstruido):
+        if p not in fallos:
+            fallos.append(p)
+    return fallos
+
+
+def validar_entrada_g1m(entrada: EntradaG1M) -> list[str]:
+    """Problemas del modelo de entrada del contenedor; lista vacia = valido."""
+    problemas: list[str] = []
+    if entrada.version != ENTRADA_VERSION_MEDIDA:
+        problemas.append("version del envoltorio %d, medida %d"
+                         % (entrada.version, ENTRADA_VERSION_MEDIDA))
+    if entrada.offset != ENTRADA_OFFSET_MEDIDO:
+        problemas.append("offset del envoltorio %d, medido %d"
+                         % (entrada.offset, ENTRADA_OFFSET_MEDIDO))
+    problemas.extend(validar_g1m(entrada.g1m))
+    return problemas
 
 
 # ---------------------------------------------------------------------------

@@ -310,3 +310,75 @@ def test_las_herramientas_de_modelos_no_llevan_rutas_de_esta_maquina(nombre):
         texto = fh.read()
     hallazgos = re.findall(r"(?<![A-Za-z])[A-Za-z]:[\\/][^\s\"']*", texto)
     assert not hallazgos, "%s lleva rutas absolutas: %s" % (nombre, hallazgos[:3])
+
+
+# ---------------------------------------------------------------------------
+# Escritor G1M: round-trip byte a byte y validacion
+# ---------------------------------------------------------------------------
+
+def test_g1m_escritor_roundtrip_sintetico():
+    fichero = _g1m((0, 1, 2, 2, 3, 0))
+    modelo = g1m.parse_g1m_modelo(fichero)
+    assert g1m.validar_g1m(modelo) == []
+    assert g1m.reconstruir_g1m(modelo) == fichero
+    # el chunk GM1G se reconstruye con su propio magic/version/tamano
+    gmg = next(c.g1mg for c in modelo.chunks if c.g1mg is not None)
+    gmg_bytes = g1m.reconstruir_g1mg(gmg)
+    assert len(gmg_bytes) == gmg.tamano and gmg_bytes in fichero
+    assert gmg_bytes[:12] == b"GM1G" + struct.pack("<II", gmg.version, gmg.tamano)
+    # editar un campo de modelo cambia el byte y el tamano se recalcula
+    gmg.caja = (1.0, 2.0, 3.0, 4.0, 5.0, 6.0)
+    nuevo = g1m.reconstruir_g1m(modelo)
+    assert nuevo != fichero and g1m.validar_g1m(modelo) == []
+    assert g1m.parse_g1m_modelo(nuevo).chunks[-1].g1mg.caja == gmg.caja
+
+
+def test_g1m_entrada_escritor_roundtrip_y_control_de_errores():
+    fichero = _g1m((0, 1, 2, 2, 3, 0))
+    blob = _envoltorio(fichero)
+    entrada = g1m.parse_entrada_g1m(blob)
+    assert (entrada.version, entrada.offset) == (1, 12)
+    assert g1m.validar_entrada_g1m(entrada) == []
+    assert g1m.reconstruir_entrada_g1m(entrada) == blob
+    # un envoltorio con otro offset o version no tiene layout medido
+    with pytest.raises(g1m.FormatoG1M, match="no medido"):
+        g1m.parse_entrada_g1m(struct.pack("<III", 2, 12, len(fichero)) + fichero)
+    with pytest.raises(g1m.FormatoG1M, match="no medido"):
+        g1m.parse_entrada_g1m(struct.pack("<III", 1, 16, len(fichero)) + fichero)
+    with pytest.raises(g1m.FormatoG1M, match="declara tamano"):
+        g1m.parse_entrada_g1m(struct.pack("<III", 1, 12, len(fichero) + 4) + fichero)
+    malo = g1m.EntradaG1M(version=2, offset=12, g1m=entrada.g1m)
+    assert any("version del envoltorio" in p for p in g1m.validar_entrada_g1m(malo))
+    malo = g1m.EntradaG1M(version=1, offset=16, g1m=entrada.g1m)
+    assert any("offset del envoltorio" in p for p in g1m.validar_entrada_g1m(malo))
+    with pytest.raises(g1m.FormatoG1M, match="offset"):
+        g1m.reconstruir_entrada_g1m(malo)
+    # modelo con tamano de cabecera incoherente
+    bad = g1m.parse_g1m_modelo(fichero)
+    bad.offset_primer_chunk += 4
+    assert any("relleno de cabecera" in p for p in g1m.validar_g1m(bad))
+    with pytest.raises(g1m.FormatoG1M, match="relleno"):
+        g1m.reconstruir_g1m(bad)
+
+
+def test_g1m_los_3_del_contenedor_3_0_0_reconstruyen_identicos():
+    from pokopia import bases, paths
+    from pokopia.container import read_container, unpack_entry
+    try:
+        romfs = paths.resolve_container(must_exist=False)
+    except Exception:
+        pytest.skip("sin PKP_ROMFS: no hay copia real que verificar")
+    if romfs is None or not (os.path.isfile(romfs.idx) and os.path.isfile(romfs.bin)):
+        pytest.skip("sin PKP_ROMFS: no hay copia real que verificar")
+    if bases.current().name != "3.0.0":
+        pytest.skip("la medicion de los 3 g1m es del contenedor 3.0.0")
+    entries, data = read_container(romfs.idx, romfs.bin)
+    total = 0
+    for entry_id in (6204, 6205, 6206):
+        blob = unpack_entry(data, entries[entry_id], index=entry_id)
+        entrada = g1m.parse_entrada_g1m(blob)
+        assert g1m.validar_entrada_g1m(entrada) == [], entry_id
+        assert g1m.reconstruir_entrada_g1m(entrada) == blob, entry_id
+        assert g1m.problemas(blob[12:]) == [], entry_id
+        total += len(blob)
+    assert total == 9204

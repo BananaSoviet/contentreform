@@ -1,0 +1,20 @@
+base 3.0.0  idx_md5 4b20a3165d10e7eb672d527754a5e328  bin_md5 13b92e73cb22de116762d9a838a7e4a3  idx 412704 B  bin 281570304 B
+entradas 12897  vacias(raw_size=0) 2390  no_vacias 10507  raw_total 602619398
+registry 3.0.0: 5166 specs  kinds {'records': 2464, 'textpool': 2693, 'text': 9}  confidence {'inference': 5148, 'verified': 18}
+known check_header ok 5165/5166  bytes_ok 52830928  fallan [46] (1088 B)
+known con campo con nombre: #23(4), #44(5), #45(1), #69(6), #1097(1), #1227(2)
+text tables (kind text/textpool): 2702 ids 1625..5507 bytes 45625688
+records specs: 2464 ids bytes 7206328
+no identificadas no vacias 5341  bytes 549787382
+== clasificacion de las 5341 no identificadas no vacias ==
+  g1t              n=70     bytes=314713120    57.24%
+  pares_01000000   n=17     bytes=161186392    29.32%
+  otro             n=5254   bytes=73887870     13.44%
+  otro subdividido: g1s 6 (3831492 B)  g1m 3 (9204 B)  resto 5245 (70047174 B)
+  g1s escritor: roundtrip identico 6/6  validacion 6/6  shaders 132  fallos []
+  g1m escritor: roundtrip identico 3/3  validacion 3/3  fallos []
+  g1t: 70 ficheros  1245 texturas  encodable {'si': 1245}
+  g1t formatos: {'0x0a': 20, '0x0b': 283, '0x0d': 123, '0x10': 129, '0x12': 15, '0x5f': 5, '0x60': 477, '0x63': 13, '0x66': 180}
+  textpool: 0 tablas  suma count 0
+  records64 detalle: {}
+elapsed 2.8 s
