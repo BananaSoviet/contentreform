@@ -1,0 +1,60 @@
+=== gemela +16 frente a bolsillo +16 (por bloques de 1000) ===
+  bolsillo +16 en     0..  999 -> gemela +16 [(8400, 9), (8000, 5), (722, 1), (971, 1)]
+  bolsillo +16 en  1000.. 1999 -> gemela +16 [(8800, 106)]
+  bolsillo +16 en  2000.. 2999 -> gemela +16 [(9999, 53), (8800, 1), (8000, 1), (2332, 1)]
+  bolsillo +16 en  3000.. 3999 -> gemela +16 [(8000, 112), (8400, 7)]
+  bolsillo +16 en  4000.. 4999 -> gemela +16 [(8400, 164)]
+  bolsillo +16 en  5000.. 5999 -> gemela +16 [(8400, 203)]
+  bolsillo +16 en  6000.. 6999 -> gemela +16 [(8400, 19)]
+  bolsillo +16 en  7000.. 7999 -> gemela +16 [(8400, 85)]
+  bolsillo +16 en  9000.. 9999 -> gemela +16 [(9999, 22), (8400, 1), (2324, 1), (2128, 1)]
+
+=== gemela +16 sin bloque (valores sueltos) ===
+pares con gemela +16 suelto: 124
+[((10, 3, 2), 89), ((10, 6, 2), 12), ((10, 6, 6), 10), ((10, 3, 1), 8), ((10, 3, 6), 2), ((9, 2, 7), 1), ((9, 3, 1), 1), ((10, 6, 1), 1)]
+  P  432 +16=432   +20=275 +42=9  +45=2  +46=7  papel para deseos      -> G +16=722   +32=9999 G+12=804
+  P  450 +16=450   +20=18  +42=10 +45=3  +46=2  tela decorativa        -> G +16=971   +32=9999 G+12=838
+  P  451 +16=451   +20=18  +42=10 +45=3  +46=2  puerta oriental        -> G +16=983   +32=9999 G+12=850
+  P  452 +16=452   +20=18  +42=10 +45=3  +46=2  ventana oriental       -> G +16=987   +32=9999 G+12=854
+  P  453 +16=453   +20=18  +42=10 +45=3  +46=2  tejado de escamas plan -> G +16=2012  +32=9999 G+12=866
+  P  454 +16=454   +20=18  +42=10 +45=3  +46=2  tejado de escamas incl -> G +16=2020  +32=9999 G+12=867
+  P  455 +16=455   +20=18  +42=10 +45=3  +46=2  tejado de escamas sali -> G +16=2021  +32=9999 G+12=868
+  P  456 +16=456   +20=18  +42=10 +45=3  +46=2  tejado de escamas hund -> G +16=2022  +32=9999 G+12=869
+  P  457 +16=457   +20=18  +42=10 +45=3  +46=2  alero de escamas       -> G +16=2023  +32=9999 G+12=870
+  P  464 +16=464   +20=18  +42=10 +45=3  +46=2  cama oriental          -> G +16=939   +32=9999 G+12=826
+
+=== gemela +32 por gemela +16 y bolsillo +42 ===
+[((False, 9600), 69), ((False, 9999), 131), ((True, 9600), 704), ((True, 9999), 10)]
+twin +32=9999 y twin +16 de bloque: 10
+twin +32=9999 por (bolsillo+42, bolsillo+45): [((10, 3), 108), ((10, 6), 23), ((11, 4), 8), ((9, 2), 1), ((1, 1), 1)]
+twin +32=9600 por (bolsillo+42, bolsillo+45): [((1, 1), 704), ((11, 4), 63), ((9, 3), 2), ((11, 6), 2), ((10, 3), 1), ((10, 6), 1)]
+
+=== +40: cobertura y grupos ===
+valores no nulos: 52 distintos: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 50, 51, 52, 53]
+filas totales con +40 != 0: 54
+faltan de 1..53: [48]
+nameIndex con +40 != 0: 14; con varias filas: 10
+  ni=881: [(49, 'flores marinas'), (50, 'flores marinas'), (51, 'flores marinas'), (52, 'flores marinas'), (53, 'flores marinas')]
+  ni=1084: [(13, 'flores elegantes'), (14, 'flores elegantes'), (15, 'flores elegantes'), (16, 'flores elegantes'), (12, 'flores elegantes')]
+  ni=1073: [(38, 'flores isleñas'), (39, 'flores isleñas'), (40, 'flores isleñas'), (41, 'flores isleñas'), (37, 'flores isleñas')]
+  ni=1082: [(18, 'flores vigorosas'), (19, 'flores vigorosas'), (20, 'flores vigorosas'), (21, 'flores vigorosas'), (17, 'flores vigorosas')]
+  ni=2318: [(28, 'flores costeras'), (29, 'flores costeras'), (30, 'flores costeras'), (31, 'flores costeras'), (27, 'flores costeras')]
+  ni=1528: [(33, 'flores rocosas'), (34, 'flores rocosas'), (35, 'flores rocosas'), (36, 'flores rocosas'), (32, 'flores rocosas')]
+filas con +40=0 en nameIndex de 5 filas: 25
+nameIndex de 5 vivas: 35  de 4: 1  de 3: 21
+
+=== +52: pruebas de prediccion por descripcion ===
+bit9 conecta           n=  58 con patron   25 (43%)  base patron  177/4178=4%  lift 10.2
+bit10 come             n=  66 con patron   57 (86%)  base patron   61/4178=1%  lift 59.2
+bit12 crece            n= 417 con patron  171 (41%)  base patron  201/4178=5%  lift 8.5
+bit14 germina/riega    n= 136 con patron   50 (37%)  base patron  142/4178=3%  lift 10.8
+bit13 coloca           n=1235 con patron  184 (15%)  base patron  518/4178=12%  lift 1.2
+bit15 arbolito         n=  28 con patron   20 (71%)  base patron   44/4178=1%  lift 67.8
+bit11 sin nombre       n=  35 sin nombre 34  sin desc 34
+
+=== +54: who is 12 ===
++54=12 por +46: Counter({2: 87, 5: 66})
+nombres +46=5: gafas redondas; gafas de sol neg; lazo; pajarita; chorrera; corona de flores; hoja para la cab; diadema de Pikac; lazo de Sylveon; gorra del Team R; cofia del Centro; sombrero de Vera; bolsa nostálgica; alas reconfortan; alas negras; cofia; corbata; corona; tiara; sombrero de copa; adorno del profe; musgo con flor; sombrero especia; extremoño de ext; casco con linter; diadema de Vulpi; diadema de 
+nombres +46=2: flores serenas; flores marinas; coral pequeño; corales colorido; coral vertical; flores marinas; flores marinas; flores marinas; flores marinas; coral pequeño; coral pequeño; coral vertical; algas frondosas; musgo marino; flores elegantes; flores elegantes; flores elegantes; flores elegantes; flores isleñas; flores isleñas; flores isleñas; flores isleñas; flores vigorosas; flores vigorosas; flores
++54=12 por +42: Counter({11: 71, 1: 69, 10: 13})
++54=12 por +48: Counter({2: 71, 0: 69, 1: 13})

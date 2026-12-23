@@ -1,0 +1,45 @@
+#1097 fila 439 de 6000 (stride 56, confianza inference)
+  bytes: 000000000000000064000000c7000000b701b7011c01fd0128009d2d00000a007b04710300000a0031000a00000302040100000000300c00
+  +8   u16  tradeValue     100 (0x64) hex 6400   [verified]
+       valor de intercambio (escalera 0,1,10,20,25,30,50,100,200,300,400,500,1000,2000): coincide con 'Trade Value Standard' de Serebii en 124/136 fichas muestreadas (91,2 %); 12 discrepancias (muros, 2 ensaladas, 1 reliquia); informes/t_02b42898/evidencia/medidas.txt
+  +12  u16  variationIndex 199 (0xc7) hex c700   [verified]
+       indice de fila de #45 (variaciones, 4096x16): 89,2 % de los valores no nulos caen en fila poblada (base 52,8 %) y el barrido de desplazamiento tiene su maximo en +0; informes/t_59942542/evidencia/resumen_verificacion.txt
+  +16  u16  designId       439 (0x1b7) hex b701   [inference]
+       numero de diseno del objeto (enumeracion de autor por familias: rachas consecutivas 2200..2289, 1201..1282, 1001..1049, 7001..7093; 9999 = ninguno; no unico: 8400 en 497 gemelas, 9800 en 295 regalos); mismo valor 2.0.1a<->3.0.0 en 2254/2256 nameIndex (99,9 %); informes/t_66c1e946/evidencia/sonda21_resumen.txt
+  +18  u16  nameGroupHead  439 (0x1b7) hex b701   [verified]
+       fila cabeza (la de menor +16) del grupo de filas con el mismo nameIndex: 145 filas en 30 grupos, 145/145 apuntan a una fila en rango con el mismo nameIndex, 30/30 cabezas se apuntan a si mismas y no comparten familyHead (+26) (0/30); informes/t_02b42898/evidencia/medidas.txt
+  +20  u16  designGroupId  284 (0x11c) hex 1c01   [inference]
+       grupo de diseno: 18 generico (1411), 1 terreno (242), 99 regalos (376), 58 papeles (119), 87 semillas (86), 48 discos (58), 70..73 platos, 273 batidos; numero propio en materiales 46..97, flores 121..156, accesorios 300..368; informes/t_66c1e946/evidencia/sonda21_resumen.txt
+  +22  u16  templateId     509 (0x1fd) hex fd01   [inference]
+       agrupador de plantilla (mismo valor = misma plantilla: piezas de un fosil, lienzos, tierra labrada); 462 filas, 434 valores, max 4869; no es fila de #1097 (nombre(+22) == nombre(fila) en 0/462); sonda21_resumen.txt
+  +26  u16  familyHead     11677 (0x2d9d) hex 9d2d   [verified]
+       = 11238 + fila de la fila cabeza de su familia: barrido de base 11238 -> 3902 filas; 1768 cabezas, 3902/4021 filas apuntan a una (97,0 %); 119 filas en 24 destinos no-cabeza; informes/t_59942542/evidencia/resumen_verificacion.txt
+  +30  u16  typeCode       10 (0xa) hex 0a00   [inference]
+       codigo de tipo de objeto: 33 valores (los mismos en 2.0.1a y 3.0.0); 1 en 1552, 80 regalos, 10 plantas, 14 papeles, 9 semillas, 939 platos, 932 cosecha, 49 bebidas, 36 pirotecnia; no es el Tag de las wikis; informes/t_66c1e946/evidencia/sonda21_resumen.txt
+  +32  u16  bagSortOrder   1147 (0x47b) hex 7b04   [verified]
+       orden de la bolsa: ordenando por +32 los 1.590 objetos con +32 != 9999 sale 98,31 % de pares concordantes con la lista de Bulbapedia (ordenada como la bolsa; azar 50 %; +16 da 57,6 %); 9999 = sin orden (310 filas vivas); informes/t_02b42898/evidencia/medidas.txt
+  +34  u16  nameIndex      881 (0x371) hex 7103   [verified]
+       id de texto = nameIndex + 3 (docs/SPEC-NAMES.md §6.3); la descripcion es la fila nameIndex del textpool
+  +36  u16  variantGroupId 0 (0x0) hex 0000   [inference]
+       grupo de variante grafica: 45 valores, 552 filas; 335 regalos (362), 757 papel de pared (37), 3091..3095 accesorios por sitio, 1282 posters, 1953 vinilos, 1628 peluches; informes/t_66c1e946/evidencia/sonda11.txt
+  +38  u8   bagPocket      10 (0xa) hex 0a   [verified]
+       bolsillo/categoria de bolsa: 4 Furniture, 5 Buildings, 7 Accessories, 8 Blocks, 10 Nature, 11 Misc./Other, 13 Utilities, 14 Kits, 15 Food, 16 Materials, 17 Key Items, 19 Outdoor (91-100 % coincide con la seccion de Serebii; 6/11 mezclan Other/Misc./Lost Relics), 18 = fila secundaria (sin bolsillo, 1.007), 0 = 1.822 vacias + 101; el byte +39 es el ordinal de #537 (u16 = 256*ordinal + 6); informes/t_02b42898/evidencia/medidas.txt
+  +39  u8   discOrdinal    0 (0x0) hex 00   [verified]
+       ordinal de fila de #537: las 58 filas con +39 != 0 caen todas en las 60 filas no nulas de #537 (ordinales 1..74)
+  +40  u8   colorVariantId 49 (0x31) hex 31   [inference]
+       id de variante de color: 54 filas, 52 valores distintos 1..53 (falta el 48); 10 nameIndex de flores con 5 filas de ids consecutivos (12..16, 17..21, 22..26, 27..31, 32..36, 37..41, 43..47, 49..53, 2..6, 7..11), uno con 1 fila (id 1) y los 3 lingotes con el mismo id 42; 0 en las 4.124 filas vivas restantes; igual 2.0.1a<->3.0.0 en 1.353/1.353 filas con el mismo nameIndex; informes/t_63fc40dc/evidencia/sonda09.txt
+  +41  u8   dishKind       0 (0x0) hex 00   [inference]
+       tipo de plato cocinado: 35 filas (+46=7, +43=8); 1 ensalada (7), 2 pan (8), 3 sopa (7), 4 hamburguesa (7), 5 batido (6); informes/t_66c1e946/evidencia/sonda20.txt
+  +42  u8   classCode      10 (0xa) hex 0a   [inference]
+       clase: 1 general (3107), 10 tesoros/set de playa (605), 11 complementos vestibles (347), 9 evento/especial (119); +42 == 0 <=> fila vacia; informes/t_66c1e946/evidencia/sonda21_resumen.txt
+  +43  u8   classSubCode   0 (0x0) hex 00   [inference]
+       1 materia prima/ingrediente (75), 8 plato cocinado (30, con +30=939); informes/t_66c1e946/evidencia/sonda20.txt
+  +44  u8   materialClass  0 (0x0) hex 00   [inference]
+       clase de material: 32 valores, 185 filas (35 perlas y CDs 67, 31 pinturas 26, 29 fragmentos 11, 26 metales 10, 3 ladrillo/hormigon 8); informes/t_66c1e946/evidencia/sonda20.txt
+  +46  u8   useKind        2 (0x2) hex 02   [inference]
+       clase de uso/colocacion: 15 mobiliario (955), 7 comida (565), 2 desplegable (1551), 1 terreno (242), 6 materiales (222), 13 diarios (190), 14 pistas (99), 8 discos (74), 5 accesorios (66), 18 guias (59), 21 sets (52); Tag de Bulbapedia: Decoration/Toy/Relaxation -> 2, Road -> 1 o 6, Food -> 7; informes/t_66c1e946/evidencia/sonda19.txt
+  +47  u8   useSubKind     4 (0x4) hex 04   [inference]
+       subclase de +46: 6 kits de vivienda (362), 2 paramentos (353), 4 lienzos (295), 5 accesorios (177), 7 picnic (127), 3 (125), 8 (88); sonda20.txt
+  +51  u8   foodFlavor     0 (0x0) hex 00   [inference]
+       solo comida (+46=7): 64 filas con 1..6, reparto 9/8/17/11/8/11; independiente de +41; informes/t_66c1e946/evidencia/sonda20.txt
+  campos no declarados: 24 B (sin esquema; ver docs/SPEC-ITEM-ROW.md)

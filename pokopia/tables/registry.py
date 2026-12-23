@@ -197,6 +197,9 @@ def _base_tables(base) -> dict[int, TableSpec]:
             FieldSpec(20, "u16", "designGroupId",
                       note='grupo de diseno: 18 generico (1411), 1 terreno (242), 99 regalos (376), 58 papeles (119), 87 semillas (86), 48 discos (58), 70..73 platos, 273 batidos; numero propio en materiales 46..97, flores 121..156, accesorios 300..368; informes/t_66c1e946/evidencia/sonda21_resumen.txt',
                       confidence="inference"),
+            FieldSpec(22, "u16", "templateId",
+                      note='agrupador de plantilla (mismo valor = misma plantilla: piezas de un fosil, lienzos, tierra labrada); 462 filas, 434 valores, max 4869; no es fila de #1097 (nombre(+22) == nombre(fila) en 0/462); sonda21_resumen.txt',
+                      confidence="inference"),
             FieldSpec(26, "u16", "familyHead",
                       note="= 11238 + fila de la fila cabeza de su familia: barrido de "
                            "base 11238 -> 3902 filas; 1768 cabezas, 3902/4021 filas "
@@ -226,7 +229,7 @@ def _base_tables(base) -> dict[int, TableSpec]:
                            "Utilities, 14 Kits, 15 Food, 16 Materials, 17 Key Items, "
                            "19 Outdoor (91-100 % coincide con la seccion de Serebii; "
                            "6/11 mezclan Other/Misc./Lost Relics), 18 = fila secundaria "
-                           "sin bolsillo (1.007), 0 = 1.822 vacias + 101; el byte +39 "
+                           "(sin bolsillo, 1.007), 0 = 1.822 vacias + 101; el byte +39 "
                            "es el ordinal de #537 (u16 = 256*ordinal + 6); informes/"
                            "t_02b42898/evidencia/medidas.txt",
                       confidence="verified"),
@@ -234,6 +237,9 @@ def _base_tables(base) -> dict[int, TableSpec]:
                       note="ordinal de fila de #537: las 58 filas con +39 != 0 caen "
                            "todas en las 60 filas no nulas de #537 (ordinales 1..74)",
                       confidence="verified"),
+            FieldSpec(40, "u8", "colorVariantId",
+                      note='id de variante de color: 54 filas, 52 valores distintos 1..53 (falta el 48); 10 nameIndex de flores con 5 filas de ids consecutivos (12..16, 17..21, 22..26, 27..31, 32..36, 37..41, 43..47, 49..53, 2..6, 7..11), uno con 1 fila (id 1) y los 3 lingotes con el mismo id 42; 0 en las 4.124 filas vivas restantes; igual 2.0.1a<->3.0.0 en 1.353/1.353 filas con el mismo nameIndex; informes/t_63fc40dc/evidencia/sonda09.txt',
+                      confidence="inference"),
             FieldSpec(41, "u8", "dishKind",
                       note='tipo de plato cocinado: 35 filas (+46=7, +43=8); 1 ensalada (7), 2 pan (8), 3 sopa (7), 4 hamburguesa (7), 5 batido (6); informes/t_66c1e946/evidencia/sonda20.txt',
                       confidence="inference"),
@@ -257,9 +263,10 @@ def _base_tables(base) -> dict[int, TableSpec]:
                       confidence="inference"),
         )
     else:
-        # 2.0.1a: la fila [0:44] es la misma que 3.0.0 (ver geometria); los campos de
-        # abajo se midieron en 3.0.0 y sus valores coinciden en las 3.675 filas con
-        # el mismo nameIndex en las dos bases (salvo +32, que cambia en 1.322 filas).
+        # 2.0.1a: la fila [0:44] es la misma que 3.0.0 (ver geometria); los cuatro
+        # campos de abajo se midieron en 3.0.0 y sus valores coinciden en las 3.675
+        # filas con el mismo nameIndex en las dos bases (salvo +32, que cambia en
+        # 1.322 filas por renumeracion: 64 % iguales).
         campos_item = (
             FieldSpec(8, "u16", "tradeValue",
                       note="ver 3.0.0; mismo valor que 3.0.0 en 3.675/3.675 filas "
@@ -269,7 +276,7 @@ def _base_tables(base) -> dict[int, TableSpec]:
                       note="ver 3.0.0; mismo valor que 3.0.0 en 3.675/3.675 filas",
                       confidence="verified"),
             FieldSpec(32, "u16", "bagSortOrder",
-                      note="ver 3.0.0; 2.353/3.675 filas con el mismo valor que 3.0.0 "
+                      note="ver 3.0.0; 2.355/3.675 filas con el mismo valor que 3.0.0 "
                            "(renumerado entre bases)",
                       confidence="verified"),
             FieldSpec(34, "u16", "nameIndex",

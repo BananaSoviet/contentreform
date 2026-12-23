@@ -1,0 +1,79 @@
+=== (24,28) pares ===
+(  0,  0) n=1704 +30=[(0, 1698), (36, 5), (1, 1)] +42={11: 195, 1: 1245, 9: 5, 10: 259} +46=[(15, 955), (13, 190), (6, 103), (14, 99), (8, 71)]
+    ej: 49:gafas redondas; 57:gafas de sol negras; 58:lazo; 68:pajarita; 81:chorrera; 82:corona de flores naran; 83:hoja para la cabeza; 84:diadema de Pikachu
+(  0, 41) n=1552 +30=[(1, 1551), (10, 1)] +42={1: 1125, 9: 112, 10: 209, 11: 106} +46=[(2, 1315), (1, 237)]
+    ej: 42:pared de cuero; 44:lienzo con paisaje; 45:lienzo con retrato; 46:lienzo con bodegón; 47:tierra blanca embarrad; 48:plancha de andamio met; 93:diploma; 94:curri de fiesta
+( 34,  0) n= 397 +30=[(80, 376), (922, 2), (846, 1), (847, 1), (850, 1), (849, 1)] +42={1: 312, 11: 23, 9: 1, 10: 61} +46=[(7, 396), (8, 1)]
+    ej: 229:globo de pintura blanc; 230:globo de pintura roja; 231:globo de pintura amari; 232:globo de pintura verde; 233:globo de pintura magen; 234:globo de pintura rosa; 235:globo de pintura naran; 236:globo de pintura morad
+( 40,  0) n= 315 +30=[(10, 214), (9, 101)] +42={1: 272, 10: 32, 11: 11} +46=[(2, 214), (7, 101)]
+    ej: 50:semillas de flor coste; 51:semillas de flor cuqui; 52:semilla de palmera; 53:semilla de arbusto cua; 55:semillas de tomate; 56:semillas de haba; 59:semillas de trigo; 60:semillas de patata
+(185, 34) n= 119 +30=[(14, 119)] +42={10: 28, 9: 1, 1: 82, 11: 8} +46=[(6, 119)]
+    ej: 724:papel "pared elegante"; 725:papel "pared antigua"; 726:papel "pared antigua c; 727:papel "pared Centro Po; 728:papel "pared de ladril; 729:papel "pilar de madera; 730:papel "pilar de piedra; 731:papel "pared pop"
+(  0, 39) n=  60 +30=[(939, 35), (932, 25)] +42={1: 42, 10: 15, 11: 3} +46=[(7, 60)]
+    ej: 6:setas de penumbra; 7:algas; 8:tomate; 14:haba; 20:trigo; 21:patata; 22:ensalada básica; 23:ensalada de algas
+( 40, 41) n=  18 +30=[(10, 18)] +42={1: 16, 10: 1, 11: 1} +46=[(2, 18)]
+    ej: 252:; 253:; 254:; 255:; 256:; 257:; 258:; 259:
+(  0, 42) n=   5 +30=[(49, 5)] +42={1: 5} +46=[(7, 5)]
+    ej: 77:refresco; 78:café con leche Mu-mu; 79:té Roserade; 80:salsa picante; 91:agua fresca
+(  0,108) n=   5 +30=[(3, 5)] +42={1: 5} +46=[(1, 5)]
+    ej: 796:agua de mar; 1017:agua termal; 1661:agua; 1662:agua embarrada; 2122:lava
+( 43,  0) n=   2 +30=[(950, 2)] +42={1: 2} +46=[(8, 2)]
+    ej: 1898:superzahorí; 3100:zahorí
+(  0, 34) n=   1 +30=[(150, 1)] +42={1: 1} +46=[(7, 1)]
+    ej: 90:cono de confeti
+
+=== +40: agrupado por prefijo de nombre ===
+flores alegres               n= 5 +40=[43, 44, 45, 46, 47]
+flores bonitas               n= 5 +40=[2, 3, 4, 5, 6]
+flores costeras              n= 5 +40=[27, 28, 29, 30, 31]
+flores cuquis                n= 5 +40=[7, 8, 9, 10, 11]
+flores elegantes             n= 5 +40=[12, 13, 14, 15, 16]
+flores isleñas               n= 5 +40=[37, 38, 39, 40, 41]
+flores marinas               n= 5 +40=[49, 50, 51, 52, 53]
+flores rocosas               n= 5 +40=[32, 33, 34, 35, 36]
+flores serenas               n= 1 +40=[1]
+flores silvestres            n= 5 +40=[22, 23, 24, 25, 26]
+flores vigorosas             n= 5 +40=[17, 18, 19, 20, 21]
+lingote de cobre             n= 1 +40=[42]
+lingote de hierro            n= 1 +40=[42]
+lingote de oro               n= 1 +40=[42]
+
+=== +45 vs seccion Collection (bulba) ===
++45=0 n=2492 Misc.:2(0%) Other:1(0%)
++45=1 n=1195 Materials:1(0%) Misc.:2(0%) Other:1(0%)
++45=2 n=  98 
++45=3 n= 211 
++45=4 n= 153 
++45=6 n=  29 
+
+=== +54 vs seccion Collection (bulba) ===
++54=0 n=1989 Misc.:2(0%) Other:2(0%)
++54=1 n=  86 
++54=4 n= 624 Materials:1(0%)
++54=8 n=1256 Misc.:2(0%)
++54=10 n=  70 
++54=12 n= 153 
+
+=== +48: cruce con +42, +46 y tamano de grupo +20 / +36 ===
++48=1 n=242 +46=[(2, 161), (1, 31), (6, 19), (7, 19), (8, 11), (16, 1)]
+   +20: 35 valores, top [(18, 139), (1, 31), (58, 17), (48, 10), (87, 6)]
+   +36: 21 valores, top [(0, 185), (757, 17), (1282, 12), (945, 6), (528, 3)]
+   +16: 238 valores, top [(528, 2), (529, 2), (721, 2), (9999, 2), (435, 1)]
+   +38: {16: 3, 10: 34, 13: 10, 5: 34, 4: 13, 11: 29, 14: 10, 8: 31, 6: 46, 19: 15, 12: 5, 15: 12}
++48=2 n=191 +46=[(2, 68), (5, 66), (13, 27), (1, 8), (6, 8), (7, 7), (8, 6), (16, 1)]
+   +20: 79 valores, top [(18, 64), (0, 28), (1, 8), (58, 8), (87, 5)]
+   +36: 14 valores, top [(0, 99), (3091, 34), (1953, 13), (3093, 11), (3092, 9)]
+   +16: 75 valores, top [(9999, 115), (2648, 2), (2349, 2), (2343, 1), (2344, 1)]
+   +38: {7: 66, 14: 2, 19: 6, 8: 8, 15: 1, 11: 20, 4: 9, 13: 4, 6: 58, 10: 12, 5: 5}
+
+=== +52 bits vs externos ===
+base: {'recipe': 1505, 'paint': 616, 'tv': 254, 'print_cost': 0} n= 4178
+bit  0 0x0001 n=  20  recipe=0% paint=0% tv=0% print=0%  +45={0: 4, 1: 16}
+bit  8 0x0100 n=  54  recipe=0% paint=0% tv=0% print=0%  +45={0: 54}
+bit  9 0x0200 n=  58  recipe=84% paint=57% tv=14% print=0%  +45={2: 3, 3: 10, 0: 1, 6: 2, 1: 40, 4: 2}
+bit 10 0x0400 n=  66  recipe=0% paint=0% tv=18% print=0%  +45={1: 48, 3: 12, 2: 4, 4: 1, 6: 1}
+bit 11 0x0800 n=  35  recipe=0% paint=0% tv=0% print=0%  +45={0: 35}
+bit 12 0x1000 n= 417  recipe=0% paint=0% tv=7% print=0%  +45={1: 103, 0: 287, 2: 9, 3: 14, 4: 3, 6: 1}
+bit 13 0x2000 n=1235  recipe=41% paint=24% tv=7% print=0%  +45={1: 625, 0: 330, 2: 80, 3: 127, 6: 15, 4: 58}
+bit 14 0x4000 n= 136  recipe=1% paint=0% tv=7% print=0%  +45={1: 25, 0: 110, 2: 1}
+bit 15 0x8000 n=  28  recipe=0% paint=0% tv=0% print=0%  +45={0: 28}

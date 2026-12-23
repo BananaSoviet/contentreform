@@ -12,6 +12,10 @@ Campos con semantica inducida (+16, +20, +22, +30, +36, +41, +42, +43, +44,
 `informes/t_66c1e946/INFORME.md`, sondas en `informes/t_66c1e946/sondas/`
 (`comun66.py`, `sonda01`..`sonda21`) y salidas en
 `informes/t_66c1e946/evidencia/` (`sonda01.txt`..`sonda21_resumen.txt`).
+Los 10 B sin nombre, `+40 colorVariantId` y la receta de la fila gemela:
+`informes/t_63fc40dc/INFORME.md`, sondas en `informes/t_63fc40dc/sondas/`
+(`comun63.py`, `sonda01`..`sonda09`) y salidas en
+`informes/t_63fc40dc/evidencia/` (`sonda01.txt`..`sonda09.txt`).
 
 Campos `tradeValue` (+8), `nameGroupHead` (+18), `bagSortOrder` (+32) y `bagPocket`
 (+38): `informes/t_02b42898/INFORME.md`, sondas en `informes/t_02b42898/sondas/`
@@ -61,14 +65,48 @@ toma 0..19 (ver tabla de desconocidos).
 Las 1.007 filas con `+38 = 18` (vivas) son la fila de objeto colocado de un
 objeto que ya tiene su fila de bolsa: 914 `nameIndex` tienen exactamente dos
 filas vivas (una de bolsillo y una con `+38 = 18`), 55 gemelas no tienen
-primaria viva con el mismo `nameIndex` (0 con `nameIndex = 0`).
-Invariantes en las 1.007 (0 excepciones): `+8 = 1`, `+18 = 0`, `+20 = 0`,
-`+30 = 0`, `+43 = 0`, `+44 = 0`, `+45 = 0`, `+47 = 0`, `+48 = 0`, `+51 = 0`,
-`+52 = 0`, `+54 = 0`; `+46` es 15 (955) o 21 (52, los `set "…"`); `+32` es
+primaria viva con el mismo `nameIndex` (0 con `nameIndex = 0`). 966 `nameIndex`
+tienen 2 vivas: los 914 pares bolsillo/gemela + 52 pares de gemelas (`set
+"…"`, `+46 = 21`). 38 `nameIndex` con gemela tienen 3 vivas (16 de ellos con
+las DOS gemelas: 1 bolsillo + 2 colocaciones, p. ej. fila 42 `pared de cuero` →
+gemelas 2305 `+16 = 2306 +52 = 0x0000` y 2875 `+16 = 8000`).
+Invariantes en las 1.007 (0 excepciones): `+8 = 1` (u16 `+8`), `+18 = 0`,
+`+20 = 0`, `+24 = 0`, `+28 = 0`, `+30 = 0`, `+39 = 0`, `+40 = 0`, `+41 = 0`,
+`+43 = 0`, `+44 = 0`, `+45 = 0`, `+47 = 0`, `+48 = 0`, `+51 = 0`, `+52 = 0`,
+`+54 = 0`; `+46` es 15 (955) o 21 (52, los `set "…"`); `+32` es
 9.600 (821) o 9.999 (186); `+42` ∈ {1 (751), 10 (175), 11 (78), 9 (3)}; `+16`
 toma codigos de bloque 8.400 (497), 8.000 (120), 8.800 (108), 9.999 (80),
 8.900 (39) y 163 valores sueltos (722, 845…).
-Evidencia: `informes/t_66c1e946/evidencia/sonda21_resumen.txt` y `sonda13.txt`.
+Evidencia: `informes/t_66c1e946/evidencia/sonda21_resumen.txt`,
+`sonda13.txt`; receta y orden en `informes/t_63fc40dc/evidencia/sonda04.txt`,
+`sonda05.txt`, `sonda08.txt`, `sonda09.txt`.
+
+#### Receta de la gemela (914 pares, iguales 2.0.1a ↔ 3.0.0)
+
+Mismo `nameIndex` (`+34` identico 914/914) y misma familia (`+26` igual al del
+bolsillo 827/914, igual a `11.238 + fila` bolsillo 820/914). Campos que se
+copian del bolsillo: `+34 = nameIndex`, `+42 = classCode` (912/914),
+`+26 = familyHead` (ver arriba). Constantes: `+8 = 1`, `+18 = 0`, `+20 = 0`,
+`+22 = 0` (913/914), `+24 = 0`, `+28 = 0`, `+30 = 0`, `+36 = 0` (910/914),
+`+38 = 18`, `+39 = 0`, `+40 = 0`, `+41 = 0`, `+43 = 0`, `+44 = 0`, `+45 = 0`,
+`+46 = 15` (914/914), `+47 = 0`, `+48 = 0`, `+49..+53 = 0`, `+54 = 0`,
+`+55 = 0`, `+0..+7`, `+10`, `+11`, `+14`, `+15` = 0. La gemela ocupa fila
+posterior a su bolsillo en 892/914 pares.
+
+Dos campos no se derivan de la fila de bolsillo (y un tercero con regla):
+
+- `+12`: u16 1..1.064, 955 valores distintos en 1.007 gemelas, nunca igual al
+  `+12` del bolsillo (0/914). No es el indice de `#45` del bolsillo: acierta
+  fila poblada 791/1.007 = 78,6 % (base 52,8 %) con barrido plano
+  (−2..+2: 0,780/0,784/0,786/0,789/0,790). Numero de autor.
+- `+16`: codigo de bloque derivado del bloque de `+16` del bolsillo:
+  `1xxx → 8.800`, `3xxx → 8.000`, `4xxx..7xxx → 8.400`, `2xxx → 9.999`,
+  `0xxx → 8.400 si +46 = 2 / 8.000 si +46 = 1`, `9xxx → 9.999`
+  (763/778 = 98,1 % de los derivables). No derivable en `classCode` 10 (playa)
+  ni 9: 136 pares con numero suelto (133 de clase 10, p. ej. 971, 983, 2.012),
+  +32 = 9.999 en 131 de ellos. Numero de autor.
+- `+32`: 9.999 si el bolsillo tiene `+42 = 10` o `+45 = 6`, si no 9.600
+  (900/914 = 98,5 %; 14 fallos en filas nuevas de 3.0.0).
 
 ### Campos con semantica inducida (`confidence="inference"`)
 
@@ -84,6 +122,7 @@ como `verified`.
 | +22 | u16 | `templateId` | 462 filas, 434 valores, max 4.869; 10 valores repetidos: 3814 fosil alado (6), 1074 tierra labrada (5), 3812 fosil tirano (5), 1838 lienzos (4); `nombre(+22) == nombre(fila)` en 0/462 | agrupador de plantilla (misma plantilla: piezas de un fosil, lienzos, tierra labrada); no es fila de `#1097` |
 | +30 | u16 | `typeCode` | 33 valores (los mismos 33 en 2.0.1a y 3.0.0): 0 en 1.698, 1 en 1.552, 80 en 376, 10 en 233, 14 en 119, 9 en 101, 939 en 35, 932 en 25, 49/3/36 en 5, 950/922 en 2, 150 y 846..863 y 984 en 1 | codigo de tipo de objeto (familias por nombre); no es el Tag de las wikis |
 | +36 | u16 | `variantGroupId` | 45 valores, 552 filas; 0 en 3.626 vivas, 335 en 362 (todos `regalo de …`), 757 en 37 (papel de pared), 3.091..3.095 en 34/9/11/7/4 (accesorios por sitio), 1.282 posters 12, 1.953 vinilos 13, 1.628 peluches 8, 945 Poké Ball decorativas 7, 1.017/1.019 regalo Frillish/Jellicent | grupo de variante grafica (objetos que comparten plantilla/variante) |
+| +40 | u8 | `colorVariantId` | 54 filas, 52 valores distintos: 1..53 salvo el 48; 10 `nameIndex` de flores con 5 filas de ids consecutivos (`2..6, 7..11, 12..16, 17..21, 22..26, 27..31, 32..36, 37..41, 43..47, 49..53`), 1 `nameIndex` con 1 fila (id 1, `flores serenas`) y los 3 lingotes (cobre/hierro/oro) con el mismo id 42; 0 en las 4.124 filas vivas restantes | id de variante de color: las 5 filas homónimas de cada especie de flor llevan un id cada una; los lingotes comparten uno |
 | +41 | u8 | `dishKind` | 6 valores, 35 filas, todas `+46 = 7` y `+43 = 8`: 1 ensalada (7), 2 pan (8), 3 sopa (7), 4 hamburguesa (7), 5 batido (6); 0 en las 4.143 restantes | tipo de plato cocinado |
 | +42 | u8 | `classCode` | 1 (3.107), 10 (605), 11 (347), 9 (119); `+42 == 0` ⇔ fila vacia (0 excepciones) | clase: 1 general; 9 evento/especial (set estrella-Jirachi, caras de Ditto, 103 de bolsillo 11); 10 tesoros y set de playa (escamas, perlas, corales, flotadores); 11 complementos vestibles (gafas, lazos, gorras, cofias, bolsas) |
 | +43 | u8 | `classSubCode` | 1 (75), 8 (30); pares: (10,8) 9 y (10,1) 5, (11,8) 1 | 1 materia prima/ingrediente (37 de bolsillo 16, 15 de 15, 23 de 6); 8 plato cocinado (los 30 con `+30 = 939` y bolsillo 15) |
@@ -140,14 +179,14 @@ Recuentos sobre las filas vivas (4.178) de 3.0.0.
 | +0..+7 | — | 0 en 6.000/6.000 | **reservado** (cero verificado) |
 | +10, +11 | u16 | 0 en 6.000/6.000 | **reservado** |
 | +14, +15 | u16 | 0 en 6.000/6.000 | **reservado** |
-| +24 | u16 | 5 valores: 0 (5.149), 34 (397), 40 (333), 185 (119), 43 (2); funcion de `+30`: 40 con `+30`∈{9, 10}; 185 con `+30`=14; 34 con `+30`∈{80, 846..863, 922, 984}; 43 con `+30`=950; 0 en el resto; byte alto `+25` siempre 0 | **inferencia**: enumeracion derivada del tipo `+30`, sin nombre |
-| +28 | u16 | 6 valores: 0 (4.240), 41 (1.570), 34 (120), 39 (60), 42 (5), 108 (5); funcion de `+30`: 41 con `+30`=1 (1.551/1.552) y =10 (19/233); 39 con `+30`∈{932, 939}; 34 con `+30`=14; 42 con `+30`=49; 108 con `+30`=3; byte alto `+29` siempre 0 | **inferencia**: enumeracion derivada del tipo `+30`, sin nombre |
-| +40 | u8 | 53 valores, 54 filas: 42 (lingotes de cobre/hierro/oro, 3), 1, 49..52 (flores marinas) | desconocido |
-| +45 | u8 | 6 valores: 0 (2.492), 1 (1.195), 3 (211), 4 (153), 2 (98), 6 (29); no es la superficie de colocacion (los nombres con «pared/suelo/tejado/puerta» caen en 0, 1 y 3) | desconocido |
-| +48 | u8 | 0 (3.745), 1 (242), 2 (191); los 1 caen en `+42 = 10` (240/242) y los 2 en `+42 = 11` (191/191) | desconocido (subclase dentro de `+42`) |
+| +24 | u16 | 5 valores: 0 (5.149), 34 (397), 40 (333), 185 (119), 43 (2); funcion de `+30`: 40 con `+30`∈{9, 10}; 185 con `+30`=14; 34 con `+30`∈{80, 846..863, 922, 984}; 43 con `+30`=950; 0 en el resto; byte alto `+25` siempre 0 | **desconocido**: codigo de familia escaso (34, 40, 43, 185) que no se deduce de la fila; mismo valor 2.0.1a↔3.0.0 en 1.353/1.353 filas con el mismo `nameIndex`; sin tabla enum localizada |
+| +28 | u16 | 6 valores: 0 (4.240), 41 (1.570), 34 (120), 39 (60), 42 (5), 108 (5); funcion de `+30`: 41 con `+30`=1 (1.551/1.552) y =10 (19/233); 39 con `+30`∈{932, 939}; 34 con `+30`=14; 42 con `+30`=49; 108 con `+30`=3; byte alto `+29` siempre 0 | **desconocido**: codigo de familia escaso (34, 39, 41, 42, 108) distinto de `+24` (solo comparten el 34); mismo valor 2.0.1a↔3.0.0 en 1.353/1.353 |
+| +40 | u8 | (ver tabla de inducidos: `colorVariantId`) | **inferencia** |
+| +45 | u8 | 6 valores: 0 (2.492; 1.485 primarias + 1.007 gemelas), 1 (1.195), 3 (211), 4 (153), 6 (29), 2 (98); los bolsillos de los 914 pares tienen 1 (705), 3 (111), 4 (71), 6 (26), 2 (1); `+45 = 4` → `+42 = 11` en 153/153; ninguna primaria con `+45 = 0` tiene gemela (0/1.485); no es la superficie de colocacion («pared/suelo/tejado/puerta» caen en 0, 1 y 3); lift de tokens de descripcion < 5 | desconocido |
+| +48 | u8 | 0 (3.745), 1 (242), 2 (191); los 1 caen en `+42 = 10` (240/242) y los 2 en `+42 = 11` (191/191); el valor 2 y `+42 = 11` no existen en 2.0.1a (`+60` de 2.0.1a solo toma 0 y 1) | desconocido (subclase dentro de `+42`) |
 | +49, +50 | u8 | 0 en 6.000/6.000 | **reservado** |
-| +52 | u16 | 22 valores en 1.605 filas; mascara de bits: 0x2000 (1.056), 0x1000 (100), 0x3000 (100), 0x5000 (100), 0x2200 (54), 0x1400 (48), 0x0800 (35), 0x5100 (29), 0x0001 (16), 0x0400 (13), 0x3100 (10), 0x9000/0x9100 (9), 0x4400 / 0xB000 / 0xB100 (5), 0x2001 (4), 0x0200 (3), 0x4000 (2), 0x3200 / 0x1100 (1); byte bajo `+52 = 1` en 20 filas | desconocido (mascara de bits) |
-| +54 | u8 | 6 valores: 0 (1.989), 8 (1.256), 4 (624), 12 (153), 1 (86), 10 (70); 4 en comida (+46=7), 8 en desplegables (+46=2), 0 en mobiliario (+46=15) | desconocido |
+| +52 | u16 | 22 valores en 1.605 filas; mascara de bits: 0x2000 (1.056), 0x3000/0x5000/0x1000 (100 cada uno), 0x2200 (54), 0x1400 (48), 0x0800 (35), 0x5100 (29), 0x0001 (16), 0x0400 (13), 0x3100 (10), 0x9000/0x9100 (9), 0x4400/0xB000/0xB100 (5), 0x2001 (4), 0x0200 (3), 0x4000 (2), 0x3200/0x1100 (1). Bits usados: 0 y 8..15 (1..7 a cero en las 4.178 vivas). Lecturas por bit con lift sobre la descripcion ES: bit 10 (66 filas, 65/66 `+46 = 7`, «cóme/sabor/picante» 86 % vs 1 % base) = comida; bit 9 (58 filas, 43 % «conecta/seguidos/encaja» vs 4 %, lift 10,2) = pieza que encaja; bit 12 (417 filas: 208 de `+30`=10 y 86 de 101 semillas, 41 % «crece/germina/riega» vs 5 %) = planta/crece; bit 14 (136 filas, 37 % vs 3 %, lift 10,8) = semilla/germina; bit 8 (54 filas, todas `+46 = 2`, «todavía no/tardará/fruto») y bit 15 (28 filas, 71 % vs 1 %, lift 67,8) = estado de árbol frutal; bit 11 (35 filas, 34 sin nombre ni descripcion) = marca de filas internas; bit 0 (20 filas: diplomas, medallas, «haber superado un desafío» 8/8 vs 8/4178) = logro/medalla; bit 13 (1.235 filas, todas `+46 = 2` de 1.551) sin lectura cerrada. Igual 2.0.1a↔3.0.0 en 1.353/1.353 | **desconocido** como mascara (sin nombre global); bits con lectura inducida arriba |
+| +54 | u8 | 6 valores: 0 (1.989), 8 (1.256), 4 (624), 12 (153), 1 (86), 10 (70); `+54 = 1` → `+30 = 9` (semillas) 86/86; `+54 = 10` → `+46 = 2` 70/70 (brotes de árbol, «tardará/convertirá»); `+54 = 12` = 66 vestibles (`+46 = 5`) + 87 flores/corales (`+46 = 2`); `+54 = 4` = comida 460 + materiales 102 + discos 62; `+54 = 8` = `+46 = 2` 1.092 + `+46 = 1` 164; `+54 = 0` en las 955 gemelas de mobiliario; 93,6 % igual 2.0.1a↔3.0.0 (1267/1353) | desconocido |
 | +55 | u8 | 0 en 6.000/6.000 | **reservado** |
 
 Bytes que son cero en las 6.000 filas: `0..7, 10, 11, 14, 15, 25, 29, 49, 50, 55`
@@ -155,17 +194,25 @@ Bytes que son cero en las 6.000 filas: `0..7, 10, 11, 14, 15, 25, 29, 49, 50, 55
 
 ### Que no se ha demostrado
 
-- La lectura inducida de `+16`/`+20`/`+22`/`+30`/`+36`/`+42`/`+43`/`+44`/`+46`/`+47`/`+51`
-  no la confirma ninguna tabla de catalogo localizada (5.165 tablas `records`
-  barridas en `informes/t_02b42898/sondas/scan_run2.py`) ni fuente externa:
-  los cruces con Bulbapedia (orden de bolsa, seccion de la Collection, Tag de
-  clasificacion; `sonda19.txt`) y Serebii dan coincidencia de grupo, no de
-  codigo. Quedan con nombre solo como `inference`.
-- `+24`, `+28`: se ve que son funcion de `+30`, pero no que codifican.
-- `+52`/`+53` (mascara), `+54` (0/1/4/8/10/12), `+45`, `+48`, `+40`: sin
-  semantica demostrada. `+52` no es pintable (`paint` de Bulbapedia da 0x2000
-  en 268 filas y 0x0 en 563, base 15 % de pintables: lift 3,8 en el bit 9 y 1,6
-  en el 13).
+- La lectura inducida de `+16`/`+20`/`+22`/`+30`/`+36`/`+40`/`+42`/`+43`/`+44`/
+  `+46`/`+47`/`+51` no la confirma ninguna tabla de catalogo localizada (5.165
+  tablas `records` barridas en `informes/t_02b42898/sondas/scan_run2.py`) ni
+  fuente externa: los cruces con Bulbapedia (orden de bolsa, seccion de la
+  Collection, Tag de clasificacion; `sonda19.txt`) y Serebii dan coincidencia
+  de grupo, no de codigo. Quedan con nombre solo como `inference`.
+- `+24`, `+28`: se ve que son funcion de `+30` y que son dos codigos de familia
+  distintos (dominios {34, 40, 43, 185} y {34, 39, 41, 42, 108}), pero no que
+  codifican ni hay tabla enum con esos indices (`sonda02.txt`: pares
+  `(24,28)` con recuento y nombres).
+- `+52`/`+53` (mascara), `+54` (0/1/4/8/10/12), `+45`, `+48`: sin semantica
+  demostrada; lecturas por bit y por valor en la tabla de arriba (`sonda03.txt`
+  tokens con lift, `sonda05.txt` cruces con Bulbapedia, `sonda08.txt`
+  prediccion por descripcion). `+52` no es pintable (`paint` de Bulbapedia da
+  0x2000 en 268 filas y 0x0 en 563, base 15 % de pintables: lift 3,8 en el bit
+  9 y 1,6 en el 13); `+54 = 12` tampoco (`+54` frente a `paint`: 82 «no» y 71
+  sin dato, 0 «si»). `+24`, `+28`, `+40`, `+45`, `+48` y `+52` son identicos
+  en 2.0.1a y 3.0.0 en 1.353/1.353 filas con el mismo `nameIndex`; `+54`
+  cambia en 86 (`sonda07.txt`).
 - Las 119 filas cuyo `+26` no apunta a una cabeza (24 destinos; algunos son
   ciclos o filas con `+26 = 0`, p. ej. filas 3500, 3501, 3502, 3503, 806).
 - No hay un segundo indice de texto: las 18 tablas de texto son los 9 idiomas
@@ -175,18 +222,33 @@ Bytes que son cero en las 6.000 filas: `0..7, 10, 11, 14, 15, 25, 29, 49, 50, 55
 ### Hueco para «objeto nuevo = objeto entero»
 
 De los 56 B de la fila: **14 B tienen nombre verificado** (`+8, +12, +18, +26,
-+32, +34, +38, +39`), **17 B tienen nombre inducido** (`+16, +20, +22, +30, +36,
-+41, +42, +43, +44, +46, +47, +51`), **15 B son ceros medidos** en las 6.000
-filas (`0..7, 10, 11, 14, 15, 49, 50, 55`) y **10 B siguen sin nombre** (`+24`,
-`+28`, `+40`, `+45`, `+48`, `+52`, `+53`, `+54`; `+25` y `+29` son ceros).
-Con nombre (verificado o inducido) quedan 31 B = 55,4 % de la fila.
++32, +34, +38, +39`), **18 B tienen nombre inducido** (`+16, +20, +22, +30, +36,
++40, +41, +42, +43, +44, +46, +47, +51`), **17 B son ceros medidos** en las
+6.000 filas (`0..7, 10, 11, 14, 15, 25, 29, 49, 50, 55`) y **7 B siguen sin
+nombre** (`+24`, `+28`, `+45`, `+48`, `+52`, `+53`, `+54`). Con nombre
+(verificado o inducido) quedan 32 B = 57,1 % de la fila.
 
-Lo que bloquea `add`/`copy` de una fila completa son los 10 B sin nombre
-(comportamiento y banderas: `+24`, `+28`, `+40`, `+45`, `+48`, `+52`, `+54`) y,
-en los 17 B inducidos, que `+16`, `+20`, `+22`, `+30` y `+36` son numeros de
-autor que no se derivan de la fila: copiar una fila repite el numero de diseno
-y el grupo de su familia (y una fila con `+42 != 0` sin gemela deja el objeto
-sin fila de bolsa coherente).
+Lo que queda acotado (`sonda09.txt`):
+
+- **Gemela de colocación (`+38 = 18`)**: receta medida arriba. Para que un
+  objeto nuevo tenga las dos filas hay que escribir (1) la fila de bolsillo
+  con su `nameIndex` (`+34`, texto en las 9 tablas de nombres) y `classCode`
+  (`+42`), y (2) una segunda fila con ese mismo `nameIndex`, `+38 = 18`,
+  `+46 = 15`, `+42` igual, `+8 = 1`, `+26 = 11.238 + fila` de la cabeza de la
+  familia, `+32 = 9.600` (9.999 si `+42 = 10`), `+16` = bloque `8.400`
+  (decoración) / `8.000` (terreno) / `8.800` (material) y el resto de campos a
+  cero (lista completa arriba). No se derivan: `+12` de la gemela (u16 1..1064,
+  casi unico, 955/1.007 distintos) y `+16` cuando la clase es 10 o 9 (136
+  pares con numero de autor). Ninguna de las 914 primarias de los pares tiene
+  `+45 = 0` (0/914; 2 primarias de grupos de 3 filas sí).
+- **Bloquean** los 7 B sin nombre: `+24`/`+28` (codigos de familia),
+  `+45`/`+48` (subclase desconocida; `+45 = 0` no aparece en ninguna de las 914
+  primarias de los pares), `+52`/`+53` (mascara de bits) y `+54` (estado/uso) —
+  dos de ellos son numeros de autor y cinco son banderas de comportamiento que
+  no se derivan de la fila.
+- En los 18 B inducidos, `+16`, `+20`, `+22`, `+30`, `+36` y `+40` son numeros
+  de autor: copiar una fila repite numero de diseño y grupo de familia, y sin
+  la gemela el objeto no tiene fila de colocación.
 
 ## Leer
 
@@ -206,9 +268,9 @@ Campos declarados en 3.0.0 (`pkp row 1097 <fila>`) — `verified`: `tradeValue`
 (+8), `variationIndex` (+12), `nameGroupHead` (+18), `familyHead` (+26),
 `bagSortOrder` (+32), `nameIndex` (+34), `bagPocket` (+38), `discOrdinal` (+39);
 `inference`: `designId` (+16), `designGroupId` (+20), `templateId` (+22),
-`typeCode` (+30), `variantGroupId` (+36), `dishKind` (+41), `classCode` (+42),
-`classSubCode` (+43), `materialClass` (+44), `useKind` (+46), `useSubKind` (+47),
-`foodFlavor` (+51).
+`typeCode` (+30), `variantGroupId` (+36), `colorVariantId` (+40), `dishKind`
+(+41), `classCode` (+42), `classSubCode` (+43), `materialClass` (+44),
+`useKind` (+46), `useSubKind` (+47), `foodFlavor` (+51).
 En 2.0.1a: `tradeValue`, `nameGroupHead`, `bagSortOrder`, `nameIndex`,
 `bagPocket` (mismos offsets dentro de `[0:44]`). El resto lo imprime `pkp` como no
 declarado: `campos no declarados: N B (sin esquema; ver docs/SPEC-ITEM-ROW.md)`.

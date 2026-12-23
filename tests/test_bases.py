@@ -134,18 +134,20 @@ def test_get_sirve_la_geometria_de_la_base_activa(nombre, base_restaurada):
             "tradeValue", "variationIndex", "designId", "nameGroupHead",
             "designGroupId", "templateId", "familyHead", "typeCode",
             "bagSortOrder", "nameIndex", "variantGroupId", "bagPocket",
-            "discOrdinal", "dishKind", "classCode", "classSubCode",
-            "materialClass", "useKind", "useSubKind", "foodFlavor"]
+            "discOrdinal", "colorVariantId", "dishKind", "classCode",
+            "classSubCode", "materialClass", "useKind", "useSubKind",
+            "foodFlavor"]
         assert [f.offset for f in spec_item.fields] == [
-            8, 12, 16, 18, 20, 22, 26, 30, 32, 34, 36, 38, 39, 41, 42, 43, 44,
-            46, 47, 51]
+            8, 12, 16, 18, 20, 22, 26, 30, 32, 34, 36, 38, 39, 40, 41, 42, 43,
+            44, 46, 47, 51]
         assert [f.confidence for f in spec_item.fields] == [
             "verified", "verified", "inference", "verified", "inference",
             "inference", "verified", "inference", "verified", "verified",
             "inference", "verified", "verified", "inference", "inference",
-            "inference", "inference", "inference", "inference", "inference"]
-        # 14 B verificados + 17 B inducidos = 31 B con nombre de los 56 B
-        assert sum({"u8": 1, "u16": 2}[f.type] for f in spec_item.fields) == 31
+            "inference", "inference", "inference", "inference", "inference",
+            "inference"]
+        # 14 B verificados + 18 B inducidos = 32 B con nombre de los 56 B
+        assert sum({"u8": 1, "u16": 2}[f.type] for f in spec_item.fields) == 32
     else:
         assert [f.name for f in spec_item.fields] == [
             "tradeValue", "nameGroupHead", "bagSortOrder", "nameIndex", "bagPocket"]

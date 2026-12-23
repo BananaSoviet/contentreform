@@ -1,0 +1,118 @@
+=== +32: rango de orden de bolsa en primarias con gemela ===
+primarias con gemela +32: min 101 max 7869
+todas las primarias +32 != 9999: n=3047 min 1 max 9900
+primarias con +32 entre 9000 y 9998: 511
+gemelas +32: Counter({9600: 821, 9999: 186})
+gemela +32=9600 por bolsillo de la primaria: [((4, False), 14), ((4, True), 115), ((5, False), 44), ((5, True), 125), ((6, False), 33), ((6, True), 159), ((8, False), 10), ((8, True), 134), ((11, False), 25), ((11, True), 115), ((13, False), 9), ((13, True), 66), ((16, True), 1), ((19, False), 6), ((19, True), 58)]
+
+=== gemela +32=9999 vs bolsillo +42/+45/+54 ===
++42 [((1, False), 1), ((1, True), 704), ((9, False), 1), ((9, True), 2), ((10, False), 131), ((10, True), 2), ((11, False), 8), ((11, True), 65)]
++45 [((1, False), 1), ((1, True), 704), ((2, False), 1), ((3, False), 108), ((3, True), 3), ((4, False), 8), ((4, True), 63), ((6, False), 23), ((6, True), 3)]
++54 [((0, False), 21), ((0, True), 100), ((4, True), 25), ((8, False), 120), ((8, True), 648)]
++38 [((4, False), 14), ((4, True), 115), ((5, False), 44), ((5, True), 125), ((6, False), 33), ((6, True), 159), ((8, False), 10), ((8, True), 134), ((11, False), 25), ((11, True), 115), ((13, False), 9), ((13, True), 66), ((16, True), 1), ((19, False), 6), ((19, True), 58)]
++46 [((1, False), 10), ((1, True), 128), ((2, False), 110), ((2, True), 535), ((6, False), 20), ((6, True), 89), ((7, False), 1), ((7, True), 20), ((8, True), 1)]
+
+=== gemela +16 vs bolsillo +46/+42/+45 ===
+  P+46=1   -> G+16 [(8000, 113), (9999, 8), (8400, 7), (931, 1)]
+  P+46=2   -> G+16 [(8400, 480), (9999, 59), (8000, 5), (971, 1)]
+  P+46=6   -> G+16 [(8800, 89), (9999, 8), (2293, 1), (2294, 1)]
+  P+46=7   -> G+16 [(8800, 18), (8400, 1), (722, 1), (9999, 1)]
+  P+46=8   -> G+16 [(8800, 1)]
+  P+42=1   -> G+16 [(8400, 480), (8000, 117), (8800, 107), (9999, 1)]
+  P+42=9   -> G+16 [(722, 1), (849, 1), (8800, 1)]
+  P+42=10  -> G+16 [(8400, 8), (9999, 2), (971, 1), (983, 1)]
+  P+42=11  -> G+16 [(9999, 73)]
+  P+45=1   -> G+16 [(8400, 480), (8000, 117), (8800, 107), (9999, 1)]
+  P+45=2   -> G+16 [(722, 1)]
+  P+45=3   -> G+16 [(8400, 8), (971, 1), (983, 1), (987, 1)]
+  P+45=4   -> G+16 [(9999, 71)]
+  P+45=6   -> G+16 [(9999, 3), (989, 1), (996, 1), (988, 1)]
+  P+47=0   -> G+16 [(8800, 108), (9999, 9), (8000, 6), (8400, 4)]
+  P+47=2   -> G+16 [(8000, 112), (8400, 97), (9999, 8), (2012, 1)]
+  P+47=3   -> G+16 [(8400, 87), (9999, 7), (971, 1), (2156, 1)]
+  P+47=4   -> G+16 [(8400, 105), (9999, 6), (2150, 1), (945, 1)]
+  P+47=5   -> G+16 [(8400, 92), (9999, 16), (983, 1), (987, 1)]
+  P+47=6   -> G+16 [(8400, 76), (9999, 24), (2026, 1), (2130, 1)]
+  P+47=7   -> G+16 [(8400, 18), (9999, 4), (2027, 1), (2028, 1)]
+  P+47=8   -> G+16 [(8400, 9), (9999, 2), (2157, 1), (847, 1)]
+gemela +16=8400 por bolsillo +46: Counter({2: 480, 1: 7, 7: 1})
+gemela +16=8400: bolsillo +20: [(18, 480), (1, 7), (47, 1)]
+
+=== gemela +12: rango y relacion con bolsillo +12 ===
+gemela +12: min 1 max 1064 distintos 955
+top: [(40, 2), (41, 2), (42, 2), (43, 2), (44, 2), (45, 2), (46, 2), (47, 2), (48, 2), (1, 2), (2, 2), (3, 2)]
+primarias +12: min 0 max 3324 distintos 772
+iguales: 0
+diferencias top: [(-1795, 20), (344, 18), (-2700, 11), (33, 10), (-79, 10)]
+gemela +12 por bolsillo +46: {1: (1, 1026), 2: (58, 1046), 6: (298, 1064), 7: (307, 1018), 8: (798, 798)}
+
+=== gemelas sin par (nameIndex con 1 o >2 vivas) ===
+gemelas fuera de pares: 93
++46: Counter({21: 52, 15: 41})
+nameIndex de esas: Counter({1: 55, 3: 38})
+gemelas +46=21: 52
+nameIndex con 2 gemelas +46=21: 0
+ej: 1486:set "templo"; 1487:set "bordillos lumin; 1488:set "tejados de esca; 1491:set "tejados acanala; 1492:set "cristales"; 1494:set "columnas en esp
+nameIndex con >2 vivas y alguna gemela: 20
+
+=== cobertura externa de las gemelas ===
+gemelas en bulba rows: 751/1007
+gemelas en sb rows: 97/1007
+primarias en pares en bulba rows: 715/914
+
+=== +45 vs cat (bulba, primarias no gemelas) ===
++45=0 n=1485 [('?', 949), ('N/A', 424), ('Nature', 107), ('Other', 2), ('Misc.', 2), ('Materials', 1)]
++45=1 n=1195 [('Other', 324), ('?', 151), ('Misc.', 133), ('Furniture', 112), ('Buildings', 86), ('Nature', 68)]
++45=2 n=  98 [('?', 36), ('Misc.', 22), ('Furniture', 12), ('Utilities', 7), ('Outdoor', 6), ('Other', 4)]
++45=3 n= 211 [('Other', 56), ('Buildings', 28), ('Misc.', 26), ('?', 17), ('Nature', 13), ('Furniture', 13)]
++45=4 n= 153 [('?', 153)]
++45=6 n=  29 [('Other[[fn 2]]', 13), ('?', 9), ('Buildings[[fn 2]]', 4), ('Furniture[[fn 2]]', 2), ('Misc.[[fn 2]]', 1)]
+
+=== +54 vs cat ===
++54= 0 n= 982 [('?', 546), ('N/A', 214), ('Other', 134), ('Blocks', 53), ('Other[[fn 2]]', 12), ('Key Items', 8)]
++54= 1 n=  86 [('Nature', 81), ('?', 5)]
++54= 4 n= 624 [('?', 421), ('Other', 95), ('Food', 58), ('Materials', 39), ('N/A', 10), ('Outdoor', 1)]
++54= 8 n=1256 [('?', 272), ('Misc.', 177), ('Other', 157), ('N/A', 141), ('Furniture', 137), ('Buildings', 114)]
++54=10 n=  70 [('N/A', 70)]
++54=12 n= 153 [('Nature', 81), ('?', 71), ('N/A', 1)]
+
+=== +48 vs cat ===
++48=1 n= 242 [('Other', 56), ('Buildings', 28), ('Misc.', 26), ('?', 26), ('Nature', 24), ('Furniture', 13)]
++48=2 n= 191 [('?', 191)]
+
+=== (24,28) vs cat ===
+(  0, 41) n=1552 [('?', 314), ('N/A', 299), ('Other', 186), ('Misc.', 183), ('Furniture', 137)]
+(  0,  0) n= 697 [('?', 546), ('Other', 98), ('Materials', 37), ('N/A', 8), ('Key Items', 7)]
+( 34,  0) n= 397 [('?', 395), ('Materials', 1), ('Key Items', 1)]
+( 40,  0) n= 315 [('Nature', 163), ('N/A', 127), ('?', 25)]
+(185, 34) n= 119 [('Other', 99), ('Other[[fn 2]]', 12), ('?', 8)]
+(  0, 39) n=  60 [('Food', 53), ('?', 4), ('N/A', 2), ('Materials', 1)]
+( 40, 41) n=  18 [('?', 18)]
+(  0, 42) n=   5 [('Food', 5)]
+(  0,108) n=   5 [('?', 5)]
+( 43,  0) n=   2 [('Other', 2)]
+(  0, 34) n=   1 [('Other', 1)]
+
+=== +52 bits vs cat ===
+bit  0 n=  20 [('Key Items', 8), ('?', 4), ('Kits', 3), ('Other', 2), ('Utilities', 1)]
+bit  8 n=  54 [('N/A', 54)]
+bit  9 n=  58 [('Buildings', 32), ('?', 6), ('Misc.', 5), ('Outdoor', 4), ('Furniture', 4)]
+bit 10 n=  66 [('Food', 58), ('?', 4), ('N/A', 2), ('Materials', 2)]
+bit 11 n=  35 [('?', 35)]
+bit 12 n= 417 [('N/A', 183), ('Nature', 172), ('Food', 40), ('?', 14), ('Materials', 8)]
+bit 13 n=1235 [('N/A', 280), ('?', 197), ('Misc.', 183), ('Furniture', 137), ('Buildings', 114)]
+bit 14 n= 136 [('N/A', 78), ('Nature', 51), ('Food', 5), ('Other', 2)]
+bit 15 n=  28 [('N/A', 28)]
+base cat: [('?', 1571), ('Other', 632), ('N/A', 436), ('Misc.', 299), ('Furniture', 255), ('Buildings', 228), ('Nature', 192), ('Utilities', 146)]
+
+=== paint (n de partes pintables) de Bulbapedia vs +52 ===
+bit  0 n=  20 paint={'no': 16, None: 4}
+bit  8 n=  54 paint={'no': 54}
+bit  9 n=  58 paint={'no': 19, 'si': 33, None: 6}
+bit 10 n=  66 paint={'no': 62, None: 4}
+bit 11 n=  35 paint={None: 35}
+bit 12 n= 417 paint={'no': 403, None: 14}
+bit 13 n=1235 paint={None: 197, 'no': 738, 'si': 300}
+bit 14 n= 136 paint={'no': 136}
+bit 15 n=  28 paint={'no': 28}
+base paint: {'no': 1991, None: 1571, 'si': 616}

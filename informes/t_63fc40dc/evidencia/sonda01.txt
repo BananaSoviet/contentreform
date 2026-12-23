@@ -1,0 +1,156 @@
+vivas: 4178
+
+=== +30 -> +24 / +28 (vivas) ===
++30=0    n=1698  +24={0: 1698}  +28={0: 1698}  ej 49:gafas redondas; 57:gafas de sol neg; 58:lazo
++30=1    n=1552  +24={0: 1552}  +28={41: 1551, 0: 1}  ej 42:pared de cuero; 44:lienzo con paisa; 45:lienzo con retra
++30=3    n=   5  +24={0: 5}  +28={108: 5}  ej 796:agua de mar; 1017:agua termal; 1661:agua
++30=9    n= 101  +24={40: 101}  +28={0: 101}  ej 50:semillas de flor; 51:semillas de flor; 52:semilla de palme
++30=10   n= 233  +24={40: 232, 0: 1}  +28={0: 214, 41: 19}  ej 149:mata de haba mad; 150:mata de tomate m; 152:mata de patata m
++30=14   n= 119  +24={185: 119}  +28={34: 119}  ej 724:papel "pared ele; 725:papel "pared ant; 726:papel "pared ant
++30=36   n=   5  +24={0: 5}  +28={0: 5}  ej 2780:bola de pirotecn; 2781:bola de pirotecn; 2782:bola de pirotecn
++30=49   n=   5  +24={0: 5}  +28={42: 5}  ej 77:refresco; 78:café con leche M; 79:té Roserade
++30=80   n= 376  +24={34: 376}  +28={0: 376}  ej 2150:regalo de Fennek; 2151:regalo de Braixe; 2152:regalo de Delpho
++30=150  n=   1  +24={0: 1}  +28={34: 1}  ej 90:cono de confeti
++30=846  n=   1  +24={34: 1}  +28={0: 1}  ej 229:globo de pintura
++30=847  n=   1  +24={34: 1}  +28={0: 1}  ej 230:globo de pintura
++30=848  n=   1  +24={34: 1}  +28={0: 1}  ej 243:globo de pintura
++30=849  n=   1  +24={34: 1}  +28={0: 1}  ej 232:globo de pintura
++30=850  n=   1  +24={34: 1}  +28={0: 1}  ej 231:globo de pintura
++30=851  n=   1  +24={34: 1}  +28={0: 1}  ej 246:globo de pintura
++30=852  n=   1  +24={34: 1}  +28={0: 1}  ej 235:globo de pintura
++30=853  n=   1  +24={34: 1}  +28={0: 1}  ej 236:globo de pintura
++30=854  n=   1  +24={34: 1}  +28={0: 1}  ej 237:globo de pintura
++30=855  n=   1  +24={34: 1}  +28={0: 1}  ej 244:globo de pintura
++30=856  n=   1  +24={34: 1}  +28={0: 1}  ej 233:globo de pintura
++30=857  n=   1  +24={34: 1}  +28={0: 1}  ej 240:globo de pintura
++30=858  n=   1  +24={34: 1}  +28={0: 1}  ej 238:globo de pintura
++30=859  n=   1  +24={34: 1}  +28={0: 1}  ej 241:globo de pintura
++30=860  n=   1  +24={34: 1}  +28={0: 1}  ej 242:globo de pintura
++30=861  n=   1  +24={34: 1}  +28={0: 1}  ej 239:globo de pintura
++30=862  n=   1  +24={34: 1}  +28={0: 1}  ej 245:globo de pintura
++30=863  n=   1  +24={34: 1}  +28={0: 1}  ej 234:globo de pintura
++30=922  n=   2  +24={34: 2}  +28={0: 2}  ej 2002:mermelada marca ; 3994:miel
++30=932  n=  25  +24={0: 25}  +28={39: 25}  ej 6:setas de penumbr; 7:algas; 8:tomate
++30=939  n=  35  +24={0: 35}  +28={39: 35}  ej 22:ensalada básica; 23:ensalada de alga; 24:ensalada rallada
++30=950  n=   2  +24={43: 2}  +28={0: 2}  ej 1898:superzahorí; 3100:zahorí
++30=984  n=   1  +24={34: 1}  +28={0: 1}  ej 3999:gafas extrañas
+
+=== +40 (vivas, no cero) ===
+ 114 +40=42  +16=117   +20=82   +30=0    +38=16  +42=1   +46=6   +48=0  +52=0x0000 +54=4    lingote de cobre | Pedazo de cobre procesado en el alto<br>horno. Casi parece u
+ 115 +40=42  +16=118   +20=80   +30=0    +38=16  +42=1   +46=6   +48=0  +52=0x0000 +54=4    lingote de hierro | Pedazo de hierro procesado en el alto horno.<br>Su gran dure
+ 116 +40=42  +16=119   +20=81   +30=0    +38=16  +42=1   +46=6   +48=0  +52=0x0000 +54=4    lingote de oro | Pedazo de oro procesado en el alto horno. Solo con<br>llevar
+ 310 +40=1   +16=2499  +20=263  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores serenas | Unas flores amarillas y mullidas con muchos pétalos.<br>Rebo
+ 439 +40=49  +16=439   +20=284  +30=10   +38=10  +42=10  +46=2   +48=1  +52=0x3000 +54=12   flores marinas | Flores delicadas que florecen con timidez<br>y que se mecen 
+ 474 +40=50  +16=474   +20=285  +30=10   +38=10  +42=10  +46=2   +48=1  +52=0x3000 +54=12   flores marinas | Flores delicadas que florecen con timidez<br>y que se mecen 
+ 475 +40=51  +16=475   +20=286  +30=10   +38=10  +42=10  +46=2   +48=1  +52=0x3000 +54=12   flores marinas | Flores delicadas que florecen con timidez<br>y que se mecen 
+ 476 +40=52  +16=476   +20=287  +30=10   +38=10  +42=10  +46=2   +48=1  +52=0x3000 +54=12   flores marinas | Flores delicadas que florecen con timidez<br>y que se mecen 
+ 477 +40=53  +16=477   +20=288  +30=10   +38=10  +42=10  +46=2   +48=1  +52=0x3000 +54=12   flores marinas | Flores delicadas que florecen con timidez<br>y que se mecen 
+ 752 +40=13  +16=2432  +20=240  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores elegantes | Estas flores de belleza deslumbrante pueden alzarse<br>majes
+ 753 +40=14  +16=2433  +20=241  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores elegantes | Estas flores de belleza deslumbrante pueden alzarse<br>majes
+ 754 +40=15  +16=2434  +20=242  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores elegantes | Estas flores de belleza deslumbrante pueden alzarse<br>majes
+ 755 +40=16  +16=2435  +20=243  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores elegantes | Estas flores de belleza deslumbrante pueden alzarse<br>majes
+ 756 +40=38  +16=2417  +20=137  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores isleñas | Unas bonitas flores con aspecto delicado que<br>se pueden en
+ 757 +40=39  +16=2418  +20=138  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores isleñas | Unas bonitas flores con aspecto delicado que<br>se pueden en
+ 758 +40=40  +16=2419  +20=139  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores isleñas | Unas bonitas flores con aspecto delicado que<br>se pueden en
+ 759 +40=41  +16=2420  +20=140  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores isleñas | Unas bonitas flores con aspecto delicado que<br>se pueden en
+ 760 +40=18  +16=2437  +20=153  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores vigorosas | Florecen con mucha intensidad, siempre orientadas<br>hacia e
+ 761 +40=19  +16=2438  +20=154  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores vigorosas | Florecen con mucha intensidad, siempre orientadas<br>hacia e
+ 762 +40=20  +16=2439  +20=155  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores vigorosas | Florecen con mucha intensidad, siempre orientadas<br>hacia e
+ 763 +40=21  +16=2440  +20=156  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores vigorosas | Florecen con mucha intensidad, siempre orientadas<br>hacia e
+ 765 +40=37  +16=2416  +20=136  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores isleñas | Unas bonitas flores con aspecto delicado que<br>se pueden en
+ 766 +40=28  +16=2407  +20=127  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores costeras | Son el símbolo de una ciudad portuaria.<br>Se te refresca el
+ 767 +40=29  +16=2408  +20=128  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores costeras | Son el símbolo de una ciudad portuaria.<br>Se te refresca el
+ 768 +40=30  +16=2409  +20=129  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores costeras | Son el símbolo de una ciudad portuaria.<br>Se te refresca el
+ 769 +40=31  +16=2410  +20=130  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores costeras | Son el símbolo de una ciudad portuaria.<br>Se te refresca el
+ 770 +40=33  +16=2412  +20=132  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores rocosas | Crecen hasta en los terrenos más escarpados.<br>Estas flores
+ 771 +40=34  +16=2413  +20=133  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores rocosas | Crecen hasta en los terrenos más escarpados.<br>Estas flores
+ 772 +40=35  +16=2414  +20=134  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores rocosas | Crecen hasta en los terrenos más escarpados.<br>Estas flores
+ 773 +40=36  +16=2415  +20=135  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores rocosas | Crecen hasta en los terrenos más escarpados.<br>Estas flores
+ 774 +40=17  +16=2436  +20=152  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores vigorosas | Florecen con mucha intensidad, siempre orientadas<br>hacia e
+ 775 +40=2   +16=2421  +20=141  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores bonitas | Flores hermosas y elegantes en su máximo esplendor.<br>Sus t
+ 776 +40=12  +16=2431  +20=151  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores elegantes | Estas flores de belleza deslumbrante pueden alzarse<br>majes
+ 777 +40=23  +16=2402  +20=122  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores silvestres | Estas flores tan bonitas suelen crecer en terreno<br>húmedo.
+ 789 +40=24  +16=2403  +20=125  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores silvestres | Estas flores tan bonitas suelen crecer en terreno<br>húmedo.
+ 790 +40=3   +16=2422  +20=142  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores bonitas | Flores hermosas y elegantes en su máximo esplendor.<br>Sus t
+ 791 +40=4   +16=2423  +20=143  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores bonitas | Flores hermosas y elegantes en su máximo esplendor.<br>Sus t
+ 792 +40=5   +16=2424  +20=144  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores bonitas | Flores hermosas y elegantes en su máximo esplendor.<br>Sus t
+ 793 +40=6   +16=2425  +20=145  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores bonitas | Flores hermosas y elegantes en su máximo esplendor.<br>Sus t
+1214 +40=27  +16=2406  +20=126  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores costeras | Son el símbolo de una ciudad portuaria.<br>Se te refresca el
+1215 +40=7   +16=2426  +20=146  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores cuquis | Estas flores tan bonitas crecen en ciudades portuarias.<br>C
+2485 +40=43  +16=2485  +20=21   +30=10   +38=10  +42=11  +46=2   +48=2  +52=0x3000 +54=12   flores alegres | Unas bonitas flores de vivos colores<br>que darán un toque g
+2486 +40=44  +16=2486  +20=3    +30=10   +38=10  +42=11  +46=2   +48=2  +52=0x3000 +54=12   flores alegres | Unas bonitas flores de vivos colores<br>que darán un toque g
+2487 +40=45  +16=2487  +20=4    +30=10   +38=10  +42=11  +46=2   +48=2  +52=0x3000 +54=12   flores alegres | Unas bonitas flores de vivos colores<br>que darán un toque g
+2488 +40=46  +16=2488  +20=9    +30=10   +38=10  +42=11  +46=2   +48=2  +52=0x3000 +54=12   flores alegres | Unas bonitas flores de vivos colores<br>que darán un toque g
+2489 +40=47  +16=2489  +20=10   +30=10   +38=10  +42=11  +46=2   +48=2  +52=0x3000 +54=12   flores alegres | Unas bonitas flores de vivos colores<br>que darán un toque g
+2533 +40=22  +16=2401  +20=121  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores silvestres | Estas flores tan bonitas suelen crecer en terreno<br>húmedo.
+2551 +40=25  +16=2404  +20=123  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores silvestres | Estas flores tan bonitas suelen crecer en terreno<br>húmedo.
+2552 +40=26  +16=2405  +20=124  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores silvestres | Estas flores tan bonitas suelen crecer en terreno<br>húmedo.
+2554 +40=8   +16=2427  +20=147  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores cuquis | Estas flores tan bonitas crecen en ciudades portuarias.<br>C
+2555 +40=9   +16=2428  +20=148  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores cuquis | Estas flores tan bonitas crecen en ciudades portuarias.<br>C
+2556 +40=10  +16=2429  +20=149  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores cuquis | Estas flores tan bonitas crecen en ciudades portuarias.<br>C
+2557 +40=11  +16=2430  +20=150  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores cuquis | Estas flores tan bonitas crecen en ciudades portuarias.<br>C
+2559 +40=32  +16=2411  +20=131  +30=10   +38=10  +42=1   +46=2   +48=0  +52=0x3000 +54=12   flores rocosas | Crecen hasta en los terrenos más escarpados.<br>Estas flores
+
+=== +45 (vivas) ===
+{1: 1195, 0: 2492, 4: 153, 2: 98, 3: 211, 6: 29}
++45=0  n=2492 +46=[(15, 955), (2, 549), (7, 448), (13, 190), (14, 99), (18, 59), (21, 52), (12, 46)] +42={1: 1887, 10: 344, 11: 156, 9: 105} +54={0: 1752, 8: 178, 1: 56, 10: 70, 12: 60, 4: 376}
+     ej: 47:tierra blanca emba; 93:diploma; 94:curri de fiesta; 131:Diario anónimo 3; 132:Diario anónimo 4; 134:Diario de un reclu; 135:Diario de un reclu; 136:Diario de un reclu
++45=1  n=1195 +46=[(2, 702), (6, 177), (1, 169), (7, 91), (8, 56)] +42={1: 1195} +54={4: 205, 8: 754, 1: 25, 0: 192, 12: 19}
+     ej: 6:setas de penumbra; 7:algas; 8:tomate; 14:haba; 20:trigo; 21:patata; 22:ensalada básica; 23:ensalada de algas
++45=3  n= 211 +46=[(2, 137), (1, 29), (6, 19), (7, 15), (8, 11)] +42={10: 209, 9: 2} +54={4: 26, 12: 6, 8: 154, 1: 2, 0: 23}
+     ej: 435:perla brillante; 436:perla sucia; 439:flores marinas; 440:coral pequeño; 441:corales coloridos; 442:coral vertical; 449:farolillo de nácar; 450:tela decorativa
++45=4  n= 153 +46=[(5, 66), (2, 63), (1, 8), (6, 8), (8, 6), (7, 2)] +42={11: 153} +54={12: 67, 8: 70, 4: 7, 1: 1, 0: 8}
+     ej: 49:gafas redondas; 57:gafas de sol negra; 58:lazo; 68:pajarita; 81:chorrera; 82:corona de flores n; 83:hoja para la cabez; 84:diadema de Pikachu
++45=2  n=  98 +46=[(2, 85), (7, 8), (6, 5)] +42={1: 25, 9: 12, 10: 26, 11: 35} +54={8: 84, 12: 1, 4: 9, 1: 2, 0: 2}
+     ej: 300:esterilla de pícni; 301:termo de Hoppip; 302:cojín floral; 303:comida de pícnic; 304:mesa floral; 305:zumos embotellados; 306:set de pícnic flor; 307:mochila floral
++45=6  n=  29 +46=[(2, 15), (6, 12), (1, 1), (7, 1)] +42={10: 26, 11: 3} +54={8: 16, 0: 12, 4: 1}
+     ej: 535:plancha de cristal; 536:plancha de cristal; 537:panel de cristal h; 602:terminal de almace; 663:madero horizontal; 664:soporte de madera; 665:soporte metálico; 666:panel de cristal d
+
+=== +48 (vivas) ===
+{0: 3745, 2: 191, 1: 242}
++48=0  n=3745 +42={1: 3107, 9: 117, 10: 365, 11: 156}
+     ej: 6:setas de penumbra; 7:algas; 8:tomate; 14:haba; 20:trigo; 21:patata; 22:ensalada básica; 23:ensalada de algas; 24:ensalada rallada; 25:ensalada triturada
++48=1  n= 242 +42={10: 240, 9: 2}
+     ej: 435:perla brillante; 436:perla sucia; 438:perla enterrada; 439:flores marinas; 440:coral pequeño; 441:corales coloridos; 442:coral vertical; 449:farolillo de nácar; 450:tela decorativa; 451:puerta oriental
++48=2  n= 191 +42={11: 191}
+     ej: 49:gafas redondas; 57:gafas de sol negras; 58:lazo; 68:pajarita; 81:chorrera; 82:corona de flores nar; 83:hoja para la cabeza; 84:diadema de Pikachu; 85:lazo de Sylveon; 88:gorra del Team Rocke
+
+=== +54 (vivas) ===
+{4: 624, 8: 1256, 0: 1989, 12: 153, 1: 86, 10: 70}
++54=0  n=1989 +46=[(15, 955), (2, 302), (13, 190), (6, 120), (14, 99), (1, 78)] +45={0: 1752, 1: 192, 2: 2, 3: 23, 6: 12, 4: 8}
+     ej: 47:tierra blanca emba; 90:cono de confeti; 93:diploma; 131:Diario anónimo 3; 132:Diario anónimo 4; 134:Diario de un reclu; 135:Diario de un reclu; 136:Diario de un reclu
++54=8  n=1256 +46=[(2, 1092), (1, 164)] +45={1: 754, 0: 178, 2: 84, 3: 154, 6: 16, 4: 70}
+     ej: 42:pared de cuero; 44:lienzo con paisaje; 45:lienzo con retrato; 46:lienzo con bodegón; 48:plancha de andamio; 94:curri de fiesta; 95:kit "choza de hoja; 96:kit "casita de hoj
++54=4  n= 624 +46=[(7, 460), (6, 102), (8, 62)] +45={1: 205, 2: 9, 3: 26, 4: 7, 6: 1, 0: 376}
+     ej: 6:setas de penumbra; 7:algas; 8:tomate; 14:haba; 20:trigo; 21:patata; 22:ensalada básica; 23:ensalada de algas
++54=12 n= 153 +46=[(2, 87), (5, 66)] +45={4: 67, 2: 1, 3: 6, 0: 60, 1: 19}
+     ej: 49:gafas redondas; 57:gafas de sol negra; 58:lazo; 68:pajarita; 81:chorrera; 82:corona de flores n; 83:hoja para la cabez; 84:diadema de Pikachu
++54=1  n=  86 +46=[(7, 86)] +45={1: 25, 0: 56, 2: 2, 3: 2, 4: 1}
+     ej: 50:semillas de flor c; 51:semillas de flor c; 52:semilla de palmera; 53:semilla de arbusto; 55:semillas de tomate; 56:semillas de haba; 59:semillas de trigo; 60:semillas de patata
++54=10 n=  70 +46=[(2, 70)] +45={0: 70}
+     ej: 330:brote de árbol zan; 332:brote de árbol mel; 334:brote de árbol ata; 337:brote de árbol saf; 339:brote de árbol per; 341:brote de árbol ziu; 343:brote de árbol pic; 345:brote de palmera
+
+=== +52 (vivas) ===
+22 valores, 1605 filas no cero
++52=0x0000 n=2573 bits=[] +46=[(15, 955), (7, 398), (1, 240), (6, 211)] +42={1: 1927, 11: 241, 9: 9, 10: 396} ej 42:pared de cuero; 47:tierra blanca em; 49:gafas redondas; 57:gafas de sol neg
++52=0x2000 n=1056 bits=[13] +46=[(2, 1056)] +42={1: 711, 9: 109, 10: 150, 11: 86} ej 44:lienzo con paisa; 45:lienzo con retra; 46:lienzo con bodeg; 48:plancha de andam
++52=0x1000 n= 100 bits=[12] +46=[(7, 56), (2, 34), (6, 10)] +42={1: 86, 10: 9, 11: 5} ej 50:semillas de flor; 51:semillas de flor; 55:semillas de toma; 56:semillas de haba
++52=0x5000 n= 100 bits=[12, 14] +46=[(2, 70), (7, 30)] +42={1: 99, 10: 1} ej 52:semilla de palme; 53:semilla de arbus; 70:semilla meloc; 72:semilla atania
++52=0x3000 n= 100 bits=[12, 13] +46=[(2, 100)] +42={1: 82, 10: 13, 11: 5} ej 282:flores silvestre; 283:flores silvestre; 284:flores silvestre; 285:flores silvestre
++52=0x2200 n=  54 bits=[9, 13] +46=[(2, 54)] +42={1: 40, 10: 10, 11: 4} ej 309:adorno floral; 313:adorno de gemas; 451:puerta oriental; 457:alero de escamas
++52=0x1400 n=  48 bits=[10, 12] +46=[(7, 47), (6, 1)] +42={1: 37, 10: 7, 11: 4} ej 6:setas de penumbr; 7:algas; 8:tomate; 14:haba
++52=0x0800 n=  35 bits=[11] +46=[(2, 18), (7, 16), (18, 1)] +42={1: 31, 10: 2, 11: 2} ej 252:; 253:; 254:; 255:
++52=0x5100 n=  29 bits=[8, 12, 14] +46=[(2, 29)] +42={1: 29} ej 330:brote de árbol z; 332:brote de árbol m; 334:brote de árbol a; 337:brote de árbol s
++52=0x0001 n=  16 bits=[0] +46=[(8, 9), (2, 7)] +42={1: 15, 9: 1} ej 1471:cámara de seguri; 1745:kit de traslado ; 2871:kit de traslado ; 2933:kit "Altar Ascua
++52=0x0400 n=  13 bits=[10] +46=[(7, 13)] +42={1: 6, 10: 7} ej 27:sopa básica; 28:sopa de setas; 29:sopa chispeante; 30:sopa medicinal
++52=0x3100 n=  10 bits=[8, 12, 13] +46=[(2, 10)] +42={1: 7, 10: 3} ej 149:mata de haba mad; 150:mata de tomate m; 152:mata de patata m; 347:brote de tomate
++52=0x9100 n=   9 bits=[8, 12, 15] +46=[(2, 9)] +42={1: 8, 10: 1} ej 331:arbolito zanama; 333:arbolito meloc; 336:arbolito atania; 338:arbolito safre
++52=0x9000 n=   9 bits=[12, 15] +46=[(2, 9)] +42={10: 1, 1: 8} ej 711:manzanito meloso; 879:arbolito zanama; 881:arbolito meloc; 882:arbolito atania
++52=0x4400 n=   5 bits=[10, 14] +46=[(7, 5)] +42={1: 5} ej 77:refresco; 78:café con leche M; 79:té Roserade; 80:salsa picante
++52=0xb100 n=   5 bits=[8, 12, 13, 15] +46=[(2, 5)] +42={1: 4, 10: 1} ej 348:mata de tomate e; 350:mata de haba en ; 352:mata de trigo en; 354:mata de patata e
++52=0xb000 n=   5 bits=[12, 13, 15] +46=[(2, 5)] +42={10: 1, 1: 4} ej 510:mata de sandía e; 807:mata de tomate e; 809:mata de haba en ; 811:mata de patata e
++52=0x2001 n=   4 bits=[0, 13] +46=[(2, 4)] +42={1: 4} ej 93:diploma; 1439:trastos del prof; 1811:mesita de ofrend; 1831:diploma
++52=0x0200 n=   3 bits=[9] +46=[(1, 2), (2, 1)] +42={10: 1, 1: 2} ej 702:zócalo de piedra; 1062:tatami; 1463:vía
++52=0x4000 n=   2 bits=[14] +46=[(8, 2)] +42={1: 2} ej 1898:superzahorí; 3100:zahorí
++52=0x3200 n=   1 bits=[9, 12, 13] +46=[(2, 1)] +42={10: 1} ej 506:hiedra acuática
++52=0x1100 n=   1 bits=[8, 12] +46=[(2, 1)] +42={10: 1} ej 714:brote de manzano

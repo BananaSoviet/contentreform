@@ -1,0 +1,29 @@
+# t_63fc40dc · Fila de objetos `#1097` (IV): los últimos 10 B y la fila gemela de colocación
+
+Dumps en **solo lectura** (3.0.0 `C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs`, 2.0.1a `C:/Proyectos/dev/Switch2/Pokopia_v2.0.1a/...`). Sondas `informes/t_63fc40dc/sondas/sonda01..09` (carga `comun63.py`), salidas `evidencia/sonda01.txt`..`sonda09.txt`, `pk_row_1097_439.txt`.
+
+## Los 10 B sin nombre (8 con nombre de offset + `+25`/`+29` altos)
+
+- **`+40` → `colorVariantId` (`inference`)**: 54 filas, 52 valores 1..53 (falta 48); 10 `nameIndex` de flores con 5 filas de id consecutivo (2..6, 7..11, 12..16, 17..21, 22..26, 27..31, 32..36, 37..41, 43..47, 49..53), 1 con una fila (id 1) y los 3 lingotes con el mismo 42; 0 en las 4.124 filas vivas restantes. Igual 2.0.1a↔3.0.0 1.353/1.353 (`sonda09.txt`, `sonda01.txt`).
+- **`+24`/`+28` (desconocido, sin nombre)**: dos códigos de familia **distintos** (dominios `{34,40,43,185}` y `{34,39,41,42,108}`, solo comparten 34), función de `+30` (pares (24,28): `(0,41)` 1.552, `(0,0)` 1.704, `(34,0)` 397, `(40,0)` 315, `(185,34)` 119, `(0,39)` 60, `(40,41)` 18, `(0,42)` 5, `(0,108)` 5, `(43,0)` 2, `(0,34)` 1); no se derivan de la fila ni hay tabla enum localizada; 1.353/1.353 iguales entre bases (`sonda02.txt`).
+- **`+45` (desconocido)**: 6 valores (0: 2.492 = 1.485 primarias + 1.007 gemelas; 1: 1.195; 3: 211; 4: 153; 6: 29; 2: 98); `+45=4` → `+42=11` 153/153; ninguna primaria de los 914 pares tiene `+45=0` (0/914); los bolsillos de los pares son 1 (705), 3 (111), 4 (71), 6 (26), 2 (1); lift de tokens < 5 (`sonda02`, `sonda04`).
+- **`+48` (desconocido)**: 0 (3.745), 1 (242, en `+42=10` 240/242), 2 (191, en `+42=11` 191/191); el 2 y `+42=11` no existen en 2.0.1a (allí `+60` solo 0/1) (`sonda07.txt`).
+- **`+52`/`+53` (máscara, sin nombre global)**: 22 valores, 1.605 filas; bits usados 0 y 8..15. Lecturas con predicción: bit 10 (66 filas, 65/66 `+46=7`, desc «cóme/sabor/picante» 86 % vs 1 %, lift 59) = comida; bit 9 (58, «conecta/seguidos/encaja» 43 % vs 4 %) = pieza que encaja; bit 12 (417: 86/101 semillas, 208 de `+30=10`, «crece/germina» 41 % vs 5 %) = planta; bit 14 (136, germina/riega 37 % vs 3 %) = semilla; bits 8 (54, todas `+46=2`) y 15 (28, árbol pequeño 71 % vs 1 %, lift 68) = estado de árbol; bit 11 (35, 34 sin nombre ni desc) = filas internas; bit 0 (20: diplomas/medallas/logros) = medalla; bit 13 (1.235, todas `+46=2`) sin lectura. No es pintable (bulba `paint` fat 268/563, base 15 %) (`sonda05`, `sonda08`).
+- **`+54` (desconocido)**: 0: 1.989; 8: 1.256; 4: 624; 12: 153; 1: 86; 10: 70. `=1` → `+30=9` (semillas) 86/86; `=10` → `+46=2` 70/70 (brotes, «tardará»); `=12` = 66 vestibles (`+46=5`) + 87 flores/corales; `=0` en las 955 gemelas de mobiliario; `+54=12` no es pintable (82 no, 71 sin dato, 0 sí); 93,6 % igual entre bases (`sonda05`, `sonda07`, `sonda08`).
+
+## La gemela de colocación (`+38 = 18`): receta medida (914 pares, 1.007 gemelas)
+
+- Mismo `nameIndex` (`+34` idéntico 914/914) y misma familia (`+26` = `11.238 + fila` de la cabeza 820/914; igual al del bolsillo 827/914); `+42 = classCode` del bolsillo 912/914; `+46 = 15` 914/914 (21 en los 52 `set "…"`, gemelas sin bolsillo); `+32 = 9.600` si `+42≠10` y `+45≠6` (900/914; 9.999 en 131 de los 136 sueltos); `+16` = bloque 8.800 (`+16` bolsillo 1xxx) / 8.000 (3xxx) / 8.400 (4xxx..7xxx) / 9.999 (2xxx, 9xxx) → 763/778 = 98,1 % de los derivables; constantes a 0: `+0..+7,+10,+11,+14,+15,+18,+20,+22,+24,+28,+30,+36,+39,+40,+41,+43,+44,+45,+47,+48,+49..+53,+55`; `+8=1`; `+38=18`. Ocupa fila posterior al bolsillo 892/914 (`sonda04`, `sonda05`, `sonda09`).
+- No derivables (2 números de autor): `+12` de la gemela (u16 1..1.064, 955 valores distintos en 1.007, nunca igual al bolsillo; no es el índice de `#45` del bolsillo: 78,6 % vs base 52,8 % con barrido plano) y `+16` en `classCode` 10/9 (136 pares con valor suelto: 971, 983, 2.012…).
+- 38 `nameIndex` con gemela tienen 3 vivas: 16 con **dos** gemelas (p. ej. fila 42 `pared de cuero` → 2305 y 2875); 55 gemelas sin bolsillo vivo (52 `set "…"` + 3).
+- Receta para objeto nuevo: (1) fila de bolsillo con `nameIndex` + `classCode` y `+45≠0` (0/914 casos con `+45=0`); (2) segunda fila con el mismo `nameIndex`, `+38=18`, `+46=15`, `+42` copiado, `+8=1`, `+26=11.238+fila` cabeza, `+32=9.600` (9.999 si `+42=10`), `+16` bloque 8.400/8.000/8.800 y el resto a cero, más un `+12` libre (1..1064) y, en clase 10/9, `+16` de autor. `+38=18` = bolsillo «sin bolsa»: fila de objeto colocado (`sonda09.txt`).
+
+## Recuento de los 56 B y hueco de `add`/`copy`
+
+**14 B `verified`** (+8 +12 +18 +26 +32 +34 +38 +39) + **18 B `inference`** (+16 +20 +22 +30 +36 +40 +41 +42 +43 +44 +46 +47 +51) = **32 B (57,1 %)**; **17 B ceros medidos** (0..7, 10, 11, 14, 15, 25, 29, 49, 50, 55); **7 B sin nombre** (+24 +28 +45 +48 +52 +53 +54). **Hueco acotado, no resuelto**: la estructura de las dos filas está medida (receta), pero quedan 7 B sin nombre (cinco banderas/estados `+45/+48/+52/+53/+54` y dos códigos de familia `+24/+28`) y 3 campos que exigen número de autor (`+12` gemela, `+16` clase 10/9, `+16/+20/+22/+30/+36/+40` de la fila nueva).
+
+## Verificación
+
+- `tests/test_bases.py`: 20 campos de 3.0.0 = 14 B verified + 18 B inference = 32 B de 56; `pkp row 1097 439` muestra `+40 colorVariantId 49` (`evidencia/pk_row_1097_439.txt`).
+- Suite (`evidencia/suite.txt`): `4 failed, 1228 passed, 136 skipped in 103,68 s`; los 4 fallos son ajenos y caen en ficheros de otras tarjetas: `test_check_contenido_juego::test_los_tests_que_viajan_no_contienen_las_semillas` y los dos de `test_check_repo` (señalan rutas de `tests/test_mixtapes_*.py`) + `test_paridad_k_editarea::test_bc6h_con_helper_se_edita_y_relee`; `tests/test_bases.py` verde (16 passed, 1 skipped).
+- Límite: no hay tabla enum ni fuente externa que defina los códigos de `+24/+28/+45/+48/+52/+54`; las lecturas por bit de `+52` son lifts sobre descripción ES, no nombres de bit.
