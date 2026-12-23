@@ -168,12 +168,39 @@ def _base_tables(base) -> dict[int, TableSpec]:
     add(_records(base.aspect_table, 100, 4096, confidence="inference",
                  note="64 + 4096*100 = 409.664 B (medido)"))
 
-    # Tabla de items: unico campo demostrado (`nameIndex`).
+    # Tabla de items: campos demostrados (docs/SPEC-ITEM-ROW.md; 3.0.0 t_59942542).
+    if base.name == "3.0.0":
+        campos_item = (
+            FieldSpec(12, "u16", "variationIndex",
+                      note="indice de fila de #45 (variaciones, 4096x16): 89,2 % de "
+                           "los valores no nulos caen en fila poblada (base 52,8 %) y "
+                           "el barrido de desplazamiento tiene su maximo en +0; "
+                           "informes/t_59942542/evidencia/resumen_verificacion.txt",
+                      confidence="verified"),
+            FieldSpec(26, "u16", "familyHead",
+                      note="= 11238 + fila de la fila cabeza de su familia: barrido de "
+                           "base 11238 -> 3902 filas; 1768 cabezas, 3902/4021 filas "
+                           "apuntan a una (97,0 %); 119 filas en 24 destinos no-cabeza; "
+                           "informes/t_59942542/evidencia/resumen_verificacion.txt",
+                      confidence="verified"),
+            FieldSpec(34, "u16", "nameIndex",
+                      note="id de texto = nameIndex + 3 (docs/SPEC-NAMES.md §6.3); "
+                           "la descripcion es la fila nameIndex del textpool",
+                      confidence="verified"),
+            FieldSpec(39, "u8", "discOrdinal",
+                      note="ordinal de fila de #537: las 58 filas con +39 != 0 caen "
+                           "todas en las 60 filas no nulas de #537 (ordinales 1..74)",
+                      confidence="verified"),
+        )
+    else:
+        campos_item = (
+            FieldSpec(34, "u16", "nameIndex",
+                      note="id de texto = nameIndex + 3 (docs/SPEC-NAMES.md §6.3)",
+                      confidence="verified"),
+        )
     add(_records(
         base.item_table, base.item_stride, base.item_count, version=3,
-        fields=(FieldSpec(34, "u16", "nameIndex",
-                          note="id de texto = nameIndex + 3 (docs/SPEC-NAMES.md §6.3)",
-                          confidence="verified"),),
+        fields=campos_item,
         confidence="inference",
         note=("3.0.0: 64 + 6000*56 = 336.064 B; count=6000 y version=3 en +0/+4; "
               "fila = 2.0.1a #983 sin los 12 B de +44..+55: [0:44] + [56:68]→[44:56]; "

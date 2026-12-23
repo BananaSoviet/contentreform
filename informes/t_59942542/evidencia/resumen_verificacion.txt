@@ -1,0 +1,90 @@
+== A. Geometria de #1097 (3.0.0)
+payload=336064 ; 64 + 6000*56 = 336064
+header[0:8]=7017000003000000  header[8:64] todo cero: True
+count=6000 version=3
+fila 0 (hex): 000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000
+
+== B. Fila vacia
+filas == PLANTILLA (16*0 + 0x270F + 14*0 + 0x270F + 22*0): 1822
+filas con +42==0: 1822 ; equivalencia PLANTILLA <=> +42==0: True
+bytes siempre 0 en las 6000 filas: [0, 1, 2, 3, 4, 5, 6, 7, 10, 11, 14, 15, 25, 29, 49, 50, 55]
+
+== C. nameIndex (+34) y textos
+tabla de nombres ES: count=4000, bloques con texto no vacio=2515
+desc ES: filas=4000, con texto no vacio=1746
+nameIndex: distintos=2555 ; filas con !=0: 4011 ; filas con ==0: 1989 (vacias 1822, vivas 167)
+vivas con nameIndex==0 por clase: [((1, 0), 129), ((10, 0), 27), ((11, 0), 11)]
+nameIndex usados (distintos, !=0): 2554 ; de ellos con nombre con texto en ES: 2495 ; sin texto: 59
+filas con nameIndex!=0 cuyo nameIndex es fila de desc con texto: 3079/4011 = 0.768 (base |dok|/4000 = 0.436)
+filas de desc con texto usadas por algun nameIndex: 1733 de 1746 (esperado por azar 1114.8)
+nameIndex distintos usados: 2554 ; con desc: 1733 ; nombres con texto: 2515
+desc con texto y fila no usada: 13
+
+== D. familyHead (+26) -> base 11238
+barrido de base (base: filas cuyo destino se apunta a si mismo): [(11234, 458), (11235, 402), (11236, 419), (11237, 501), (11238, 3902), (11239, 41), (11240, 9), (11241, 2), (11242, 6)]
+filas con +26!=0: 4021 ; rango de +26: 11244..16037 (todo en 11238..17237: True)
+filas con +26 == 11238 + fila (cabezas): 1768
+filas cuyo destino es una cabeza: 3902 de 4021 (97.0 %)
+familias (destinos distintos): 1792 ; tam: {2: 928, 1: 720, 6: 16, 4: 27, 7: 10, 3: 70, 14: 1, 45: 1, 90: 1, 12: 1, 5: 6, 20: 1, 17: 1, 30: 1, 201: 1, 63: 1, 19: 1, 8: 2, 10: 1, 376: 1, 18: 1}
+destinos no-cabeza: 119 filas en 24 destinos
+
+== E. variationIndex (+12) -> #45
+#45 3.0.0: 4096 filas de 16 B ; pobladas 2163 (0.528)
+#45 identica a #41 de 2.0.1a en filas: 3872 de 4096
++12: distintos=1962 no nulos=3334 max=3351
++12!=0 que cae en #45 poblada: 2974/3334 = 0.892 (base 0.528)
+  desplazamiento -2: 0.829
+  desplazamiento -1: 0.847
+  desplazamiento +0: 0.892
+  desplazamiento +1: 0.851
+  desplazamiento +2: 0.832
+grupos identicos salvo +12: 23 ; filas con +12!=0 en esos grupos: 354 ; en #45 poblada: 331 (0.935)
+familias >1 con todas las filas en +12!=0: 830 ; con valor distinto por fila: 829
+#45 pobladas no referenciadas: 416
+
+== F. discOrdinal (+39) -> #537
+#537: filas=201, no nulas=60, ordinales=1..74
+filas con +39!=0: 58 ; valores distintos=58 ; todos en ord_nn: True
+ord_nn no usados por +39: [50, 51]
++39 valores: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 70, 71, 72, 73, 74]
+filas con +39!=0 que son de +42=1: 43 ; +42=0: 0
+en esas filas, +38 baja=6: True ; +20=[(48, 58)] ; +8=[(500, 58)]
+
+== G. clases (+42,+43)
+[((1, 0), 3017), ((0, 0), 1822), ((10, 0), 591), ((11, 0), 346), ((9, 0), 119), ((1, 1), 70), ((1, 8), 20), ((10, 8), 9), ((10, 1), 5), ((11, 8), 1)]
+
+== H. censo de campos (6000 filas) u16 pares y u8
++0  u16: distintos=   1 min=    0 max=    0 ceros=6000 top=[(0, 6000)]
++2  u16: distintos=   1 min=    0 max=    0 ceros=6000 top=[(0, 6000)]
++4  u16: distintos=   1 min=    0 max=    0 ceros=6000 top=[(0, 6000)]
++6  u16: distintos=   1 min=    0 max=    0 ceros=6000 top=[(0, 6000)]
++8  u16: distintos=  14 min=    0 max= 2000 ceros=1977 top=[(0, 1977), (1, 1396), (100, 746)]
++10 u16: distintos=   1 min=    0 max=    0 ceros=6000 top=[(0, 6000)]
++12 u16: distintos=1962 min=    0 max= 3351 ceros=2666 top=[(0, 2666), (12, 12), (13, 12)]
++14 u16: distintos=   1 min=    0 max=    0 ceros=6000 top=[(0, 6000)]
++16 u16: distintos=2162 min=    0 max= 9999 ceros=   1 top=[(9999, 2032), (8400, 497), (9800, 295)]
++18 u16: distintos=  31 min=    0 max= 2561 ceros=5855 top=[(0, 5855), (50, 5), (51, 5)]
++20 u16: distintos= 283 min=    0 max=  368 ceros=3274 top=[(0, 3274), (18, 1411), (99, 376)]
++22 u16: distintos= 435 min=    0 max= 4869 ceros=5538 top=[(0, 5538), (3814, 6), (1074, 5)]
++24 u16: distintos=   5 min=    0 max=  185 ceros=5149 top=[(0, 5149), (34, 397), (40, 333)]
++26 u16: distintos=1793 min=    0 max=16037 ceros=1979 top=[(0, 1979), (15239, 376), (12930, 201)]
++28 u16: distintos=   6 min=    0 max=  108 ceros=4240 top=[(0, 4240), (41, 1570), (34, 120)]
++30 u16: distintos=  33 min=    0 max=  984 ceros=3520 top=[(0, 3520), (1, 1552), (80, 376)]
++32 u16: distintos=2407 min=    1 max= 9999 ceros=   0 top=[(9999, 2132), (9600, 836), (9900, 202)]
++34 u16: distintos=2555 min=    0 max= 3341 ceros=1989 top=[(0, 1989), (725, 100), (726, 100)]
++36 u16: distintos=  45 min=    0 max= 3095 ceros=5448 top=[(0, 5448), (335, 362), (757, 37)]
++38 u16: distintos=  74 min=    0 max=18950 ceros=1923 top=[(0, 1923), (6, 1069), (18, 1007)]
++40 u16: distintos=  58 min=    0 max= 1280 ceros=5911 top=[(0, 5911), (512, 8), (256, 7)]
++42 u16: distintos=  10 min=    0 max= 2059 ceros=1822 top=[(1, 3017), (0, 1822), (10, 591)]
++44 u16: distintos=  47 min=    0 max= 1577 ceros=4313 top=[(0, 4313), (256, 1036), (768, 198)]
++46 u16: distintos=  28 min=    0 max= 2050 ceros=1824 top=[(0, 1824), (15, 955), (7, 565)]
++48 u16: distintos=   3 min=    0 max=    2 ceros=5567 top=[(0, 5567), (1, 242), (2, 191)]
++50 u16: distintos=   7 min=    0 max= 1536 ceros=5936 top=[(0, 5936), (768, 17), (1024, 11)]
++52 u16: distintos=  22 min=    0 max=45312 ceros=4395 top=[(0, 4395), (8192, 1056), (4096, 100)]
++54 u16: distintos=   6 min=    0 max=   12 ceros=3811 top=[(0, 3811), (8, 1256), (4, 624)]
++42 u8 : distintos=   5 top=[(1, 3107), (0, 1822), (10, 605), (11, 347), (9, 119)]
++43 u8 : distintos=   3 top=[(0, 5895), (1, 75), (8, 30)]
++48 u8 : distintos=   3 top=[(0, 5567), (1, 242), (2, 191)]
++51 u8 : distintos=   7 top=[(0, 5936), (3, 17), (4, 11), (6, 11), (1, 9)]
++54 u8 : distintos=   6 top=[(0, 3811), (8, 1256), (4, 624), (12, 153), (1, 86)]
+byte +39 != 0 en filas: 58 ; byte +39 == 0 en filas: 5942

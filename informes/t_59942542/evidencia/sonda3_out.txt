@@ -1,0 +1,71 @@
+== Textos 3.0.0: cuantas filas de nombres/desc tienen texto (por idioma)
+  jp    nombres: ids con singular no vacio 2515 (count 4000, slots 23994) | desc: filas con texto 1746 (de 4000)
+  en    nombres: ids con singular no vacio 2515 (count 4000, slots 24000) | desc: filas con texto 1746 (de 4000)
+  fr    nombres: ids con singular no vacio 2515 (count 4000, slots 23999) | desc: filas con texto 1746 (de 4000)
+  it    nombres: ids con singular no vacio 2515 (count 4000, slots 23995) | desc: filas con texto 1746 (de 4000)
+  de    nombres: ids con singular no vacio 2515 (count 4000, slots 23999) | desc: filas con texto 1746 (de 4000)
+  es    nombres: ids con singular no vacio 2515 (count 4000, slots 23995) | desc: filas con texto 1746 (de 4000)
+  zh-TW nombres: ids con singular no vacio 2515 (count 4000, slots 24001) | desc: filas con texto 1746 (de 4000)
+  kr    nombres: ids con singular no vacio 2515 (count 4000, slots 23998) | desc: filas con texto 1746 (de 4000)
+  zh-CN nombres: ids con singular no vacio 2515 (count 4000, slots 23998) | desc: filas con texto 1746 (de 4000)
+
+== ES: text ids con nombre: min id 4 max id 3344 (nameIndex min 1 max 3341)
+   desc filas con texto: min 82 max 3339
+
+== filas con nameIndex != 0: 4011 ; con nameIndex == 0: 1989
+   nameIndex en tabla de nombres ES (singular no vacio): 3919 de 4011
+   fuera de nok: 92 ; muestra: [(252, 1386), (253, 1386), (254, 1386), (255, 1386), (256, 1386), (257, 1386), (258, 1386), (259, 1386), (260, 1386), (261, 1386)]
+   desc[fila == nameIndex] con texto: 3079 de 4011
+   desc[fila == nameIndex-4] con texto: 2634 de 4011
+   desc[fila == nameIndex-3] con texto: 2659 de 4011
+   desc[fila == nameIndex-2] con texto: 2700 de 4011
+   desc[fila == nameIndex-1] con texto: 2816 de 4011
+   desc[fila == nameIndex+0] con texto: 3079 de 4011
+   desc[fila == nameIndex+1] con texto: 2741 de 4011
+   desc[fila == nameIndex+2] con texto: 2662 de 4011
+   desc[fila == nameIndex+3] con texto: 2602 de 4011
+   desc[fila == nameIndex+4] con texto: 2527 de 4011
+   |nok|=2515 |dok|=1746 |nameIndex!=0 usados|=2554
+
+== nameIndex==0: vacias 1822 ; vivas 167 ; en total vacias 1822
+   vivas con nameIndex 0: 167 ; su +42: [(1, 129), (10, 27), (11, 11)]
+
+== ¿algún otro u16 se comporta como indice a nombres (v in nok)? tasa de filas (no vacias)
+  +8  dentro de nok:  4023 / 4178 = 0.963  (azar 0.629)
+  +12 dentro de nok:  2888 / 4178 = 0.691  (azar 0.629)
+  +16 dentro de nok:  1216 / 4178 = 0.291  (azar 0.629)
+  +18 dentro de nok:   125 / 4178 = 0.030  (azar 0.629)
+  +20 dentro de nok:  2708 / 4178 = 0.648  (azar 0.629)
+  +22 dentro de nok:   314 / 4178 = 0.075  (azar 0.629)
+  +24 dentro de nok:   851 / 4178 = 0.204  (azar 0.629)
+  +26 dentro de nok:     0 / 4178 = 0.000  (azar 0.629)
+  +28 dentro de nok:  1760 / 4178 = 0.421  (azar 0.629)
+  +30 dentro de nok:  2479 / 4178 = 0.593  (azar 0.629)
+  +32 dentro de nok:   656 / 4178 = 0.157  (azar 0.629)
+  +34 dentro de nok:  3919 / 4178 = 0.938  (azar 0.629)
+  +36 dentro de nok:   123 / 4178 = 0.029  (azar 0.629)
+  +38 dentro de nok:  4030 / 4178 = 0.965  (azar 0.629)
+  +40 dentro de nok:    75 / 4178 = 0.018  (azar 0.629)
+  +42 dentro de nok:  4178 / 4178 = 1.000  (azar 0.629)
+  +44 dentro de nok:  1496 / 4178 = 0.358  (azar 0.629)
+  +46 dentro de nok:  4006 / 4178 = 0.959  (azar 0.629)
+  +48 dentro de nok:   433 / 4178 = 0.104  (azar 0.629)
+  +50 dentro de nok:    48 / 4178 = 0.011  (azar 0.629)
+  +52 dentro de nok:    64 / 4178 = 0.015  (azar 0.629)
+  +54 dentro de nok:  2189 / 4178 = 0.524  (azar 0.629)
+
+== ¿algún campo predice desc ocupada? (fila = v in dok) azar = 0.436
+  +8  valor en dok:   478 / 4178 = 0.114
+  +12 valor en dok:  1381 / 4178 = 0.331
+  +16 valor en dok:   916 / 4178 = 0.219
+  +18 valor en dok:    62 / 4178 = 0.015
+  +20 valor en dok:    45 / 4178 = 0.011
+  +22 valor en dok:   271 / 4178 = 0.065
+  +24 valor en dok:     0 / 4178 = 0.000
+  +26 valor en dok:     0 / 4178 = 0.000
+  +28 valor en dok:     0 / 4178 = 0.000
+  +30 valor en dok:    19 / 4178 = 0.005
+  +32 valor en dok:   403 / 4178 = 0.096
+  +36 valor en dok:   552 / 4178 = 0.132
+  +38 valor en dok:     7 / 4178 = 0.002
+  +40 valor en dok:    14 / 4178 = 0.003

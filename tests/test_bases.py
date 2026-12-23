@@ -121,11 +121,19 @@ def test_get_sirve_la_geometria_de_la_base_activa(nombre, base_restaurada):
     tables.activate(nombre)
     assert bases.active_name() == nombre
     spec_item = tables.get(item)
+    assert spec_item is not None
     spec_text = tables.get(names + 5)  # ES
     assert (spec_item.stride, spec_item.count) == (stride, count)
     assert spec_item.version == 3
-    assert [f.name for f in spec_item.fields] == ["nameIndex"]
-    assert spec_item.fields[0].offset == 34
+    if nombre == "3.0.0":
+        # docs/SPEC-ITEM-ROW.md: campos con nombre verificado (t_59942542)
+        assert [f.name for f in spec_item.fields] == [
+            "variationIndex", "familyHead", "nameIndex", "discOrdinal"]
+        assert [f.offset for f in spec_item.fields] == [12, 26, 34, 39]
+        assert all(f.confidence == "verified" for f in spec_item.fields)
+    else:
+        assert [f.name for f in spec_item.fields] == ["nameIndex"]
+        assert spec_item.fields[0].offset == 34
     assert (spec_text.stride, spec_text.count, spec_text.pool_start) == (32, tcount, pool)
     assert tables.get(bases.by_name(nombre).pieces_table).stride == pz
 
