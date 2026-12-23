@@ -1,0 +1,158 @@
+..............................ss........................sssss........... [  5%]
+.......................................................sss.............. [ 10%]
+...F............F.....F...............ssss.s..........ssss.............. [ 15%]
+...........sssss...........s...................ss....................... [ 21%]
+..................................................ssssssssssssssssssssss [ 26%]
+sss...........s........sss.............................................s [ 31%]
+s.........s....ss.........ss......ssss.................................. [ 36%]
+..........ss.s...............ss......................................... [ 42%]
+........................................................................ [ 47%]
+...............s.....................s.................................. [ 52%]
+........................................................................ [ 57%]
+........................................................ssssssssssssssss [ 63%]
+s............ss......................................s.................. [ 68%]
+...................ss.............................s....s...ssss.......s. [ 73%]
+.....ss.........................Fss..................................... [ 79%]
+.........................................sssss........................ss [ 84%]
+...............ssssss...........................................ssss.... [ 89%]
+.....................ssssss.............ss...........................s.. [ 94%]
+....................s.......s..........................................  [100%]
+================================== FAILURES ===================================
+_____________ test_los_tests_que_viajan_no_contienen_las_semillas _____________
+
+    def test_los_tests_que_viajan_no_contienen_las_semillas():
+        raiz = Path(__file__).resolve().parent.parent / "tests"
+        hallazgos, _leidos = cc.escanear(raiz)
+>       assert hallazgos == []
+E       assert ["test_mixtap...58: 'restos'"] == []
+E         
+E         Left contains one more item: "test_mixtapes_ui.py:258: 'restos'"
+E         Use -v to get more diff
+
+tests\test_check_contenido_juego.py:85: AssertionError
+______________ test_arbol_por_defecto_solo_audita_lo_publicable _______________
+
+capsys = <_pytest.capture.CaptureFixture object at 0x00000274FFEA15D0>
+
+    def test_arbol_por_defecto_solo_audita_lo_publicable(capsys):
+        """El barrido por defecto del repo revisa lo que viaja, y lo dice.
+    
+        La omision del material interno (informes/, tools/, docs con fecha) tiene que
+        ser **contada**: un guard silencioso que deja fuera el 70 % del arbol sin
+        decirlo es peor que uno que falla.
+        """
+        codigo = check_repo.main([])
+        salida = capsys.readouterr().out
+>       assert codigo == 0, salida
+E       AssertionError: FAIL - 9 problema(s):
+E         
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_biblioteca.py:25
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_iconos.py:14
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_iconos.py:15
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_reinstalar.py:98
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_reinstalar.py:188
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_reinstalar.py:192
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:275
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:292
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:354
+E         
+E              1008 fichero(s) internos fuera de alcance (no viajan en la release): informes/ 930, tools/ 57, docs/ 6, (raiz) 5, contentreform.egg-info/ 5, vendor/ 4, fixtures/ 1
+E              para auditar tambien el cuaderno de trabajo: --todo
+E         
+E       assert 1 == 0
+
+tests\test_check_repo.py:186: AssertionError
+__________________ test_el_arbol_publicable_no_tiene_avisos ___________________
+
+capsys = <_pytest.capture.CaptureFixture object at 0x00000274FABD4B10>
+
+    def test_el_arbol_publicable_no_tiene_avisos(capsys):
+        """Los ejemplos del repo usan `expect_sha256`: el arbol limpio no avisa."""
+        codigo = check_repo.main([])
+        salida = capsys.readouterr().out
+>       assert codigo == 0, salida
+E       AssertionError: FAIL - 9 problema(s):
+E         
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_biblioteca.py:25
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_iconos.py:14
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_iconos.py:15
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_reinstalar.py:98
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_reinstalar.py:188
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_reinstalar.py:192
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:275
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:292
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:354
+E         
+E              1008 fichero(s) internos fuera de alcance (no viajan en la release): informes/ 930, tools/ 57, docs/ 6, (raiz) 5, contentreform.egg-info/ 5, vendor/ 4, fixtures/ 1
+E              para auditar tambien el cuaderno de trabajo: --todo
+E         
+E       assert 1 == 0
+
+tests\test_check_repo.py:267: AssertionError
+____________________ test_bc6h_con_helper_se_edita_y_relee ____________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000027484DAD910>
+
+    def test_bc6h_con_helper_se_edita_y_relee(monkeypatch):
+        """BC6H (0x65) con el helper vendorizado: se sustituye el bloque y se relee."""
+        from pokopia import textures_bc6h as bc6h
+        from pokopia.mod import area_edit
+    
+        if os.environ.get(bc6h.ENV):
+            pass
+        elif not bc6h.available():
+            pytest.skip("sin helper BC6H compilado (tools/bc6h_enc/compile.bat)")
+        fmt = g1t.format_of(0x65)
+        assert fmt.code == 0x65
+        # 8x8 con cuatro bloques planos a distintos grises, hechos con el helper.
+        bloques = []
+        for gris in (0, 60, 120, 240):
+            bloque = np.zeros((4, 4, 4), dtype=np.uint8)
+            bloque[..., :3] = gris
+            bloque[..., 3] = 255
+            bloques.append((bloque.astype(np.float32) / 255.0).tobytes())
+        payload = textures.encode_rgba(
+            np.zeros((8, 8, 4), dtype=np.uint8), 8, 8, fmt)  # 4 bloques utiles en GOB
+        assert len(payload) == 512 == g1t.store_size(8, 8, fmt)
+        doc = g1t.parse(_g1t(8, 8, 0x65, payload))
+        assert doc.textures[0].width == 8 and doc.textures[0].height == 8
+        parche = np.zeros((4, 4, 4), dtype=np.uint8)
+        parche[..., 0] = 250
+        parche[..., 1] = 20
+        parche[..., 2] = 20
+        parche[..., 3] = 255
+>       nuevo = area_edit.apply_image_patch(_g1t(8, 8, 0x65, payload), 0,
+                                            _png(parche),
+                                            area_edit.Area(0, 0, 4, 4),
+                                            area_edit.Area(0, 0, 4, 4), "Replace")
+
+tests\test_paridad_k_editarea.py:272: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+pokopia\mod\area_edit.py:594: in apply_image_patch
+    base = textures.decode_rgba(original[:almacen],
+pokopia\textures.py:138: in decode_rgba
+    ic = _ic()
+         ^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    def _ic() -> Any:
+        try:
+            import imagecodecs
+        except ImportError:  # pragma: no cover - depende del entorno
+>           raise TextureBackendMissing(
+                "falta imagecodecs (decodificador BC y PNG): instala el extra de texturas\n"
+                "  uv pip install -e \".[textures]\"") from None
+E           pokopia.textures.TextureBackendMissing: falta imagecodecs (decodificador BC y PNG): instala el extra de texturas
+E             uv pip install -e ".[textures]"
+
+pokopia\textures.py:73: TextureBackendMissing
+=========================== short test summary info ===========================
+FAILED tests/test_check_contenido_juego.py::test_los_tests_que_viajan_no_contienen_las_semillas
+FAILED tests/test_check_repo.py::test_arbol_por_defecto_solo_audita_lo_publicable
+FAILED tests/test_check_repo.py::test_el_arbol_publicable_no_tiene_avisos - A...
+FAILED tests/test_paridad_k_editarea.py::test_bc6h_con_helper_se_edita_y_relee
+4 failed, 1228 passed, 136 skipped in 95.41s (0:01:35)
+interprete : python 3.11.15 | zlib 1.3.2 (compilado 1.3.2)
+declarado  : requires-python >=3.11,<3.12 | zlib 1.3.2
+cwd        : C:\Proyectos\dev\contentreform-kit
+EXIT=1

@@ -1,0 +1,36 @@
+cierran: 22 entradas / 771996 B (round-trip identico en todas)
+  #6214 matrizf32    527360 B  hex:0000803e  roundtrip=True
+  #6215 matrizf32    188416 B  hex:ae47e13d  roundtrip=True
+  #7235 ficha56        1848 B  hex:00000000  roundtrip=True
+  #7236 ficha56        1848 B  hex:00000000  roundtrip=True
+  #7237 ficha56        1848 B  hex:00000000  roundtrip=True
+  #7238 ficha56        1848 B  hex:00000000  roundtrip=True
+  #7239 ficha56        1848 B  hex:00000000  roundtrip=True
+  #7240 ficha56        1848 B  hex:00000000  roundtrip=True
+  #7241 ficha56        1848 B  hex:00000000  roundtrip=True
+  #7242 ficha56        1848 B  hex:00000000  roundtrip=True
+  #7243 ficha56        1848 B  hex:00000000  roundtrip=True
+  #7244 ficha56        1848 B  hex:00000000  roundtrip=True
+  #11355 tabla_ids       448 B  hex:01000000  roundtrip=True
+  #11356 tabla_ids        16 B  hex:00000000  roundtrip=True
+  #11358 tabla_ids      2128 B  hex:01000000  roundtrip=True
+  #12311 tabla_ids      2804 B  hex:00000100  roundtrip=True
+  #12312 tabla_ids      1128 B  hex:00000100  roundtrip=True
+  #12313 tabla_ids      9220 B  hex:17000000  roundtrip=True
+  #12314 tabla_ids     18912 B  hex:0d000000  roundtrip=True
+  #12383 tabla_ids        16 B  hex:00000000  roundtrip=True
+  #12528 tabla_ids      2716 B  hex:11000100  roundtrip=True
+  #12529 tabla_ids       352 B  hex:0d000000  roundtrip=True
+quedan sin lector: 12 entradas / 2103436 B en 11 familias
+barrido 10479 no vacias sin spec: dentro / solape con lector previo / sin lector previo
+  ficha56    dentro=10  solape=0  bytes=18480
+  matrizf32  dentro=2  solape=0  bytes=715776
+  tabla_ids  dentro=10  solape=844  bytes=37740
+  solapes por lector previo: Counter({('tabla_ids', 'registro8'): 839, ('tabla_ids', 'indice6'): 5})
+  sin lector previo (falsos positivos): [] 0
+  solape tabla_ids #11357 2120 B ya leido como indice6
+  solape tabla_ids #11359 2120 B ya leido como indice6
+  solape tabla_ids #11360 2120 B ya leido como indice6
+  solape tabla_ids #11361 2120 B ya leido como indice6
+  solape tabla_ids #12532 1284 B ya leido como indice6
+censo final: con lector 8013 / 588479138 B (98.64 %); sin lector 12 / 2103436 B (0.353 %); records64 2454 / 6013880 B; cuadra=True

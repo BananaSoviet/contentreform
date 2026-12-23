@@ -1,0 +1,24 @@
+residuo 34 -> cierran: 12 entradas / 734256 B
+  #6214 {'bytes': 527360, 'ficha56': None, 'f32': (320, 412)}
+  #6215 {'bytes': 188416, 'ficha56': None, 'f32': (512, 92)}
+  #7235 {'bytes': 1848, 'ficha56': 16, 'f32': None}
+  #7236 {'bytes': 1848, 'ficha56': 1, 'f32': None}
+  #7237 {'bytes': 1848, 'ficha56': 1, 'f32': None}
+  #7238 {'bytes': 1848, 'ficha56': 1, 'f32': None}
+  #7239 {'bytes': 1848, 'ficha56': 1, 'f32': None}
+  #7240 {'bytes': 1848, 'ficha56': 2, 'f32': None}
+  #7241 {'bytes': 1848, 'ficha56': 1, 'f32': None}
+  #7242 {'bytes': 1848, 'ficha56': 8, 'f32': None}
+  #7243 {'bytes': 1848, 'ficha56': 4, 'f32': None}
+  #7244 {'bytes': 1848, 'ficha56': 1, 'f32': None}
+#7235  nz=16 kinds=[2] id_max=78 id_min=4 finite=True rec0_cero=True
+#7236  nz=1 kinds=[1] id_max=1 id_min=1 finite=True rec0_cero=True
+#7237  nz=1 kinds=[1] id_max=1 id_min=1 finite=True rec0_cero=True
+#7238  nz=1 kinds=[9] id_max=1 id_min=1 finite=True rec0_cero=True
+#7239  nz=1 kinds=[9] id_max=1 id_min=1 finite=True rec0_cero=True
+#7240  nz=2 kinds=[2] id_max=76 id_min=1 finite=True rec0_cero=True
+#7241  nz=1 kinds=[2] id_max=3 id_min=3 finite=True rec0_cero=True
+#7242  nz=8 kinds=[2] id_max=50 id_min=1 finite=True rec0_cero=True
+#7243  nz=4 kinds=[2] id_max=21 id_min=7 finite=True rec0_cero=True
+#7244  nz=1 kinds=[9] id_max=1 id_min=1 finite=True rec0_cero=True
+barrido 10479 no vacias: ficha56 fuera=0 [] ; f32 fuera=0 []

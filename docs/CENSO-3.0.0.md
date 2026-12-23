@@ -838,7 +838,7 @@ Lectores nuevos (stdlib, `parse` + `es_*` + `reconstruir`, round-trip idéntico 
 
 Semántica de todos los campos y cadenas: **[NP]** (sin consumidor en el binario ni traza de ejecución). Selectividad (barrido de las 10.479 no vacías sin spec con los cinco lectores): `registro296` 1, `pool9ptr` 1, `pool8ptr` 1, `matriz264` 2, `tabla_offsets` 1.004 = las 1.002 del residuo + **2 `indice6` de 436 B** (`#7847`, `#8012`, ya contadas en la columna con lector), sin doble cuenta; 0 falsos positivos fuera del bucket [P: `informes/t_ae341b70/out/probe-final-out.txt`]. El criterio candidato para los arrays de `f32` sin cabecera («filas de 4 f32 finitos con ≥ 50 % repetidas») da 265 entradas del contenedor (45 en el residuo, 220 ya clasificadas): **descartado**, sin lector.
 
-Lo que sigue sin lector: **34 entradas / 2.875.432 B en 18 familias** (`informes/t_ae341b70/out/residuo-final.csv`):
+Lo que sigue sin lector: **34 entradas / 2.875.432 B en 18 familias** (`informes/t_ae341b70/out/residuo-final.csv`; superado por §6.10: tras `t_3dbf0a2f` quedan 12 / 2.103.436 B):
 
 | familia | n | bytes | qué se ha medido |
 |---|---|---|---|
@@ -850,6 +850,39 @@ Lo que sigue sin lector: **34 entradas / 2.875.432 B en 18 familias** (`informes
 | `hex:0d000000` | 2 | 19.264 | `#12314` 18.912 B + `#12529` 352 B; pares `(u32, u32)` con clave empaquetada; sin cierre |
 | `hex:17000000` (`#12313`) | 1 | 9.220 | pares `(u32, u32)`; sin cierre |
 | 11 familias más ≤ 3.932 B | 13 | 26.348 | `hex:00000100` 2, `hex:50000000`, `hex:05000000`, `hex:70170000`, `hex:10270000`, `hex:11000100`, `hex:01000000` 2, `hex:04000000`, `hex:46000000`, `hex:2d000000`, `hex:0a000000` |
+
+### 6.10 Cierre final del censo de lectura 3.0.0 (23-dic-2026, `t_3dbf0a2f`)
+
+Censo encadenado sobre las **596.596.454 B** no identificadas de §6.3 (10.479 entradas no vacías; records64 va aparte porque no tiene spec por id):
+
+| Escalón | Entradas | Bytes | % de 596.596.454 B | Sello |
+|---|---|---|---|---|
+| con lector tras `t_ae341b70` | 7.991 | 587.707.142 | 98,51 % | [P: §6.9, 2026-12-23] |
+| **lectores nuevos de `t_3dbf0a2f`** | 22 | 771.996 | 0,13 % | [P: `informes/t_3dbf0a2f/out/cierre.json`, 2026-12-23] |
+| **con lector acumulado** | **8.013** | **588.479.138** | **98,64 %** | |
+| **sin lector** | **12** | **2.103.436** | **0,35 %** | |
+| records64 (geometría sin spec) | 2.454 | 6.013.880 | 1,01 % | |
+
+Suma: 588.479.138 + 2.103.436 + 6.013.880 = **596.596.454** (cuadra; 8.013 + 12 + 2.454 = 10.479) [P: `out/cierre.json`, `cuadra: true`].
+
+Lectores nuevos (stdlib, `parse` + `es_*` + `reconstruir`, round-trip idéntico al payload original en 22/22) [P: `informes/t_3dbf0a2f/out/lecturas-3dbf.csv`]:
+
+| Lector (`pokopia/tables/`) | Qué es (geometría medida) | Entradas | Bytes | Test |
+|---|---|---|---|---|
+| `matrizf32.py` | dos formas exactas sin cabecera: 527.360 B = 320 filas × 412 `f32` (`#6214`, 983 valores distintos, −100.000..3.000.000) y 188.416 B = 512 × 92 `f32` (`#6215`, 345 distintos, −10.000..100.000); 0 NaN/inf; 68 y 3 columnas constantes en las filas (12 siempre cero en `#6214`: 198, 199, 202, 203, 206, 207, 210, 211, 214, 215, 236, 315); filas de 4 f32 que se repiten cada 103 y cada 23 filas de 4 (320 = 32.960/103, 512 = 11.776/23); 1.911 y 871 filas de 4 distintas | 2 | 715.776 | `tests/test_matrizf32.py` |
+| `ficha56.py` | 1.848 B = 33 registros de 56 B = `u32 (id \| clase << 16)` + 13 `f32`; registro 0 todo a cero, los no nulos en prefijo contiguo desde k = 1 (36 en los 10 ficheros), clases {1: 2, 2: 31, 9: 3}, ids 1..78 sin repetir dentro de un fichero, `f32` finitos (−4,5..350; 404 ceros de 468 celdas); 10 entradas `#7235`-`#7244` | 10 | 18.480 | `tests/test_ficha56.py` |
+| `tabla_ids.py` | `u16` recuento + `u16` bandera (0 o 1) + recuento × 8 B `(4 u8, u32)` + `u32 0` + L ids estrictamente crecientes + cola de exactamente `max(id)` `u32` (corte único que consume el payload); 6 familias (`hex:01000000`, `hex:00000100`, `hex:00000000`, `hex:0d000000`, `hex:11000100`, `hex:17000000`); recuento 0..23, ids 1..3.116, 3.196 ids y 6.083 `u32` de cola; `#11356` = `#12383` = `u32 0, 0, 1, 1` | 10 | 37.740 | `tests/test_tabla_ids.py` |
+
+Semántica de todos los campos: **[NP]** (sin consumidor en el binario ni traza de ejecución). Selectividad (barrido de las 10.479 no vacías sin spec con los tres lectores): `matrizf32` 2 y `ficha56` 10, todas dentro del residuo; `tabla_ids` 854 = las 10 del residuo + **844 que ya tenían lector por otra forma** (839 `registro8` de 2.032 B, familia `hex:21000000`, y 5 `indice6`: `#11357`, `#11359`, `#11360`, `#11361` de 2.120 B y `#12532` de 1.284 B), sin doble cuenta; 0 coincidencias sin dueño [P: `informes/t_3dbf0a2f/out/cierre-out.txt`].
+
+Lo que sigue sin lector: **12 entradas / 2.103.436 B en 11 familias** (`informes/t_3dbf0a2f/out/residuo12.csv`), con descartes medidos:
+
+| familia | n | bytes | qué se ha medido | por qué no hay lector |
+|---|---|---|---|---|
+| `3SPK1000` (`#6211`) | 1 | 2.050.432 | magic + `u32` = tamaño (2.050.432 = n) + cabecera (20, 10, 0, 1, 116, 24, 0…, 3, 59, 5, 11, 134, 2552, 6, 144, 2, 23, 121, 121); en +0x80 `(41400, 35, 2, 1, 2140, 59, 0xffffffff, hash)`; desde +0xa0, 46 registros de 36 B (`u32`×8 + hash; plantilla `0xffff, 0, 0, 1, 0x7fffffff, 1, 0, 0xffffffff` y variantes con `0x50202, 0x40000000, …`); desde +0xa1b0, 21 registros de 64 B encadenados por `(offset, longitudes)` (cadena 1.648 → 1.952) y en +0xa6f0 otro diseño; 61,8 % ceros; 3.577 cadenas ASCII ≥ 8 en 673 regiones imprimible/NUL ≥ 200 B (máx. 1.039 B) sin tabla de descriptores | sin campo de longitud de sección que recorra los tramos: **geometría no cerrada** |
+| `ascii4:ALGB` (`#12666`, `#12668`) | 2 | 34.888 | `ALGB` + `u32 44` / `u32 5` + `(0, 0, 0)` + `u32 5` / `4` + `1` + `0` + `0x014b0018` (`u16 24, u16 331`) / `63`; a +0xf8 bloques separados por ceros (135 y 20 arranques tras ≥ 24 ceros) de longitud variable (pasos 0x110 ×34, 0xe0 ×30, 0x118 ×25 en `#12666`); 98,0 % y 97,6 % ceros | longitud de bloque variable sin campo que la fije: **no cerrada** |
+| 8 arrays de `i32` (`#12869`, `#12870`, `#12872`-`#12877`) | 8 | 15.140 | `n = len/4` enteros con signo sin cabecera: `#12869` 700 valores −4.000..300.000; `#12870` 755 −20.000..60.000; `#12873` 640 −100..86.400.000; `#12876` 15 valores 1..5.000; sin columnas constantes ni registro uniforme (755, 689 y 15 no son múltiplos de 4) | criterio «vector de `i32`, n = len/4, \|v\| ≤ 100.000, n ≥ 15» da **2.061** entradas de las 10.479 (5 del residuo): **descartado**, sin lector |
+| `hex:05000000` (`#6296`) | 1 | 2.976 | cabecera `u32 (5, 44, 114, 160)` y `u32` sueltos con la cadena creciente 1.024 → 1.184 → 1.504 → 1.952 → 2.976 (= tamaño), pero sin troceo que consuma el payload; 95,1 % ceros | sin cierre |
 
 ## Reproducción y evidencias
 
@@ -894,4 +927,13 @@ Y el cierre del censo (tarjeta `t_ae341b70`, 23-dic-2026; `py "-V:Astral\CPython
 - `probe_final.py` → `out/probe-final-out.txt`, `out/lecturas-ae.csv` (1.007 filas: id, lector, bytes, fam, roundtrip), `out/residuo-final.csv` (18 familias / 34 entradas), `out/censo-final.json` (censo y suma, `cuadra: true`) — 2 s.
 - `probe_residuo.py`, `barrido.py` → `out/residuo-entradas.csv`, `out/residuo-familias.csv` (1.041 / 46 familias de partida), `out/barrido-criterios.json` (selectividad de los 5 lectores sobre las 10.479).
 - `ver.py`, `explora.py`, `probar_formas.py`, `analiza_b.py` → exploración previa de familias (volcados u32/f32, reglas descartadas A/B, 8 excepciones de la regla B).
+- `INFORME.md` (resumen de la tarjeta).
+
+Y el cierre final del censo (tarjeta `t_3dbf0a2f`, 23-dic-2026; `py "C:/Users/eduar/AppData/Roaming/uv/python/cpython-3.11.15-windows-x86_64-none/python.exe" informes/t_3dbf0a2f/<script>.py` desde la raíz del kit, dump 3.0.0 solo lectura):
+
+- `extrae.py` → `out/residuo34.json`, `out/residuo34-out.txt`, `build/t_3dbf0a2f/blobs/*.bin` (los 34 payloads de partida con su md5).
+- `ver.py` → `out/ver-small.txt` (vuelcos hex/`u32`/`f32` de las 34 entradas).
+- `barrido.py` → `out/barrido-cierres.json`, `out/barrido-out.txt` (invariantes de las dos formas que cierran y primera pasada de selectividad).
+- `cierre.py` → `out/cierre-out.txt`, `out/cierre.json` (censo y suma, `cuadra: true`), `out/lecturas-3dbf.csv` (22 filas: id, lector, bytes, fam, roundtrip), `out/residuo12.csv` (12 entradas / 11 familias) — 3 s.
+- `out/descartes-out.txt` — medidas de `ascii4:ALGB`, de los 8 arrays de `i32` y del criterio descartado (2.061 entradas).
 - `INFORME.md` (resumen de la tarjeta).
