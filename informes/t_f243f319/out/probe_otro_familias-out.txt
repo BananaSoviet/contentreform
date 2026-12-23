@@ -1,0 +1,65 @@
+esquemas: {'records64': (2454, 6013880), 'otro': (5254, 73887870), 'textpool': (2684, 40795192), 'g1t': (70, 314713120), 'pares_01000000': (17, 161186392)} elapsed 1.3
+bucket otro: 5254 entradas / 73887870 B / 916 familias
+top 60 familias:
+hex:06000000         n=479  bytes=23436588  flags={1: 455, 0: 24} sizes=[(41668, 26), (26896, 12)] ids=2637..12585 runs=33
+hex:80800100         n=12   bytes=4915224   flags={1: 12} sizes=[(409602, 12)] ids=12603..12641 runs=4
+hex:00000000         n=1132 bytes=3044326   flags={0: 1012, 1: 120} sizes=[(4, 564), (4200, 437)] ids=6734..12872 runs=165
+hex:e8030000         n=138  bytes=2961224   flags={0: 138} sizes=[(20840, 2), (13864, 2)] ids=12670..12854 runs=12
+3SPK1000             n=1    bytes=2050432   flags={1: 1} sizes=[(2050432, 1)] ids=6211..6211 runs=1
+hex:5a000000         n=1    bytes=1869324   flags={1: 1} sizes=[(1869324, 1)] ids=6207..6207 runs=1
+hex:21000000         n=841  bytes=1800940   flags={1: 841} sizes=[(2032, 839), (29912, 1)] ids=10583..11951 runs=48
+hex:33000000         n=457  bytes=1404986   flags={1: 457} sizes=[(3176, 319), (3184, 30)] ids=82..11434 runs=4
+hex:17000000         n=9    bytes=1177746   flags={1: 8, 0: 1} sizes=[(1078244, 1), (2796, 1)] ids=6209..12452 runs=8
+hex:0d000000         n=10   bytes=764614    flags={1: 8, 0: 2} sizes=[(674704, 1), (1816, 1)] ids=6291..12538 runs=10
+hex:0000803e         n=1    bytes=527360    flags={0: 1} sizes=[(527360, 1)] ids=6214..6214 runs=1
+hex:00050100         n=1    bytes=488656    flags={1: 1} sizes=[(488656, 1)] ids=11563..11563 runs=1
+hex:e9030000         n=6    bytes=445928    flags={1: 6} sizes=[(15152, 1), (296360, 1)] ids=1146..1325 runs=5
+hex:09000000         n=21   bytes=431480    flags={1: 10, 0: 11} sizes=[(1224, 4), (266, 2)] ids=6210..12406 runs=19
+hex:ea020100         n=1    bytes=337848    flags={1: 1} sizes=[(337848, 1)] ids=11567..11567 runs=1
+hex:94000000         n=3    bytes=331632    flags={1: 3} sizes=[(14184, 2), (303264, 1)] ids=11157..12518 runs=3
+hex:76000100         n=4    bytes=321156    flags={1: 4} sizes=[(59334, 1), (186624, 1)] ids=11005..12468 runs=4
+hex:06030100         n=1    bytes=310352    flags={1: 1} sizes=[(310352, 1)] ids=11559..11559 runs=1
+hex:25050100         n=1    bytes=301434    flags={1: 1} sizes=[(301434, 1)] ids=12390..12390 runs=1
+hex:41010100         n=1    bytes=284842    flags={1: 1} sizes=[(284842, 1)] ids=11623..11623 runs=1
+hex:03000000         n=76   bytes=280708    flags={1: 15, 0: 61} sizes=[(264, 6), (284, 6)] ids=1605..12512 runs=66
+hex:8b010100         n=1    bytes=279730    flags={1: 1} sizes=[(279730, 1)] ids=11564..11564 runs=1
+hex:4b000000         n=6    bytes=272390    flags={1: 6} sizes=[(29540, 1), (2552, 1)] ids=10605..11587 runs=6
+hex:04000000         n=51   bytes=247532    flags={0: 42, 1: 9} sizes=[(392, 4), (376, 3)] ids=7518..12873 runs=48
+hex:e0000000         n=2    bytes=244138    flags={1: 2} sizes=[(113044, 1), (131094, 1)] ids=11602..11642 runs=2
+hex:ad020100         n=1    bytes=235582    flags={1: 1} sizes=[(235582, 1)] ids=11558..11558 runs=1
+hex:74000100         n=2    bytes=233946    flags={1: 2} sizes=[(123894, 1), (110052, 1)] ids=11638..12205 runs=2
+hex:99000100         n=4    bytes=231686    flags={1: 4} sizes=[(37730, 1), (114756, 1)] ids=10794..12309 runs=4
+hex:4d050100         n=1    bytes=225930    flags={1: 1} sizes=[(225930, 1)] ids=10814..10814 runs=1
+hex:40010100         n=1    bytes=224640    flags={1: 1} sizes=[(224640, 1)] ids=11568..11568 runs=1
+hex:87000000         n=2    bytes=218978    flags={1: 2} sizes=[(51356, 1), (167622, 1)] ids=10997..11593 runs=2
+hex:01000100         n=6    bytes=212098    flags={1: 6} sizes=[(146, 1), (10580, 1)] ids=10581..11561 runs=5
+hex:ad000100         n=1    bytes=209878    flags={1: 1} sizes=[(209878, 1)] ids=11562..11562 runs=1
+hex:6d000100         n=1    bytes=205626    flags={1: 1} sizes=[(205626, 1)] ids=11565..11565 runs=1
+hex:12000000         n=2    bytes=191322    flags={0: 1, 1: 1} sizes=[(2008, 1), (189314, 1)] ids=7774..11584 runs=2
+hex:ca020100         n=1    bytes=191018    flags={1: 1} sizes=[(191018, 1)] ids=11195..11195 runs=1
+hex:ae47e13d         n=1    bytes=188416    flags={0: 1} sizes=[(188416, 1)] ids=6215..6215 runs=1
+hex:330a0100         n=1    bytes=185824    flags={1: 1} sizes=[(185824, 1)] ids=11460..11460 runs=1
+hex:0b000000         n=18   bytes=185698    flags={1: 5, 0: 13} sizes=[(1512, 7), (128, 1)] ids=567..12404 runs=16
+hex:7c040000         n=1    bytes=184900    flags={1: 1} sizes=[(184900, 1)] ids=11019..11019 runs=1
+hex:d8000100         n=2    bytes=184366    flags={1: 2} sizes=[(140830, 1), (43536, 1)] ids=10588..10796 runs=2
+hex:a0000100         n=2    bytes=184260    flags={1: 2} sizes=[(71406, 1), (112854, 1)] ids=10586..12204 runs=2
+hex:02000000         n=116  bytes=181642    flags={1: 11, 0: 105} sizes=[(160, 20), (148, 14)] ids=6294..12600 runs=85
+_DVS1000             n=1    bytes=181636    flags={0: 1} sizes=[(181636, 1)] ids=6213..6213 runs=1
+hex:da000100         n=1    bytes=176986    flags={1: 1} sizes=[(176986, 1)] ids=11560..11560 runs=1
+hex:4d000100         n=3    bytes=172848    flags={1: 3} sizes=[(48242, 1), (69418, 1)] ids=11365..11597 runs=3
+hex:f5010000         n=9    bytes=172728    flags={1: 9} sizes=[(17720, 1), (19168, 1)] ids=4797..4805 runs=1
+hex:6c030100         n=1    bytes=170976    flags={1: 1} sizes=[(170976, 1)] ids=11165..11165 runs=1
+hex:c8010000         n=1    bytes=165416    flags={1: 1} sizes=[(165416, 1)] ids=11579..11579 runs=1
+hex:24000100         n=7    bytes=165366    flags={1: 7} sizes=[(1934, 2), (11952, 1)] ids=10797..12432 runs=6
+hex:75010100         n=1    bytes=163302    flags={1: 1} sizes=[(163302, 1)] ids=12206..12206 runs=1
+hex:28000100         n=2    bytes=162678    flags={1: 2} sizes=[(115132, 1), (47546, 1)] ids=11187..11573 runs=2
+hex:5e060000         n=1    bytes=162152    flags={1: 1} sizes=[(162152, 1)] ids=11630..11630 runs=1
+hex:48000100         n=2    bytes=158714    flags={1: 2} sizes=[(47114, 1), (111600, 1)] ids=10596..11598 runs=2
+hex:d0000000         n=1    bytes=154116    flags={1: 1} sizes=[(154116, 1)] ids=11580..11580 runs=1
+hex:a3060100         n=1    bytes=153838    flags={1: 1} sizes=[(153838, 1)] ids=11633..11633 runs=1
+hex:f8010100         n=1    bytes=152702    flags={1: 1} sizes=[(152702, 1)] ids=12207..12207 runs=1
+hex:07000100         n=5    bytes=148160    flags={1: 5} sizes=[(17040, 1), (91212, 1)] ids=10969..11574 runs=5
+hex:e6030000         n=1    bytes=147438    flags={1: 1} sizes=[(147438, 1)] ids=11600..11600 runs=1
+hex:25050000         n=1    bytes=146700    flags={1: 1} sizes=[(146700, 1)] ids=11603..11603 runs=1
+familias con 1 entrada: 630 / 20899831 B
+elapsed 3.1

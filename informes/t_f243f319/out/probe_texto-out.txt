@@ -1,0 +1,37 @@
+bucket otro: 5254 | con esquema texto: 293 | bytes: 1193048 | familias: 36 | elapsed 1.5
+hex:f5010000   n=9    bytes=172728    formas={(12, 2, 2): 9} cola_max=7 novac=4709
+hex:00080000   n=4    bytes=133608    formas={(24, 1, 3): 1, (4, 1, 0): 3} cola_max=7 novac=1504
+hex:b80b0000   n=1    bytes=123928    formas={(12, 2, 3): 1} cola_max=3 novac=3380
+hex:91010000   n=27   bytes=99360     formas={(8, 1, 2): 27} cola_max=7 novac=0
+hex:09010000   n=9    bytes=91224     formas={(32, 6, 2): 9} cola_max=2 novac=0
+hex:e9030000   n=4    bytes=83840     formas={(8, 1, 0): 3, (24, 4, 0): 1} cola_max=7 novac=2024
+hex:2c010000   n=11   bytes=69064     formas={(8, 1, 0): 10, (4, 1, 0): 1} cola_max=6 novac=1484
+hex:65000000   n=47   bytes=64160     formas={(8, 2, 0): 2, (28, 5, 0): 2, (8, 1, 0): 43} cola_max=7 novac=1630
+hex:00100000   n=1    bytes=60088     formas={(4, 1, 0): 1} cola_max=5 novac=1703
+hex:00040000   n=2    bytes=52256     formas={(8, 1, 3): 1, (12, 2, 3): 1} cola_max=4 novac=1394
+hex:02020000   n=9    bytes=42264     formas={(8, 1, 2): 9} cola_max=6 novac=0
+hex:80000000   n=9    bytes=35656     formas={(12, 2, 2): 9} cola_max=6 novac=1071
+hex:c9000000   n=10   bytes=20704     formas={(8, 1, 3): 1, (8, 1, 2): 9} cola_max=7 novac=52
+hex:d4070000   n=1    bytes=19800     formas={(4, 1, 0): 1} cola_max=2 novac=2004
+hex:a1000000   n=9    bytes=13680     formas={(8, 1, 2): 9} cola_max=7 novac=0
+hex:9f000000   n=9    bytes=13464     formas={(8, 1, 2): 9} cola_max=1 novac=0
+hex:84030000   n=1    bytes=12560     formas={(8, 1, 3): 1} cola_max=7 novac=512
+hex:8e000000   n=9    bytes=12096     formas={(8, 1, 2): 9} cola_max=2 novac=0
+hex:7e000000   n=9    bytes=10800     formas={(8, 1, 2): 9} cola_max=2 novac=0
+hex:33000000   n=19   bytes=10520     formas={(8, 1, 0): 10, (8, 1, 2): 9} cola_max=6 novac=13
+hex:1f000000   n=29   bytes=7992      formas={(4, 1, 0): 29} cola_max=7 novac=483
+hex:5b000000   n=9    bytes=7992      formas={(8, 1, 2): 9} cola_max=5 novac=0
+hex:64000000   n=1    bytes=5952      formas={(16, 1, 0): 1} cola_max=3 novac=100
+hex:0a000000   n=6    bytes=5800      formas={(8, 1, 0): 6} cola_max=7 novac=60
+hex:00020000   n=2    bytes=5344      formas={(4, 1, 0): 2} cola_max=7 novac=8
+hex:20000000   n=13   bytes=4856      formas={(4, 1, 0): 10, (8, 2, 0): 2, (8, 1, 0): 1} cola_max=6 novac=156
+hex:2d010000   n=1    bytes=4424      formas={(4, 1, 0): 1} cola_max=3 novac=54
+hex:10000000   n=7    bytes=2488      formas={(12, 2, 2): 7} cola_max=6 novac=26
+hex:6f000000   n=1    bytes=2096      formas={(4, 1, 0): 1} cola_max=3 novac=77
+hex:fa000000   n=1    bytes=1328      formas={(4, 1, 0): 1} cola_max=5 novac=1
+hex:07000000   n=9    bytes=1152      formas={(8, 1, 2): 9} cola_max=1 novac=0
+hex:06000000   n=9    bytes=1080      formas={(8, 1, 2): 9} cola_max=2 novac=0
+hex:0e000000   n=2    bytes=344       formas={(4, 1, 0): 2} cola_max=2 novac=26
+hex:15000000   n=1    bytes=176       formas={(4, 1, 0): 1} cola_max=7 novac=0
+hex:0b000000   n=1    bytes=128       formas={(4, 1, 0): 1} cola_max=0 novac=1
+hex:03000000   n=1    bytes=96        formas={(4, 1, 0): 1} cola_max=5 novac=3
