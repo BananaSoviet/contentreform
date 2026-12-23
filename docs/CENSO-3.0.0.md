@@ -750,10 +750,14 @@ La familia `hex:01000000` (678 entradas / 161.325.742 B) son cuatro cosas distin
 - **Semántica de `b`: [NP].** Descartado por intersección 0: `kt_hash` de los 2.043 nombres del catálogo; los 79.710 `name_hash` y 25 `type_ktid` de los `.fdata` de 2.0.1a; los 190 `type_hash`, 21 hashes de par, 294.939 `id` y 198.966 valores del mayor `kidsobjdb` [P: verificar_descartes.py, 2026-12-23]; `kt_hash`/crc32/fnv1a/djb2/sdbm de las 713.009 cadenas candidatas de textpool (kt_hash: 2 aciertos, en dos cadenas largas de diálogo, sin corroboración) y `kt_hash`/crc32 de las 165.766 cadenas únicas de los `exefs` [P: sonda4b.py/sonda9.py, 2026-12-23]; u32 alineados de las tablas `#40/#41/#42/#44/#983/#4650/#4646/#4645/#4653/#4636` (0) [P: sonda14.py, 2026-12-23]. Los 1.408 `b` distintos tienen aspecto de hash (uniforme mod 2..255 y en nibbles) pero ninguna función probada sobre las cadenas del dump los reproduce.
 - **Semántica de `a`: [NP].** No es un offset de fichero identificado. `a` es creciente con deltas 1 o 2 dominantes (`#12878`: 2→1.266.449, 1→499.524, 4→34.883, …), con islas exactamente periódicas (p. ej. `#12878` idx 0..22029 = 1.049 repeticiones de un motivo de 21 pares con salto 373; 43 islas P=21 cubren el 6,0 %) y bloques alineados de 160 posiciones con ocupación exacta de 80 (8.222 bloques) o 100 (7.455). Nada medido lo liga a una tabla conocida del kit.
 - **Lo que NO son (medido):** los **1.408** valores `b` distintos de las 17 tablas no coinciden con ninguno de los 85.189 `name_hash` ni de los 25 `type_ktid` de los 31 `.fdata` (0 y 0) [P: verify_pares2.py, 2026-12-19]. Tampoco son textpool (`es_tabla` falla por `version≠2`) ni records64 (sin cabecera de 64 B). Semántica de `a` y `b`: **[NP]**; queda por probar un consumidor en el binario que lea estas 17 entradas o una traza de ejecución.
+- **Descartes de la segunda pasada (23-dic-2026, `informes/t_c2b8865b/`):** `b` no es constante en el binario nativo (`pkp.exe`: 53 posiciones, todas dentro de codificación x86-64 — `41 c1 ef 1f` = `shr r15d,31` para `0x85451fef`, `0f 85 …` = `jne` para `0x9e9c850f`; `exefs/main`: `0x3f4f9`×167 y `0x885401c0`×1) [P: sonda_s.txt]; `b` no es la columna de flags de las 2.693 textpool de 3.0.0 (87 valores en 0..2.964, intersección 0) [P: sonda_v.txt]; `b` ≠ `crc32`/`fnv1a`/`fmix32` de `a` ni `b = K·a+C` (0/N en #12881, #12880 y #12878) [P: sonda_v.txt]; `kt_hash` verificado contra los 8.308 pares nombre→hash de `kidstypeinfodb.yml` (LocalName 1.758/2.000, FullName 241/242) [P: sonda_v.txt]; ninguna entrada del contenedor referencia los ids 12878..12894 (los 173 cruces con u32 son valores sueltos; `#568` es una lista descendente de enteros) [P: sonda_v.txt]; el conjunto de `a` es periódico a escala 8 (#12878, autocorrelación 0,946 en p=8) y 52 (#12880, 0,985), con el patrón de `b` de #12880 a periodo 234 [P: sonda_x.txt/sonda_u.txt]. Sigue **[NP]**: el consumidor en el binario (traza `[diag] trace_sites`/`[hle] trace`) es lo que falta.
 
 ### 6.6 Las familias grandes del bucket «otro» (sin lector)
 
 5.254 entradas / 73.887.870 B, de los que 6 entradas / 3.831.492 B son paquetes g1s y 3 entradas / 9.204 B modelos g1m (con lector, §6.3); quedan **5.245 entradas / 70.047.174 B** repartidas en 916 familias (809 de ellas solo con entradas de este bucket) [P: probe_esquemas.py/probe_crosstab.py, 2026-12-19]. Lo medido de las mayores:
+
+> **Estado actualizado (23-dic-2026):** las tarjetas de lectores `t_f243f319` (1.721 entradas / 34.352.868 B nuevos) y `t_540631d4` (2.483 / 31.837.822 B) leen **4.204 entradas / 66.190.690 B** de esas 5.245 / 70.047.174 B; **sin lector quedan 1.041 entradas / 3.856.484 B**, en 46 familias. Tabla por lector, selectividad y suma en **§6.8**. La tabla de abajo es la foto del 19-dic-2026 (antes de esos lectores).
+
 
 | Familia | n | Bytes | Estructura medida (solo lo comprobado) | Sello |
 |---|---|---|---|---|
@@ -779,6 +783,34 @@ Cruce por sha256 entre las 70 entradas `GT1G` del contenedor y los 31 `.fdata` d
 | Huellas compartidas con una sola textura (`n_tex = 1`) | 2 de 5: `0x0b` 1×1 → 25 entradas del contenedor y 10 de `.fdata`; `0x0d` 1×1 → 2 y 251. Son justo las 27 entradas de 568 B del contenedor (rellenos 1×1); ninguna otra | [P: probe_cruce_fdata.py, 2026-12-19] |
 
 Conclusión medida: las 70 entradas `GT1G` del contenedor son una **capa de texturas aparte**, no copias de los g1t de los `.fdata` (no comparten ningún fichero ni ninguna textura de contenido; solo coinciden los rellenos 1×1). **No se ha demostrado** con qué los referencia el juego ni que sean «capa UI»: **[NP]** (haría falta ejecución o un consumidor en el binario; no se ha hecho aquí). Lo mismo para la semántica de las 17 tablas de pares y de las familias de §6.6: **[NP]**.
+
+### 6.8 Resto sin lector tras los lectores del bucket «otro» (23-dic-2026)
+
+Censo encadenado sobre las **596.596.454 B** no identificadas de §6.3 (10.479 entradas no vacías; records64 va aparte porque no tiene spec por id):
+
+| Escalón | Entradas | Bytes | % de 596.596.454 B | Sello |
+|---|---|---|---|---|
+| con lector tras `t_f243f319` | 4.501 | 554.888.268 | 93,01 % | [P: informes/t_f243f319/INFORME.md, 2026-12-23] |
+| **lectores nuevos de `t_540631d4`** | 2.483 | 31.837.822 | 5,34 % | [P: informes/t_540631d4/out/censo-final.json, 2026-12-23] |
+| **con lector acumulado** | **6.984** | **586.726.090** | **98,35 %** | |
+| **sin lector** | **1.041** | **3.856.484** | **0,65 %** | |
+| records64 (geometría sin spec) | 2.454 | 6.013.880 | 1,01 % | |
+
+Suma: 586.726.090 + 3.856.484 + 6.013.880 = **596.596.454** (cuadra). En la transcripción del audit (10.475 / 596.419.214, que resta los 4 ids con spec de §6.3): 6.984 + 1.041 + 2.450 = 10.475.
+
+Lectores nuevos (stdlib, `parse` + `es_*` + `reconstruir`, round-trip idéntico al payload original en 2.483/2.483):
+
+| Lector (`pokopia/tables/`) | Qué es (geometría medida) | Entradas | Bytes | Test |
+|---|---|---|---|---|
+| `indice6.py` | `u32` cabecera `(ver<<16)\|c1`; `c1` filas de 10 B `(u8,u8,u16,u32,u16)`; índice de `k` `u32` estrictamente crecientes que acaba en `M`; `M` filas de 6 B `(u16,u16,u16)`; `n = 4 + 10·c1 + 4·k + 6·M`; c1 0..2.611, k 2..10.001, M 1..75.212; 367 familias (292 de la clase `0x0001xxxx`) | 800 | 28.410.202 | `tests/test_indice6.py` |
+| `tabla33.py` | 64 B (`u32 51` + 60 ceros) + 510 `u32` (1.072..2.080; `arr[0] = 2.040` en 437/437, `arr[-1]` = tamaño del pool en 329/437) + pool de cadenas UTF-8 tras NUL hasta el byte final exacto (510..517 cadenas por fichero; 223.865 en total, 38 distintas) | 437 | 1.392.024 | `tests/test_tabla33.py` |
+| `registro14.py` | 4.200 B = 300 filas de 7 `i16` con signo; 96,3 % ceros; col0 0..569, cols 1-6 −259..460; criterio `max\|i16\| ≤ 600` | 437 | 1.835.400 | `tests/test_registro14.py` |
+| `ficha9.py` | cabecera 9 B (`c = u16@+7`, bytes +4/+6/+8 a cero) + `c` filas de 8 B `(4 u8, u32)` con la `u32` creciente en 0..99; `n = 9 + 8·c`; c 0..45 (457 ficheros con c = 0) | 808 | 18.560 | `tests/test_ficha9.py` |
+| `dvs1000.py` | `_DVS1000` + `u32 n` + `u32 0` + `n` registros de 20 B `(4 f32, u32)`; `#6213`, n = 9.081; f0..f2 ∈ [−1, 1], f3 ∈ [3,1; 10,8] | 1 | 181.636 | `tests/test_dvs1000.py` |
+
+Semántica de todos los campos: **[NP]** (sin consumidor en el binario ni traza de ejecución). Selectividad (barrido de las 10.479 no vacías sin spec con los cinco lectores): `tabla33` 437, `registro14` 437, `ficha9` 808, `dvs1000` 1 — todas dentro del resto; `indice6` 855 = las 800 del resto + **55 `records64` de 88 B** (c1 = 6, k = 3, M = 2), ya contadas en la columna records64, sin doble cuenta [P: `informes/t_540631d4/out/probe_final-out.txt`, 2026-12-23]. El criterio candidato para los arrays de float32 («filas de 4 f32 con ≥ 50 % repetidas») da 623 entradas, 619 de ellas records64: descartado, sin lector.
+
+Lo que sigue sin lector: **1.041 entradas / 3.856.484 B en 46 familias** (detalle en `informes/t_540631d4/out/residuo-familias.csv`): `3SPK1000` 1 / 2.050.432 B (`#6211`, magic + `u32` tamaño + `u32` (20, 10, 0, 1, 116, 24, 0, …), 61,8 % ceros, 3.716 cadenas ASCII ≥ 6 con nombres de constantes de cbuffer → paquete tipo efecto/shader del bloque de assets 6179–6293), `#6214` 1 / 527.360 B y `#6215` 1 / 188.416 B (arrays de f32 sin cabecera; filas de 4 dominantes), `hex:e9030000` 2 / 362.088 B, `hex:b1040000` 1 / 144.240 B, `hex:01010000` 2 / 135.824 B, `hex:34010000` 1 / 46.336 B, `ascii4:ALGB` 2 / 34.888 B (`ALGB` + `u32 44` + 51×10 `u32`), `hex:bb000000` 1 / 23.176 B, `hex:05000000` 37 / 22.440 B, `hex:0d000000` 4 / 22.420 B, `hex:00000000` 577 / 21.760 B (564 son el literal `00 00 00 00` de 4 B) y 35 familias más de ≤ 20.380 B (415 / 299.524 B) [P: `informes/t_540631d4/probe_final.py`, 2026-12-23].
 
 ## Reproducción y evidencias
 
@@ -811,3 +843,9 @@ Y la lectura de las 17 tablas de pares (tarjeta `t_20810de1`, 23-dic-2026; `pyth
 - `verificar_descartes.py` → `verificar_descartes.txt` (intersección de los 1.408 `b` contra catálogo, `.fdata` y `kidsobjdb`).
 - `sonda1.py`–`sonda15.py` y `sonda1.txt`, `sonda11.txt`, `sonda15.txt` (exploración de estructura: formas A–D, islas periódicas, bloques de 160, hashes descartados, mapas 2.0.1a→3.0.0).
 - `INFORME.md` (resumen de la tarjeta).
+
+Y los lectores del resto sin lector (tarjeta `t_540631d4`, 23-dic-2026; `py "-V:Astral\CPython3.11.15" informes/t_540631d4/<script>.py` desde la raíz del kit, dump 3.0.0 solo lectura):
+
+- `probe_final.py` → `out/probe_final-out.txt`, `out/lecturas-nuevas.csv` (2.483 filas: id, lector, bytes, cat, fam, roundtrip), `out/residuo-familias.csv` (46 familias), `out/estadisticas.json` (magnitudes de campo por lector), `out/censo-final.json` (censo y suma, `cuadra: true`) — 31 s.
+- `sonda_*.py` y `probe_resto.py` → exploración previa de las familias (`out/resto-entradas.csv`, `out/resto-familias.json`, `out/resto-categorias.json`, `out/lectores-resueltos.json`, `out/modelo0001-*.json`).
+- `INFORME.md` (resumen de la tarjeta: tabla por lector, selectividad, lo que sigue sin lector).

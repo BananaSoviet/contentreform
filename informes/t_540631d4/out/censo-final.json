@@ -1,0 +1,39 @@
+{
+ "antes": {
+  "con_lector": [
+   4501,
+   554888268
+  ],
+  "sin_lector": [
+   3524,
+   35694306
+  ],
+  "records64": [
+   2454,
+   6013880
+  ]
+ },
+ "nuevo": {
+  "entradas": 2483,
+  "bytes": 31837822
+ },
+ "despues": {
+  "con_lector": [
+   6984,
+   586726090
+  ],
+  "sin_lector": [
+   1041,
+   3856484
+  ],
+  "records64": [
+   2454,
+   6013880
+  ]
+ },
+ "denominador": 596596454,
+ "pct_con_lector": 98.3456,
+ "pct_sin_lector": 0.6464,
+ "pct_nuevo": 5.3366,
+ "cuadra": true
+}
