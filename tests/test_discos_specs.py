@@ -28,6 +28,22 @@ def test_537_listas_abc_verificadas_y_cola_sin_nombre():
     assert s.source == "docs/SPEC-DISCOS.md §1"
 
 
+def test_23_semantica_audio_verified_y_bytes_flags():
+    s = registry.get(23, "3.0.0")
+    assert s is not None
+    assert (s.header, s.stride, s.count, s.version) == (64, 12, 1001, 2)
+    assert [f.name for f in s.fields] == [
+        "cue_id", "duracion_s", "bucle_s",
+        "flags_b0", "flags_b1", "flags_b2", "flags_b3"]
+    assert [f.offset for f in s.fields] == [0, 4, 6, 8, 9, 10, 11]
+    assert [f.type for f in s.fields] == [
+        "u32", "u16", "u16", "u8", "u8", "u8", "u8"]
+    assert [f.confidence for f in s.fields] == [
+        "verified", "verified", "verified",
+        "unknown", "verified", "unknown", "verified"]
+    assert s.source == "docs/SPEC-DISCOS.md §1"
+
+
 def test_69_item_verified_a_e_unknown_y_grupo_inference():
     s = registry.get(69, "3.0.0")
     assert s is not None

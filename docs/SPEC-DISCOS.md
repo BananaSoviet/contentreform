@@ -5,7 +5,9 @@ está demostrado se marca como **desconocido** y el kit no le da nombre.
 
 Evidencia literal: `informes/t_25630c7e/evidencia/sonda01.txt` …
 `sonda06_binario.txt` (sondas en `informes/t_25630c7e/sondas/`, carga común
-`comun.py`). Informe de la tarjeta: `informes/t_25630c7e/INFORME.md`.
+`comun.py`). Informe de la tarjeta: `informes/t_25630c7e/INFORME.md`. La
+semántica de `#23` se midió después: `informes/t_40a5708d/evidencia/sonda01.txt`
+… `sonda04.txt` e `informes/t_40a5708d/INFORME.md`.
 Antecedentes: H0 (`informes/t_edf6ef56/INFORME.md`) midió la cadena
 `#1097 → #537 → #23` y dogfoodeó un disco H0 en juego; el informe externo H3
 (copia en `informes/t_25630c7e/fuentes/t_c4abc095_INFORME_3.md`, §2 y §3)
@@ -79,15 +81,59 @@ La fila `#537` y su cola de 2.0.1a son la prueba geométrica de que los `u16`
 son filas de `#23`: todos los valores caen en el bloque de cues de disco
 (300..618) y H0 reprodujo una pista puesta en `#23` apuntada desde ahí.
 
-### `#23` — fila de cue (apoyo)
+### `#23` — fila de cue
 
-Fila de 12 B: `cue_id u32@0` (stream del banco o del `.srst`),
-`duracion_s u16@4`, `bucle_s u16@6`, `flags u32@8` [H0, `t_edf6ef56` §2.3].
-En 3.0.0 los discos usan las filas 300..618 (318 usadas por discos + la 594 que
-usa el no-disco 51); 428 filas tienen `cue_id != 0` [P: `sonda05.txt`].
-Confianza de los cuatro campos: **inference** (procedencia de los valores y
-reproducción H0; la semántica exacta de los bits de `flags` sigue inferida).
-**12 de 12 B (100 %) con nombre.**
+Fila de 12 B: `cue_id u32@0`, `duracion_s u16@4`, `bucle_s u16@6` y 4 bytes
+`flags` en +8..+11. Evidencia: `informes/t_40a5708d/evidencia/sonda01.txt` …
+`sonda04.txt` (sondas en `informes/t_40a5708d/sondas/`), cruce de cada
+`cue_id` con los `sound_id` de los `.srst` de `data/*.file` y de los `.srsa`
+de `0x05d525ae.fdata`, y con los nombres de stream que esos bancos descifran
+(`pokopia.snd`).
+
+| off | tipo | nombre | confianza | medida |
+|---|---|---|---|---|
+| +0 | `u32` | `cue_id` | **verified** | `sound_id` del stream: de las 428 filas con `cue_id != 0`, 349 (349 ids distintos) son `sound_id` de un `.srst` y de su `.srsa` gemelo; las 79 filas / 22 ids restantes no aparecen en los 6 pares de bancos barridos. 573 filas con `cue_id = 0` = fila sin cue |
+| +4 | `u16` | `duracion_s` | **verified** | duración entera de la pista en segundos: `round(num_samples/hz)` en 211 de las 318 filas con `dur > 0`, `floor` 70, `ceil` 5; 32 filas traen otro valor (metadato viejo o cruzado, lista abajo); 0 = sin declarar (31 filas con stream) |
+| +6 | `u16` | `bucle_s` | **verified** | segundo entero en que arranca el bucle: `round(loop_start/hz)` en 293 de 318, `floor` 7, `ceil` 5, 13 en otro valor (12 de los discos 71/72 cruzados y la fila 540); 0 = bucle desde el principio (`loop_start/hz < 0,5`, 39 filas) o sin declarar (31 con `dur = 0`) |
+| +8 | `u8` | `flags_b0` | **unknown** | 0 en las 349 filas con stream y en las 320 referenciadas; solo en las 79 filas sin stream corre 1..77 correlativo |
+| +9 | `u8` | `flags_b1` | **verified** | familia de banco: `0x01` → `0x0b5db05b`/`0x272c6efb`; `0x0A` → `0x9d464c3c`/`0xf71746ba`; `0x0B` → `0x25768c1b`/`0x20672b3b` (349/349 filas con stream; 126/126 en 2.0.1a) |
+| +10 | `u8` | `flags_b2` | **unknown** | 0 en 344/349 filas con stream; 1 en 5 (filas 113, 115, 135, 167, 168); 2/3 en las 79 sin stream |
+| +11 | `u8` | `flags_b3` | **verified** (cero) | 0 en las 1.001 filas de 3.0.0 y de 2.0.1a |
+
+**`flags` no es una máscara de bits**: son tres bytes con datos de longitud
+completa (`+8`, `+9`, `+10`) y un cuarto a cero. El byte `+9` es la familia de
+banco, con reparto 109 filas (`0x01`), 17 (`0x0A`) y 223 (`0x0B`); por banco:
+`0x0b5db05b` 83, `0x25768c1b` 220, `0x20672b3b` 3, `0x272c6efb` 26,
+`0x9d464c3c` 16, `0xf71746ba` 1. Los tres valores de `#537` (`0x100`, `0xA00`,
+`0xB00`) son `flags_b1` con `b0 = b2 = 0`: en las filas de disco A y C valen
+`0x0B` siempre y B vale el grupo del disco (`0x01` ×83, `0x0A` ×15, `0x0B` ×8).
+Que el juego lea el byte como selector de banco y qué guarden `b0`/`b2` es
+**[NP]**.
+
+Los nombres del stream (3.0.0) dan el contenido de los discos: las filas
+300..618 son `BGM_CD_*`, con el sufijo `_00.._02` igual a la versión `j` en
+106/106 por lista; A = `BGM_CD_S004_Q2_*`, C = `BGM_CD_S004_Q3_*`, B =
+`BGM_CD_NNN_*` (grupo 1), `BGM_CD_S003_Q1_*` (grupo 10) o `BGM_CD_S004_Q1_*`
+(grupo 11). Las filas 0..299 son `BGM*` de isla, título, créditos, eventos,
+facilidades y jingles [P: `sonda04.txt`]. Las filas referenciadas por `#537`
+son 320 (318 de disco + 126 y 594 de los no-discos 50/51); de las restantes,
+108 tienen `cue_id != 0` sin referencia y 573 son ceros.
+
+Anomalías de metadato (medidas; se conservan sin interpretar) [P: `sonda04.txt`]:
+
+- ord 17: B trae `duracion_s` cruzada entre versiones (fila 346 = 57 con stream
+  de 63,83 s; fila 347 = 64 con 56,80 s); H0 ya lo midió.
+- ord 71 y 72: `duracion_s` y `bucle_s` de un disco son los del otro (fila 597
+  = 29/1 con stream de 61,64 s y loop 7,23 s; fila 599 = 62/7 con 28,70 s y
+  loop 0,70 s).
+- fila 540 (C de ord 15 v1) declara 59 s y su stream dura 61,69 s (A/B, 59,55).
+- ord 5 v2 = 60 s con 58,99 s; ord 3 v2 = 31 con 32,0-32,2; ord 24 = 100 con
+  79,0-79,5; ord 36 = 150 con 154,8; ord 64 = 83 con 85,8.
+
+2.0.1a `#19` repite el contenido: 796 ceros, 205 filas con `cue_id` (las 205
+idénticas byte a byte a las de `#23`), 126 con stream y los mismos 79 filas /
+22 ids sin banco hallado; `flags` solo toma `0x100`/`0xA00` y `flags_b1` casa
+con el banco en 126/126 [P: `sonda04.txt`].
 
 ### `#69` — celdas de disco por grupo (auxiliar; consumidor NO LOCALIZADO)
 
@@ -221,6 +267,11 @@ sale de `#1097` (`< 6000`) [P: `sonda05.txt`]. No se ha escrito en el save.
    geometría, grupos, sets de disco y filas idénticas (5.437/5.500 en el
    reward set); para `#537 ↔ #486` la coincidencia byte a byte es 196/201
    (solo faltan los 5 discos nuevos). No hay prueba funcional de 2.0.1a.
+6. `#23`: qué guardan `flags_b0` (1..77 correlativo en las 79 filas sin stream
+   hallado) y `flags_b2`; en qué banco viven los 22 `cue_id` que no aparecen en
+   los 6 pares de bancos barridos; y si el juego usa `duracion_s`/`bucle_s` del
+   campo o la cabecera del stream al reproducir. **[NP]**. Las anomalías de
+   `duracion_s`/`bucle_s` quedan como dato medido, sin explicación probada.
 
 ## Leer
 

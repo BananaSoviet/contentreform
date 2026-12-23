@@ -465,20 +465,65 @@ def _base_tables(base) -> dict[int, TableSpec]:
         add(_records(23, 12, 1001, version=2, confidence="inference",
                      source="docs/SPEC-DISCOS.md §1",
                      fields=(FieldSpec(0, "u32", "cue_id",
-                                       note="sound_id del stream en el banco "
-                                            "(externo) o del .srst",
-                                       confidence="inference"),
+                                       note="sound_id del stream: 349/428 "
+                                            "filas con cue_id != 0 casan con "
+                                            "un sound_id de los .srst de "
+                                            "data/*.file (y su .srsa gemelo); "
+                                            "79 filas / 22 ids no aparecen en "
+                                            "los 6 pares de bancos barridos; "
+                                            "573 filas con 0 = sin cue",
+                                       confidence="verified"),
                              FieldSpec(4, "u16", "duracion_s",
-                                       confidence="inference"),
+                                       note="duracion entera de la pista: "
+                                            "round(num_samples/hz) en 211/318 "
+                                            "filas con dur>0, floor 70, ceil "
+                                            "5; 32 con otro valor (metadato "
+                                            "viejo o cruzado); 0 = sin "
+                                            "declarar (31 filas con stream)",
+                                       confidence="verified"),
                              FieldSpec(6, "u16", "bucle_s",
-                                       confidence="inference"),
-                             FieldSpec(8, "u32", "flags",
-                                       note="0xA00/0xB00/0x100 segun banco",
-                                       confidence="inference")),
+                                       note="segundo entero en que arranca el "
+                                            "bucle: round(loop_start/hz) en "
+                                            "293/318 filas con dur>0, floor "
+                                            "7, ceil 5, 13 otro (discos 71/72 "
+                                            "cruzados y fila 540); 0 = bucle "
+                                            "desde el principio (loop_start/hz"
+                                            " < 0,5, 39 filas) o sin declarar "
+                                            "(31 con dur=0)",
+                                       confidence="verified"),
+                             FieldSpec(8, "u8", "flags_b0",
+                                       note="0 en las 349 filas con stream y "
+                                            "en las 320 referenciadas; 1..77 "
+                                            "correlativo solo en las 79 filas "
+                                            "sin stream; semantica desconocida",
+                                       confidence="unknown"),
+                             FieldSpec(9, "u8", "flags_b1",
+                                       note="familia de banco: 0x01 -> "
+                                            "0x0b5db05b/0x272c6efb; 0x0A -> "
+                                            "0x9d464c3c/0xf71746ba; 0x0B -> "
+                                            "0x25768c1b/0x20672b3b; 349/349 "
+                                            "filas con stream y 126/126 en "
+                                            "2.0.1a; en #537 A/C = 0x0B y B "
+                                            "= grupo (1/10/11) (medido 23-dic-"
+                                            "2026)",
+                                       confidence="verified"),
+                             FieldSpec(10, "u8", "flags_b2",
+                                       note="0 en 344/349 filas con stream; "
+                                            "1 en 5 (113, 115, 135, 167, 168);"
+                                            " 2/3 en las 79 sin stream; "
+                                            "semantica desconocida",
+                                       confidence="unknown"),
+                             FieldSpec(11, "u8", "flags_b3",
+                                       note="0 en las 1001 filas de 3.0.0 y "
+                                            "2.0.1a; reservado",
+                                       confidence="verified")),
                      note="3.0.0: 64 + 1001*12 = 12076 B en payload de 12080 "
-                          "(4 B de cola); 428 filas con cue_id != 0; filas "
-                          "300..618 = cues de discos (318 usadas + 594 en el "
-                          "no-disco 51) (medido 19-dic-2026)"))
+                          "(4 B de cola); 428 filas con cue_id != 0 (573 "
+                          "ceros); 320 filas referenciadas por #537 (318 de "
+                          "disco + 126 y 594 de los no-discos 50/51); flags "
+                          "son 4 bytes (no mascara de bits): b1 = familia de "
+                          "banco; 205 valores de 2.0.1a #19 identicos; "
+                          "informes/t_40a5708d"))
 
     # Reparto de discos en tesoros (H3, informe copiado en
     # informes/t_25630c7e/fuentes/t_c4abc095_INFORME_3.md; cierre t_25630c7e):

@@ -1,0 +1,119 @@
+
+################ base 300
+== duracion_s / bucle_s contra la cabecera del stream ==
+   dur_s : {'NINGUNO': 63, 'round': 211, 'floor': 70, 'ceil': 5}
+   bucle_s: {'NINGUNO (start=26.47 reg=124.36372916666667)': 1, 'NINGUNO (start=13.90 reg=129.395625)': 1, 'NINGUNO (start=20.07 reg=120.0)': 1, 'NINGUNO (start=24.70 reg=116.869625)': 1, 'NINGUNO (start=2.19 reg=115.199625)': 1, 'NINGUNO (start=13.27 reg=81.363)': 1, 'NINGUNO (start=7.18 reg=59.428)': 1, 'loop_start round': 303, 'loop_start floor': 9, 'NINGUNO (start=2.26 reg=48.00085416666667)': 1, 'NINGUNO (start=4.95 reg=17.452)': 1, 'region round': 1, 'NINGUNO (start=1.06 reg=7.272)': 1, 'NINGUNO (start=2.06 reg=83.84364583333333)': 1, 'NINGUNO (start=4.99 reg=82.041)': 1, 'NINGUNO (start=5.60 reg=77.33335416666667)': 1, 'NINGUNO (start=8.28 reg=16.551729166666668)': 1, 'NINGUNO (start=3.00 reg=56.72741666666667)': 1, 'NINGUNO (start=12.15 reg=132.70477083333333)': 1, 'NINGUNO (start=7.61 reg=56.889041666666664)': 1, 'NINGUNO (start=17.65 reg=109.6551875)': 1, 'NINGUNO (start=6.03 reg=55.66010416666666)': 1, 'loop_start ceil': 5, 'NINGUNO (start=7.23 reg=54.412083333333335)': 1, 'NINGUNO (start=6.80 reg=54.40020833333333)': 1, 'NINGUNO (start=0.70 reg=28.00583333333333)': 1, 'NINGUNO (start=1.76 reg=28.0)': 1, 'NINGUNO (start=7.33 reg=54.412083333333335)': 1, 'NINGUNO (start=7.14 reg=54.4)': 1, 'NINGUNO (start=0.56 reg=28.00583333333333)': 1, 'NINGUNO (start=1.71 reg=28.0)': 1, 'NINGUNO (start=7.20 reg=54.412083333333335)': 1, 'NINGUNO (start=6.74 reg=54.40020833333333)': 1, 'NINGUNO (start=0.67 reg=28.00583333333333)': 1, 'NINGUNO (start=1.25 reg=28.0)': 1}
+   bucle_s=0 / sin bucle: {'tabla=0': 70}
+   por flags (n, hallados, dur_ok, buc_ok, sin_bucle, bucle0):
+     0x00b00: {'n': 221, 'hallados': 221, 'dur_ok': 145, 'buc_ok': 196, 'sin_bucle': 0, 'bucle0': 27}
+     0x00100: {'n': 107, 'hallados': 106, 'dur_ok': 53, 'buc_ok': 91, 'sin_bucle': 0, 'bucle0': 36}
+     0x00a00: {'n': 17, 'hallados': 17, 'dur_ok': 13, 'buc_ok': 15, 'sin_bucle': 0, 'bucle0': 2}
+     0x10100: {'n': 4, 'hallados': 3, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 3}
+     0x10b00: {'n': 2, 'hallados': 2, 'dur_ok': 0, 'buc_ok': 1, 'sin_bucle': 0, 'bucle0': 2}
+     0x20101: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20102: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20103: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20104: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20105: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20106: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20107: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20108: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20109: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     [dur] fila   81 cue 0x23aab82b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 7240091 bucle 1270632 region 5969459 modo 5 x=150.835
+     [buc] fila   81 cue 0x23aab82b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 7240091 bucle 1270632 region 5969459 modo 5 x=26.471
+     [dur] fila   82 cue 0x3a22d14b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 6878242 bucle 667252 region 6210990 modo 5 x=143.297
+     [buc] fila   82 cue 0x3a22d14b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 6878242 bucle 667252 region 6210990 modo 5 x=13.901
+     [dur] fila   83 cue 0x509aea6b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 6723447 bucle 963447 region 5760000 modo 5 x=140.072
+     [buc] fila   83 cue 0x509aea6b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 6723447 bucle 963447 region 5760000 modo 5 x=20.072
+     [dur] fila   84 cue 0x6713038b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 6795130 bucle 1185388 region 5609742 modo 5 x=141.565
+     [buc] fila   84 cue 0x6713038b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 6795130 bucle 1185388 region 5609742 modo 5 x=24.696
+     [dur] fila   85 cue 0x995e4bae dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 5634750 bucle 105168 region 5529582 modo 5 x=117.391
+     [buc] fila   85 cue 0x995e4bae dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 5634750 bucle 105168 region 5529582 modo 5 x=2.191
+     [dur] fila  105 cue 0x7dd14247 dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 4542336 bucle 636912 region 3905424 modo 5 x=94.632
+     [buc] fila  105 cue 0x7dd14247 dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 4542336 bucle 636912 region 3905424 modo 5 x=13.269
+     [buc] fila  106 cue 0xc000b848 dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 3197280 bucle 344736 region 2852544 modo 5 x=7.182
+     [buc] fila  110 cue 0xc2d74090 dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 2412727 bucle 108686 region 2304041 modo 5 x=2.264
+     [buc] fila  113 cue 0xfd26cf34 dur   0 buc   0 flags 0x10100 | srst 0x272c6efb hz 48000 muestras 1075392 bucle 237696 region 837696 modo 5 x=4.952
+     [buc] fila  115 cue 0x7c7042cd dur   0 buc   0 flags 0x10100 | srst 0x272c6efb hz 48000 muestras 399984 bucle 50928 region 349056 modo 5 x=1.061
+     [buc] fila  126 cue 0xbab0f706 dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 4123264 bucle 98769 region 4024495 modo 5 x=2.058
+     [buc] fila  128 cue 0x5e25717a dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 4177680 bucle 239712 region 3937968 modo 5 x=4.994
+     [buc] fila  129 cue 0x5124a337 dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 3980623 bucle 268622 region 3712001 modo 5 x=5.596
+     [buc] fila  135 cue 0x27370f98 dur   0 buc   0 flags 0x10100 | srst 0x272c6efb hz 48000 muestras 1191724 bucle 397241 region 794483 modo 5 x=8.276
+     [buc] fila  136 cue 0xbeb4644f dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 2867010 bucle 144094 region 2722916 modo 5 x=3.002
+     [buc] fila  163 cue 0xe24720d1 dur   0 buc   0 flags 0x00a00 | srst 0xf71746ba hz 48000 muestras 6953061 bucle 583232 region 6369829 modo 5 x=12.151
+     [buc] fila  168 cue 0x1e029691 dur   0 buc   0 flags 0x10b00 | srst 0x20672b3b hz 48000 muestras 3095723 bucle 365049 region 2730674 modo 5 x=7.605
+     [buc] fila  176 cue 0xfa741290 dur   0 buc   0 flags 0x00b00 | srst 0x20672b3b hz 48000 muestras 6110800 bucle 847351 region 5263449 modo 5 x=17.653
+== referencias #537 -> #23 ==
+   filas #23 referenciadas: 320 ; total referencias: 324
+   por (lista, grupo del disco) -> filas distintas: {('A', 1): 83, ('A', 10): 15, ('A', 11): 8, ('A', None): 2, ('B', 1): 83, ('B', 10): 15, ('B', 11): 8, ('B', None): 2, ('C', 1): 83, ('C', 10): 15, ('C', 11): 8, ('C', None): 2, '_fila_A': 108, '_fila_B': 108, '_fila_C': 108}
+   flags de la fila apuntada, por (lista, grupo):
+     ('A', 1)     {2816: 83}
+     ('A', 10)    {2816: 15}
+     ('A', 11)    {2816: 8}
+     ('A', None)  {256: 1, 2560: 1}
+     ('B', 1)     {256: 83}
+     ('B', 10)    {2560: 15}
+     ('B', 11)    {2816: 8}
+     ('B', None)  {256: 1, 2560: 1}
+     ('C', 1)     {2816: 83}
+     ('C', 10)    {2816: 15}
+     ('C', 11)    {2816: 8}
+     ('C', None)  {256: 1, 2560: 1}
+   filas NO referenciadas: 681 (cue_id=0: 573 ; cue_id!=0: 108)
+   filas cue_id=0 con flags != 0x100: 15 -> [(148, '0xa00'), (150, '0xa00'), (152, '0xa00'), (154, '0xa00'), (156, '0xa00'), (158, '0xa00'), (160, '0xa00'), (162, '0xa00'), (169, '0xb00'), (170, '0xb00'), (171, '0xb00'), (172, '0xb00'), (173, '0xb00'), (174, '0xb00'), (175, '0xb00')]
+   filas referenciadas con dur_s=0: 2 -> [(126, '0xbab0f706', '0x100', ['0x272c6efb:4123264', '0x3a160928:0']), (594, '0xee2e261b', '0xa00', ['0x9d464c3c:1820501', '0xb02fe669:0'])]
+   cue_id no hallados en audio: 22 ids -> ['0x6b9a1db', '0x1bfad6fb', '0x2513cdc6', '0x355f9056', '0x3fdc3548', '0x7711b5ed', '0x8518cfe4', '0x875d787d', '0x9c85eda6', '0x9eca963f', '0xacd1b036', '0xb3f30b68', '0xc25b8031', '0xc43ecdf8', '0xcb60292a', '0xce120f12', '0xd9c89df3', '0xdbabebba', '0xe2cd46ec', '0xe57f2cd4', '0xf135bbb5', '0xf319097c']
+
+################ base 201a
+== duracion_s / bucle_s contra la cabecera del stream ==
+   dur_s : {'NINGUNO': 35, 'round': 66, 'floor': 24, 'ceil': 1}
+   bucle_s: {'NINGUNO (start=26.47 reg=124.36372916666667)': 1, 'NINGUNO (start=13.90 reg=129.395625)': 1, 'NINGUNO (start=20.07 reg=120.0)': 1, 'NINGUNO (start=24.70 reg=116.869625)': 1, 'NINGUNO (start=2.19 reg=115.199625)': 1, 'NINGUNO (start=13.27 reg=81.363)': 1, 'NINGUNO (start=7.18 reg=59.428)': 1, 'loop_start round': 106, 'loop_start floor': 3, 'NINGUNO (start=2.26 reg=48.00085416666667)': 1, 'NINGUNO (start=4.95 reg=17.452)': 1, 'region round': 1, 'NINGUNO (start=1.06 reg=7.272)': 1, 'NINGUNO (start=2.06 reg=83.84364583333333)': 1, 'NINGUNO (start=4.99 reg=82.041)': 1, 'NINGUNO (start=5.60 reg=77.33335416666667)': 1, 'NINGUNO (start=8.28 reg=16.551729166666668)': 1, 'NINGUNO (start=3.00 reg=56.72741666666667)': 1, 'NINGUNO (start=12.15 reg=132.70477083333333)': 1}
+   bucle_s=0 / sin bucle: {'tabla=0': 41}
+   por flags (n, hallados, dur_ok, buc_ok, sin_bucle, bucle0):
+     0x00100: {'n': 107, 'hallados': 106, 'dur_ok': 53, 'buc_ok': 91, 'sin_bucle': 0, 'bucle0': 36}
+     0x00a00: {'n': 17, 'hallados': 17, 'dur_ok': 13, 'buc_ok': 15, 'sin_bucle': 0, 'bucle0': 2}
+     0x10100: {'n': 4, 'hallados': 3, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 3}
+     0x20101: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20102: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20103: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20104: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20105: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20106: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20107: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20108: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x20109: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x2010a: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     0x2010b: {'n': 1, 'hallados': 0, 'dur_ok': 0, 'buc_ok': 0, 'sin_bucle': 0, 'bucle0': 0}
+     [dur] fila   81 cue 0x23aab82b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 7240091 bucle 1270632 region 5969459 modo 5 x=150.835
+     [buc] fila   81 cue 0x23aab82b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 7240091 bucle 1270632 region 5969459 modo 5 x=26.471
+     [dur] fila   82 cue 0x3a22d14b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 6878242 bucle 667252 region 6210990 modo 5 x=143.297
+     [buc] fila   82 cue 0x3a22d14b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 6878242 bucle 667252 region 6210990 modo 5 x=13.901
+     [dur] fila   83 cue 0x509aea6b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 6723447 bucle 963447 region 5760000 modo 5 x=140.072
+     [buc] fila   83 cue 0x509aea6b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 6723447 bucle 963447 region 5760000 modo 5 x=20.072
+     [dur] fila   84 cue 0x6713038b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 6795130 bucle 1185388 region 5609742 modo 5 x=141.565
+     [buc] fila   84 cue 0x6713038b dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 6795130 bucle 1185388 region 5609742 modo 5 x=24.696
+     [dur] fila   85 cue 0x995e4bae dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 5634750 bucle 105168 region 5529582 modo 5 x=117.391
+     [buc] fila   85 cue 0x995e4bae dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 5634750 bucle 105168 region 5529582 modo 5 x=2.191
+     [dur] fila  105 cue 0x7dd14247 dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 4542336 bucle 636912 region 3905424 modo 5 x=94.632
+     [buc] fila  105 cue 0x7dd14247 dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 4542336 bucle 636912 region 3905424 modo 5 x=13.269
+     [buc] fila  106 cue 0xc000b848 dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 3197280 bucle 344736 region 2852544 modo 5 x=7.182
+     [buc] fila  110 cue 0xc2d74090 dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 2412727 bucle 108686 region 2304041 modo 5 x=2.264
+     [buc] fila  113 cue 0xfd26cf34 dur   0 buc   0 flags 0x10100 | srst 0x272c6efb hz 48000 muestras 1075392 bucle 237696 region 837696 modo 5 x=4.952
+     [buc] fila  115 cue 0x7c7042cd dur   0 buc   0 flags 0x10100 | srst 0x272c6efb hz 48000 muestras 399984 bucle 50928 region 349056 modo 5 x=1.061
+     [buc] fila  126 cue 0xbab0f706 dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 4123264 bucle 98769 region 4024495 modo 5 x=2.058
+     [buc] fila  128 cue 0x5e25717a dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 4177680 bucle 239712 region 3937968 modo 5 x=4.994
+     [buc] fila  129 cue 0x5124a337 dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 3980623 bucle 268622 region 3712001 modo 5 x=5.596
+     [buc] fila  135 cue 0x27370f98 dur   0 buc   0 flags 0x10100 | srst 0x272c6efb hz 48000 muestras 1191724 bucle 397241 region 794483 modo 5 x=8.276
+     [buc] fila  136 cue 0xbeb4644f dur   0 buc   0 flags 0x00100 | srst 0x272c6efb hz 48000 muestras 2867010 bucle 144094 region 2722916 modo 5 x=3.002
+     [buc] fila  163 cue 0xe24720d1 dur   0 buc   0 flags 0x00a00 | srst 0xf71746ba hz 48000 muestras 6953061 bucle 583232 region 6369829 modo 5 x=12.151
+== referencias #486 -> #19 ==
+   filas #23 referenciadas: 100 ; total referencias: 100
+   por (lista, grupo del disco) -> filas distintas: {('B', 1): 7, ('B', 10): 2, ('B', None): 91, '_fila_B': 100}
+   flags de la fila apuntada, por (lista, grupo):
+     ('B', 1)     {256: 7}
+     ('B', 10)    {2560: 2}
+     ('B', None)  {256: 77, 2560: 14}
+   filas NO referenciadas: 901 (cue_id=0: 796 ; cue_id!=0: 105)
+   filas cue_id=0 con flags != 0x100: 23 -> [(148, '0xa00'), (150, '0xa00'), (152, '0xa00'), (154, '0xa00'), (156, '0xa00'), (158, '0xa00'), (160, '0xa00'), (162, '0xa00'), (167, '0xa00'), (168, '0xa00'), (169, '0xa00'), (170, '0xa00'), (171, '0xa00'), (172, '0xa00'), (173, '0xa00'), (174, '0xa00'), (175, '0xa00'), (176, '0xa00'), (177, '0xa00'), (178, '0xa00'), (179, '0xa00'), (180, '0xa00'), (181, '0xa00')]
+   filas referenciadas con dur_s=0: 2 -> [(126, '0xbab0f706', '0x100', ['0x272c6efb:4123264', '0x3a160928:0']), (594, '0xee2e261b', '0xa00', ['0x9d464c3c:1820501', '0xb02fe669:0'])]
+   cue_id no hallados en audio: 22 ids -> ['0x6b9a1db', '0x1bfad6fb', '0x2513cdc6', '0x355f9056', '0x3fdc3548', '0x7711b5ed', '0x8518cfe4', '0x875d787d', '0x9c85eda6', '0x9eca963f', '0xacd1b036', '0xb3f30b68', '0xc25b8031', '0xc43ecdf8', '0xcb60292a', '0xce120f12', '0xd9c89df3', '0xdbabebba', '0xe2cd46ec', '0xe57f2cd4', '0xf135bbb5', '0xf319097c']
