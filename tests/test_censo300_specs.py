@@ -75,12 +75,17 @@ def test_censo300_suma_cuadra_con_el_audit(base_300):
         kinds[s.kind] = kinds.get(s.kind, 0) + 1
     assert kinds == {"textpool": 2684, "records": 2450}
     # 2.684 + las 9 descripciones #4905-#4913 ya declaradas = 2.693 textpool
-    # 2.450 + las 4 ya declaradas (#23,#537,#69,#1227) = 2.454 records64 (§6.3)
+    # 2.450 + las 4 ya declaradas (#23,#537,#69,#1227) = 2.454 records64 (§6.3);
+    # el numero exacto de escritas a mano depende de otras tarjetas sin
+    # commitear (aqui 30 o 32), asi que se comprueba la suma, no el total.
     todas = tables.known("3.0.0")
+    previas = [s for s in todas if not s.source.startswith(tables.CENSO300_SOURCE)]
+    assert len(todas) == 5134 + len(previas) and len(previas) >= 30
     assert sum(1 for s in todas if s.kind == "textpool") == 2693
-    assert sum(1 for s in todas if s.kind == "records") == 2464
+    assert sum(1 for s in todas if s.kind == "records") == 2450 + sum(
+        1 for s in previas if s.kind == "records")
+    assert sum(1 for s in previas if s.kind == "records") >= 4
     assert sum(1 for s in todas if s.kind == "text") == 9
-    assert len(todas) == 5166
     assert not [s for s in tables.known("2.0.1a")
                 if s.source.startswith(tables.CENSO300_SOURCE)]
 
@@ -109,14 +114,16 @@ def test_censo300_geometria_y_sin_campos(base_300):
 def test_censo300_no_pisa_las_specs_escritas_a_mano(base_300):
     escritas = {s.index: s for s in tables.known()
                 if not s.source.startswith(tables.CENSO300_SOURCE)}
-    assert len(escritas) == 32
+    assert len(escritas) >= 30
     censo = {s.index for s in tables.known()
              if s.source.startswith(tables.CENSO300_SOURCE)}
     assert not (censo & set(escritas))
-    assert len(censo) + len(escritas) == 5166
+    assert len(censo) == 5134 and len(censo) + len(escritas) == len(tables.known())
     # un id del censo se sirve tal cual y el de items sigue siendo el suyo
     assert tables.get(TP_ID).kind == "textpool"
     assert tables.get(bases.by_name("3.0.0").item_table).confidence == "inference"
+    for index in (TP_ID, REC_COLA[0], REC_SIN[0]):
+        assert tables.get(index) in tables.known()
 
 
 # --------------------------------------------------------------------------

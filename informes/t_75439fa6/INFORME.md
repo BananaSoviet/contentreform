@@ -6,7 +6,7 @@
 ## 1. Alta en el registro (sin RE nueva)
 - `pokopia/tables/censo300.py` (59.293 B, generado desde el dump por `tools/gen_censo300_specs.py`, `--check` idempotente): `TEXTPOOL` 2.684 pares `(id, count)` y `RECORDS64` 2.450 quíntuplas `(id, count, stride, version, tail)`.
 - `pokopia/tables/registry.py` (`_base_tables`, solo `base.name == "3.0.0"`): 2.684 `TableSpec(kind="textpool", header=64, stride=8, version=2, pool_start=64+8*count, language=None)` + 2.450 `TableSpec(kind="records", header=64, stride, count, version)`. Todas `fields=()` y `confidence="inference"`, `source` = `censo 3.0.0: …`. 3.0.0 pasa de 32 a **5.166 specs**; 2.0.1a sigue en 24.
-- Cuadre de cifras: 2.684 + 9 descripciones `#4905`–`#4913` = 2.693 textpool (§4.5); 2.450 + 4 ya declaradas (`#23`, `#537`, `#69`, `#1227` = 177.240 B) = 2.454 / 6.013.880 B (§6.3). Versiones de las 2.450: 2.261 v0, 125 v2, 64 v3; con las 4 previas (1 v2, 3 v0) = 2.264 / 126 / 64 del censo.
+- Cuadre de cifras: 2.684 + 9 descripciones `#4905`–`#4913` = 2.693 textpool (§4.5); 2.450 + 4 ya declaradas (`#23`, `#537`, `#69`, `#1227` = 177.240 B) = 2.454 / 6.013.880 B (§6.3). Versiones de las 2.450: 2.261 v0, 125 v2, 64 v3; con las 4 previas (1 v2, 3 v0) = 2.264 / 126 / 64 del censo. El commit `d4502fe` estaciona solo los hunks de esta tarjeta: en HEAD puro el registro queda con 5.164 specs (30 previas; `#69`/`#1227` son de otra tarjeta sin commitear), en el árbol de trabajo con 5.166. El test comprueba la suma, no el total.
 - **659 ambiguas** de las 2.450 (`count` ∈ {1,2,4}: el tamaño admite dos `(stride, cola)`). Medido: la cola de 4 B es cero en 486/487 no ambiguas con cola; en las 659, 572 tienen los 4 B finales a cero (se declara la forma con cola) y 87 no (stride mayor, sin cola). No se promete más de lo que el tamaño y la cola demuestran.
 - `pkp info` (texto) resume las 5.134 en dos líneas; `--json` las lista enteras. `table_name`/`pkp row` dicen «idioma sin declarar» si `language is None`.
 
@@ -54,9 +54,13 @@ $ python informes/t_75439fa6/probe_mod.py           # -> out/probe_mod.txt
 textpool: validate «resultado: OK (0 errores, 0 avisos)»; doctor «resultado: sano (0 fallo(s), 0 aviso(s))»
 records64: validate «resultado: OK (0 errores, 0 avisos)»; doctor «ok tabla.#0 … count 201, version 0, stride 4 B, payload 872 B»
 
-$ python run-tests.py -q    (3.11.15, zlib 1.3.2)
-4 failed, 1179 passed, 134 skipped in 117.63s
-  (fallos previos ajenos a esta tarjeta: 3 por `tests/test_mixtapes_*.py` sin versionar de otra tarjeta —
-   ruta absoluta/semilla en check_repo/check_contenido_juego; 1 por falta de `imagecodecs` en el entorno;
-   `tests/test_censo300_specs.py`: 10 passed)
+$ python run-tests.py -q    (3.11.15, zlib 1.3.2)     # -> out/suite-final.txt
+FAILED tests/test_check_contenido_juego.py::test_los_tests_que_viajan_no_contienen_las_semillas
+FAILED tests/test_check_repo.py::test_arbol_por_defecto_solo_audita_lo_publicable
+FAILED tests/test_check_repo.py::test_el_arbol_publicable_no_tiene_avisos
+FAILED tests/test_paridad_k_editarea.py::test_bc6h_con_helper_se_edita_y_relee
+4 failed, 1189 passed, 134 skipped in 198.96s (0:03:18)
+  (los 4 fallos son previos y ajenos a esta tarjeta: los 3 primeros los dispara `tests/test_mixtapes_*.py`,
+   sin versionar, de otra tarjeta —ruta absoluta y semilla de contenido en check_repo/check_contenido_juego—;
+   el cuarto es falta de `imagecodecs` en el entorno. `tests/test_censo300_specs.py`: 10 passed.)
 ```
