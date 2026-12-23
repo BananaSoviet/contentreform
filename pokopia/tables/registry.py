@@ -184,6 +184,9 @@ def _base_tables(base) -> dict[int, TableSpec]:
                            "el barrido de desplazamiento tiene su maximo en +0; "
                            "informes/t_59942542/evidencia/resumen_verificacion.txt",
                       confidence="verified"),
+            FieldSpec(16, "u16", "designId",
+                      note='numero de diseno del objeto (enumeracion de autor por familias: rachas consecutivas 2200..2289, 1201..1282, 1001..1049, 7001..7093; 9999 = ninguno; no unico: 8400 en 497 gemelas, 9800 en 295 regalos); mismo valor 2.0.1a<->3.0.0 en 2254/2256 nameIndex (99,9 %); informes/t_66c1e946/evidencia/sonda21_resumen.txt',
+                      confidence="inference"),
             FieldSpec(18, "u16", "nameGroupHead",
                       note="fila cabeza (la de menor +16) del grupo de filas con el "
                            "mismo nameIndex: 145 filas en 30 grupos, 145/145 apuntan a "
@@ -191,12 +194,18 @@ def _base_tables(base) -> dict[int, TableSpec]:
                            "apuntan a si mismas y no comparten familyHead (+26) (0/30); "
                            "informes/t_02b42898/evidencia/medidas.txt",
                       confidence="verified"),
+            FieldSpec(20, "u16", "designGroupId",
+                      note='grupo de diseno: 18 generico (1411), 1 terreno (242), 99 regalos (376), 58 papeles (119), 87 semillas (86), 48 discos (58), 70..73 platos, 273 batidos; numero propio en materiales 46..97, flores 121..156, accesorios 300..368; informes/t_66c1e946/evidencia/sonda21_resumen.txt',
+                      confidence="inference"),
             FieldSpec(26, "u16", "familyHead",
                       note="= 11238 + fila de la fila cabeza de su familia: barrido de "
                            "base 11238 -> 3902 filas; 1768 cabezas, 3902/4021 filas "
                            "apuntan a una (97,0 %); 119 filas en 24 destinos no-cabeza; "
                            "informes/t_59942542/evidencia/resumen_verificacion.txt",
                       confidence="verified"),
+            FieldSpec(30, "u16", "typeCode",
+                      note='codigo de tipo de objeto: 33 valores (los mismos en 2.0.1a y 3.0.0); 1 en 1552, 80 regalos, 10 plantas, 14 papeles, 9 semillas, 939 platos, 932 cosecha, 49 bebidas, 36 pirotecnia; no es el Tag de las wikis; informes/t_66c1e946/evidencia/sonda21_resumen.txt',
+                      confidence="inference"),
             FieldSpec(32, "u16", "bagSortOrder",
                       note="orden de la bolsa: ordenando por +32 los 1.590 objetos con "
                            "+32 != 9999 sale 98,31 % de pares concordantes con la lista "
@@ -208,6 +217,9 @@ def _base_tables(base) -> dict[int, TableSpec]:
                       note="id de texto = nameIndex + 3 (docs/SPEC-NAMES.md §6.3); "
                            "la descripcion es la fila nameIndex del textpool",
                       confidence="verified"),
+            FieldSpec(36, "u16", "variantGroupId",
+                      note='grupo de variante grafica: 45 valores, 552 filas; 335 regalos (362), 757 papel de pared (37), 3091..3095 accesorios por sitio, 1282 posters, 1953 vinilos, 1628 peluches; informes/t_66c1e946/evidencia/sonda11.txt',
+                      confidence="inference"),
             FieldSpec(38, "u8", "bagPocket",
                       note="bolsillo/categoria de bolsa: 4 Furniture, 5 Buildings, "
                            "7 Accessories, 8 Blocks, 10 Nature, 11 Misc./Other, 13 "
@@ -222,6 +234,27 @@ def _base_tables(base) -> dict[int, TableSpec]:
                       note="ordinal de fila de #537: las 58 filas con +39 != 0 caen "
                            "todas en las 60 filas no nulas de #537 (ordinales 1..74)",
                       confidence="verified"),
+            FieldSpec(41, "u8", "dishKind",
+                      note='tipo de plato cocinado: 35 filas (+46=7, +43=8); 1 ensalada (7), 2 pan (8), 3 sopa (7), 4 hamburguesa (7), 5 batido (6); informes/t_66c1e946/evidencia/sonda20.txt',
+                      confidence="inference"),
+            FieldSpec(42, "u8", "classCode",
+                      note='clase: 1 general (3107), 10 tesoros/set de playa (605), 11 complementos vestibles (347), 9 evento/especial (119); +42 == 0 <=> fila vacia; informes/t_66c1e946/evidencia/sonda21_resumen.txt',
+                      confidence="inference"),
+            FieldSpec(43, "u8", "classSubCode",
+                      note='1 materia prima/ingrediente (75), 8 plato cocinado (30, con +30=939); informes/t_66c1e946/evidencia/sonda20.txt',
+                      confidence="inference"),
+            FieldSpec(44, "u8", "materialClass",
+                      note='clase de material: 32 valores, 185 filas (35 perlas y CDs 67, 31 pinturas 26, 29 fragmentos 11, 26 metales 10, 3 ladrillo/hormigon 8); informes/t_66c1e946/evidencia/sonda20.txt',
+                      confidence="inference"),
+            FieldSpec(46, "u8", "useKind",
+                      note='clase de uso/colocacion: 15 mobiliario (955), 7 comida (565), 2 desplegable (1551), 1 terreno (242), 6 materiales (222), 13 diarios (190), 14 pistas (99), 8 discos (74), 5 accesorios (66), 18 guias (59), 21 sets (52); Tag de Bulbapedia: Decoration/Toy/Relaxation -> 2, Road -> 1 o 6, Food -> 7; informes/t_66c1e946/evidencia/sonda19.txt',
+                      confidence="inference"),
+            FieldSpec(47, "u8", "useSubKind",
+                      note='subclase de +46: 6 kits de vivienda (362), 2 paramentos (353), 4 lienzos (295), 5 accesorios (177), 7 picnic (127), 3 (125), 8 (88); sonda20.txt',
+                      confidence="inference"),
+            FieldSpec(51, "u8", "foodFlavor",
+                      note='solo comida (+46=7): 64 filas con 1..6, reparto 9/8/17/11/8/11; independiente de +41; informes/t_66c1e946/evidencia/sonda20.txt',
+                      confidence="inference"),
         )
     else:
         # 2.0.1a: la fila [0:44] es la misma que 3.0.0 (ver geometria); los campos de

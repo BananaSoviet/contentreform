@@ -1,0 +1,72 @@
+### +16=7999 n=219
+   filas: [300, 301, 302, 303, 304, 305, 306, 307, 309, 313, 314, 315] ... [4596, 4597, 4598, 4599]
+   +20=[(18, 219)] +22=[(0, 211), (371, 1), (372, 1)] +36=[(0, 219)] +40=[(0, 219)]
+   +44=[(0, 200), (512, 19)] +46=[(2, 200), (1794, 18), (1538, 1)] +48=[(0, 219)] +51=[(0, 219)] +52=[(8192, 217), (8704, 2)] +54=[(0, 200), (8, 19)]
+   nombres: esterilla de pícnic | termo de Hoppip | cojín floral | comida de pícnic | mesa floral | zumos embotellados | set de pícnic floral | mochila floral | adorno floral | adorno de gemas | silla de acampada | saco de dormir | olla de acampada | lámpara de aceite
+
+### +16=8000 n=120
+   filas: [721, 2434, 2446, 2447, 2448, 2449, 2450, 2875, 2891, 3001, 3002, 3003] ... [3210, 3211, 3212, 3213]
+   +20=[(0, 120)] +22=[(0, 120)] +36=[(0, 119), (2455, 1)] +40=[(0, 120)]
+   +44=[(0, 120)] +46=[(15, 120)] +48=[(0, 120)] +51=[(0, 120)] +52=[(0, 120)] +54=[(0, 120)]
+   nombres: bloque flotante | roca arenisca agrietada | roca rugosa tallada | roca marrón claro tallada | roca amarilla tallada | roca roja tallada | roca blanca tallada | pared de cuero | asfalto con raya vertical | pilar de madera mullido | suelo de césped | pared de madera clara | parqué de damas | plancha metálica
+
+### +16=8400 n=497
+   filas: [523, 538, 539, 857, 858, 859, 860, 861, 862, 863, 864, 2435] ... [3670, 3671, 3672, 3673]
+   +20=[(0, 497)] +22=[(0, 496), (3461, 1)] +36=[(0, 497)] +40=[(0, 497)]
+   +44=[(0, 497)] +46=[(15, 497)] +48=[(0, 497)] +51=[(0, 497)] +52=[(0, 497)] +54=[(0, 497)]
+   nombres: farolillo de nácar | sofá de Pikachu | farola de perla | valla de vieira | mesita marina | silla marina | tocador marino | cajonera marina | armario marino | baldosas lisas | baldosas lisas coloridas | caja de madera desgastada | fotocopiadora | persiana metálica
+
+### +16=8800 n=108
+   filas: [848, 2785, 2786, 2787, 2788, 2789, 2793, 2801, 2802, 2803, 2804, 2805] ... [4395, 4396, 4397, 4398]
+   +20=[(0, 108)] +22=[(0, 108)] +36=[(0, 108)] +40=[(0, 108)]
+   +44=[(0, 108)] +46=[(15, 108)] +48=[(0, 108)] +51=[(0, 108)] +52=[(0, 108)] +54=[(0, 108)]
+   nombres: papel "caras de Ditto" | bola de pirotecnia blanca | bola de pirotecnia roja | bola de pirotecnia verde | bola de pirotecnia amarill | bola de pirotecnia azul | zahorí | globo de pintura blanca | globo de pintura roja | globo de pintura amarilla | globo de pintura verde | globo de pintura magenta | globo de pintura rosa | globo de pintura naranja
+
+### +16=8900 n=39
+   filas: [2350, 2351, 2352, 2353, 2354, 2355, 2356, 2357, 2358, 2359, 2360, 2361] ... [2385, 2386, 2387, 2388]
+   +20=[(0, 39)] +22=[(0, 39)] +36=[(0, 39)] +40=[(0, 39)]
+   +44=[(0, 39)] +46=[(21, 39)] +48=[(0, 39)] +51=[(0, 39)] +52=[(0, 39)] +54=[(0, 39)]
+   nombres: set "pilares de madera" | set "paredes de ladrillo" | set "pilares de piedra" | set "paredes dulces" | set "paredes elegantes" | set "paredes antiguas" | set "paredes pop" | set "muros de madera" | set "troncos" | set "tejados de arcilla" | set "bordillos de ladrillo | set "bordillos de madera" | set "vigas de acero" | set "tuberías de hierro"
+
+### +16=9009 n=1
+   filas: [3100] ... 
+   +20=[(6, 1)] +22=[(0, 1)] +36=[(0, 1)] +40=[(0, 1)]
+   +44=[(256, 1)] +46=[(8, 1)] +48=[(0, 1)] +51=[(0, 1)] +52=[(16384, 1)] +54=[(0, 1)]
+   nombres: zahorí
+
+### +16=9010 n=1
+   filas: [1898] ... 
+   +20=[(75, 1)] +22=[(0, 1)] +36=[(0, 1)] +40=[(0, 1)]
+   +44=[(256, 1)] +46=[(8, 1)] +48=[(0, 1)] +51=[(0, 1)] +52=[(16384, 1)] +54=[(0, 1)]
+   nombres: superzahorí
+
+### +16=9011 n=1
+   filas: [90] ... 
+   +20=[(47, 1)] +22=[(0, 1)] +36=[(0, 1)] +40=[(0, 1)]
+   +44=[(256, 1)] +46=[(7, 1)] +48=[(0, 1)] +51=[(0, 1)] +52=[(0, 1)] +54=[(0, 1)]
+   nombres: cono de confeti
+
+### +16=9600 n=14
+   filas: [3976, 3977, 3978, 3979, 3983, 3984, 3985, 3986, 3987, 3988, 3990, 3992] ... [3990, 3992, 3999, 4000]
+   +20=[(0, 11), (7, 1), (95, 1)] +22=[(0, 14)] +36=[(0, 14)] +40=[(0, 14)]
+   +44=[(0, 13), (256, 1)] +46=[(18, 10), (8, 2), (0, 1)] +48=[(0, 14)] +51=[(0, 14)] +52=[(0, 13), (1, 1)] +54=[(0, 14)]
+   nombres: Más PP | Más PP | Más PP | Más PP | reliquia grande | Bolsa auxiliar | guía de almacenaje básica | guía de almacenaje interme | guía de almacenaje avanzad | guía de almacenaje definit | Pokédex |  | gafas extrañas | trípode
+
+### +16=9700 n=115
+   filas: [131, 132, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143] ... [4307, 4308, 4309, 4310]
+   +20=[(0, 115)] +22=[(0, 115)] +36=[(0, 115)] +40=[(0, 115)]
+   +44=[(0, 115)] +46=[(13, 115)] +48=[(0, 115)] +51=[(0, 115)] +52=[(0, 115)] +54=[(0, 115)]
+   nombres: Diario anónimo 3 | Diario anónimo 4 | Diario de un recluta 1 | Diario de un recluta 2 | Diario de un recluta 3 | Diario de un recluta 4 | Diario de un recluta 5 | Diario de un recluta 6 | Diario de un recluta 7 | Diario de un recluta 8 | Monólogo de un hacker 1 | Monólogo de un hacker 2 | Monólogo de un hacker 3 | Monólogo de un hacker 4
+
+### +16=9800 n=295
+   filas: [1924, 1990, 2501, 2502, 2503, 2504, 2505, 2506, 2507, 2508, 2509, 2510] ... [4272, 4273, 4274, 4275]
+   +20=[(99, 293), (0, 1), (18, 1)] +22=[(0, 295)] +36=[(335, 283), (0, 12)] +40=[(0, 295)]
+   +44=[(0, 295)] +46=[(7, 293), (0, 1), (514, 1)] +48=[(0, 295)] +51=[(0, 295)] +52=[(0, 295)] +54=[(4, 293), (0, 2)]
+   nombres:  | polvo estelar | regalo de Farfetch'd | regalo de Cubone | regalo de Marowak | regalo de Sudowoodo | regalo de Hoppip | regalo de Skiploom | regalo de Jumpluff | regalo de Girafarig | regalo de Swablu | regalo de Altaria | regalo de Absol | regalo de Bonsly
+
+### +16=9900 n=162
+   filas: [94, 1313, 1377, 1378, 1379, 1397, 1478, 1575, 1592, 1593, 1617, 1670] ... [3743, 3744, 3745, 3748]
+   +20=[(0, 126), (18, 36)] +22=[(0, 150), (1447, 1), (1448, 1)] +36=[(0, 162)] +40=[(0, 162)]
+   +44=[(0, 162)] +46=[(12, 46), (18, 33), (19, 30)] +48=[(0, 162)] +51=[(0, 162)] +52=[(0, 159), (8192, 3)] +54=[(0, 132), (8, 30)]
+   nombres: curri de fiesta |  | generador térmico | generador hidráulico | generador eólico | terminal de carga |  | tienda de campaña |  |  |  | estatua baile lunar |  | Tienda Pokémon
+

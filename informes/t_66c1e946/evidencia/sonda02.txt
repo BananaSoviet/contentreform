@@ -1,0 +1,93 @@
+=== censo por byte (6000 filas) ===
++ 0: distintos=  1  no_cero=   0  [(0, 6000)]
++ 1: distintos=  1  no_cero=   0  [(0, 6000)]
++ 2: distintos=  1  no_cero=   0  [(0, 6000)]
++ 3: distintos=  1  no_cero=   0  [(0, 6000)]
++ 4: distintos=  1  no_cero=   0  [(0, 6000)]
++ 5: distintos=  1  no_cero=   0  [(0, 6000)]
++ 6: distintos=  1  no_cero=   0  [(0, 6000)]
++ 7: distintos=  1  no_cero=   0  [(0, 6000)]
++ 8: distintos= 14  no_cero=4023  [(0, 1977), (1, 1396), (100, 746), (10, 724), (232, 196)]
++ 9: distintos=  4  no_cero= 674  [(0, 5326), (1, 475), (3, 196), (7, 3)]
++10: distintos=  1  no_cero=   0  [(0, 6000)]
++11: distintos=  1  no_cero=   0  [(0, 6000)]
++12: distintos=256  no_cero=3327  [(0, 2673), (20, 23), (12, 22), (16, 22), (21, 22)]
++13: distintos= 13  no_cero=2224  [(0, 3776), (1, 470), (2, 407), (3, 348), (7, 200)]
++14: distintos=  1  no_cero=   0  [(0, 6000)]
++15: distintos=  1  no_cero=   0  [(0, 6000)]
++16: distintos=256  no_cero=5994  [(15, 2038), (208, 505), (72, 301), (63, 231), (172, 169)]
++17: distintos= 34  no_cero=5930  [(39, 2032), (32, 497), (38, 457), (31, 339), (8, 231)]
++18: distintos= 27  no_cero= 140  [(0, 5860), (186, 12), (184, 8), (50, 5), (51, 5)]
++19: distintos=  7  no_cero=  85  [(0, 5915), (3, 20), (9, 20), (1, 15), (4, 15)]
++20: distintos=202  no_cero=2725  [(0, 3275), (18, 1412), (99, 377), (1, 243), (58, 120)]
++21: distintos=  2  no_cero= 117  [(0, 5883), (1, 117)]
++22: distintos=225  no_cero= 458  [(0, 5542), (228, 7), (229, 6), (230, 6), (50, 5)]
++23: distintos= 15  no_cero= 462  [(0, 5538), (6, 104), (5, 97), (7, 63), (2, 56)]
++24: distintos=  5  no_cero= 851  [(0, 5149), (34, 397), (40, 333), (185, 119), (43, 2)]
++25: distintos=  1  no_cero=   0  [(0, 6000)]
++26: distintos=256  no_cero=4011  [(0, 1989), (135, 388), (130, 207), (178, 97), (146, 74)]
++27: distintos= 19  no_cero=4021  [(0, 1979), (50, 565), (51, 538), (59, 448), (46, 447)]
++28: distintos=  6  no_cero=1760  [(0, 4240), (41, 1570), (34, 120), (39, 60), (42, 5)]
++29: distintos=  1  no_cero=   0  [(0, 6000)]
++30: distintos= 32  no_cero=2480  [(0, 3520), (1, 1552), (80, 377), (10, 233), (14, 119)]
++31: distintos=  2  no_cero=  83  [(0, 5917), (3, 83)]
++32: distintos=256  no_cero=5989  [(15, 2142), (128, 844), (172, 214), (228, 124), (72, 120)]
++33: distintos= 30  no_cero=5886  [(39, 2132), (37, 951), (38, 315), (15, 295), (4, 241)]
++34: distintos=256  no_cero=3998  [(0, 2002), (213, 111), (214, 110), (74, 52), (106, 49)]
++35: distintos= 14  no_cero=3766  [(0, 2234), (2, 559), (4, 451), (3, 394), (7, 365)]
++36: distintos= 41  no_cero= 552  [(0, 5448), (79, 362), (245, 38), (19, 34), (161, 13)]
++37: distintos= 12  no_cero= 550  [(0, 5450), (1, 364), (12, 65), (2, 47), (5, 18)]
++38: distintos= 16  no_cero=4077  [(0, 1923), (6, 1127), (18, 1007), (11, 439), (10, 427)]
++39: distintos= 59  no_cero=  58  [(0, 5942), (55, 1), (56, 1), (57, 1), (58, 1)]
++40: distintos= 53  no_cero=  54  [(0, 5946), (42, 3), (1, 1), (49, 1), (50, 1)]
++41: distintos=  6  no_cero=  35  [(0, 5965), (2, 8), (1, 7), (3, 7), (4, 7)]
++42: distintos=  5  no_cero=4178  [(1, 3107), (0, 1822), (10, 605), (11, 347), (9, 119)]
++43: distintos=  3  no_cero= 105  [(0, 5895), (1, 75), (8, 30)]
++44: distintos= 32  no_cero= 185  [(0, 5815), (35, 67), (31, 26), (29, 11), (26, 10)]
++45: distintos=  6  no_cero=1686  [(0, 4314), (1, 1195), (3, 211), (4, 153), (2, 98)]
++46: distintos= 17  no_cero=4176  [(0, 1824), (2, 1551), (15, 955), (7, 565), (1, 242)]
++47: distintos=  8  no_cero=1527  [(0, 4473), (6, 362), (2, 353), (4, 295), (5, 177)]
++48: distintos=  3  no_cero= 433  [(0, 5567), (1, 242), (2, 191)]
++49: distintos=  1  no_cero=   0  [(0, 6000)]
++50: distintos=  1  no_cero=   0  [(0, 6000)]
++51: distintos=  7  no_cero=  64  [(0, 5936), (3, 17), (4, 11), (6, 11), (1, 9)]
++52: distintos=  2  no_cero=  20  [(0, 5980), (1, 20)]
++53: distintos= 20  no_cero=1589  [(0, 4411), (32, 1060), (16, 100), (80, 100), (48, 100)]
++54: distintos=  6  no_cero=2189  [(0, 3811), (8, 1256), (4, 624), (12, 153), (1, 86)]
++55: distintos=  1  no_cero=   0  [(0, 6000)]
+
+=== +16: top valores y ejemplos ===
++16=9999  n=2032  0: | 1: | 2: | 3:
++16=8400  n= 497  523:farolillo de nácar | 538:sofá de Pikachu | 539:farola de perla | 857:valla de vieira
++16=9800  n= 295  1924: | 1990:polvo estelar | 2501:regalo de Farfetch'd | 2502:regalo de Cubone
++16=7999  n= 219  300:esterilla de pícnic | 301:termo de Hoppip | 302:cojín floral | 303:comida de pícnic
++16=9900  n= 162  94:curri de fiesta | 1313: | 1377:generador térmico | 1378:generador hidráulico
++16=8000  n= 120  721:bloque flotante | 2434:roca arenisca agrietada | 2446:roca rugosa tallada | 2447:roca marrón claro tallada
++16=9700  n= 115  131:Diario anónimo 3 | 132:Diario anónimo 4 | 134:Diario de un recluta 1 | 135:Diario de un recluta 2
++16=8800  n= 108  848:papel "caras de Ditto" | 2785:bola de pirotecnia blanca | 2786:bola de pirotecnia roja | 2787:bola de pirotecnia verde
++16=1401  n=  94  398: | 718: | 719: | 720:
++16=8900  n=  39  2350:set "pilares de madera" | 2351:set "paredes de ladrillo" | 2352:set "pilares de piedra" | 2353:set "paredes dulces"
++16=6081  n=  22  1666:fósil coraza | 1667:fósil cráneo | 1668:fósil mandíbula | 1669:fósil aleta
++16=6051  n=  17  250:vela extraña | 1258:dentadura de oro | 1259:estatua extraña | 1401:pedestal extraño
++16=2999  n=  17  252: | 253: | 254: | 255:
++16=9600  n=  14  3976:Más PP | 3977:Más PP | 3978:Más PP | 3979:Más PP
++16=1699  n=  13  270: | 271: | 272: | 273:
++16=6071  n=   7  1270:peluche de Clefairy | 1506:peluche de Ditto | 1508:peluche de sustituto | 1564:peluche de Pikachu
++16=3009  n=   4  1004:tierra labrada | 1047:tierra labrada | 1048:tierra labrada | 1049:tierra labrada
++16=1499  n=   3  92:trozo de estrella | 100:pluma arcoíris | 122:pluma plateada
++16=721   n=   3  682:cartel de tienda de bicis | 683:marmita de tarta de fiesta | 684:señal con flecha derecha
++16=6999  n=   3  1442:arcón de recogida | 1443:impresora 3D | 1444:terminal de curación
+distintos +16: 2162 min 0 max 9999
+valores 1..50 mas frecuentes fuera de 9999:
+   8400 497
+   9800 295
+   7999 219
+   9900 162
+   8000 120
+   9700 115
+   8800 108
+   1401 94
+   8900 39
+   6081 22
+   6051 17
+   2999 17

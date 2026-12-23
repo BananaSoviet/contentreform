@@ -1,0 +1,94 @@
+### +42
+  1      n=3107  hormigón(1056), baya(1053), natural(1050), tubería(1048), hojas(1045), fósil(1045), adorable(1040), robusto(1040)
+  10     n= 605  perla(1200), marinas(1200), coloridos(1200), corales(1200), flotante(1200), uvas(1167), submarino(1167), batido(1167)
+  11     n= 347  cofia(1333), copa(1333), diadema(1250), gorra(1250), barra(1250), pastel(1250), cuadradittos(1250), encantado(1250)
+  9      n= 119  deseos(1333), caras(1250), escondite(1010), camuflado(1010), estrellas(750), estrella(750), lunar(667), traslado(667)
+
+### +43
+  0      n=4073  hojas(1045), fósil(1045), sofá(1043), pop(1043), columna(1042), bordillo(1042), metálico(1040), adorable(1040)
+  1      n=  75  lingote(800), fragmento(667), perla(600), pintura(562), globo(514), setas(500), cobre(500), oro(500)
+  8      n=  30  sopa(1000), ensalada(1000), hamburguesa(1000), batido(1000), básica(1000), pan(778), uvas(667), zanahoria(667)
+
+### +46
+  2      n=1551  silvestres(1100), casita(1071), arbolito(1062), fósil(1045), mata(1038), pieza(1037), kit(1014), brote(1014)
+  15     n= 955  coloridas(583), plano(571), saliente(571), estante(571), botón(562), moqueta(562), taburete(562), baja(556)
+  7      n= 565  tatsugiri(1333), costera(1200), bonita(1200), rocosa(1200), vigorosa(1200), alegre(1200), batido(1167), ensalada(1143)
+  1      n= 242  embarrada(1333), rotas(1333), sedimento(1333), clástica(1200), labrada(1167), mena(1143), risco(1125), tierra(1067)
+  6      n= 222  pluma(1333), fragmento(1333), lingote(1200), pokémetal(1000), raro(1000), polvo(1000), plateada(1000), chapa(1000)
+  13     n= 190  febrero(1333), septiembre(1333), pokémoda(1333), semanal(1333), investigador(1333), sobre(1333), busca(1333), nuevo(1333)
+  14     n=  99  hábitat(1025), pista(1025), (232)
+  8      n=  74  día(1333), líderes(1333), medalla(1000), reliquia(1000), ruta(1000), paldea(1000), ciudad(818), combate(800)
+  5      n=  66  cofia(1333), antifaz(1333), diadema(1250), gorra(1250), sombrero(1167), corona(1000), copa(1000), vulpix(1000)
+  18     n=  59  guía(1250), más(1000), almacenaje(833), auxiliar(667), básica(667), trípode(667), meteoro(250), bolsa(250)
+  21     n=  52  columnas(1333), bordillos(1250), viviendas(1250), tejados(1167), paredes(1125), set(963), papeles(857), tuberías(667)
+  12     n=  46  (181)
+  19     n=  30  (120)
+  20     n=  17  (69)
+
+### +47
+  0      n=2651  tallada(1083), tierra(1067), vol(1048), ciudad(1045), pieza(1037), misteriosa(1036), semilla(1032), diario(1025)
+  6      n= 362  señorial(1250), secos(1250), reparación(1200), choza(1125), hierba(1111), hierbajos(1111), tocón(1111), casoplón(1100)
+  2      n= 353  rotas(1333), roto(1250), rota(1250), pedrusco(1200), coral(778), capitel(667), fuste(667), basa(667)
+  4      n= 295  sucio(1250), marchitas(1200), marinas(1200), isleñas(1200), vigorosas(1200), costeras(1200), rocosas(1200), bonitas(1200)
+  5      n= 177  diadema(1250), gorra(1250), vulpix(1000), antifaz(1000), balda(1000), sombrero(833), bolsa(750), micrófono(750)
+  7      n= 127  tundra(1333), cabezazo(1333), tirano(1250), floral(1200), alado(1200), cráneo(1167), fósil(1045), escudo(1000)
+  3      n= 125  planta(1000), corona(750), seta(750), antorcha(750), grandes(750), cuadrada(750), alargada(750), riel(750)
+  8      n=  88  espacial(1333), peluche(1111), meteoro(1000), extraña(1000), estatua(800), cartón(750), vela(667), bici(667)
+
+### +48
+  0      n=3745  hojas(1045), fósil(1045), metálico(1040), adorable(1040), robusto(1040), delicado(1040), antigua(1038), hierro(1037)
+  1      n= 242  señorial(1250), marinas(1200), uvas(1167), batido(1167), sandía(1091), perla(1000), mar(900), coral(889)
+  2      n= 191  cofia(1333), antifaz(1333), diadema(1250), gorra(1250), alegres(1200), alegre(1200), lejano(1200), alguien(1200)
+
+### +51
+  0      n=4114  sofá(1043), pop(1043), columna(1042), bordillo(1042), metálico(1040), adorable(1040), robusto(1040), delicado(1040)
+  3      n=  17  patatas(667), manzana(667), batido(500), normal(500), sandía(455), café(400), raro(400), pan(333)
+  4      n=  11  algas(667), uvas(667), ensalada(429), mar(400), café(400), sopa(375), batido(333), hamburguesa(286)
+  6      n=  11  básica(1000), trozo(500), hamburguesa(429), tarta(400), curri(333), ensalada(286), sopa(250), pan(222)
+  1      n=   9  zanahoria(1000), ardiente(667), rojo(667), sopa(500), pan(333), batido(333), ensalada(286), hamburguesa(286)
+  2      n=   8  setas(667), uvas(333), batido(333), ensalada(286), hamburguesa(286), trigo(250), sopa(250), atania(200)
+  5      n=   8  refresco(400), batido(333), ensalada(286), hamburguesa(286), tomate(273), sopa(250), pan(222), perasi(200)
+
+### +54
+  0      n=1989  tallada(1083), tierra(1067), vol(1048), pieza(1037), misteriosa(1036), diario(1025), hábitat(1025), pista(1025)
+  8      n=1256  peluche(1111), hierbajos(1111), casoplón(1100), casita(1071), arbolito(1062), fósil(1045), mata(1038), casa(1000)
+  4      n= 624  pluma(1333), fragmento(1333), plateada(1333), día(1333), líderes(1333), tatsugiri(1333), lingote(1200), raro(1200)
+  12     n= 153  cofia(1333), musgo(1333), antifaz(1333), diadema(1250), gorra(1250), marinas(1200), isleñas(1200), vigorosas(1200)
+  1      n=  86  costera(1200), bonita(1200), rocosa(1200), vigorosa(1200), alegre(1200), semilla(1000), semillas(983), flor(825)
+  10     n=  70  brote(1014), cuadrado(750), palmera(600), manzano(600), adorable(440), robusto(440), delicado(440), meloso(429)
+
+### +24
+  0      n=3327  baya(1053), arena(1053), caja(1053), escalera(1053), horizontal(1053), puerta(1050), natural(1050), tubería(1048)
+  34     n= 397  tatsugiri(1333), shellos(1000), regalo(992), porygon(750), sharpedo(667), globo(514), naranja(500), turquesa(500)
+  40     n= 333  cuadrado(1250), costera(1200), bonita(1200), rocosa(1200), vigorosa(1200), marchitas(1200), marinas(1200), isleñas(1200)
+  185    n= 119  papel(526), cuero(500), opulento(500), rectangulares(500), ondulantes(500), náutico(500), anclas(500), arrecife(500)
+  43     n=   2  zahorí(667)
+
+### +28
+  0      n=2418  vol(1048), ciudad(1045), adorable(1040), robusto(1040), delicado(1040), mata(1038), semilla(1032), diario(1025)
+  41     n=1570  casoplón(1100), casita(1071), tierra(1067), arbolito(1062), fósil(1045), pieza(1037), misteriosa(1036), kit(1014)
+  34     n= 120  papel(526), cono(500), cuero(500), opulento(500), rectangulares(500), ondulantes(500), náutico(500), anclas(500)
+  39     n=  60  batido(1167), ensalada(1143), hamburguesa(1143), sopa(1125), básica(1000), zanahoria(1000), pan(889), uvas(833)
+  42     n=   5  refresco(400), café(400), agua(200)
+  108    n=   5  embarrada(667), agua(500), mar(200)
+
+### +30
+  0      n=1698  recluta(1111), medalla(1111), peculiar(1100), diseño(1100), vol(1048), ciudad(1045), diario(1025), hábitat(1025)
+  1      n=1552  casoplón(1100), casita(1071), tierra(1067), arbolito(1062), fósil(1045), pieza(1037), misteriosa(1036), kit(1014)
+  80     n= 376  tatsugiri(1333), shellos(1000), regalo(992), porygon(750), sharpedo(667)
+  10     n= 233  marchitas(1200), marinas(1200), isleñas(1200), vigorosas(1200), costeras(1200), rocosas(1200), bonitas(1200), cuquis(1200)
+  14     n= 119  papel(526), cuero(500), opulento(500), rectangulares(500), ondulantes(500), náutico(500), anclas(500), arrecife(500)
+  9      n= 101  costera(1200), bonita(1200), rocosa(1200), vigorosa(1200), alegre(1200), semilla(1000), semillas(983), flor(825)
+  939    n=  35  batido(1167), ensalada(1143), hamburguesa(1143), sopa(1125), básica(1000), pan(889), uvas(667), zanahoria(667)
+  932    n=  25  manzana(667), zanahoria(667), normal(500), trozo(500), baya(421), tarta(400), raro(400), setas(333)
+  49     n=   5  refresco(400), café(400), agua(200)
+  3      n=   5  embarrada(667), agua(500), mar(200)
+  36     n=   5  pirotecnia(429), bola(353), amarilla(154), blanca(133), verde(133), roja(125), azul(125)
+  950    n=   2  zahorí(667)
+  922    n=   2  marca(286)
+  150    n=   1  cono(500), confeti(400)
+
+### +52
+  0      n=4158  sofá(1043), pop(1043), columna(1042), bordillo(1042), metálico(1040), adorable(1040), robusto(1040), delicado(1040)
+  1      n=  20  medalla(1000), traslado(1000), mesita(333), profesor(250), gafas(222), kit(100), piedra(30)
+

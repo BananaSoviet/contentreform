@@ -1,0 +1,1661 @@
+=== valores +16 >= 1000: n, filas, +30, cls, nombres ===
+ 1001 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  95:kit "choza de hojas"
+ 1002 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  96:kit "casita de hojas"
+ 1003 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2900:kit "casa de hojas"
+ 1004 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2901:kit "casoplón de hojas
+ 1005 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2902:kit "choza de arena"
+ 1006 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2903:kit "casita de arena"
+ 1007 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2904:kit "casa de arena"
+ 1008 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2905:kit "casoplón de arena
+ 1009 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2916:kit "choza de piedra"
+ 1010 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2917:kit "casita de piedra"
+ 1011 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2918:kit "casa de piedra"
+ 1012 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2919:kit "casoplón de piedr
+ 1013 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2920:kit "choza urbana"
+ 1014 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2921:kit "casita urbana"
+ 1015 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2922:kit "casa urbana"
+ 1016 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2923:kit "casoplón urbano"
+ 1017 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  99:kit "Centro Pokémon de
+ 1018 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2906:kit "Centro Pokémon de
+ 1019 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2915:kit "Centro Pokémon de
+ 1020 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2936:kit "Centro Pokémon de
+ 1021 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2943:kit "terminal de carga
+ 1022 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2908:kit "generador eólico"
+ 1023 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2909:kit "generador hidrául
+ 1024 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2910:kit "generador térmico
+ 1025 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2940:kit "casita Poké Ball"
+ 1026 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2912:kit "fuente de Pikachu
+ 1027 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2937:kit "estatua baile lun
+ 1028 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2941:kit "Tienda Pokémon"
+ 1029 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2929:kit "rascacielos isleñ
+ 1030 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2930:kit "rascacielos isleñ
+ 1031 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2931:kit "rascacielos isleñ
+ 1032 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2925:kit "parque del bienes
+ 1033 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  294:kit "casita rosa"
+ 1034 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2926:kit "casa rosa"
+ 1035 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2893:kit "cafetería bohemia
+ 1036 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2944:kit "casita ocre"
+ 1037 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2894:kit "casa ocre"
+ 1038 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2895:kit "escenario para co
+ 1039 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  295:kit "casita gris"
+ 1040 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2896:kit "casa gris"
+ 1041 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2897:kit "oficina pequeña"
+ 1042 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  296:kit "casita amarilla"
+ 1043 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2898:kit "casa amarilla"
+ 1044 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2892:kit "cabaña"
+ 1045 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2899:kit "plaza con fuente"
+ 1046 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2933:kit "Altar Ascuas"
+ 1047 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2934:kit "Central de Energí
+ 1048 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2935:kit "Montículos Espuma
+ 1049 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2942:kit "mural misterioso"
+ 1099 n=  3 +30=[(1, 3)] cls=[((1, 0), 3)]  2870:kit de traslado (prepa; 2871:kit de traslado (recon; 2872:kit de demolición
+ 1101 n=  1 +30=[(0, 1)] cls=[((1, 1), 1)]  221:pintura roja
+ 1102 n=  1 +30=[(0, 1)] cls=[((1, 1), 1)]  222:pintura azul
+ 1103 n=  1 +30=[(0, 1)] cls=[((1, 1), 1)]  223:pintura verde
+ 1104 n=  1 +30=[(0, 1)] cls=[((1, 1), 1)]  224:pintura amarilla
+ 1105 n=  1 +30=[(0, 1)] cls=[((1, 1), 1)]  225:pintura rosa
+ 1106 n=  1 +30=[(0, 1)] cls=[((1, 1), 1)]  226:pintura azul claro
+ 1107 n=  1 +30=[(0, 1)] cls=[((1, 1), 1)]  227:pintura blanca
+ 1108 n=  1 +30=[(0, 1)] cls=[((1, 1), 1)]  228:pintura negra
+ 1109 n=  1 +30=[(846, 1)] cls=[((1, 1), 1)]  229:globo de pintura blanc
+ 1110 n=  1 +30=[(847, 1)] cls=[((1, 1), 1)]  230:globo de pintura roja
+ 1111 n=  1 +30=[(850, 1)] cls=[((1, 1), 1)]  231:globo de pintura amari
+ 1112 n=  1 +30=[(849, 1)] cls=[((1, 1), 1)]  232:globo de pintura verde
+ 1113 n=  1 +30=[(856, 1)] cls=[((1, 1), 1)]  233:globo de pintura magen
+ 1114 n=  1 +30=[(863, 1)] cls=[((1, 1), 1)]  234:globo de pintura rosa
+ 1115 n=  1 +30=[(852, 1)] cls=[((1, 1), 1)]  235:globo de pintura naran
+ 1116 n=  1 +30=[(853, 1)] cls=[((1, 1), 1)]  236:globo de pintura morad
+ 1117 n=  1 +30=[(854, 1)] cls=[((1, 1), 1)]  237:globo de pintura marró
+ 1118 n=  1 +30=[(858, 1)] cls=[((1, 1), 1)]  238:globo de pintura beis
+ 1119 n=  1 +30=[(861, 1)] cls=[((1, 1), 1)]  239:globo de pintura negra
+ 1120 n=  1 +30=[(857, 1)] cls=[((1, 1), 1)]  240:globo de pintura verde
+ 1121 n=  1 +30=[(859, 1)] cls=[((1, 1), 1)]  241:globo de pintura morad
+ 1122 n=  1 +30=[(860, 1)] cls=[((1, 1), 1)]  242:globo de pintura azul 
+ 1123 n=  1 +30=[(848, 1)] cls=[((1, 1), 1)]  243:globo de pintura azul
+ 1124 n=  1 +30=[(855, 1)] cls=[((1, 1), 1)]  244:globo de pintura azul 
+ 1125 n=  1 +30=[(862, 1)] cls=[((1, 1), 1)]  245:globo de pintura gris
+ 1126 n=  1 +30=[(851, 1)] cls=[((1, 1), 1)]  246:globo de pintura turqu
+ 1127 n=  1 +30=[(36, 1)] cls=[((1, 1), 1)]  2780:bola de pirotecnia bla
+ 1128 n=  1 +30=[(36, 1)] cls=[((1, 1), 1)]  2781:bola de pirotecnia roj
+ 1129 n=  1 +30=[(36, 1)] cls=[((1, 1), 1)]  2782:bola de pirotecnia ver
+ 1130 n=  1 +30=[(36, 1)] cls=[((1, 1), 1)]  2783:bola de pirotecnia ama
+ 1131 n=  1 +30=[(36, 1)] cls=[((1, 1), 1)]  2784:bola de pirotecnia azu
+ 1132 n=  1 +30=[(49, 1)] cls=[((1, 1), 1)]  91:agua fresca
+ 1133 n=  1 +30=[(49, 1)] cls=[((1, 1), 1)]  77:refresco
+ 1134 n=  1 +30=[(49, 1)] cls=[((1, 1), 1)]  78:café con leche Mu-mu
+ 1135 n=  1 +30=[(49, 1)] cls=[((1, 1), 1)]  79:té Roserade
+ 1136 n=  1 +30=[(49, 1)] cls=[((1, 1), 1)]  80:salsa picante
+ 1201 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2660:papel "suelo adoquinad
+ 1202 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2661:papel "pared de madera
+ 1203 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2662:papel "suelo de piedra
+ 1204 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2663:papel "tarima"
+ 1205 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2664:papel "suelo de pelusa
+ 1206 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2665:papel "suelo de ladril
+ 1207 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2666:papel "baldosas en mos
+ 1208 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2667:papel "pared estrellad
+ 1209 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2668:papel "moqueta"
+ 1210 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2669:papel "pared dorada"
+ 1211 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2670:papel "pared dorada el
+ 1212 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2671:papel "pared de ruinas
+ 1213 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2672:papel "pared de ruinas
+ 1214 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2673:papel "suelo de ruinas
+ 1215 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2674:papel "pared de advert
+ 1216 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2675:papel "pared mineral"
+ 1217 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2676:papel "moqueta moderna
+ 1218 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2677:papel "suelo metálico"
+ 1219 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2678:papel "suelo de tienda
+ 1220 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2679:papel "pared de ladril
+ 1221 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2680:papel "pared de hormig
+ 1222 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2681:papel "suelo de piedra
+ 1223 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2682:papel "suelo de piedra
+ 1224 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2683:papel "pared de yeso"
+ 1225 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2684:papel "pared de ladril
+ 1226 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2685:papel "parqué diagonal
+ 1227 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2686:papel "azulejos elegan
+ 1228 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2687:papel "suelo de ladril
+ 1229 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2688:papel "pared de tela"
+ 1230 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2689:papel "baldosas cuadra
+ 1231 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2690:papel "dique"
+ 1232 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2691:papel "luminiscente"
+ 1233 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2692:papel "baldosa metálic
+ 1234 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2693:papel "suelo de mármol
+ 1235 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2694:papel "suelo sencillo"
+ 1236 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2695:papel "parqué"
+ 1237 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2696:papel "baldosas en esc
+ 1238 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2697:papel "pared adoquinad
+ 1239 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2698:papel "paca de paja"
+ 1240 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2699:papel "pared mosaico d
+ 1241 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2700:papel "pared pintada"
+ 1242 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2701:papel "pared de lámina
+ 1243 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2702:papel "suelo cibernéti
+ 1244 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2703:papel "suelo de neón"
+ 1245 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2704:papel "pared áspera"
+ 1246 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2705:papel "pared moderna"
+ 1247 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2706:papel "plancha metálic
+ 1248 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2707:papel "suelo hexagonal
+ 1249 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2708:papel "chatarra"
+ 1250 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2709:papel "azulejos cuadra
+ 1251 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2710:papel "pilar de madera
+ 1252 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2711:papel "moqueta de fiel
+ 1253 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2712:papel "suelo con trián
+ 1254 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2713:papel "parqué de damas
+ 1255 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2714:papel "pared de madera
+ 1256 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2715:papel "suelo de mármol
+ 1257 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2716:papel "pared de bronce
+ 1258 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2717:papel "pared de bronce
+ 1259 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2718:papel "pared metálica"
+ 1260 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2719:papel "pared metálica 
+ 1261 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2720:papel "suelo de césped
+ 1262 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2721:papel "pared Poké Ball
+ 1263 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2722:papel "lunares"
+ 1264 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2723:papel "rayas verticale
+ 1265 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2724:papel "rayas horizonta
+ 1266 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2725:papel "cuadros"
+ 1267 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2726:papel "tartán"
+ 1268 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2727:papel "rombos"
+ 1269 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2728:papel "bayas"
+ 1270 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2729:papel "Poké Balls"
+ 1271 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2730:papel "Poké Balls eleg
+ 1272 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2731:papel "mármol"
+ 1273 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2732:papel "burbujas"
+ 1274 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2733:papel "pata de gallo"
+ 1275 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2734:papel "arabesco vegeta
+ 1276 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2735:papel "espirales"
+ 1277 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2736:papel "invernal"
+ 1278 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2737:papel "irregular"
+ 1279 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2738:papel "hojas"
+ 1280 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2739:papel "florido"
+ 1281 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2740:papel "estrellado"
+ 1282 n=  1 +30=[(14, 1)] cls=[((1, 0), 1)]  2741:papel "curri"
+ 1301 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3997:reliquia grande
+ 1302 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3998:reliquia pequeña
+ 1303 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3751:♪Pantalla del título♪
+ 1304 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3752:♪Pueblo Paleta♪
+ 1305 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3753:♪Laboratorio del Profe
+ 1306 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3754:♪Ruta hacia Ciudad Ver
+ 1307 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3755:♪Ciudad Plateada♪
+ 1308 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3756:♪Centro Pokémon♪
+ 1309 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3757:♪Cuevas del Monte Moon
+ 1310 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3758:♪Ruta hacia Ciudad Cel
+ 1311 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3759:♪Ciudad Fucsia♪
+ 1312 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3760:♪Gimnasio Pokémon♪
+ 1313 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3761:♪Camino a casa de Bill
+ 1314 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3762:♪Ciudad Carmín♪
+ 1315 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3763:♪S. S. Anne♪
+ 1316 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3764:♪Guarida del Team Rock
+ 1317 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3765:♪Silph S. A.♪
+ 1318 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3766:♪Combate vs. Líderes -
+ 1319 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3767:♪Cueva Unión♪
+ 1320 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3768:♪Ciudad Iris♪
+ 1321 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3769:♪Torre Campana♪
+ 1322 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3770:♪Ciudad Arborada♪
+ 1323 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3771:♪Arrecípolis♪
+ 1324 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3772:♪Ruta 209 de Sinnoh - 
+ 1325 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3773:♪Monte Corona♪
+ 1326 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3774:♪Sala de Juegos♪
+ 1327 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3775:♪Ciudad Fayenza♪
+ 1328 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3776:♪Ruta 10 de Teselia♪
+ 1329 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3777:♪Complementos del Musi
+ 1330 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3778:♪Ciudad Fractal♪
+ 1331 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3779:♪Boutique♪
+ 1332 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3780:♪Superentrenamiento♪
+ 1333 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3781:♪Gran Concurso Pokémon
+ 1334 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3782:♪Ciudad Hauoli - Día♪
+ 1335 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3783:♪Paraíso Æther♪
+ 1336 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3784:♪Ultraurbe♪
+ 1337 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3785:♪Área Silvestre - Nort
+ 1338 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3786:♪Ciudad Puntera♪
+ 1339 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3787:♪Torre Rose♪
+ 1340 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3788:♪Combate vs. Líderes -
+ 1341 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3789:♪Villa Jubileo♪
+ 1342 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3790:♪Sur de Paldea♪
+ 1343 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3798:♪La academia♪
+ 1344 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3799:♪Área Cero♪
+ 1345 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3800:♪Combate vs. Líderes -
+ 1346 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3900:pepita de oro
+ 1350 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3904:chapa plateada
+ 1351 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3905:chapa dorada
+ 1352 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3906:hueso raro
+ 1353 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3907:semilla milagro
+ 1354 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3908:piedra dura
+ 1355 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3909:agua mística
+ 1356 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3910:revestimiento metálico
+ 1357 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3911:cuchara torcida
+ 1358 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3912:polvo plata
+ 1359 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3913:lodo negro
+ 1360 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3914:gafas de sol
+ 1361 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3915:cinturón negro
+ 1362 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3916:pañuelo de seda
+ 1363 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3917:pico afilado
+ 1364 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3918:bola férrea
+ 1365 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3919:flecha venenosa
+ 1366 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3920:hielo perpetuo
+ 1367 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3921:hechizo
+ 1368 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3922:carbón
+ 1369 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3923:arena fina
+ 1370 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3924:pluma feérica
+ 1371 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3925:colmillo de dragón
+ 1372 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3926:restos
+ 1373 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3927:huevo suerte
+ 1374 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3928:lazo destino
+ 1375 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3929:vidasfera
+ 1376 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3930:escama corazón
+ 1377 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3931:polvo metálico
+ 1378 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3932:raíz grande
+ 1379 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3933:nerviosfera
+ 1380 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3934:seguro de debilidad
+ 1381 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3935:cubresuelos
+ 1382 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3936:lupa
+ 1383 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3937:espray bucal
+ 1384 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3938:refleluz
+ 1386 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3940:dado trucado
+ 1387 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3941:toxiestrella
+ 1388 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3942:garra rápida
+ 1389 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3943:cola plúmbea
+ 1390 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3944:llamasfera
+ 1391 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3945:escudo habilidad
+ 1392 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3946:servicio raro
+ 1393 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3947:blanco
+ 1394 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3948:amuleto puro
+ 1395 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3949:lente de aumento
+ 1401 n= 94 +30=[(0, 94)] cls=[((1, 0), 85), ((10, 0), 9)]  398:; 718:; 719:
+ 1468 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1467:
+ 1487 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  1486:set "templo"
+ 1488 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  1487:set "bordillos luminos
+ 1489 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  1488:set "tejados de escama
+ 1492 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  1491:set "tejados acanalado
+ 1493 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  1492:set "cristales"
+ 1495 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  1494:set "columnas en espir
+ 1496 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  1495:
+ 1497 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  1496:set "papeles elegantes
+ 1499 n=  3 +30=[(0, 3)] cls=[((1, 0), 3)]  92:trozo de estrella; 100:pluma arcoíris; 122:pluma plateada
+ 1501 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  1822:semilla zanama
+ 1502 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  70:semilla meloc
+ 1503 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  72:semilla atania
+ 1504 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  73:semilla safre
+ 1505 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  74:semilla perasi
+ 1506 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  76:semilla ziuela
+ 1507 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  52:semilla de palmera
+ 1508 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  189:semilla de árbol picud
+ 1575 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1574:
+ 1599 n=  2 +30=[(932, 1), (9, 1)] cls=[((1, 0), 2)]  268:; 269:
+ 1601 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  161:semillas de flor silve
+ 1602 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  162:semillas de flor silve
+ 1603 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  163:semillas de flor silve
+ 1604 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  164:semillas de flor silve
+ 1605 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  165:semillas de flor silve
+ 1606 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  50:semillas de flor coste
+ 1607 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  180:semillas de flor coste
+ 1608 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  181:semillas de flor coste
+ 1609 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  182:semillas de flor coste
+ 1610 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  183:semillas de flor coste
+ 1611 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  205:semillas de flor rocos
+ 1612 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  206:semillas de flor rocos
+ 1613 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  207:semillas de flor rocos
+ 1614 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  208:semillas de flor rocos
+ 1615 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  209:semillas de flor rocos
+ 1616 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  210:semillas de flor isleñ
+ 1617 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  211:semillas de flor isleñ
+ 1618 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  212:semillas de flor isleñ
+ 1619 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  213:semillas de flor isleñ
+ 1620 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  214:semillas de flor isleñ
+ 1621 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  166:semillas de flor bonit
+ 1622 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  167:semillas de flor bonit
+ 1623 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  168:semillas de flor bonit
+ 1624 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  169:semillas de flor bonit
+ 1625 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  170:semillas de flor bonit
+ 1626 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  51:semillas de flor cuqui
+ 1627 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  176:semillas de flor cuqui
+ 1628 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  177:semillas de flor cuqui
+ 1629 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  178:semillas de flor cuqui
+ 1630 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  179:semillas de flor cuqui
+ 1631 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  195:semillas de flor elega
+ 1632 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  196:semillas de flor elega
+ 1633 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  197:semillas de flor elega
+ 1634 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  198:semillas de flor elega
+ 1635 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  199:semillas de flor elega
+ 1636 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  215:semillas de flor vigor
+ 1637 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  216:semillas de flor vigor
+ 1638 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  217:semillas de flor vigor
+ 1639 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  218:semillas de flor vigor
+ 1640 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  219:semillas de flor vigor
+ 1641 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  171:semilla de arbusto ado
+ 1642 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  172:semilla de arbusto ado
+ 1643 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  173:semilla de arbusto ado
+ 1644 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  174:semilla de arbusto ado
+ 1645 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  175:semilla de arbusto ado
+ 1646 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  184:semilla de arbusto rob
+ 1647 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  185:semilla de arbusto rob
+ 1648 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  186:semilla de arbusto rob
+ 1649 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  187:semilla de arbusto rob
+ 1650 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  188:semilla de arbusto rob
+ 1651 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  200:semilla de arbusto del
+ 1652 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  201:semilla de arbusto del
+ 1653 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  202:semilla de arbusto del
+ 1654 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  203:semilla de arbusto del
+ 1655 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  204:semilla de arbusto del
+ 1656 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  156:semilla de arbusto ele
+ 1657 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  157:semilla de arbusto ele
+ 1658 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  158:semilla de arbusto ele
+ 1659 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  159:semilla de arbusto ele
+ 1660 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  160:semilla de arbusto ele
+ 1661 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  53:semilla de arbusto cua
+ 1699 n= 13 +30=[(9, 13)] cls=[((1, 0), 12), ((10, 0), 1)]  270:; 271:; 272:
+ 1701 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  56:semillas de haba
+ 1702 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  55:semillas de tomate
+ 1703 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  59:semillas de trigo
+ 1704 n=  1 +30=[(9, 1)] cls=[((1, 0), 1)]  60:semillas de patata
+ 1746 n=  1 +30=[(1, 1)] cls=[((9, 0), 1)]  1745:kit de traslado (recon
+ 1846 n=  1 +30=[(932, 1)] cls=[((1, 0), 1)]  1846:arroz con curri
+ 1999 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2939:kit "tienda de campaña
+ 2001 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  1201:hierba alta verde
+ 2002 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2558:hierba alta amarilla
+ 2003 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2563:hierba alta roja
+ 2004 n=  2 +30=[(0, 1), (10, 1)] cls=[((10, 0), 1), ((1, 0), 1)]  2003:tejado acanalado plano; 2564:hierba alta rosa
+ 2005 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1207:hierbajos verdes
+ 2006 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1243:hierbajos verde claro
+ 2007 n=  2 +30=[(1, 1), (0, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1244:hierbajos verde oscuro; 2006:tejado acanalado incli
+ 2008 n=  2 +30=[(1, 1), (0, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1245:hierbajos turquesa; 2007:tejado acanalado salie
+ 2009 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2008:tejado acanalado hundi
+ 2010 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2009:tejado acanalado con a
+ 2011 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2010:ornamento de tejado ac
+ 2012 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2012:tejado de escamas plan
+ 2020 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2019:tejado de escamas incl
+ 2021 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2020:tejado de escamas sali
+ 2022 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2021:tejado de escamas hund
+ 2023 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2022:alero de escamas
+ 2024 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2023:ornamento de tejado de
+ 2026 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2025:batidora
+ 2027 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2026:poste inalámbrico
+ 2028 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2027:poste inalámbrico inte
+ 2029 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2028:cofre del tesoro
+ 2030 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2029:farola con lámparas co
+ 2032 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2030:lámpara de cadena
+ 2033 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2032:reloj de pared
+ 2034 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2033:marco con pie
+ 2036 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2034:letrero colgante
+ 2037 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2036:cartel de piedra
+ 2038 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2037:panel informativo pequ
+ 2039 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2038:señal con flecha derec
+ 2040 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2039:señal con flecha derec
+ 2041 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2040:estantería de tienda
+ 2042 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2041:nevera de tienda
+ 2043 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2042:expositor de tienda
+ 2044 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2043:estante decorativo de 
+ 2045 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2044:jardinera con ondas
+ 2102 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1423:rama gruesa
+ 2103 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1219:hojas de zanahoria mad
+ 2104 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1220:tronco varado
+ 2105 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1203:hiedra
+ 2106 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1212:algas
+ 2107 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1221:lentejas de agua
+ 2108 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1222:lentejas de agua en fl
+ 2109 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1205:setas de penumbra
+ 2110 n=  2 +30=[(1, 1), (0, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  819:setas luminiscentes; 2109:juguetes de playa
+ 2111 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  1289:musgo
+ 2112 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1721:enredadera
+ 2113 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  1722:helecho
+ 2127 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2126:
+ 2128 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2127:metrónomo
+ 2129 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2128:arpa
+ 2130 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2129:cajita de música
+ 2131 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2130:cama acolchada
+ 2132 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2131:accesorios brillantes
+ 2133 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2132:barco en botella
+ 2134 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2133:caja de herramientas
+ 2135 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2134:panel de herramientas
+ 2136 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2135:servidor
+ 2137 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2136:servicio de té
+ 2138 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2137:platos decorativos
+ 2139 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2138:pila de libros
+ 2140 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2139:póster de combate
+ 2141 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2140:póster de sorpresa
+ 2142 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2141:póster de Onda Trueno
+ 2143 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2142:póster de la costa
+ 2144 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2143:póster del tipo Lucha
+ 2145 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2144:póster de safari
+ 2146 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2145:póster del atardecer
+ 2147 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2146:póster salvaje
+ 2148 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2147:póster de mar embravec
+ 2149 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2148:póster de calor abrasa
+ 2150 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2149:máquina de burbujas
+ 2151 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2150:regalo de Fennekin
+ 2152 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2151:regalo de Braixen
+ 2153 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2152:regalo de Delphox
+ 2156 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2155:montaña de arena
+ 2157 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2156:cojín bivalvo
+ 2158 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2157:set "paredes con degra
+ 2159 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2158:póster de bici
+ 2160 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2159:póster de vigilancia
+ 2161 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2160:Vida y confort (vol. 1
+ 2162 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2161:¡Apertura del Café Rel
+ 2163 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2162:Boletín Ciudad Celeste
+ 2164 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2163:Aviso para los vecinos
+ 2165 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2164:Diario de Álvaro
+ 2166 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2165:¡Nuevos productos a la
+ 2167 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2166:Joyería Celeste, ¡cali
+ 2168 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2167:Pokémon extraviado
+ 2169 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2168:Catálogo de bicis
+ 2170 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2169:Suministro de energía 
+ 2171 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2170:Ideas para el menú de 
+ 2172 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2171:Dando el Kanto (febrer
+ 2173 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2172:Boletín Archi7
+ 2174 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2173:Vida y confort (vol. 3
+ 2175 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2174:Movimiento físico (sep
+ 2176 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2175:Boletín Guardería Sonr
+ 2177 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2176:Boletín Ciudad Corazón
+ 2178 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2177:Pokémoda vol. 76
+ 2179 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2178:Curiosidades del zahor
+ 2180 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2179:Pokénoticias vol. 46
+ 2181 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2180:¡Nuevos artículos a la
+ 2182 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2181:¡Fiesta del Pokécubo!
+ 2183 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2182:Boletín semanal Ciudad
+ 2184 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2183:Pokénoticias vol. 37
+ 2185 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2184:Técnicas de Intimidaci
+ 2186 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2185:mapa del tesoro 1
+ 2187 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2186:mapa del tesoro 2
+ 2188 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2187:mapa del tesoro 3
+ 2189 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2188:mapa del tesoro 4
+ 2190 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2189:mapa del tesoro 5
+ 2191 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2190:mapa del tesoro 6
+ 2192 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2191:¡La piscina abre sus p
+ 2193 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2192:Publicación 25/10 14:0
+ 2194 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2193:Diario del investigado
+ 2195 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2194:Diario 1 del investiga
+ 2196 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2195:Diario 2 del investiga
+ 2197 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2196:Lectura Sideral (encue
+ 2200 n=  1 +30=[(80, 1)] cls=[((9, 0), 1)]  2199:regalo de Jirachi
+ 2201 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1238:árbol zanama; 2200:regalo de Shellder
+ 2202 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  780:árbol atania; 2201:regalo de Cloyster
+ 2203 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  781:árbol meloc; 2202:regalo de Horsea
+ 2204 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  782:árbol safre; 2203:regalo de Seadra
+ 2205 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  783:árbol perasi; 2204:regalo de Staryu
+ 2206 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  784:árbol ziuela; 2205:regalo de Starmie
+ 2207 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1235:palmera; 2206:regalo de Totodile
+ 2208 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1229:árbol picudo; 2207:regalo de Croconaw
+ 2209 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  879:arbolito zanama; 2208:regalo de Feraligatr
+ 2210 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  331:arbolito zanama; 2209:regalo de Chinchou
+ 2211 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  881:arbolito meloc; 2210:regalo de Lanturn
+ 2212 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  333:arbolito meloc; 2211:regalo de Corsola
+ 2213 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  882:arbolito atania; 2212:regalo de Kingdra
+ 2214 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  336:arbolito atania; 2213:regalo de Mudkip
+ 2215 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  883:arbolito safre; 2214:regalo de Marshtomp
+ 2216 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  338:arbolito safre; 2215:regalo de Swampert
+ 2217 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  884:arbolito perasi; 2216:regalo de Carvanha
+ 2218 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  340:arbolito perasi; 2217:regalo de Sharpedo
+ 2219 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  893:arbolito ziuela; 2218:regalo de Barboach
+ 2220 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  342:arbolito ziuela; 2219:regalo de Whiscash
+ 2221 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1236:palmerita; 2220:regalo de Corphish
+ 2222 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  346:palmerita; 2221:regalo de Crawdaunt
+ 2223 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1230:arbolito picudo; 2222:regalo de Feebas
+ 2224 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  344:arbolito picudo; 2223:regalo de Milotic
+ 2225 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  871:brote de árbol zanama; 2224:regalo de Phione
+ 2226 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  330:brote de árbol zanama; 2225:regalo de Manaphy
+ 2227 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  873:brote de árbol meloc; 2226:regalo de Pumpkaboo
+ 2228 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  332:brote de árbol meloc; 2227:regalo de Gourgeist
+ 2229 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  874:brote de árbol atania; 2228:regalo de Popplio
+ 2230 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  334:brote de árbol atania; 2229:regalo de Brionne
+ 2231 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  875:brote de árbol safre; 2230:regalo de Primarina
+ 2232 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  337:brote de árbol safre; 2231:regalo de Mareanie
+ 2233 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  876:brote de árbol perasi; 2232:regalo de Toxapex
+ 2234 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  339:brote de árbol perasi; 2233:regalo de Dhelmise
+ 2235 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  892:brote de árbol ziuela; 2234:regalo de Applin
+ 2236 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  341:brote de árbol ziuela; 2235:regalo de Flapple
+ 2237 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  878:brote de palmera; 2236:regalo de Appletun
+ 2238 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  345:brote de palmera; 2237:regalo de Dipplin
+ 2239 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  891:brote de árbol picudo; 2238:regalo de Hydrapple
+ 2240 n=  2 +30=[(10, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  343:brote de árbol picudo; 2239:regalo de Frillish
+ 2241 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1240:tocón de árbol zanama; 2240:regalo de Frillish
+ 2242 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1252:tocón de árbol atania; 2241:regalo de Jellicent
+ 2243 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1253:tocón de árbol meloc; 2242:regalo de Jellicent
+ 2244 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1254:tocón de árbol safre; 2243:regalo de Wiglett
+ 2245 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1255:tocón de árbol perasi; 2244:regalo de Wugtrio
+ 2246 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1256:tocón de árbol ziuela; 2245:regalo de Alomomola
+ 2247 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1237:tocón de palmera; 2246:regalo de Inkay
+ 2248 n=  2 +30=[(1, 1), (80, 1)] cls=[((1, 0), 1), ((10, 0), 1)]  1231:tocón de árbol picudo; 2247:regalo de Malamar
+ 2249 n=  1 +30=[(80, 1)] cls=[((10, 0), 1)]  2248:regalo de Luvdisc
+ 2250 n=  1 +30=[(80, 1)] cls=[((10, 0), 1)]  2249:regalo de Stunfisk
+ 2251 n=  1 +30=[(80, 1)] cls=[((10, 0), 1)]  2250:regalo de Veluza
+ 2252 n=  1 +30=[(80, 1)] cls=[((10, 0), 1)]  2251:regalo de Chewtle
+ 2253 n=  1 +30=[(80, 1)] cls=[((10, 0), 1)]  2252:regalo de Drednaw
+ 2254 n=  1 +30=[(80, 1)] cls=[((10, 0), 1)]  2253:regalo de Buizel
+ 2255 n=  1 +30=[(80, 1)] cls=[((10, 0), 1)]  2254:regalo de Floatzel
+ 2256 n=  1 +30=[(80, 1)] cls=[((10, 0), 1)]  2255:regalo de Finneon
+ 2257 n=  1 +30=[(80, 1)] cls=[((10, 0), 1)]  2256:regalo de Lumineon
+ 2258 n=  1 +30=[(80, 1)] cls=[((10, 0), 1)]  2257:regalo de Bruxish
+ 2259 n=  1 +30=[(80, 1)] cls=[((10, 0), 1)]  2258:regalo de Wimpod
+ 2260 n=  1 +30=[(80, 1)] cls=[((10, 0), 1)]  2259:regalo de Golisopod
+ 2261 n=  1 +30=[(80, 1)] cls=[((10, 0), 1)]  2260:regalo de Pincurchin
+ 2262 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2261:regalo de Swirlix
+ 2263 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2262:regalo de Slurpuff
+ 2264 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2263:regalo de Caterpie
+ 2265 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2264:regalo de Metapod
+ 2266 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2265:regalo de Butterfree
+ 2267 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2266:regalo de Doduo
+ 2268 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2267:regalo de Dodrio
+ 2269 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2268:regalo de Snubbull
+ 2270 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2269:regalo de Granbull
+ 2271 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2270:regalo de Skitty
+ 2272 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2271:regalo de Delcatty
+ 2273 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2272:regalo de Turtwig
+ 2274 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2273:regalo de Grotle
+ 2275 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2274:regalo de Torterra
+ 2276 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2275:regalo de Cresselia
+ 2277 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2276:regalo de Petilil
+ 2278 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2277:regalo de Lilligant
+ 2279 n=  1 +30=[(80, 1)] cls=[((11, 0), 1)]  2278:regalo de Milcery
+ 2280 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2279:♪El mar♪
+ 2281 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2280:♪Ciudad Malva♪
+ 2282 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2281:♪Buceo♪
+ 2283 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2282:♪Ciudad Canal - Noche♪
+ 2284 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2283:♪Pueblo Arenisca - Ver
+ 2285 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2284:♪Ciudad Luminalia♪
+ 2286 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2285:♪Pueblo Po♪
+ 2287 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2286:♪Pueblo Ladera♪
+ 2288 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2287:♪Ciudad Cántara♪
+ 2289 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2288:♪Hotel Z♪
+ 2292 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2291:papel "Transformación"
+ 2293 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2292:papel "pared elegante"
+ 2294 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2293:papel "pared antigua"
+ 2295 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2294:papel "pared antigua c
+ 2296 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2295:papel "pared Centro Po
+ 2297 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2296:papel "pared de ladril
+ 2298 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2297:papel "pilar de madera
+ 2299 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2298:papel "pilar de piedra
+ 2300 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2299:papel "pared pop"
+ 2301 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2300:papel "pared dulce"
+ 2302 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2301:pared de camarote
+ 2306 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2305:pared de cuero
+ 2307 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2306:papel "pared opulenta"
+ 2309 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2308:papel "pared con degra
+ 2310 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2309:pared oriental
+ 2311 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2310:baldosas lisas
+ 2312 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2311:baldosas lisas colorid
+ 2313 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2312:baldosas escama colori
+ 2314 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2313:suelo opulento
+ 2315 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2314:baldosas rectangulares
+ 2316 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2315:pared digital
+ 2317 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2316:bloque de oleaje
+ 2318 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2317:bloque a rayas ondulan
+ 2319 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2318:bloque náutico chic
+ 2320 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2319:bloque de anclas color
+ 2321 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2320:bloque arrecife de cor
+ 2322 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2321:bloque corales colorid
+ 2323 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2322:bloque olas de Ditto
+ 2324 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2323:bloque Transformación
+ 2325 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2324:bloque de oleaje
+ 2326 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2325:bloque a rayas ondulan
+ 2327 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2326:bloque náutico chic
+ 2328 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2327:bloque de anclas color
+ 2329 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2328:bloque arrecife de cor
+ 2330 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2329:bloque corales colorid
+ 2331 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2330:bloque olas de Ditto
+ 2332 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2331:Poké Ball decorativa
+ 2333 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2332:Super Ball decorativa
+ 2334 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2334:Veloz Ball decorativa
+ 2335 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2333:Sana Ball decorativa
+ 2336 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2335:Buceo Ball decorativa
+ 2337 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2336:Malla Ball decorativa
+ 2338 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2337:Cebo Ball decorativa
+ 2339 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  2338:roca azul tallada
+ 2343 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2342:monitor de pared enorm
+ 2344 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2343:monitor de pared verti
+ 2345 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2344:probador de ropa
+ 2346 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2345:expositor de accesorio
+ 2347 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2346:perchero en arco
+ 2348 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2347:estante de pared
+ 2349 n=  2 +30=[(1, 2)] cls=[((11, 0), 2)]  2348:trípode de foco de est; 2349:barra de foco de estud
+ 2389 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2389:foco de estudio
+ 2390 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2390:megarrecorte de cartón
+ 2391 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2391:vinilo de Gengar
+ 2392 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2392:vinilo de Pikachu
+ 2393 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2393:vinilo de Psyduck
+ 2394 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2394:vinilo de Slowpoke
+ 2395 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2395:vinilo de Meowth
+ 2396 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2396:vinilo de Porygon
+ 2397 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2397:vinilo de corazones
+ 2398 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2398:vinilo de estrellas
+ 2399 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2399:vinilo de destellos
+ 2401 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2533:flores silvestres
+ 2402 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  777:flores silvestres
+ 2403 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  789:flores silvestres
+ 2404 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2551:flores silvestres
+ 2405 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2552:flores silvestres
+ 2406 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  1214:flores costeras
+ 2407 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  766:flores costeras
+ 2408 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  767:flores costeras
+ 2409 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  768:flores costeras
+ 2410 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  769:flores costeras
+ 2411 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2559:flores rocosas
+ 2412 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  770:flores rocosas
+ 2413 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  771:flores rocosas
+ 2414 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  772:flores rocosas
+ 2415 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  773:flores rocosas
+ 2416 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  765:flores isleñas
+ 2417 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  756:flores isleñas
+ 2418 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  757:flores isleñas
+ 2419 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  758:flores isleñas
+ 2420 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  759:flores isleñas
+ 2421 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  775:flores bonitas
+ 2422 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  790:flores bonitas
+ 2423 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  791:flores bonitas
+ 2424 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  792:flores bonitas
+ 2425 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  793:flores bonitas
+ 2426 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  1215:flores cuquis
+ 2427 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2554:flores cuquis
+ 2428 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2555:flores cuquis
+ 2429 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2556:flores cuquis
+ 2430 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2557:flores cuquis
+ 2431 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  776:flores elegantes
+ 2432 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  752:flores elegantes
+ 2433 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  753:flores elegantes
+ 2434 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  754:flores elegantes
+ 2435 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  755:flores elegantes
+ 2436 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  774:flores vigorosas
+ 2437 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  760:flores vigorosas
+ 2438 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  761:flores vigorosas
+ 2439 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  762:flores vigorosas
+ 2440 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  763:flores vigorosas
+ 2452 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2452:vinilo de interrogació
+ 2453 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2453:vinilo de exclamación
+ 2454 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2454:vinilo de flores
+ 2455 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2455:vinilo de Drifloon
+ 2456 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2456:vinilo de Hiperrayo
+ 2458 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2458:marca de posición gran
+ 2459 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2459:marca de posición
+ 2482 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2482:corazón de luces
+ 2483 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2483:globos rechulones
+ 2484 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2484:futón
+ 2485 n=  1 +30=[(10, 1)] cls=[((11, 0), 1)]  2485:flores alegres
+ 2486 n=  1 +30=[(10, 1)] cls=[((11, 0), 1)]  2486:flores alegres
+ 2487 n=  1 +30=[(10, 1)] cls=[((11, 0), 1)]  2487:flores alegres
+ 2488 n=  1 +30=[(10, 1)] cls=[((11, 0), 1)]  2488:flores alegres
+ 2489 n=  1 +30=[(10, 1)] cls=[((11, 0), 1)]  2489:flores alegres
+ 2490 n=  1 +30=[(9, 1)] cls=[((11, 0), 1)]  2490:semillas de flor alegr
+ 2491 n=  1 +30=[(9, 1)] cls=[((11, 0), 1)]  2491:semillas de flor alegr
+ 2492 n=  1 +30=[(9, 1)] cls=[((11, 0), 1)]  2492:semillas de flor alegr
+ 2493 n=  1 +30=[(9, 1)] cls=[((11, 0), 1)]  2493:semillas de flor alegr
+ 2494 n=  1 +30=[(9, 1)] cls=[((11, 0), 1)]  2494:semillas de flor alegr
+ 2495 n=  1 +30=[(10, 1)] cls=[((11, 0), 1)]  2495:
+ 2496 n=  1 +30=[(9, 1)] cls=[((11, 0), 1)]  2496:
+ 2497 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2497:peluche de Butterfree
+ 2498 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2498:trenes de juguete
+ 2499 n=  2 +30=[(10, 1), (1, 1)] cls=[((1, 0), 1), ((11, 0), 1)]  310:flores serenas; 2499:bocina de juguete
+ 2500 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2500:dado mullido
+ 2501 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  1209:arbusto cuadrado
+ 2502 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  1210:arbusto adorable
+ 2503 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2570:arbusto adorable
+ 2504 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2571:arbusto adorable
+ 2505 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2572:arbusto adorable
+ 2506 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2573:arbusto adorable
+ 2507 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2560:arbusto robusto
+ 2508 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2574:arbusto robusto
+ 2509 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2575:arbusto robusto
+ 2510 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2576:arbusto robusto
+ 2511 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2577:arbusto robusto
+ 2512 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2561:arbusto delicado
+ 2513 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2565:arbusto delicado
+ 2514 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2566:arbusto delicado
+ 2515 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2567:arbusto delicado
+ 2516 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  2568:arbusto delicado
+ 2517 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  778:arbusto elegante
+ 2518 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  785:arbusto elegante
+ 2519 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  786:arbusto elegante
+ 2520 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  787:arbusto elegante
+ 2521 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  788:arbusto elegante
+ 2522 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  886:brote de arbusto cuadr
+ 2523 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  355:brote de arbusto cuadr
+ 2524 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  887:brote de arbusto adora
+ 2525 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  356:brote de arbusto adora
+ 2526 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  894:brote de arbusto adora
+ 2527 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  357:brote de arbusto adora
+ 2528 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  895:brote de arbusto adora
+ 2529 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  358:brote de arbusto adora
+ 2530 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  896:brote de arbusto adora
+ 2531 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  359:brote de arbusto adora
+ 2532 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  897:brote de arbusto adora
+ 2533 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  360:brote de arbusto adora
+ 2534 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  888:brote de arbusto robus
+ 2535 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  361:brote de arbusto robus
+ 2536 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  898:brote de arbusto robus
+ 2537 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  362:brote de arbusto robus
+ 2538 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  899:brote de arbusto robus
+ 2539 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  363:brote de arbusto robus
+ 2540 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  900:brote de arbusto robus
+ 2541 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  364:brote de arbusto robus
+ 2542 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  901:brote de arbusto robus
+ 2543 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  365:brote de arbusto robus
+ 2544 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  889:brote de arbusto delic
+ 2545 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  366:brote de arbusto delic
+ 2546 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  902:brote de arbusto delic
+ 2547 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  367:brote de arbusto delic
+ 2548 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  903:brote de arbusto delic
+ 2549 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  368:brote de arbusto delic
+ 2550 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  904:brote de arbusto delic
+ 2551 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  369:brote de arbusto delic
+ 2552 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  905:brote de arbusto delic
+ 2553 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  370:brote de arbusto delic
+ 2554 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  890:brote de arbusto elega
+ 2555 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  371:brote de arbusto elega
+ 2556 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  906:brote de arbusto elega
+ 2557 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  372:brote de arbusto elega
+ 2558 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  907:brote de arbusto elega
+ 2559 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  373:brote de arbusto elega
+ 2560 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  908:brote de arbusto elega
+ 2561 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  374:brote de arbusto elega
+ 2562 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  909:brote de arbusto elega
+ 2563 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  375:brote de arbusto elega
+ 2580 n=  1 +30=[(1, 1)] cls=[((10, 0), 1)]  2580:Poké Ball decorativa
+ 2581 n=  1 +30=[(1, 1)] cls=[((10, 0), 1)]  2581:Super Ball decorativa
+ 2582 n=  1 +30=[(1, 1)] cls=[((10, 0), 1)]  2582:Sana Ball decorativa
+ 2583 n=  1 +30=[(1, 1)] cls=[((10, 0), 1)]  2583:Veloz Ball decorativa
+ 2584 n=  1 +30=[(1, 1)] cls=[((10, 0), 1)]  2584:Buceo Ball decorativa
+ 2585 n=  1 +30=[(1, 1)] cls=[((10, 0), 1)]  2585:Malla Ball decorativa
+ 2586 n=  1 +30=[(1, 1)] cls=[((10, 0), 1)]  2586:Cebo Ball decorativa
+ 2587 n=  1 +30=[(14, 1)] cls=[((10, 0), 1)]  2587:papel "oleaje"
+ 2588 n=  1 +30=[(14, 1)] cls=[((10, 0), 1)]  2588:papel "rayas ondulante
+ 2589 n=  1 +30=[(14, 1)] cls=[((10, 0), 1)]  2589:papel "náutico chic"
+ 2590 n=  1 +30=[(14, 1)] cls=[((10, 0), 1)]  2590:papel "anclas colorida
+ 2591 n=  1 +30=[(14, 1)] cls=[((10, 0), 1)]  2591:papel "arrecife de cor
+ 2592 n=  1 +30=[(14, 1)] cls=[((10, 0), 1)]  2592:papel "corales colorid
+ 2593 n=  1 +30=[(14, 1)] cls=[((9, 0), 1)]  2593:papel "caras de Ditto"
+ 2594 n=  1 +30=[(14, 1)] cls=[((10, 0), 1)]  2594:papel "olas de Ditto"
+ 2595 n=  1 +30=[(0, 1)] cls=[((11, 0), 1)]  2595:♪Ciudad Portual♪
+ 2596 n=  1 +30=[(0, 1)] cls=[((11, 0), 1)]  2596:♪Ciudad Corazón - Día♪
+ 2597 n=  1 +30=[(0, 1)] cls=[((11, 0), 1)]  2597:♪Auditorio♪
+ 2598 n=  1 +30=[(0, 1)] cls=[((11, 0), 1)]  2598:♪Rodaje en Pokéwood♪
+ 2599 n=  1 +30=[(0, 1)] cls=[((11, 0), 1)]  2599:♪Salón Camerino♪
+ 2602 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  810:mata de haba madura
+ 2603 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  149:mata de haba madura
+ 2604 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  809:mata de haba en flor
+ 2605 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  350:mata de haba en flor
+ 2606 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  815:brote de haba
+ 2607 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  150:mata de tomate madura
+ 2608 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  349:brote de haba
+ 2609 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  808:mata de tomate madura
+ 2610 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  807:mata de tomate en flor
+ 2611 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  348:mata de tomate en flor
+ 2612 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  813:brote de tomate
+ 2613 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  347:brote de tomate
+ 2614 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  818:mata de trigo madura
+ 2615 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  817:mata de trigo en flor
+ 2616 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  352:mata de trigo en flor
+ 2617 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  814:brote de trigo
+ 2618 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  152:mata de patata madura
+ 2619 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  351:brote de trigo
+ 2620 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  812:mata de patata madura
+ 2621 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  811:mata de patata en flor
+ 2622 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  354:mata de patata en flor
+ 2623 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  816:brote de patata
+ 2624 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  353:brote de patata
+ 2640 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2640:cama dulce
+ 2641 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2641:sofá dulce
+ 2642 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2642:lámpara dulce
+ 2643 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2643:asiento dulce
+ 2644 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2644:mesa dulce
+ 2645 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2645:fotos pegadas con celo
+ 2646 n=  1 +30=[(0, 1)] cls=[((11, 0), 1)]  2646:reliquia grande fabulo
+ 2647 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2647:joyero
+ 2648 n=  2 +30=[(1, 2)] cls=[((11, 0), 2)]  2111:escenario para fotos B; 2648:escenario para fotos A
+ 2649 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2649:Cramorant bebeagua
+ 2650 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2650:quemaincienso de Poliw
+ 2651 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2651:bonsái de Torterra
+ 2652 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2652:bolsa de estudiante
+ 2653 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2653:Pokéseñuelo
+ 2654 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2654:caja mágica
+ 2655 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2655:figura de globos
+ 2656 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2656:televisión retro
+ 2657 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2657:cortina grande derecha
+ 2658 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2658:cortina grande izquier
+ 2659 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2659:cañón de humo
+ 2701 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1322:piedra
+ 2702 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1323:pedrusco
+ 2704 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1320:roca Fuerza
+ 2705 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1918:roca blanca tallada
+ 2706 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1291:piedritas musgosas
+ 2707 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1292:pedrusco musgoso
+ 2708 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1293:pedrusco ardiente
+ 2709 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2113:pedrusco ardiente enfr
+ 2710 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1294:estalagmitas
+ 2711 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1295:estalactitas
+ 2712 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1296:mineral
+ 2713 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1297:roca calor
+ 2714 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1298:roca helada
+ 2715 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1299:roca seca
+ 2716 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1300:roca lluvia
+ 2717 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1216:vieira
+ 2718 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1217:vidrio marino
+ 2719 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1417:tela de araña pegajosa
+ 2720 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1599:barro denso
+ 2721 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1600:
+ 2743 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2743:guirnalda de aros de p
+ 2744 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2744:piano de cola
+ 2745 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2745:separador con estante
+ 2746 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2746:separador
+ 2747 n=  1 +30=[(1, 1)] cls=[((11, 0), 1)]  2747:camisas dobladas
+ 2901 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  1202:hierba alta verde seca
+ 2902 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  1306:hierba alta amarilla s
+ 2903 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  1307:hierba alta roja seca
+ 2904 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  1308:hierba alta rosa seca
+ 2905 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1208:hierbajos verdes secos
+ 2906 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1309:hierbajos verde claro 
+ 2907 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1310:hierbajos verde oscuro
+ 2908 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1311:hierbajos turquesa sec
+ 2910 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1204:hiedra marchita
+ 2911 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  220:árbol atania seco
+ 2912 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  247:árbol meloc seco
+ 2913 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  248:árbol perasi seco
+ 2914 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  249:árbol safre seco
+ 2915 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  251:árbol ziuela seco
+ 2916 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1242:árbol zanama seco
+ 2917 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1232:árbol picudo seco
+ 2918 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  282:flores silvestres marc
+ 2919 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  283:flores silvestres marc
+ 2920 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  284:flores silvestres marc
+ 2921 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  285:flores silvestres marc
+ 2922 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  1704:flores silvestres marc
+ 2923 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  286:arbusto adorable seco
+ 2924 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  287:arbusto adorable seco
+ 2925 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  288:arbusto adorable seco
+ 2926 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  289:arbusto adorable seco
+ 2927 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  1211:arbusto adorable seco
+ 2928 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  799:mata de haba seca
+ 2929 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  797:mata de tomate seca
+ 2930 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  798:mata de trigo seca
+ 2931 n=  1 +30=[(10, 1)] cls=[((1, 0), 1)]  800:mata de patata seca
+ 2999 n= 17 +30=[(10, 17)] cls=[((1, 0), 16), ((10, 0), 1)]  252:; 253:; 254:
+ 3001 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1001:tierra normal
+ 3002 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1088:sedimento marino
+ 3003 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1036:tierra rayada
+ 3004 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1038:tierra blanca
+ 3005 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1002:césped de prado
+ 3006 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1089:césped de costa
+ 3007 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1037:césped de montaña
+ 3008 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1039:césped celestial
+ 3009 n=  4 +30=[(1, 4)] cls=[((1, 0), 4)]  1004:tierra labrada; 1047:tierra labrada; 1048:tierra labrada
+ 3010 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1006:tierra labrada mojada
+ 3101 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1010:arena normal
+ 3102 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1747:arena de playa
+ 3103 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1083:arena pedregosa
+ 3106 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  636:roca arenisca
+ 3107 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2031:roca clástica de risco
+ 3108 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1923:roca de risco
+ 3109 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1035:grava
+ 3110 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1005:arcilla
+ 3111 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1007:roca blanca
+ 3112 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1009:roca negra
+ 3113 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1013:roca roja
+ 3114 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1025:roca marrón claro
+ 3115 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1092:roca amarilla
+ 3116 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1132:roca de cueva
+ 3117 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1079:roca de cueva marrón
+ 3118 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1748:roca rugosa
+ 3119 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1133:roca oceánica
+ 3120 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1040:roca clástica de risco
+ 3121 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1041:roca clástica de risco
+ 3122 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1026:roca de risco roja
+ 3123 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1027:roca de risco negra
+ 3124 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1078:roca volcánica
+ 3125 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1019:ceniza volcánica
+ 3126 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1024:roca con magma
+ 3127 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1197:mena de cobre
+ 3128 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1198:mena de cobre
+ 3129 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1077:mena de cobre
+ 3130 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1199:mena de cobre
+ 3131 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1091:mena de hierro
+ 3132 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1023:mena de oro
+ 3133 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1167:mena de Pokémetal
+ 3134 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1090:roca caliza
+ 3135 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1094:roca luminiscente
+ 3136 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1093:tierra musgosa
+ 3137 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1032:roca misteriosa
+ 3139 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1096:hielo
+ 3151 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1180:arena isleña
+ 3152 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1175:roca arenisca isleña
+ 3153 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1179:roca clástica de risco
+ 3154 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1178:roca de risco isleña
+ 3198 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1086:roca arenisca agrietad
+ 3200 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1152:parqué de damas
+ 3201 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1052:suelo de ladrillo en a
+ 3202 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1076:suelo adoquinado
+ 3203 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1046:tarima
+ 3204 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1042:pared de madera
+ 3205 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1106:parqué diagonal
+ 3206 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1187:pared de madera clara
+ 3207 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1101:pilar de madera alto
+ 3208 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1102:pilar de madera medio
+ 3209 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1103:pilar de madera bajo
+ 3210 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1058:suelo sencillo
+ 3211 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1059:parqué
+ 3212 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1060:baldosas en escama
+ 3213 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1070:pared pintada
+ 3214 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1171:pared de ruinas
+ 3215 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1170:pared de ruinas adorna
+ 3216 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1172:suelo de ruinas
+ 3217 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1196:azulejos cuadrados sen
+ 3301 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1105:pared de ladrillo
+ 3302 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1104:pared de ladrillo de p
+ 3303 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1115:suelo metálico
+ 3304 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1050:moqueta mullida
+ 3305 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1117:suelo de ladrillo
+ 3306 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1107:pared de ladrillo eleg
+ 3307 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1108:pared de ladrillo eleg
+ 3308 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1109:pared de ladrillo eleg
+ 3309 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1113:pared de tela
+ 3310 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1055:baldosas cuadradas
+ 3311 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1051:suelo de neón
+ 3312 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1135:pared moderna
+ 3313 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1136:suelo de pelusa
+ 3314 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1148:plancha metálica
+ 3315 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1166:cimiento
+ 3316 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1165:pared de camarote
+ 3317 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1186:moqueta de fieltro
+ 3318 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1100:pared de yeso
+ 3319 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1031:pared elegante alta
+ 3320 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1030:pared elegante media
+ 3321 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1029:pared elegante baja
+ 3401 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1119:suelo de piedra
+ 3402 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1120:suelo de piedra rayado
+ 3403 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1121:mármol
+ 3404 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1044:suelo de piedra elegan
+ 3405 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1127:baldosa metálica
+ 3406 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1128:pilar de piedra alto
+ 3407 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1129:pilar de piedra medio
+ 3408 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1130:pilar de piedra bajo
+ 3409 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1056:suelo de mármol oscuro
+ 3410 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1061:pared adoquinada
+ 3411 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1137:moqueta majestuosa
+ 3412 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1168:pared dorada
+ 3413 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1169:pared dorada elegante
+ 3414 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1163:pared estrellada
+ 3415 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1177:pared mineral
+ 3416 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1188:pared metálica
+ 3417 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1189:pared metálica elegant
+ 3418 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1190:pared de bronce
+ 3419 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1191:pared de bronce elegan
+ 3420 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1053:bloque luminiscente
+ 3421 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1138:pared de láminas verti
+ 3422 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  42:pared de cuero
+ 3501 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1123:baldosas en mosaico
+ 3502 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1112:moqueta moderna
+ 3503 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1122:asfalto
+ 3504 n=  2 +30=[(1, 2)] cls=[((1, 0), 2)]  297:suelo con marca gris; 1124:pared de hormigón
+ 3505 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1057:suelo cibernético
+ 3506 n=  2 +30=[(1, 2)] cls=[((1, 0), 2)]  1054:asfalto con raya horiz; 1249:asfalto con raya verti
+ 3507 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1069:pared mosaico de azule
+ 3508 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1147:pared áspera
+ 3509 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1164:moqueta
+ 3510 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1182:chatarra
+ 3511 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1181:suelo hexagonal
+ 3512 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1154:suelo de mármol claro
+ 3513 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1153:pared Centro Pokémon c
+ 3514 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1149:pared Centro Pokémon a
+ 3515 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1150:pared Centro Pokémon m
+ 3516 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1151:pared Centro Pokémon b
+ 3517 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1155:pared dulce alta
+ 3518 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1156:pared dulce media
+ 3519 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1157:pared dulce baja
+ 3520 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1158:pared Poké Ball
+ 3521 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1114:suelo de tienda
+ 3522 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1062:tatami
+ 3523 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1176:pared de advertencia
+ 3524 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1192:suelo con triángulos
+ 3525 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1193:pared pop alta
+ 3526 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1194:pared pop media
+ 3527 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1195:pared pop baja
+ 3590 n=  3 +30=[(0, 3)] cls=[((1, 0), 3)]  3589:lámpara meteoro; 3590:; 3746:
+ 3591 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  3591:
+ 3592 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3592:
+ 3593 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3593:
+ 3594 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3594:
+ 3595 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3595:
+ 3596 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3596:
+ 3597 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3597:
+ 3598 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3598:
+ 3599 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3599:
+ 3601 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1034:paca de paja
+ 3602 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1184:pilar de madera mullid
+ 3603 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1185:suelo de césped
+ 3604 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1118:azulejos elegantes
+ 3605 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1131:dique
+ 3606 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1139:pared antigua alta
+ 3607 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1140:pared antigua media
+ 3608 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1141:pared antigua baja
+ 3609 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1160:pared antigua clara al
+ 3610 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1161:pared antigua clara me
+ 3611 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1162:pared antigua clara ba
+ 3701 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  951:bloque a lunares
+ 3702 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  952:bloque a rayas vertica
+ 3703 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  953:bloque a rayas horizon
+ 3704 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  954:bloque a cuadros
+ 3705 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  955:bloque de tartán
+ 3706 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  956:bloque a rombos
+ 3707 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  957:bloque de bayas
+ 3708 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  958:bloque de Poké Balls
+ 3709 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  959:bloque de Poké Balls e
+ 3710 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  960:bloque de burbujas
+ 3711 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  961:bloque de pata de gall
+ 3712 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  962:bloque arabesco vegeta
+ 3713 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  963:bloque de espirales
+ 3714 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  964:bloque invernal
+ 3715 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  965:bloque irregular
+ 3716 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  966:bloque de hojas
+ 3717 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  967:bloque florido
+ 3718 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  968:bloque estrellado
+ 3719 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  969:bloque de curri
+ 3749 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  3749:
+ 3750 n=  1 +30=[(0, 1)] cls=[((10, 0), 1)]  3750:
+ 3801 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1021:tierra normal agrietad
+ 3802 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  990:sedimento marino agrie
+ 3803 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  991:tierra rayada agrietad
+ 3804 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  992:tierra blanca agrietad
+ 3805 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1080:césped de prado seco
+ 3806 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  993:césped de costa seco
+ 3807 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  994:césped de montaña seco
+ 3808 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  995:césped celestial seco
+ 3809 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1033:arcilla seca
+ 3811 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1110:tarima desgastada
+ 3812 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1111:suelo de ladrillo en a
+ 3813 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1126:suelo adoquinado roto
+ 3814 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1066:baldosas cuadradas rot
+ 3815 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1065:suelo de piedra roto
+ 3816 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1064:baldosas en mosaico ro
+ 3817 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1067:asfalto agrietado
+ 3821 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1116:suelo metálico oxidado
+ 3822 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1043:pared oxidada
+ 3832 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1022:sedimento marino embar
+ 3833 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1173:arena embarrada
+ 3834 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1174:suelo de losas embarra
+ 3835 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  47:tierra blanca embarrad
+ 3901 n=  1 +30=[(3, 1)] cls=[((1, 0), 1)]  1661:agua
+ 3902 n=  1 +30=[(3, 1)] cls=[((1, 0), 1)]  796:agua de mar
+ 3903 n=  1 +30=[(3, 1)] cls=[((1, 0), 1)]  2122:lava
+ 3904 n=  1 +30=[(3, 1)] cls=[((1, 0), 1)]  1662:agua embarrada
+ 3905 n=  1 +30=[(3, 1)] cls=[((1, 0), 1)]  1017:agua termal
+ 3999 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1134:
+ 4000 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2045:baúl
+ 4001 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  679:valla de madera
+ 4002 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1757:cerca de madera
+ 4003 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1489:muro de madera recto
+ 4004 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1490:muro de madera esquina
+ 4005 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1782:valla curvada
+ 4006 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2114:valla curvada de hojas
+ 4007 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2083:bordillo de madera rec
+ 4008 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2084:bordillo de madera peq
+ 4009 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2085:bordillo de madera esq
+ 4010 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1986:bordillo de ladrillo r
+ 4011 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1987:bordillo de ladrillo p
+ 4012 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1988:bordillo de ladrillo e
+ 4014 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  695:camino de madera
+ 4015 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1405:escalera de madera
+ 4016 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1321:portón de madera
+ 4017 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1368:cancela de madera
+ 4018 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1369:escalera de mano de ma
+ 4019 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1968:ornamento de tejado de
+ 4020 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1969:tejado de arcilla plan
+ 4021 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1970:ornamento de Magikarp
+ 4022 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1971:tejado de arcilla incl
+ 4023 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1972:tejado de arcilla sali
+ 4024 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1973:tejado de arcilla hund
+ 4025 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1481:tronco horizontal
+ 4026 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1483:tronco vertical
+ 4027 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1375:pasarela
+ 4029 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1414:tablado de pasarela
+ 4101 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1290:mesa de tronco
+ 4102 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1985:silla de tronco
+ 4103 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1833:cama de troncos
+ 4201 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1280:fogata
+ 4202 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1278:antorcha
+ 4203 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2072:vela alta
+ 4204 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1257:cartel
+ 4205 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1261:barreño
+ 4206 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1262:fuente de Horsea
+ 4207 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1367:lámpara de seta
+ 4208 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1370:cesta de pícnic
+ 4209 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1493:flores de pared
+ 4210 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1529:florero pequeño
+ 4211 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1839:flores majestuosas
+ 4212 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1566:taza
+ 4213 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1814:pajarera de madera
+ 4214 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1815:caña
+ 4215 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2569:plato de madera
+ 4216 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2104:tablón de corcho
+ 4217 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1404:ventana con cubierta
+ 4218 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1472:trampilla con cubierta
+ 4219 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2125:libro
+ 4220 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2100:cestas de bayas
+ 4221 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1542:guirnalda
+ 4222 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1557:adorno silvestre
+ 4223 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1578:botón do
+ 4224 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1579:botón re
+ 4225 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1580:botón mi
+ 4226 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1581:botón fa
+ 4227 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1582:botón sol
+ 4228 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1583:botón la
+ 4229 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1584:botón si
+ 4230 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1585:botón do agudo
+ 4232 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1263:Castform cambiaclima
+ 4301 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1562:mampara de madera
+ 4302 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1840:postes de madera
+ 4303 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1558:carreta
+ 4304 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  292:farola de seta
+ 4305 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2070:soporte de techo
+ 4306 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2062:panel informativo
+ 4307 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1862:reloj de Rowlet
+ 4308 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2088:escritorio de estudio
+ 4309 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1402:tumba
+ 4402 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  764:mesa de trabajo
+ 4403 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1460:caja comunal
+ 4404 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1440:bandera de Ditto
+ 4405 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1576:arbusto de Chansey
+ 4406 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1739:periódico
+ 4407 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1740:libro abierto
+ 4408 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1741:bloc de notas
+ 4409 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1742:carta
+ 4410 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1687:documentos
+ 4411 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1743:tablet
+ 4412 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1744:móvil
+ 4413 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1995:periódico sucio
+ 4414 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1996:libro sucio
+ 4415 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1997:bloc de notas sucio
+ 4416 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1998:carta sucia
+ 4417 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1999:documentos sucios
+ 4418 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2000:tablet sucia
+ 4419 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2001:móvil sucio
+ 4499 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1439:trastos del profesor
+ 4501 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1384:bolardo portuario
+ 4502 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1625:barandilla de barco
+ 4503 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1783:cubierta de hormigón
+ 4504 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1476:escalera de ladrillo
+ 4505 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1810:escalera elegante
+ 4506 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1589:puerta de camarote
+ 4507 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1700:puertas de vaivén
+ 4508 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1799:puerta de madera
+ 4509 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1391:toldo satinado
+ 4510 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1406:ornamento de tejado
+ 4511 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1407:tejado de ladrillo pla
+ 4512 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1408:tejado de ladrillo tri
+ 4513 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1409:tejado de ladrillo inc
+ 4514 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1420:tejado de ladrillo sal
+ 4515 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1421:tejado de ladrillo hun
+ 4516 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1980:tejado de lona plano
+ 4517 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1981:tejado de lona inclina
+ 4518 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1982:tejado de lona salient
+ 4519 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1983:tejado de lona hundido
+ 4520 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1385:viga de acero vertical
+ 4521 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1386:viga de acero horizont
+ 4601 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1567:mesita auxiliar
+ 4602 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1795:taburete refinado
+ 4603 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1681:silla chic
+ 4604 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1586:sofá chic
+ 4605 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1841:sofá modular
+ 4606 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1588:cama de camarote
+ 4607 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1619:tumbona
+ 4701 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1410:jardinera
+ 4704 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1953:tubería de hierro hori
+ 4705 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1954:tubería de hierro curv
+ 4706 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1955:tubería de hierro cruz
+ 4707 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1956:tubería de hierro T ve
+ 4708 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1957:tubería de hierro vert
+ 4709 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1958:tubería de hierro curv
+ 4710 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1959:tubería de hierro T ar
+ 4711 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1960:tubería de hierro T ab
+ 4712 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1961:tubería de hierro curv
+ 4713 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1962:tubería de hierro T ho
+ 4714 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1963:tubería de hierro cruz
+ 4715 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  626:cubo de basura para la
+ 4716 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1372:bidón metálico
+ 4717 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1373:cubo de basura
+ 4718 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1374:pizarra con menú
+ 4719 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1380:guirnalda de luces
+ 4720 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1381:foco
+ 4721 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1383:ventilador
+ 4722 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1388:bolsas de basura
+ 4723 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1390:arenero
+ 4724 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1403:saco de boxeo
+ 4725 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1526:sacos de arena
+ 4726 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1559:timón
+ 4727 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1621:cartel de Raichu
+ 4728 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1622:lámpara vieira
+ 4729 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1623:carrito
+ 4730 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1624:pasamanos
+ 4731 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1627:ducha
+ 4732 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1631:lavadora
+ 4733 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1860:hucha de Munna
+ 4734 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1861:enseres para tejer
+ 4735 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2064:juego de té
+ 4736 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2065:servicio de mesa
+ 4737 n=  2 +30=[(1, 2)] cls=[((1, 0), 2)]  1371:encimera; 2071:cojín sencillo
+ 4739 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1796:portalápices
+ 4740 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1413:plato
+ 4741 n=  2 +30=[(1, 2)] cls=[((1, 0), 2)]  1808:cortina sencilla izqui; 1921:cortina sencilla derec
+ 4742 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1560:banderines de fiesta
+ 4743 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2106:felpudo de Poké Ball
+ 4744 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2011:alfombra cuadrada pequ
+ 4745 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2013:alfombra cuadrada gran
+ 4746 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2014:alfombra alargada pequ
+ 4747 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2015:alfombra alargada gran
+ 4748 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2016:alfombra redonda peque
+ 4749 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2017:alfombra redonda grand
+ 4750 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2018:alfombra ovalada
+ 4751 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1643:alfombra Ditto
+ 4752 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1804:alfombra de mimbre
+ 4753 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1805:alfombra peludita
+ 4754 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1806:alfombra de encaje
+ 4755 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1807:alfombra de Poké Ball
+ 4756 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2004:alfombra de Slowpoke
+ 4757 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2005:alfombra de Charizard
+ 4799 n=  1 +30=[(0, 1)] cls=[((11, 0), 1)]  4799:
+ 4801 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  3381:farola urbana
+ 4802 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1703:farola marítima
+ 4803 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1392:sombrilla de playa
+ 4804 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1393:silla de playa
+ 4805 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1396:poste eléctrico
+ 4806 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1723:chimenea de piedra
+ 4807 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1756:esclusa pequeña
+ 4808 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  616:máquina expendedora
+ 4901 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1325:caja registradora
+ 4902 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1811:mesita de ofrenda
+ 4999 n=  2 +30=[(1, 2)] cls=[((1, 0), 2)]  1394:telas sucias; 1395:basura reciclable
+ 5001 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1520:valla de piedra
+ 5002 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1519:caminito de piedra
+ 5003 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1398:escalera de piedra
+ 5004 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1749:cerca metálica
+ 5005 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1518:escalera metálica
+ 5006 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1522:puerta metálica
+ 5007 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1708:cancela metálica
+ 5008 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1523:escalera de mano metál
+ 5009 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1974:ornamento de tejado de
+ 5010 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1975:tejado de piedra plano
+ 5011 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1976:tragaluz
+ 5012 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1977:tejado de piedra incli
+ 5013 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1978:tejado de piedra salie
+ 5014 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1979:tejado de piedra hundi
+ 5015 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1730:pared con saliente
+ 5016 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1524:valla de rejilla metál
+ 5017 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1525:rejilla metálica
+ 5018 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1731:capitel de columna maj
+ 5019 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1732:fuste de columna majes
+ 5020 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1733:basa de columna majest
+ 5021 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1913:capitel de columna red
+ 5022 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1914:fuste de columna redon
+ 5023 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1915:basa de columna redond
+ 5101 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1347:mesa de piedra
+ 5102 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1645:mesa de pared
+ 5104 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1688:mesa chic
+ 5105 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1399:asiento de grada
+ 5106 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1517:banco de piedra
+ 5201 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1400:antorcha de pared
+ 5202 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1435:botiquín
+ 5203 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1438:buzón
+ 5204 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1569:veleta
+ 5205 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1570:bola de discoteca
+ 5206 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1618:globos
+ 5207 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2069:Sudowoodo inflable
+ 5208 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1382:aspersor
+ 5209 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1634:boca de incendios
+ 5210 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1750:herramientas de excava
+ 5211 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1752:foco plano
+ 5212 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1753:mesa de mezclas
+ 5213 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1754:altavoz
+ 5214 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1755:micrófono de mesa
+ 5215 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1778:brasero exterior
+ 5216 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1797:taburete
+ 5217 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1800:boca de agua caliente
+ 5218 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1854:pizarra blanca
+ 5219 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2066:vasos de fiesta
+ 5220 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2078:barril
+ 5221 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2079:cadena
+ 5222 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2097:traje espacial
+ 5223 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2107:polea
+ 5224 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2108:cable
+ 5225 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1629:nevera
+ 5300 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1527:cuerda
+ 5301 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1528:expositor
+ 5303 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1521:farola chic
+ 5304 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1813:carretilla
+ 5305 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2061:cartel de pie
+ 5306 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1541:posadero
+ 5307 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1701:campana
+ 5308 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1853:estante decorativo con
+ 5309 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  291:estante decorativo con
+ 5310 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  293:estante decorativo con
+ 5311 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2056:estatuilla llameante d
+ 5312 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2063:mesa para comida
+ 5313 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2074:bidón con herramientas
+ 5314 n=  2 +30=[(1, 2)] cls=[((1, 0), 2)]  1684:transbordador espacial; 2098:nave espacial
+ 5315 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2099:planeta a escala
+ 5401 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1301:tabla de cortar
+ 5402 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1302:horno de pan
+ 5403 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1303:olla
+ 5404 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1304:sartén
+ 5405 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1446:alto horno
+ 5406 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1461:vagoneta
+ 5407 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1463:vía
+ 5408 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1466:barrera para vías
+ 5409 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2077:bandeja para fiestas
+ 5410 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1434:plataforma de escenari
+ 5411 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1850:cañón de pirotecnia
+ 5501 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1628:valla metálica
+ 5502 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1709:pasamanos de madera
+ 5503 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1817:andamio metálico
+ 5504 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  48:plancha de andamio met
+ 5505 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2080:bordillo de hormigón r
+ 5506 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2081:bordillo de hormigón p
+ 5507 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2082:bordillo de hormigón e
+ 5508 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1809:escalera de hormigón
+ 5509 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2057:puerta sencilla
+ 5510 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2058:puerta moderna
+ 5511 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2059:puerta tecnológica
+ 5512 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2060:puerta distinguida
+ 5513 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1863:alero curvado
+ 5514 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1910:parte superior de vidr
+ 5515 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1911:parte media de vidrier
+ 5516 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1912:parte inferior de vidr
+ 5517 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1857:puente en arco
+ 5601 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1776:encimera de cocina
+ 5602 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1836:mesa Avalugg
+ 5603 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1773:asiento blandito
+ 5604 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1774:silla plegable
+ 5605 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1838:silla estilosa
+ 5606 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1842:asiento de plástico
+ 5607 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1835:sofá de Pikachu
+ 5651 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1630:microondas
+ 5652 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1633:televisión
+ 5653 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1632:ordenador
+ 5654 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1675:ordenador portátil
+ 5655 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1676:ordenador gaming
+ 5656 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1698:aparato de aire acondi
+ 5657 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1699:humidificador
+ 5658 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1794:monitor de pared
+ 5659 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1802:reproductor de CD
+ 5660 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1837:ventilador de techo
+ 5661 n=  2 +30=[(1, 2)] cls=[((1, 0), 2)]  1848:repetidor eléctrico in; 1922:repetidor eléctrico
+ 5662 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1849:generador pequeño
+ 5663 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2090:papelera pequeña
+ 5664 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2094:revistero
+ 5665 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2101:flexo
+ 5666 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2102:micrófono de pie
+ 5667 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2105:aplique de pared
+ 5668 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1282:lámpara Seedot
+ 5669 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1639:fogón de cocina
+ 5670 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1640:fregadero
+ 5671 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1697:espejo de pie
+ 5672 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1702:despertador
+ 5673 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1785:utensilios de limpieza
+ 5674 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1786:váter
+ 5675 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1787:lavabo
+ 5676 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1788:espejo de pared
+ 5677 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1789:toallero
+ 5678 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1790:extractor grande
+ 5679 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1544:ventana de cristal
+ 5680 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1859:ventana de guillotina
+ 5681 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1772:mostrador de Centro Po
+ 5683 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2068:recorte de cartón para
+ 5684 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2086:marco con soporte
+ 5685 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2087:marco de pared
+ 5686 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2091:utensilios de laborato
+ 5687 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2092:bolígrafo estiloso
+ 5688 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2093:armarito de pared
+ 5689 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2096:cesta de baño
+ 5690 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2103:banqueta de baño
+ 5691 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1271:molinillos
+ 5692 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1416:canoa
+ 5693 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1561:cartel direccional
+ 5694 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1587:calendario de pared
+ 5695 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1590:cajas de cartón
+ 5696 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1635:tapa de alcantarilla
+ 5697 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1636:estandarte colgante
+ 5698 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1637:columna metálica
+ 5699 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1638:lámpara Poké Ball
+ 5700 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1674:tumbona hinchable
+ 5701 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1761:tentetieso Wobbuffet
+ 5702 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1763:tambor grande
+ 5705 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1767:neumáticos
+ 5706 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  44:lienzo con paisaje
+ 5707 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  45:lienzo con retrato
+ 5708 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  46:lienzo con bodegón
+ 5709 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1768:lienzo en blanco
+ 5710 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1769:máquina de boxeo
+ 5712 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1779:lámpara fluorescente
+ 5713 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1780:cables enredados
+ 5714 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1791:cono de tráfico
+ 5715 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1792:tuberías de hierro
+ 5716 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1798:microscopio
+ 5717 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1816:bola de cristal
+ 5718 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1832:marco
+ 5720 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1856:placa ondulada
+ 5721 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1858:panel de cristal
+ 5722 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2095:manuscrito decorativo
+ 5723 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1871:póster de globos
+ 5724 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1872:póster de la luna
+ 5725 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1873:póster de refresco
+ 5726 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1874:póster de comida
+ 5727 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1875:póster de tecnología
+ 5728 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1876:póster apasionado
+ 5729 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1877:póster raudo
+ 5730 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1878:póster de desarrollo
+ 5731 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1879:póster dorado
+ 5732 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1880:póster de molinos
+ 5733 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1881:póster de danza
+ 5734 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1882:póster de pueblo
+ 5735 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1883:póster de pintura al ó
+ 5736 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1884:póster de montañas
+ 5737 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1885:póster de pintura acrí
+ 5738 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1886:póster del sol
+ 5739 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1887:póster de acuarelas
+ 5740 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1888:póster de pradera
+ 5741 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1889:póster de ninja
+ 5742 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1890:póster marino
+ 5743 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1891:póster de helado
+ 5750 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1728:sensor
+ 5751 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1758:interruptor de suelo
+ 5752 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1760:caja sorpresa
+ 5800 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1726:interruptor de pared
+ 5801 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1276:farola doble
+ 5802 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1686:cuarto de columna senc
+ 5803 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1736:cuarto de columna acuí
+ 5804 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1507:estantería con libros
+ 5805 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1812:estantería pequeña con
+ 5806 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1834:aparador
+ 5807 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2055:tobogán
+ 5808 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2073:neumático para saltar
+ 5809 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1641:tubo de hormigón
+ 5810 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1577:hoguera
+ 5811 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1626:bañera
+ 5812 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2089:panel de control
+ 5813 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1642:puertas automáticas
+ 5901 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2067:baúl grande
+ 5902 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1473:Game Boy
+ 5903 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1459:alto horno metálico
+ 5904 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1458:hormigonera
+ 5905 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1469:acceso de ascensor
+ 5906 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1457:plataforma de teleféri
+ 5907 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2075:olla refinada
+ 5908 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2076:sartén refinada
+ 6001 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1274:juguete de construcció
+ 6002 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1425:caja de madera
+ 6003 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1530:arbolito alargado
+ 6004 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1531:planta de hojas pencas
+ 6005 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1532:arbolito enroscado
+ 6006 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1543:jarrón atrapamoscas
+ 6007 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1770:planta de hojas grande
+ 6008 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1855:carámbanos
+ 6010 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1678:balda para CD
+ 6011 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1720:balda para CD
+ 6012 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1679:armadura auspiciosa
+ 6013 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1680:armadura maldita
+ 6014 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1734:guitarra eléctrica mol
+ 6015 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1735:bajo eléctrico molón
+ 6016 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1819:pizza
+ 6017 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1820:patatas fritas
+ 6018 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1825:refresco con helado
+ 6019 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1826:torre para postres
+ 6020 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1827:galletas de chocolate
+ 6021 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1828:sándwiches
+ 6022 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1829:hielo raspado con siro
+ 6023 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1830:tarta con lazo
+ 6024 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2053:cascabel claro
+ 6025 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2054:cascabel oleaje
+ 6026 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1831:diploma
+ 6027 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1843:fotocopiadora
+ 6028 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1844:persiana metálica
+ 6029 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1845:lector de tarjetas
+ 6030 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1471:cámara de seguridad
+ 6031 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1729:marmita de fiesta
+ 6051 n= 17 +30=[(1, 17)] cls=[((1, 0), 17)]  250:vela extraña; 1258:dentadura de oro; 1259:estatua extraña
+ 6071 n=  7 +30=[(1, 7)] cls=[((1, 0), 7)]  1270:peluche de Clefairy; 1506:peluche de Ditto; 1508:peluche de sustituto
+ 6081 n= 22 +30=[(1, 22)] cls=[((1, 0), 22)]  1666:fósil coraza; 1667:fósil cráneo; 1668:fósil mandíbula
+ 6121 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1925:pieza misteriosa
+ 6122 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1926:pieza misteriosa
+ 6123 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1927:pieza misteriosa
+ 6124 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1928:pieza misteriosa
+ 6125 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1929:pieza misteriosa
+ 6126 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1930:pieza misteriosa
+ 6127 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1931:pieza misteriosa
+ 6128 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1932:pieza misteriosa
+ 6129 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1933:pieza misteriosa
+ 6130 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1934:pieza misteriosa
+ 6131 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1935:pieza misteriosa
+ 6132 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1936:pieza misteriosa
+ 6133 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1937:pieza misteriosa
+ 6134 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1938:pieza misteriosa
+ 6135 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1939:pieza misteriosa
+ 6136 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1940:pieza misteriosa
+ 6137 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1941:pieza misteriosa
+ 6138 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1942:pieza misteriosa
+ 6139 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1943:pieza misteriosa
+ 6140 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1944:pieza misteriosa
+ 6141 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1945:pieza misteriosa
+ 6142 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1946:pieza misteriosa
+ 6143 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1947:pieza misteriosa
+ 6144 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1948:pieza misteriosa
+ 6145 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1949:pieza misteriosa
+ 6146 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1950:pieza misteriosa
+ 6147 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1951:pieza misteriosa
+ 6999 n=  3 +30=[(1, 3)] cls=[((1, 0), 3)]  1442:arcón de recogida; 1443:impresora 3D; 1444:terminal de curación
+ 7001 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1336:mesa de hojas secas
+ 7002 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1335:asiento de hojas secas
+ 7003 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1334:cama de hojas secas
+ 7004 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1340:mesa de madera
+ 7005 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1338:taburete de madera
+ 7006 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1339:banco de madera
+ 7007 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1337:cama de madera
+ 7008 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2048:mesa de jardín
+ 7009 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2046:silla de jardín
+ 7010 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2047:banco de jardín
+ 7011 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2050:farol de jardín
+ 7012 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2051:adorno florido de jard
+ 7013 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2049:adorno de jardín
+ 7014 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1535:mesa baya
+ 7015 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1533:silla baya
+ 7016 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1536:cama baya
+ 7017 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1534:reloj baya
+ 7018 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1540:arcón baya
+ 7019 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1538:lámpara de techo baya
+ 7020 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1539:lámpara de mesa baya
+ 7021 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1537:adorno de bayas
+ 7022 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1324:mesa natural
+ 7023 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1332:mueble para tele natur
+ 7024 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1327:taburete natural
+ 7025 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1328:silla natural
+ 7026 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1329:sofá natural
+ 7027 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1326:cama natural
+ 7028 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2052:camita natural
+ 7029 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1331:cajonera natural
+ 7030 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1333:armario natural
+ 7031 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1330:lámpara natural
+ 7032 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1345:mesa de resort
+ 7033 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1342:taburete de resort
+ 7034 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1343:silla de resort
+ 7035 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1344:sofá de resort
+ 7036 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1341:hamaca de resort
+ 7037 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1864:cama de resort
+ 7038 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1346:lámpara de resort
+ 7040 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1660:mesa cuqui
+ 7041 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1658:silla cuqui
+ 7042 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1659:sofá cuqui
+ 7043 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1657:cama cuqui
+ 7044 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1664:tocador cuqui
+ 7045 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1663:lámpara cuqui
+ 7046 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1352:mesa metálica
+ 7047 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1545:mueble para tele metál
+ 7048 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1350:taburete metálico
+ 7049 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1351:banco metálico
+ 7050 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1349:cama metálica
+ 7051 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1354:estante metálico
+ 7052 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1353:farolillo
+ 7054 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1650:mesa industrial
+ 7055 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1648:taburete industrial
+ 7056 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1649:banco industrial
+ 7057 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1647:cama industrial
+ 7059 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1358:mesa lujosa
+ 7060 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1356:silla lujosa
+ 7061 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1357:sofá lujoso
+ 7062 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1355:cama lujosa
+ 7063 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1360:tocador lujoso
+ 7064 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1359:lámpara lujosa
+ 7065 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1362:mesa de oficina
+ 7066 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1366:escritorio de oficina
+ 7067 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1361:silla de oficina
+ 7068 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1363:armario bajo de oficin
+ 7069 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1364:estantería de oficina
+ 7070 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1365:taquilla de oficina
+ 7071 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1655:mesa pop
+ 7072 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1653:silla pop
+ 7073 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1654:sofá pop
+ 7074 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1652:cama pop
+ 7075 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1656:lámpara pop
+ 7076 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1552:silla gaming
+ 7077 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1551:cama gaming
+ 7078 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1553:nevera gaming
+ 7079 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1554:conjunto de luces gami
+ 7080 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1501:mesa antigua
+ 7081 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1500:silla antigua
+ 7082 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1511:sofá antiguo
+ 7083 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1510:cama antigua
+ 7084 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1513:cajonera antigua
+ 7085 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1514:tocador antiguo
+ 7086 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1515:armario antiguo
+ 7087 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1516:reloj antiguo
+ 7088 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1512:lámpara de araña antig
+ 7089 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1547:mesa Poké Ball
+ 7090 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1548:sofá Poké Ball
+ 7091 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1546:arcón Poké Ball
+ 7092 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1549:cama Poké Ball
+ 7093 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1550:luz de neón Poké Ball
+ 7501 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1415:fragmentos de madera
+ 7502 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2536:madera rota
+ 7504 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1250:madera de poca calidad
+ 7505 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2546:fragmentos de piedra
+ 7506 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2534:escombros
+ 7508 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1865:farola urbana rota
+ 7511 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1762:escombros de ladrillos
+ 7512 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1285:caja de madera desgast
+ 7514 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2112:trozo de metal
+ 7515 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  2535:escombros metálicos
+ 7516 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1866:escalera metálica rota
+ 7517 n=  2 +30=[(1, 2)] cls=[((1, 0), 2)]  1738:papeles inservibles; 1868:panel de cristal roto
+ 7518 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1989:libros desordenados
+ 7519 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  1867:estantería con libros 
+ 7999 n=219 +30=[(1, 219)] cls=[((1, 0), 119), ((9, 0), 100)]  300:esterilla de pícnic; 301:termo de Hoppip; 302:cojín floral
+ 8000 n=120 +30=[(0, 120)] cls=[((1, 0), 119), ((10, 0), 1)]  721:bloque flotante; 2434:roca arenisca agrietad; 2446:roca rugosa tallada
+ 8400 n=497 +30=[(0, 497)] cls=[((1, 0), 486), ((10, 0), 11)]  523:farolillo de nácar; 538:sofá de Pikachu; 539:farola de perla
+ 8800 n=108 +30=[(0, 108)] cls=[((1, 0), 107), ((9, 0), 1)]  848:papel "caras de Ditto"; 2785:bola de pirotecnia bla; 2786:bola de pirotecnia roj
+ 8900 n= 39 +30=[(0, 39)] cls=[((1, 0), 39)]  2350:set "pilares de madera; 2351:set "paredes de ladril; 2352:set "pilares de piedra
+ 9001 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3960:medalla piedra
+ 9002 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3961:medalla catarata
+ 9003 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3962:medalla rayo
+ 9004 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3963:medalla irisada
+ 9005 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3964:medalla espíritu
+ 9006 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3965:medalla ciénaga
+ 9007 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3966:medalla erupción
+ 9008 n=  1 +30=[(0, 1)] cls=[((1, 0), 1)]  3967:medalla campo
+ 9009 n=  1 +30=[(950, 1)] cls=[((1, 0), 1)]  3100:zahorí
+ 9010 n=  1 +30=[(950, 1)] cls=[((1, 0), 1)]  1898:superzahorí
+ 9011 n=  1 +30=[(150, 1)] cls=[((1, 0), 1)]  90:cono de confeti
+ 9012 n=  1 +30=[(1, 1)] cls=[((1, 0), 1)]  93:diploma
+ 9600 n= 14 +30=[(0, 13), (984, 1)] cls=[((1, 0), 14)]  3976:Más PP; 3977:Más PP; 3978:Más PP
+ 9700 n=115 +30=[(0, 115)] cls=[((1, 0), 115)]  131:Diario anónimo 3; 132:Diario anónimo 4; 134:Diario de un recluta 1
+ 9800 n=295 +30=[(80, 293), (0, 1), (1, 1)] cls=[((1, 0), 294), ((11, 0), 1)]  1924:; 1990:polvo estelar; 2501:regalo de Farfetch'd
+ 9900 n=162 +30=[(0, 126), (1, 35), (10, 1)] cls=[((1, 0), 142), ((10, 0), 11)]  94:curri de fiesta; 1313:; 1377:generador térmico

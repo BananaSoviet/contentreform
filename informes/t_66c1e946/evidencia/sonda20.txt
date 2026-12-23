@@ -1,0 +1,101 @@
++40: 53 valores, 54 no ceros; [(0, 4124), (42, 3), (1, 1), (49, 1), (50, 1), (51, 1), (52, 1), (53, 1)]
+     0    4124  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+     42      3  114:lingote de cobre; 115:lingote de hierro; 116:lingote de oro
+     1       1  310:flores serenas
+     49      1  439:flores marinas
+     50      1  474:flores marinas
+     51      1  475:flores marinas
+
++41: 6 valores, 35 no ceros; [(0, 4143), (2, 8), (1, 7), (3, 7), (4, 7), (5, 6)]
+     0    4143  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+     2       8  32:pan; 33:pan de zanahoria; 34:pan reaprovechado; 35:pan esponjoso
+     1       7  22:ensalada básica; 23:ensalada de algas; 24:ensalada rallada; 25:ensalada triturada
+     3       7  27:sopa básica; 28:sopa de setas; 29:sopa chispeante; 30:sopa medicinal
+     4       7  37:hamburguesa simple; 38:hamburguesa con to; 39:hamburguesa con pa; 40:hamburguesa gourme
+     5       6  533:batido de sandía; 821:batido de uvas de ; 822:batido zanama; 823:batido al rojo viv
+
++42: 4 valores, 4178 no ceros; [(1, 3107), (10, 605), (11, 347), (9, 119)]
+     1    3107  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+     10    605  434:escama bella; 435:perla brillante; 436:perla sucia; 437:escama bella
+     11    347  49:gafas redondas; 57:gafas de sol negra; 58:lazo; 68:pajarita
+     9     119  422:adorno de estrella; 423:lámpara de Jirachi; 424:alfombra de estrel; 425:mesita nube
+
++43: 3 valores, 105 no ceros; [(0, 4073), (1, 75), (8, 30)]
+     0    4073  25:ensalada triturada; 31:sopa suculenta; 35:pan esponjoso; 40:hamburguesa gourme
+     1      75  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+     8      30  22:ensalada básica; 23:ensalada de algas; 24:ensalada rallada; 26:ensalada con picat
+
++44: 32 valores, 185 no ceros; [(0, 3993), (35, 67), (31, 26), (29, 11), (26, 10), (3, 8), (2, 5), (34, 5)]
+     0    3993  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+     35     67  436:perla sucia; 2279:♪El mar♪; 2280:♪Ciudad Malva♪; 2281:♪Buceo♪
+     31     26  221:pintura roja; 222:pintura azul; 223:pintura verde; 224:pintura amarilla
+     29     11  92:trozo de estrella; 117:fragmento de miner; 124:polvo estelar; 323:fragmento de miner
+     26     10  106:cobre; 107:hierro; 113:oro; 114:lingote de cobre
+     3       8  105:ladrillo; 118:hormigón; 119:Tinkranaje; 290:vieira
+
++45: 6 valores, 1686 no ceros; [(0, 2492), (1, 1195), (3, 211), (4, 153), (2, 98), (6, 29)]
+     0    2492  47:tierra blanca emba; 93:diploma; 94:curri de fiesta; 131:Diario anónimo 3
+     1    1195  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+     3     211  435:perla brillante; 436:perla sucia; 439:flores marinas; 440:coral pequeño
+     4     153  49:gafas redondas; 57:gafas de sol negra; 58:lazo; 68:pajarita
+     2      98  300:esterilla de pícni; 301:termo de Hoppip; 302:cojín floral; 303:comida de pícnic
+     6      29  535:plancha de cristal; 536:plancha de cristal; 537:panel de cristal h; 602:terminal de almace
+
++46: 17 valores, 4176 no ceros; [(2, 1551), (15, 955), (7, 565), (1, 242), (6, 222), (13, 190), (14, 99), (8, 74)]
+     2    1551  44:lienzo con paisaje; 45:lienzo con retrato; 46:lienzo con bodegón; 48:plancha de andamio
+     15    955  523:farolillo de nácar; 538:sofá de Pikachu; 539:farola de perla; 721:bloque flotante
+     7     565  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+     1     242  42:pared de cuero; 47:tierra blanca emba; 297:suelo con marca gr; 495:tierra labrada
+     6     222  92:trozo de estrella; 100:pluma arcoíris; 101:hiedra trenzada; 102:vidrio marino
+     13    190  131:Diario anónimo 3; 132:Diario anónimo 4; 134:Diario de un reclu; 135:Diario de un reclu
+
++47: 8 valores, 1527 no ceros; [(0, 2651), (6, 362), (2, 353), (4, 295), (5, 177), (7, 127), (3, 125), (8, 88)]
+     0    2651  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+     6     362  94:curri de fiesta; 95:kit "choza de hoja; 96:kit "casita de hoj; 99:kit "Centro Pokémo
+     2     353  42:pared de cuero; 252:; 253:; 254:
+     4     295  44:lienzo con paisaje; 45:lienzo con retrato; 46:lienzo con bodegón; 48:plancha de andamio
+     5     177  84:diadema de Pikachu; 85:lazo de Sylveon; 88:gorra del Team Roc; 89:cofia del Centro P
+     7     127  300:esterilla de pícni; 301:termo de Hoppip; 302:cojín floral; 303:comida de pícnic
+
++48: 3 valores, 433 no ceros; [(0, 3745), (1, 242), (2, 191)]
+     0    3745  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+     1     242  435:perla brillante; 436:perla sucia; 438:perla enterrada; 439:flores marinas
+     2     191  49:gafas redondas; 57:gafas de sol negra; 58:lazo; 68:pajarita
+
++49: 1 valores, 0 no ceros; [(0, 4178)]
+     0    4178  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+
++50: 1 valores, 0 no ceros; [(0, 4178)]
+     0    4178  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+
++51: 7 valores, 64 no ceros; [(0, 4114), (3, 17), (4, 11), (6, 11), (1, 9), (2, 8), (5, 8)]
+     0    4114  42:pared de cuero; 44:lienzo con paisaje; 45:lienzo con retrato; 46:lienzo con bodegón
+     3      17  14:haba; 35:pan esponjoso; 39:hamburguesa con pa; 43:caramelo normal
+     4      11  7:algas; 21:patata; 23:ensalada de algas; 34:pan reaprovechado
+     6      11  22:ensalada básica; 27:sopa básica; 32:pan; 37:hamburguesa simple
+     1       9  26:ensalada con picat; 29:sopa chispeante; 30:sopa medicinal; 33:pan de zanahoria
+     2       8  6:setas de penumbra; 20:trigo; 25:ensalada triturada; 28:sopa de setas
+
++52: 2 valores, 20 no ceros; [(0, 4158), (1, 20)]
+     0    4158  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+     1      20  93:diploma; 1439:trastos del profes; 1471:cámara de segurida; 1745:kit de traslado (r
+
++53: 20 valores, 1589 no ceros; [(0, 2589), (32, 1060), (16, 100), (80, 100), (48, 100), (34, 54), (20, 48), (8, 35)]
+     0    2589  42:pared de cuero; 47:tierra blanca emba; 49:gafas redondas; 57:gafas de sol negra
+     32   1060  44:lienzo con paisaje; 45:lienzo con retrato; 46:lienzo con bodegón; 48:plancha de andamio
+     16    100  50:semillas de flor c; 51:semillas de flor c; 55:semillas de tomate; 56:semillas de haba
+     80    100  52:semilla de palmera; 53:semilla de arbusto; 70:semilla meloc; 72:semilla atania
+     48    100  282:flores silvestres ; 283:flores silvestres ; 284:flores silvestres ; 285:flores silvestres 
+     34     54  309:adorno floral; 313:adorno de gemas; 451:puerta oriental; 457:alero de escamas
+
++54: 6 valores, 2189 no ceros; [(0, 1989), (8, 1256), (4, 624), (12, 153), (1, 86), (10, 70)]
+     0    1989  47:tierra blanca emba; 90:cono de confeti; 93:diploma; 131:Diario anónimo 3
+     8    1256  42:pared de cuero; 44:lienzo con paisaje; 45:lienzo con retrato; 46:lienzo con bodegón
+     4     624  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+     12    153  49:gafas redondas; 57:gafas de sol negra; 58:lazo; 68:pajarita
+     1      86  50:semillas de flor c; 51:semillas de flor c; 52:semilla de palmera; 53:semilla de arbusto
+     10     70  330:brote de árbol zan; 332:brote de árbol mel; 334:brote de árbol ata; 337:brote de árbol saf
+
++55: 1 valores, 0 no ceros; [(0, 4178)]
+     0    4178  6:setas de penumbra; 7:algas; 8:tomate; 14:haba
+

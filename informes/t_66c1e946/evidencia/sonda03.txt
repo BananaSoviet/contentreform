@@ -1,0 +1,114 @@
+=== +16 no-9999: unicidad ===
+filas no-9999: 3968 distintos: 2161
+valores repetidos: 91 filas en valores repetidos: 1898
+  +16=8400  n=497 filas=[523, 538, 539, 857, 858, 859, 860, 861] cls=[(10, 0), (10, 0), (10, 0), (10, 0), (10, 0), (10, 0), (10, 0), (10, 0)] +30=[0, 0, 0, 0, 0, 0, 0, 0] +34=[877, 1247, 885, 887, 866, 867, 868, 869]
+         523 farolillo de nácar
+         538 sofá de Pikachu
+         539 farola de perla
+         857 valla de vieira
+  +16=9800  n=295 filas=[1924, 1990, 2501, 2502, 2503, 2504, 2505, 2506] cls=[(1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)] +30=[0, 1, 80, 80, 80, 80, 80, 80] +34=[0, 630, 288, 303, 304, 305, 306, 307]
+         1924 
+         1990 polvo estelar
+         2501 regalo de Farfetch'd
+         2502 regalo de Cubone
+  +16=7999  n=219 filas=[300, 301, 302, 303, 304, 305, 306, 307] cls=[(1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)] +30=[1, 1, 1, 1, 1, 1, 1, 1] +34=[701, 702, 703, 704, 705, 706, 707, 708]
+         300 esterilla de pícnic
+         301 termo de Hoppip
+         302 cojín floral
+         303 comida de pícnic
+  +16=9900  n=162 filas=[94, 1313, 1377, 1378, 1379, 1397, 1478, 1575] cls=[(1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)] +30=[1, 10, 1, 1, 1, 1, 1, 1] +34=[1149, 0, 2392, 2393, 2394, 2412, 1881, 1640]
+         94 curri de fiesta
+         1313 
+         1377 generador térmico
+         1378 generador hidráulico
+  +16=8000  n=120 filas=[721, 2434, 2446, 2447, 2448, 2449, 2450, 2875] cls=[(10, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)] +30=[0, 0, 0, 0, 0, 0, 0, 0] +34=[624, 2451, 1446, 1449, 1447, 1448, 1397, 700]
+         721 bloque flotante
+         2434 roca arenisca agrietada
+         2446 roca rugosa tallada
+         2447 roca marrón claro tallada
+  +16=9700  n=115 filas=[131, 132, 134, 135, 136, 137, 138, 139] cls=[(1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)] +30=[0, 0, 0, 0, 0, 0, 0, 0] +34=[2080, 2081, 2083, 2084, 2085, 2086, 2087, 2088]
+         131 Diario anónimo 3
+         132 Diario anónimo 4
+         134 Diario de un recluta 1
+         135 Diario de un recluta 2
+  +16=8800  n=108 filas=[848, 2785, 2786, 2787, 2788, 2789, 2793, 2801] cls=[(9, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0)] +30=[0, 0, 0, 0, 0, 0, 0, 0] +34=[975, 832, 833, 834, 835, 836, 2245, 2732]
+         848 papel "caras de Ditto"
+         2785 bola de pirotecnia blanca
+         2786 bola de pirotecnia roja
+         2787 bola de pirotecnia verde
+  +16=1401  n=94 filas=[398, 718, 719, 720, 1068, 1071, 1072, 1073] cls=[(1, 0), (10, 0), (10, 0), (10, 0), (10, 0), (10, 0), (10, 0), (10, 0)] +30=[0, 0, 0, 0, 0, 0, 0, 0] +34=[0, 0, 0, 0, 0, 0, 0, 0]
+         398 
+         718 
+         719 
+         720 
+
+=== +16 vs +32: pares concordantes ===
+pares: 6445062 concordantes: 4694262 72.84%
++16 vs fila: pares: 7641626 concordantes: 73.62%
+
+=== +16 por tipo (+30): rangos y consecutividad ===
++30=0    filas=1519 rango=101..9900 valores=410 consecutivos=354  ej=[(1499, 'trozo de estrella'), (1499, 'pluma arcoíris'), (106, 'hiedra trenzada'), (110, 'vidrio marino')]
++30=1    filas=1532 rango=324..9900 valores=1213 consecutivos=1080  ej=[(3422, 'pared de cuero'), (5706, 'lienzo con paisaje'), (5707, 'lienzo con retrato'), (5708, 'lienzo con bodegón')]
++30=3    filas=   5 rango=3901..3905 valores=5 consecutivos=4  ej=[(3902, 'agua de mar'), (3905, 'agua termal'), (3901, 'agua'), (3904, 'agua embarrada')]
++30=9    filas= 101 rango=325..2496 valores=89 consecutivos=78  ej=[(1606, 'semillas de flor cos'), (1626, 'semillas de flor cuq'), (1507, 'semilla de palmera'), (1661, 'semilla de arbusto c')]
++30=10   filas= 233 rango=402..9900 valores=217 consecutivos=193  ej=[(2603, 'mata de haba madura'), (2607, 'mata de tomate madur'), (2618, 'mata de patata madur'), (2999, '')]
++30=14   filas= 110 rango=724..2594 valores=110 consecutivos=105  ej=[(724, 'papel "pared elegant'), (725, 'papel "pared antigua'), (726, 'papel "pared antigua'), (727, 'papel "pared Centro ')]
++30=36   filas=   5 rango=1127..1131 valores=5 consecutivos=4  ej=[(1127, 'bola de pirotecnia b'), (1128, 'bola de pirotecnia r'), (1129, 'bola de pirotecnia v'), (1130, 'bola de pirotecnia a')]
++30=49   filas=   5 rango=1132..1136 valores=5 consecutivos=4  ej=[(1133, 'refresco'), (1134, 'café con leche Mu-mu'), (1135, 'té Roserade'), (1136, 'salsa picante')]
++30=80   filas= 376 rango=2151..9800 valores=84 consecutivos=81  ej=[(2151, 'regalo de Fennekin'), (2152, 'regalo de Braixen'), (2153, 'regalo de Delphox'), (2200, 'regalo de Jirachi')]
++30=150  filas=   1 rango=9011..9011 valores=1 consecutivos=0  ej=[(9011, 'cono de confeti')]
++30=846  filas=   1 rango=1109..1109 valores=1 consecutivos=0  ej=[(1109, 'globo de pintura bla')]
++30=847  filas=   1 rango=1110..1110 valores=1 consecutivos=0  ej=[(1110, 'globo de pintura roj')]
++30=848  filas=   1 rango=1123..1123 valores=1 consecutivos=0  ej=[(1123, 'globo de pintura azu')]
++30=849  filas=   1 rango=1112..1112 valores=1 consecutivos=0  ej=[(1112, 'globo de pintura ver')]
++30=850  filas=   1 rango=1111..1111 valores=1 consecutivos=0  ej=[(1111, 'globo de pintura ama')]
++30=851  filas=   1 rango=1126..1126 valores=1 consecutivos=0  ej=[(1126, 'globo de pintura tur')]
++30=852  filas=   1 rango=1115..1115 valores=1 consecutivos=0  ej=[(1115, 'globo de pintura nar')]
++30=853  filas=   1 rango=1116..1116 valores=1 consecutivos=0  ej=[(1116, 'globo de pintura mor')]
++30=854  filas=   1 rango=1117..1117 valores=1 consecutivos=0  ej=[(1117, 'globo de pintura mar')]
++30=855  filas=   1 rango=1124..1124 valores=1 consecutivos=0  ej=[(1124, 'globo de pintura azu')]
++30=856  filas=   1 rango=1113..1113 valores=1 consecutivos=0  ej=[(1113, 'globo de pintura mag')]
++30=857  filas=   1 rango=1120..1120 valores=1 consecutivos=0  ej=[(1120, 'globo de pintura ver')]
++30=858  filas=   1 rango=1118..1118 valores=1 consecutivos=0  ej=[(1118, 'globo de pintura bei')]
++30=859  filas=   1 rango=1121..1121 valores=1 consecutivos=0  ej=[(1121, 'globo de pintura mor')]
++30=860  filas=   1 rango=1122..1122 valores=1 consecutivos=0  ej=[(1122, 'globo de pintura azu')]
++30=861  filas=   1 rango=1119..1119 valores=1 consecutivos=0  ej=[(1119, 'globo de pintura neg')]
++30=862  filas=   1 rango=1125..1125 valores=1 consecutivos=0  ej=[(1125, 'globo de pintura gri')]
++30=863  filas=   1 rango=1114..1114 valores=1 consecutivos=0  ej=[(1114, 'globo de pintura ros')]
++30=922  filas=   1 rango=205..205 valores=1 consecutivos=0  ej=[(205, 'miel')]
++30=932  filas=  25 rango=0..1846 valores=25 consecutivos=16  ej=[(13, 'setas de penumbra'), (12, 'algas'), (8, 'tomate'), (7, 'haba')]
++30=939  filas=  34 rango=51..829 valores=34 consecutivos=30  ej=[(51, 'ensalada básica'), (52, 'ensalada de algas'), (53, 'ensalada rallada'), (54, 'ensalada triturada')]
++30=950  filas=   2 rango=9009..9010 valores=2 consecutivos=1  ej=[(9010, 'superzahorí'), (9009, 'zahorí')]
++30=984  filas=   1 rango=9600..9600 valores=1 consecutivos=0  ej=[(9600, 'gafas extrañas')]
+
+=== +16 por rango de filas (bloques de 200) ===
+   0.. 199: n=149 min=   2 max=9900  distintos=131  ej=6=13 7=12 8=8 14=7 20=9
+ 200.. 399: n=193 min= 110 max=7999  distintos=148  ej=200=1651 201=1652 202=1653 203=1654 204=1655
+ 400.. 599: n=190 min= 102 max=8400  distintos=183  ej=400=400 401=401 402=402 403=403 404=102
+ 600.. 799: n=192 min= 600 max=8000  distintos=188  ej=600=600 601=601 602=602 603=603 604=604
+ 800.. 999: n=173 min= 821 max=8800  distintos=166  ej=800=2931 807=2610 808=2609 809=2604 810=2602
+1000..1199: n=170 min=1401 max=3999  distintos=162  ej=1001=3001 1002=3005 1004=3009 1005=3110 1006=3010
+1200..1399: n=153 min= 107 max=9900  distintos=147  ej=1201=2001 1202=2901 1203=2105 1204=2910 1205=2109
+1400..1599: n=142 min= 101 max=9900  distintos=132  ej=1400=5201 1401=6051 1402=4309 1403=4724 1404=4217
+1600..1799: n=157 min=1746 max=9900  distintos=133  ej=1600=2721 1617=9900 1618=5206 1619=4607 1621=4727
+1800..1999: n=171 min= 121 max=9900  distintos=159  ej=1800=5217 1801=121 1802=5659 1804=4752 1805=4753
+2000..2199: n=186 min=  11 max=7514  distintos=186  ej=2000=4418 2001=4419 2003=2004 2004=4756 2005=4757
+2200..2399: n=192 min=   0 max=8900  distintos=153  ej=2200=2201 2201=2202 2202=2203 2203=2204 2204=2205
+2400..2599: n=164 min=2002 max=9900  distintos= 80  ej=2400=9900 2401=9900 2402=9900 2403=9900 2404=9900
+2600..2799: n=163 min=1127 max=9900  distintos=115  ej=2600=9900 2601=9900 2602=9900 2603=9900 2618=9900
+2800..2999: n=178 min=1003 max=9900  distintos= 49  ej=2801=8800 2802=8800 2803=8800 2804=8800 2805=8800
+3000..3199: n=190 min=8000 max=9009  distintos=  3  ej=3001=8000 3002=8000 3003=8000 3004=8000 3005=8000
+3200..3399: n=178 min=4801 max=8400  distintos=  3  ej=3200=8000 3201=8000 3202=8000 3203=8000 3204=8000
+3400..3599: n=134 min=1401 max=8800  distintos= 13  ej=3400=8400 3401=8400 3402=8400 3403=8400 3404=8400
+3600..3799: n=172 min=1303 max=9900  distintos= 48  ej=3600=8400 3601=8400 3602=8400 3603=8400 3604=8400
+3800..3999: n=159 min= 205 max=9700  distintos= 60  ej=3800=1345 3801=9700 3802=9700 3803=9700 3804=9700
+4000..4199: n=188 min=9600 max=9800  distintos=  2  ej=4000=9600 4001=9800 4002=9800 4003=9800 4004=9800
+4200..4399: n=173 min=1401 max=9800  distintos=  4  ej=4200=9800 4201=9800 4202=9800 4203=9800 4204=9800
+4400..4599: n=200 min=7999 max=7999  distintos=  1  ej=4400=7999 4401=7999 4402=7999 4403=7999 4404=7999
+4600..4799: n=  1 min=4799 max=4799  distintos=  1  ej=4799=4799
+4800..4999: sin +16
+5000..5199: sin +16
+5200..5399: sin +16
+5400..5599: sin +16
+5600..5799: sin +16
+5800..5999: sin +16

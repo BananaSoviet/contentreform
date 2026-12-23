@@ -1,0 +1,873 @@
+items con fila primaria: 1591
+recipe col valores: Counter({'✘': 838, '✔': 753})
+paint col valores: Counter({'✘': 1200, '2': 104, '1': 98, '✔': 77, '3': 40, '2 [\\[fn 3\\]](https://bulbapedia.bulbagarden.net/wiki/List_of_items_in_Pok%C3%A9mon_Pokopia#cite_note-pattern-3)': 31, '3 [\\[fn 3\\]](https://bulbapedia.bulbagarden.net/wiki/List_of_items_in_Pok%C3%A9mon_Pokopia#cite_note-pattern-3)': 23, '4': 5, '2 [\\[fn 4\\]](https://bulbapedia.bulbagarden.net/wiki/List_of_items_in_Pok%C3%A9mon_Pokopia#cite_note-paintable2-4)': 4, '1 [\\[fn 4\\]](https://bulbapedia.bulbagarden.net/wiki/List_of_items_in_Pok%C3%A9mon_Pokopia#cite_note-paintable2-4)': 4, '1 [\\[fn 3\\]](https://bulbapedia.bulbagarden.net/wiki/List_of_items_in_Pok%C3%A9mon_Pokopia#cite_note-pattern-3)': 3, '5': 1, '3 [\\[fn 4\\]](https://bulbapedia.bulbagarden.net/wiki/List_of_items_in_Pok%C3%A9mon_Pokopia#cite_note-paintable2-4)': 1})
+
+=== +20==0 vs receta ===
+Counter({('sin_receta', False): 837, ('con_receta', False): 753, ('sin_receta', True): 1})
+  DISCREPANCIA 2340 sin_receta +20=11 Leppa Berry +30=932 +38=15
+  DISCREPANCIA 63 sin_receta +20=23 Chesto Berry +30=932 +38=15
+  DISCREPANCIA 64 sin_receta +20=26 Rawst Berry +30=932 +38=15
+  DISCREPANCIA 65 sin_receta +20=27 Aspear Berry +30=932 +38=15
+  DISCREPANCIA 61 sin_receta +20=24 Pecha Berry +30=932 +38=15
+  DISCREPANCIA 67 sin_receta +20=57 Lum Berry +30=932 +38=15
+  DISCREPANCIA 708 sin_receta +20=279 Syrupy Apple +30=932 +38=15
+  DISCREPANCIA 14 sin_receta +20=29 Bean +30=932 +38=15
+  DISCREPANCIA 8 sin_receta +20=28 Tomato +30=932 +38=15
+  DISCREPANCIA 20 sin_receta +20=55 Wheat +30=932 +38=15
+  DISCREPANCIA 21 sin_receta +20=49 Potato +30=932 +38=15
+  DISCREPANCIA 521 sin_receta +20=269 Watermelon slice +30=932 +38=15
+  DISCREPANCIA 2035 sin_receta +20=8 Fresh carrot +30=932 +38=15
+  DISCREPANCIA 7 sin_receta +20=34 Seaweed +30=932 +38=15
+  DISCREPANCIA 519 sin_receta +20=270 Sea grapes +30=932 +38=15
+  DISCREPANCIA 6 sin_receta +20=33 Cave mushrooms +30=932 +38=15
+  DISCREPANCIA 22 sin_receta +20=70 Simple salad +30=939 +38=15
+  DISCREPANCIA 394 sin_receta +20=70 Leppa salad +30=939 +38=15
+  DISCREPANCIA 23 sin_receta +20=70 Seaweed salad +30=939 +38=15
+  DISCREPANCIA 24 sin_receta +20=70 Shredded salad +30=939 +38=15
+  DISCREPANCIA 25 sin_receta +20=70 Crushed-berry salad +30=939 +38=15
+  DISCREPANCIA 26 sin_receta +20=70 Crouton salad +30=939 +38=15
+  DISCREPANCIA 828 sin_receta +20=70 Popping salad +30=939 +38=15
+  DISCREPANCIA 27 sin_receta +20=72 Simple soup +30=939 +38=15
+  DISCREPANCIA 395 sin_receta +20=72 Seaweed soup +30=939 +38=15
+  DISCREPANCIA 28 sin_receta +20=72 Mushroom soup +30=939 +38=15
+  DISCREPANCIA 29 sin_receta +20=72 Electrifying soup +30=939 +38=15
+  DISCREPANCIA 30 sin_receta +20=72 Healthy soup +30=939 +38=15
+  DISCREPANCIA 31 sin_receta +20=72 Flavorful soup +30=939 +38=15
+  DISCREPANCIA 827 sin_receta +20=72 Popping soup +30=939 +38=15
+  DISCREPANCIA 32 sin_receta +20=71 Simple bread +30=939 +38=15
+  DISCREPANCIA 396 sin_receta +20=71 Leppa bread +30=939 +38=15
+  DISCREPANCIA 33 sin_receta +20=71 Carrot bread +30=939 +38=15
+  DISCREPANCIA 34 sin_receta +20=71 Recycled bread +30=939 +38=15
+  DISCREPANCIA 35 sin_receta +20=71 Fluffy bread +30=939 +38=15
+  DISCREPANCIA 826 sin_receta +20=71 Watermelon bread +30=939 +38=15
+  DISCREPANCIA 36 sin_receta +20=71 Bread bowl +30=939 +38=15
+  DISCREPANCIA 37 sin_receta +20=73 Simple hamburger steak +30=939 +38=15
+  DISCREPANCIA 397 sin_receta +20=73 Mushroom hamburger steak +30=939 +38=15
+  DISCREPANCIA 38 sin_receta +20=73 Tomato hamburger steak +30=939 +38=15
+  DISCREPANCIA 39 sin_receta +20=73 Potato hamburger steak +30=939 +38=15
+  DISCREPANCIA 40 sin_receta +20=73 Bitter hamburger steak +30=939 +38=15
+  DISCREPANCIA 41 sin_receta +20=73 Vibrant hamburger steak +30=939 +38=15
+  DISCREPANCIA 829 sin_receta +20=73 Explosive hamburger steak +30=939 +38=15
+  DISCREPANCIA 533 sin_receta +20=273 Watermelon smoothie +30=939 +38=15
+  DISCREPANCIA 821 sin_receta +20=273 Sea grape smoothie +30=939 +38=15
+  DISCREPANCIA 822 sin_receta +20=273 Leppa smoothie +30=939 +38=15
+  DISCREPANCIA 823 sin_receta +20=273 Red-hot smoothie +30=939 +38=15
+  DISCREPANCIA 824 sin_receta +20=273 Refreshing soda smoothie +30=939 +38=15
+  DISCREPANCIA 825 sin_receta +20=273 Coffee parfait smoothie +30=939 +38=15
+  DISCREPANCIA 2123 sin_receta +20=60 Bruised berry +30=932 +38=15
+  DISCREPANCIA 43 sin_receta +20=67 Common Candy +30=932 +38=15
+  DISCREPANCIA 2124 sin_receta +20=74 Rare Candy +30=932 +38=15
+  DISCREPANCIA 532 sin_receta +20=278 Pumpkin candy +30=932 +38=15
+  DISCREPANCIA 1846 sin_receta +20=77 Curry and rice +30=932 +38=15
+  DISCREPANCIA 91 sin_receta +20=46 Fresh Water +30=49 +38=15
+  DISCREPANCIA 77 sin_receta +20=92 Soda Pop +30=49 +38=15
+  DISCREPANCIA 78 sin_receta +20=93 Moomoo Milk coffee +30=49 +38=15
+  DISCREPANCIA 79 sin_receta +20=91 Roserade Tea +30=49 +38=15
+  DISCREPANCIA 80 sin_receta +20=90 Chili Sauce +30=49 +38=15
+  DISCREPANCIA 3994 sin_receta +20=85 Honey +30=922 +38=16
+  DISCREPANCIA 1419 sin_receta +20=16 Sturdy stick +30=0 +38=16
+  DISCREPANCIA 404 sin_receta +20=15 Stone +30=0 +38=16
+  DISCREPANCIA 565 sin_receta +20=30 Leaf +30=0 +38=16
+  DISCREPANCIA 1482 sin_receta +20=17 Small log +30=0 +38=16
+  DISCREPANCIA 101 sin_receta +20=31 Vine rope +30=0 +38=16
+  DISCREPANCIA 819 sin_receta +20=18 Glowing mushrooms +30=1 +38=10
+  DISCREPANCIA 110 sin_receta +20=37 Twine +30=0 +38=16
+  DISCREPANCIA 102 sin_receta +20=36 Sea glass fragments +30=0 +38=16
+  DISCREPANCIA 290 sin_receta +20=97 Seashell +30=0 +38=16
+  DISCREPANCIA 109 sin_receta +20=35 Nonburnable garbage +30=0 +38=16
+  DISCREPANCIA 112 sin_receta +20=65 Squishy clay +30=0 +38=16
+  DISCREPANCIA 111 sin_receta +20=53 Fluff +30=0 +38=16
+  DISCREPANCIA 1738 sin_receta +20=18 Wastepaper +30=1 +38=6
+  DISCREPANCIA 520 sin_receta +20=268 Watermelon +30=932 +38=16
+  DISCREPANCIA 436 sin_receta +20=271 Grubby pearl +30=0 +38=16
+  DISCREPANCIA 106 sin_receta +20=63 Copper ore +30=0 +38=16
+  DISCREPANCIA 107 sin_receta +20=61 Iron ore +30=0 +38=16
+  DISCREPANCIA 113 sin_receta +20=62 Gold ore +30=0 +38=16
+  DISCREPANCIA 123 sin_receta +20=64 Pokémetal fragment +30=0 +38=16
+  DISCREPANCIA 125 sin_receta +20=264 Rare Pokémetal fragment +30=0 +38=16
+  DISCREPANCIA 117 sin_receta +20=66 Crystal fragment +30=0 +38=16
+  DISCREPANCIA 407 sin_receta +20=14 Lumber +30=0 +38=16
+  DISCREPANCIA 105 sin_receta +20=56 Brick +30=0 +38=16
+  DISCREPANCIA 114 sin_receta +20=82 Copper ingot +30=0 +38=16
+  DISCREPANCIA 115 sin_receta +20=80 Iron ingot +30=0 +38=16
+  DISCREPANCIA 116 sin_receta +20=81 Gold ingot +30=0 +38=16
+  DISCREPANCIA 120 sin_receta +20=83 Pokémetal +30=0 +38=16
+  DISCREPANCIA 121 sin_receta +20=88 Rare Pokémetal +30=0 +38=16
+  DISCREPANCIA 108 sin_receta +20=89 Glass +30=0 +38=16
+  DISCREPANCIA 118 sin_receta +20=18 Concrete +30=0 +38=16
+  DISCREPANCIA 126 sin_receta +20=18 Paper +30=0 +38=16
+  DISCREPANCIA 435 sin_receta +20=272 Shiny pearl +30=0 +38=16
+  DISCREPANCIA 119 sin_receta +20=18 Tinkagear +30=0 +38=16
+  DISCREPANCIA 129 sin_receta +20=18 Strange strings +30=0 +38=16
+  DISCREPANCIA 130 sin_receta +20=18 Armor fragment +30=0 +38=16
+  DISCREPANCIA 124 sin_receta +20=18 Stardust +30=0 +38=16
+  DISCREPANCIA 221 sin_receta +20=18 Red paint +30=0 +38=16
+  DISCREPANCIA 222 sin_receta +20=18 Blue paint +30=0 +38=16
+  DISCREPANCIA 223 sin_receta +20=18 Green paint +30=0 +38=16
+  DISCREPANCIA 224 sin_receta +20=18 Yellow paint +30=0 +38=16
+  DISCREPANCIA 225 sin_receta +20=18 Pink paint +30=0 +38=16
+  DISCREPANCIA 226 sin_receta +20=18 Cyan paint +30=0 +38=16
+  DISCREPANCIA 227 sin_receta +20=18 White paint +30=0 +38=16
+  DISCREPANCIA 228 sin_receta +20=18 Black paint +30=0 +38=16
+  DISCREPANCIA 311 sin_receta +20=18 Cotton spores +30=0 +38=16
+  DISCREPANCIA 323 sin_receta +20=94 Red crystal fragment +30=0 +38=16
+  DISCREPANCIA 434 sin_receta +20=18 Prism Scale +30=1 +38=10
+  DISCREPANCIA 1822 sin_receta +20=87 Leppa seeds +30=9 +38=10
+  DISCREPANCIA 72 sin_receta +20=87 Chesto seeds +30=9 +38=10
+  DISCREPANCIA 73 sin_receta +20=87 Rawst seeds +30=9 +38=10
+  DISCREPANCIA 74 sin_receta +20=87 Aspear seeds +30=9 +38=10
+  DISCREPANCIA 70 sin_receta +20=87 Pecha seeds +30=9 +38=10
+  DISCREPANCIA 76 sin_receta +20=87 Lum seeds +30=9 +38=10
+  DISCREPANCIA 709 sin_receta +20=87 Syrupy Apple seeds +30=9 +38=10
+  DISCREPANCIA 52 sin_receta +20=87 Palm seeds +30=9 +38=10
+  DISCREPANCIA 189 sin_receta +20=87 Pointy-tree seeds +30=9 +38=10
+  DISCREPANCIA 161 sin_receta +20=87 Wildflower seeds +30=9 +38=10
+  DISCREPANCIA 161 sin_receta +20=87 Wildflower seeds +30=9 +38=10
+  DISCREPANCIA 161 sin_receta +20=87 Wildflower seeds +30=9 +38=10
+  DISCREPANCIA 161 sin_receta +20=87 Wildflower seeds +30=9 +38=10
+  DISCREPANCIA 161 sin_receta +20=87 Wildflower seeds +30=9 +38=10
+  DISCREPANCIA 50 sin_receta +20=87 Seashore-flower seeds +30=9 +38=10
+  DISCREPANCIA 50 sin_receta +20=87 Seashore-flower seeds +30=9 +38=10
+  DISCREPANCIA 50 sin_receta +20=87 Seashore-flower seeds +30=9 +38=10
+  DISCREPANCIA 50 sin_receta +20=87 Seashore-flower seeds +30=9 +38=10
+  DISCREPANCIA 50 sin_receta +20=87 Seashore-flower seeds +30=9 +38=10
+  DISCREPANCIA 205 sin_receta +20=87 Mountain-flower seeds +30=9 +38=10
+  DISCREPANCIA 205 sin_receta +20=87 Mountain-flower seeds +30=9 +38=10
+  DISCREPANCIA 205 sin_receta +20=87 Mountain-flower seeds +30=9 +38=10
+  DISCREPANCIA 205 sin_receta +20=87 Mountain-flower seeds +30=9 +38=10
+  DISCREPANCIA 205 sin_receta +20=87 Mountain-flower seeds +30=9 +38=10
+  DISCREPANCIA 210 sin_receta +20=87 Skyland-flower seeds +30=9 +38=10
+  DISCREPANCIA 210 sin_receta +20=87 Skyland-flower seeds +30=9 +38=10
+  DISCREPANCIA 210 sin_receta +20=87 Skyland-flower seeds +30=9 +38=10
+  DISCREPANCIA 210 sin_receta +20=87 Skyland-flower seeds +30=9 +38=10
+  DISCREPANCIA 210 sin_receta +20=87 Skyland-flower seeds +30=9 +38=10
+  DISCREPANCIA 481 sin_receta +20=87 Seabed flower seeds +30=9 +38=10
+  DISCREPANCIA 481 sin_receta +20=87 Seabed flower seeds +30=9 +38=10
+  DISCREPANCIA 481 sin_receta +20=87 Seabed flower seeds +30=9 +38=10
+  DISCREPANCIA 481 sin_receta +20=87 Seabed flower seeds +30=9 +38=10
+  DISCREPANCIA 166 sin_receta +20=87 Beautiful-flower seeds +30=9 +38=10
+  DISCREPANCIA 166 sin_receta +20=87 Beautiful-flower seeds +30=9 +38=10
+  DISCREPANCIA 166 sin_receta +20=87 Beautiful-flower seeds +30=9 +38=10
+  DISCREPANCIA 166 sin_receta +20=87 Beautiful-flower seeds +30=9 +38=10
+  DISCREPANCIA 166 sin_receta +20=87 Beautiful-flower seeds +30=9 +38=10
+  DISCREPANCIA 51 sin_receta +20=87 Cute-flower seeds +30=9 +38=10
+  DISCREPANCIA 51 sin_receta +20=87 Cute-flower seeds +30=9 +38=10
+  DISCREPANCIA 51 sin_receta +20=87 Cute-flower seeds +30=9 +38=10
+  DISCREPANCIA 51 sin_receta +20=87 Cute-flower seeds +30=9 +38=10
+  DISCREPANCIA 51 sin_receta +20=87 Cute-flower seeds +30=9 +38=10
+  DISCREPANCIA 195 sin_receta +20=87 Elegant-flower seeds +30=9 +38=10
+  DISCREPANCIA 195 sin_receta +20=87 Elegant-flower seeds +30=9 +38=10
+  DISCREPANCIA 195 sin_receta +20=87 Elegant-flower seeds +30=9 +38=10
+  DISCREPANCIA 195 sin_receta +20=87 Elegant-flower seeds +30=9 +38=10
+  DISCREPANCIA 195 sin_receta +20=87 Elegant-flower seeds +30=9 +38=10
+  DISCREPANCIA 215 sin_receta +20=87 Robust-flower seeds +30=9 +38=10
+  DISCREPANCIA 215 sin_receta +20=87 Robust-flower seeds +30=9 +38=10
+  DISCREPANCIA 215 sin_receta +20=87 Robust-flower seeds +30=9 +38=10
+  DISCREPANCIA 215 sin_receta +20=87 Robust-flower seeds +30=9 +38=10
+  DISCREPANCIA 215 sin_receta +20=87 Robust-flower seeds +30=9 +38=10
+  DISCREPANCIA 325 sin_receta +20=87 Dandy flower seeds +30=9 +38=10
+  DISCREPANCIA 171 sin_receta +20=87 Adorable-hedge seeds +30=9 +38=10
+  DISCREPANCIA 171 sin_receta +20=87 Adorable-hedge seeds +30=9 +38=10
+  DISCREPANCIA 171 sin_receta +20=87 Adorable-hedge seeds +30=9 +38=10
+  DISCREPANCIA 171 sin_receta +20=87 Adorable-hedge seeds +30=9 +38=10
+  DISCREPANCIA 171 sin_receta +20=87 Adorable-hedge seeds +30=9 +38=10
+  DISCREPANCIA 184 sin_receta +20=87 Healthy-hedge seeds +30=9 +38=10
+  DISCREPANCIA 184 sin_receta +20=87 Healthy-hedge seeds +30=9 +38=10
+  DISCREPANCIA 184 sin_receta +20=87 Healthy-hedge seeds +30=9 +38=10
+  DISCREPANCIA 184 sin_receta +20=87 Healthy-hedge seeds +30=9 +38=10
+  DISCREPANCIA 184 sin_receta +20=87 Healthy-hedge seeds +30=9 +38=10
+  DISCREPANCIA 200 sin_receta +20=87 Damp-hedge seeds +30=9 +38=10
+  DISCREPANCIA 200 sin_receta +20=87 Damp-hedge seeds +30=9 +38=10
+  DISCREPANCIA 200 sin_receta +20=87 Damp-hedge seeds +30=9 +38=10
+  DISCREPANCIA 200 sin_receta +20=87 Damp-hedge seeds +30=9 +38=10
+  DISCREPANCIA 200 sin_receta +20=87 Damp-hedge seeds +30=9 +38=10
+  DISCREPANCIA 156 sin_receta +20=87 Stylish-hedge seeds +30=9 +38=10
+  DISCREPANCIA 156 sin_receta +20=87 Stylish-hedge seeds +30=9 +38=10
+  DISCREPANCIA 156 sin_receta +20=87 Stylish-hedge seeds +30=9 +38=10
+  DISCREPANCIA 156 sin_receta +20=87 Stylish-hedge seeds +30=9 +38=10
+  DISCREPANCIA 156 sin_receta +20=87 Stylish-hedge seeds +30=9 +38=10
+  DISCREPANCIA 53 sin_receta +20=87 Square-plant seeds +30=9 +38=10
+  DISCREPANCIA 56 sin_receta +20=87 Bean seeds +30=9 +38=10
+  DISCREPANCIA 55 sin_receta +20=87 Tomato seeds +30=9 +38=10
+  DISCREPANCIA 59 sin_receta +20=87 Wheat seeds +30=9 +38=10
+  DISCREPANCIA 60 sin_receta +20=87 Potato seeds +30=9 +38=10
+  DISCREPANCIA 518 sin_receta +20=87 Watermelon seeds +30=9 +38=10
+  DISCREPANCIA 512 sin_receta +20=289 Sea grape stalk +30=10 +38=10
+  DISCREPANCIA 1201 sin_receta +20=100 Tall grass +30=10 +38=10
+  DISCREPANCIA 2558 sin_receta +20=101 Yellow tall grass +30=10 +38=10
+  DISCREPANCIA 2563 sin_receta +20=102 Red tall grass +30=10 +38=10
+  DISCREPANCIA 2564 sin_receta +20=103 Pink tall grass +30=10 +38=10
+  DISCREPANCIA 499 sin_receta +20=267 Seabed tall grass +30=10 +38=10
+  DISCREPANCIA 1207 sin_receta +20=18 Green shoots +30=1 +38=10
+  DISCREPANCIA 1243 sin_receta +20=18 Yellow-green shoots +30=1 +38=10
+  DISCREPANCIA 1244 sin_receta +20=18 Verdant shoots +30=1 +38=10
+  DISCREPANCIA 1245 sin_receta +20=18 Blue-green shoots +30=1 +38=10
+  DISCREPANCIA 545 sin_receta +20=18 Seabed shoots +30=1 +38=10
+  DISCREPANCIA 1221 sin_receta +20=18 Duckweed +30=1 +38=10
+  DISCREPANCIA 1222 sin_receta +20=18 Flowering duckweed +30=1 +38=10
+  DISCREPANCIA 1721 sin_receta +20=18 Dense vines +30=1 +38=10
+  DISCREPANCIA 1289 sin_receta +20=109 Moss +30=10 +38=10
+  DISCREPANCIA 547 sin_receta +20=274 Sea moss +30=10 +38=10
+  DISCREPANCIA 1722 sin_receta +20=111 Fern +30=10 +38=10
+  DISCREPANCIA 505 sin_receta +20=292 Lush seaweed +30=10 +38=10
+  DISCREPANCIA 1238 sin_receta +20=18 Leppa tree +30=1 +38=10
+  DISCREPANCIA 780 sin_receta +20=18 Chesto tree +30=1 +38=10
+  DISCREPANCIA 782 sin_receta +20=18 Rawst tree +30=1 +38=10
+  DISCREPANCIA 783 sin_receta +20=18 Aspear tree +30=1 +38=10
+  DISCREPANCIA 781 sin_receta +20=18 Pecha tree +30=1 +38=10
+  DISCREPANCIA 784 sin_receta +20=18 Lum tree +30=1 +38=10
+  DISCREPANCIA 710 sin_receta +20=18 Syrupy Apple tree +30=1 +38=10
+  DISCREPANCIA 1235 sin_receta +20=18 Large palm tree +30=1 +38=10
+  DISCREPANCIA 1229 sin_receta +20=18 Pointy tree +30=1 +38=10
+  DISCREPANCIA 777 sin_receta +20=122 Wildflowers +30=10 +38=10
+  DISCREPANCIA 777 sin_receta +20=122 Wildflowers +30=10 +38=10
+  DISCREPANCIA 777 sin_receta +20=122 Wildflowers +30=10 +38=10
+  DISCREPANCIA 777 sin_receta +20=122 Wildflowers +30=10 +38=10
+  DISCREPANCIA 777 sin_receta +20=122 Wildflowers +30=10 +38=10
+  DISCREPANCIA 766 sin_receta +20=127 Seashore flowers +30=10 +38=10
+  DISCREPANCIA 766 sin_receta +20=127 Seashore flowers +30=10 +38=10
+  DISCREPANCIA 766 sin_receta +20=127 Seashore flowers +30=10 +38=10
+  DISCREPANCIA 766 sin_receta +20=127 Seashore flowers +30=10 +38=10
+  DISCREPANCIA 766 sin_receta +20=127 Seashore flowers +30=10 +38=10
+  DISCREPANCIA 770 sin_receta +20=132 Mountain flowers +30=10 +38=10
+  DISCREPANCIA 770 sin_receta +20=132 Mountain flowers +30=10 +38=10
+  DISCREPANCIA 770 sin_receta +20=132 Mountain flowers +30=10 +38=10
+  DISCREPANCIA 770 sin_receta +20=132 Mountain flowers +30=10 +38=10
+  DISCREPANCIA 770 sin_receta +20=132 Mountain flowers +30=10 +38=10
+  DISCREPANCIA 756 sin_receta +20=137 Skyland flowers +30=10 +38=10
+  DISCREPANCIA 756 sin_receta +20=137 Skyland flowers +30=10 +38=10
+  DISCREPANCIA 756 sin_receta +20=137 Skyland flowers +30=10 +38=10
+  DISCREPANCIA 756 sin_receta +20=137 Skyland flowers +30=10 +38=10
+  DISCREPANCIA 756 sin_receta +20=137 Skyland flowers +30=10 +38=10
+  DISCREPANCIA 439 sin_receta +20=284 Seabed flowers +30=10 +38=10
+  DISCREPANCIA 439 sin_receta +20=284 Seabed flowers +30=10 +38=10
+  DISCREPANCIA 439 sin_receta +20=284 Seabed flowers +30=10 +38=10
+  DISCREPANCIA 439 sin_receta +20=284 Seabed flowers +30=10 +38=10
+  DISCREPANCIA 439 sin_receta +20=284 Seabed flowers +30=10 +38=10
+  DISCREPANCIA 775 sin_receta +20=141 Beautiful flowers +30=10 +38=10
+  DISCREPANCIA 775 sin_receta +20=141 Beautiful flowers +30=10 +38=10
+  DISCREPANCIA 775 sin_receta +20=141 Beautiful flowers +30=10 +38=10
+  DISCREPANCIA 775 sin_receta +20=141 Beautiful flowers +30=10 +38=10
+  DISCREPANCIA 775 sin_receta +20=141 Beautiful flowers +30=10 +38=10
+  DISCREPANCIA 1215 sin_receta +20=146 Cute flowers +30=10 +38=10
+  DISCREPANCIA 1215 sin_receta +20=146 Cute flowers +30=10 +38=10
+  DISCREPANCIA 1215 sin_receta +20=146 Cute flowers +30=10 +38=10
+  DISCREPANCIA 1215 sin_receta +20=146 Cute flowers +30=10 +38=10
+  DISCREPANCIA 1215 sin_receta +20=146 Cute flowers +30=10 +38=10
+  DISCREPANCIA 752 sin_receta +20=240 Elegant flowers +30=10 +38=10
+  DISCREPANCIA 752 sin_receta +20=240 Elegant flowers +30=10 +38=10
+  DISCREPANCIA 752 sin_receta +20=240 Elegant flowers +30=10 +38=10
+  DISCREPANCIA 752 sin_receta +20=240 Elegant flowers +30=10 +38=10
+  DISCREPANCIA 752 sin_receta +20=240 Elegant flowers +30=10 +38=10
+  DISCREPANCIA 760 sin_receta +20=153 Robust flowers +30=10 +38=10
+  DISCREPANCIA 760 sin_receta +20=153 Robust flowers +30=10 +38=10
+  DISCREPANCIA 760 sin_receta +20=153 Robust flowers +30=10 +38=10
+  DISCREPANCIA 760 sin_receta +20=153 Robust flowers +30=10 +38=10
+  DISCREPANCIA 760 sin_receta +20=153 Robust flowers +30=10 +38=10
+  DISCREPANCIA 310 sin_receta +20=263 Dandy flowers +30=10 +38=10
+  DISCREPANCIA 1210 sin_receta +20=159 Adorable hedge +30=10 +38=10
+  DISCREPANCIA 1210 sin_receta +20=159 Adorable hedge +30=10 +38=10
+  DISCREPANCIA 1210 sin_receta +20=159 Adorable hedge +30=10 +38=10
+  DISCREPANCIA 1210 sin_receta +20=159 Adorable hedge +30=10 +38=10
+  DISCREPANCIA 1210 sin_receta +20=159 Adorable hedge +30=10 +38=10
+  DISCREPANCIA 2560 sin_receta +20=164 Healthy hedge +30=10 +38=10
+  DISCREPANCIA 2560 sin_receta +20=164 Healthy hedge +30=10 +38=10
+  DISCREPANCIA 2560 sin_receta +20=164 Healthy hedge +30=10 +38=10
+  DISCREPANCIA 2560 sin_receta +20=164 Healthy hedge +30=10 +38=10
+  DISCREPANCIA 2560 sin_receta +20=164 Healthy hedge +30=10 +38=10
+  DISCREPANCIA 2561 sin_receta +20=169 Damp hedge +30=10 +38=10
+  DISCREPANCIA 2561 sin_receta +20=169 Damp hedge +30=10 +38=10
+  DISCREPANCIA 2561 sin_receta +20=169 Damp hedge +30=10 +38=10
+  DISCREPANCIA 2561 sin_receta +20=169 Damp hedge +30=10 +38=10
+  DISCREPANCIA 2561 sin_receta +20=169 Damp hedge +30=10 +38=10
+  DISCREPANCIA 778 sin_receta +20=174 Stylish hedge +30=10 +38=10
+  DISCREPANCIA 778 sin_receta +20=174 Stylish hedge +30=10 +38=10
+  DISCREPANCIA 778 sin_receta +20=174 Stylish hedge +30=10 +38=10
+  DISCREPANCIA 778 sin_receta +20=174 Stylish hedge +30=10 +38=10
+  DISCREPANCIA 778 sin_receta +20=174 Stylish hedge +30=10 +38=10
+  DISCREPANCIA 1209 sin_receta +20=158 Square plant +30=10 +38=10
+  DISCREPANCIA 331 sin_receta +20=18 Small Leppa tree +30=1 +38=10
+  DISCREPANCIA 331 sin_receta +20=18 Small Leppa tree +30=1 +38=10
+  DISCREPANCIA 330 sin_receta +20=157 Leppa tree sapling +30=10 +38=10
+  DISCREPANCIA 330 sin_receta +20=157 Leppa tree sapling +30=10 +38=10
+  DISCREPANCIA 336 sin_receta +20=18 Small Chesto tree +30=1 +38=10
+  DISCREPANCIA 336 sin_receta +20=18 Small Chesto tree +30=1 +38=10
+  DISCREPANCIA 334 sin_receta +20=157 Chesto tree sapling +30=10 +38=10
+  DISCREPANCIA 334 sin_receta +20=157 Chesto tree sapling +30=10 +38=10
+  DISCREPANCIA 338 sin_receta +20=18 Small Rawst tree +30=1 +38=10
+  DISCREPANCIA 338 sin_receta +20=18 Small Rawst tree +30=1 +38=10
+  DISCREPANCIA 337 sin_receta +20=157 Rawst tree sapling +30=10 +38=10
+  DISCREPANCIA 337 sin_receta +20=157 Rawst tree sapling +30=10 +38=10
+  DISCREPANCIA 340 sin_receta +20=18 Small Aspear tree +30=1 +38=10
+  DISCREPANCIA 340 sin_receta +20=18 Small Aspear tree +30=1 +38=10
+  DISCREPANCIA 339 sin_receta +20=157 Aspear tree sapling +30=10 +38=10
+  DISCREPANCIA 339 sin_receta +20=157 Aspear tree sapling +30=10 +38=10
+  DISCREPANCIA 333 sin_receta +20=18 Small Pecha tree +30=1 +38=10
+  DISCREPANCIA 333 sin_receta +20=18 Small Pecha tree +30=1 +38=10
+  DISCREPANCIA 332 sin_receta +20=157 Pecha tree sapling +30=10 +38=10
+  DISCREPANCIA 332 sin_receta +20=157 Pecha tree sapling +30=10 +38=10
+  DISCREPANCIA 342 sin_receta +20=18 Small Lum tree +30=1 +38=10
+  DISCREPANCIA 342 sin_receta +20=18 Small Lum tree +30=1 +38=10
+  DISCREPANCIA 341 sin_receta +20=157 Lum tree sapling +30=10 +38=10
+  DISCREPANCIA 341 sin_receta +20=157 Lum tree sapling +30=10 +38=10
+  DISCREPANCIA 711 sin_receta +20=18 Small Syrupy Apple tree +30=1 +38=10
+  DISCREPANCIA 711 sin_receta +20=18 Small Syrupy Apple tree +30=1 +38=10
+  DISCREPANCIA 713 sin_receta +20=157 Syrupy Apple tree sapling +30=10 +38=10
+  DISCREPANCIA 713 sin_receta +20=157 Syrupy Apple tree sapling +30=10 +38=10
+  DISCREPANCIA 346 sin_receta +20=18 Small palm tree +30=1 +38=10
+  DISCREPANCIA 346 sin_receta +20=18 Small palm tree +30=1 +38=10
+  DISCREPANCIA 345 sin_receta +20=181 Palm tree sapling +30=10 +38=10
+  DISCREPANCIA 345 sin_receta +20=181 Palm tree sapling +30=10 +38=10
+  DISCREPANCIA 344 sin_receta +20=18 Small pointy tree +30=1 +38=10
+  DISCREPANCIA 344 sin_receta +20=18 Small pointy tree +30=1 +38=10
+  DISCREPANCIA 343 sin_receta +20=191 Pointy tree sapling +30=10 +38=10
+  DISCREPANCIA 343 sin_receta +20=191 Pointy tree sapling +30=10 +38=10
+  DISCREPANCIA 1240 sin_receta +20=18 Leppa tree stump +30=1 +38=10
+  DISCREPANCIA 1252 sin_receta +20=18 Chesto tree stump +30=1 +38=10
+  DISCREPANCIA 1254 sin_receta +20=18 Rawst tree stump +30=1 +38=10
+  DISCREPANCIA 1255 sin_receta +20=18 Aspear tree stump +30=1 +38=10
+  DISCREPANCIA 1253 sin_receta +20=18 Pecha tree stump +30=1 +38=10
+  DISCREPANCIA 1256 sin_receta +20=18 Lum tree stump +30=1 +38=10
+  DISCREPANCIA 715 sin_receta +20=18 Syrupy Apple tree stump +30=1 +38=10
+  DISCREPANCIA 1231 sin_receta +20=18 Pointy tree stump +30=1 +38=10
+  DISCREPANCIA 1237 sin_receta +20=18 Palm tree stump +30=1 +38=10
+  DISCREPANCIA 356 sin_receta +20=84 Adorable hedge sapling +30=10 +38=10
+  DISCREPANCIA 356 sin_receta +20=84 Adorable hedge sapling +30=10 +38=10
+  DISCREPANCIA 361 sin_receta +20=84 Healthy hedge sapling +30=10 +38=10
+  DISCREPANCIA 361 sin_receta +20=84 Healthy hedge sapling +30=10 +38=10
+  DISCREPANCIA 366 sin_receta +20=84 Damp hedge sapling +30=10 +38=10
+  DISCREPANCIA 366 sin_receta +20=84 Damp hedge sapling +30=10 +38=10
+  DISCREPANCIA 371 sin_receta +20=84 Stylish hedge sapling +30=10 +38=10
+  DISCREPANCIA 371 sin_receta +20=84 Stylish hedge sapling +30=10 +38=10
+  DISCREPANCIA 355 sin_receta +20=84 Square plant sprout +30=10 +38=10
+  DISCREPANCIA 355 sin_receta +20=84 Square plant sprout +30=10 +38=10
+  DISCREPANCIA 149 sin_receta +20=217 Ripe bean plant +30=10 +38=10
+  DISCREPANCIA 149 sin_receta +20=217 Ripe bean plant +30=10 +38=10
+  DISCREPANCIA 350 sin_receta +20=218 Blooming bean plant +30=10 +38=10
+  DISCREPANCIA 350 sin_receta +20=218 Blooming bean plant +30=10 +38=10
+  DISCREPANCIA 349 sin_receta +20=198 Bean sprout +30=10 +38=10
+  DISCREPANCIA 349 sin_receta +20=198 Bean sprout +30=10 +38=10
+  DISCREPANCIA 150 sin_receta +20=216 Ripe tomato plant +30=10 +38=10
+  DISCREPANCIA 150 sin_receta +20=216 Ripe tomato plant +30=10 +38=10
+  DISCREPANCIA 348 sin_receta +20=215 Blooming tomato plant +30=10 +38=10
+  DISCREPANCIA 348 sin_receta +20=215 Blooming tomato plant +30=10 +38=10
+  DISCREPANCIA 347 sin_receta +20=198 Tomato sprout +30=10 +38=10
+  DISCREPANCIA 347 sin_receta +20=198 Tomato sprout +30=10 +38=10
+  DISCREPANCIA 818 sin_receta +20=219 Ripe wheat +30=10 +38=10
+  DISCREPANCIA 818 sin_receta +20=219 Ripe wheat +30=10 +38=10
+  DISCREPANCIA 352 sin_receta +20=220 Small wheat plant +30=10 +38=10
+  DISCREPANCIA 352 sin_receta +20=220 Small wheat plant +30=10 +38=10
+  DISCREPANCIA 351 sin_receta +20=198 Wheat sprout +30=10 +38=10
+  DISCREPANCIA 351 sin_receta +20=198 Wheat sprout +30=10 +38=10
+  DISCREPANCIA 152 sin_receta +20=221 Ripe potato plant +30=10 +38=10
+  DISCREPANCIA 152 sin_receta +20=221 Ripe potato plant +30=10 +38=10
+  DISCREPANCIA 354 sin_receta +20=222 Blooming potato plant +30=10 +38=10
+  DISCREPANCIA 354 sin_receta +20=222 Blooming potato plant +30=10 +38=10
+  DISCREPANCIA 353 sin_receta +20=198 Potato sprout +30=10 +38=10
+  DISCREPANCIA 353 sin_receta +20=198 Potato sprout +30=10 +38=10
+  DISCREPANCIA 498 sin_receta +20=290 Ripe watermelon plant +30=10 +38=10
+  DISCREPANCIA 498 sin_receta +20=290 Ripe watermelon plant +30=10 +38=10
+  DISCREPANCIA 497 sin_receta +20=291 Blooming watermelon plant +30=10 +38=10
+  DISCREPANCIA 497 sin_receta +20=291 Blooming watermelon plant +30=10 +38=10
+  DISCREPANCIA 496 sin_receta +20=198 Watermelon sprout +30=10 +38=10
+  DISCREPANCIA 496 sin_receta +20=198 Watermelon sprout +30=10 +38=10
+  DISCREPANCIA 512 sin_receta +20=289 Sea grape stalk +30=10 +38=10
+  DISCREPANCIA 1419 sin_receta +20=16 Sturdy stick +30=0 +38=16
+  DISCREPANCIA 1220 sin_receta +20=18 Driftwood +30=1 +38=10
+  DISCREPANCIA 546 sin_receta +20=18 White driftwood +30=1 +38=10
+  DISCREPANCIA 1203 sin_receta +20=18 Vines +30=1 +38=10
+  DISCREPANCIA 506 sin_receta +20=18 Twisty waterweed +30=1 +38=10
+  DISCREPANCIA 819 sin_receta +20=18 Glowing mushrooms +30=1 +38=10
+  DISCREPANCIA 7 sin_receta +20=34 Seaweed +30=932 +38=15
+  DISCREPANCIA 290 sin_receta +20=97 Seashell +30=0 +38=16
+  DISCREPANCIA 102 sin_receta +20=36 Sea glass fragments +30=0 +38=16
+  DISCREPANCIA 1417 sin_receta +20=18 Sticky web +30=1 +38=10
+  DISCREPANCIA 6 sin_receta +20=33 Cave mushrooms +30=932 +38=15
+  DISCREPANCIA 311 sin_receta +20=18 Cotton spores +30=0 +38=16
+  DISCREPANCIA 404 sin_receta +20=15 Stone +30=0 +38=16
+  DISCREPANCIA 1323 sin_receta +20=18 Large boulder +30=1 +38=10
+  DISCREPANCIA 1291 sin_receta +20=18 Mossy stone +30=1 +38=10
+  DISCREPANCIA 1292 sin_receta +20=18 Mossy boulder +30=1 +38=10
+  DISCREPANCIA 548 sin_receta +20=18 Mossy ocean boulder +30=1 +38=10
+  DISCREPANCIA 1293 sin_receta +20=18 Molten rock +30=1 +38=10
+  DISCREPANCIA 2113 sin_receta +20=18 Cooled molten rock +30=1 +38=10
+  DISCREPANCIA 1294 sin_receta +20=18 Stalagmites +30=1 +38=10
+  DISCREPANCIA 504 sin_receta +20=18 Chimney rocks +30=1 +38=10
+  DISCREPANCIA 440 sin_receta +20=293 Small coral +30=10 +38=10
+  DISCREPANCIA 440 sin_receta +20=293 Small coral +30=10 +38=10
+  DISCREPANCIA 440 sin_receta +20=293 Small coral +30=10 +38=10
+  DISCREPANCIA 442 sin_receta +20=297 Tall coral +30=10 +38=10
+  DISCREPANCIA 442 sin_receta +20=297 Tall coral +30=10 +38=10
+  DISCREPANCIA 441 sin_receta +20=296 Colorful corals +30=10 +38=10
+  DISCREPANCIA 1295 sin_receta +20=18 Stalactites +30=1 +38=10
+  DISCREPANCIA 1855 sin_receta +20=18 Icicles +30=1 +38=10
+  DISCREPANCIA 1296 sin_receta +20=18 Crystal cluster +30=1 +38=10
+  DISCREPANCIA 322 sin_receta +20=18 Red crystal cluster +30=1 +38=10
+  DISCREPANCIA 1320 sin_receta +20=18 Strength rock +30=1 +38=10
+  DISCREPANCIA 1202 sin_receta +20=228 Dry tall grass +30=10 +38=10
+  DISCREPANCIA 1306 sin_receta +20=228 Dry yellow tall grass +30=10 +38=10
+  DISCREPANCIA 1307 sin_receta +20=228 Dry red tall grass +30=10 +38=10
+  DISCREPANCIA 1308 sin_receta +20=228 Dry pink tall grass +30=10 +38=10
+  DISCREPANCIA 1208 sin_receta +20=18 Dry green shoots +30=1 +38=10
+  DISCREPANCIA 1309 sin_receta +20=18 Dry yellow-green shoots +30=1 +38=10
+  DISCREPANCIA 1310 sin_receta +20=18 Dry verdant shoots +30=1 +38=10
+  DISCREPANCIA 1311 sin_receta +20=18 Dry blue-green shoots +30=1 +38=10
+  DISCREPANCIA 1204 sin_receta +20=18 Dry vines +30=1 +38=10
+  DISCREPANCIA 406 sin_receta +20=18 Dry Leppa tree +30=1 +38=10
+  DISCREPANCIA 220 sin_receta +20=18 Dry Chesto tree +30=1 +38=10
+  DISCREPANCIA 249 sin_receta +20=18 Dry Rawst tree +30=1 +38=10
+  DISCREPANCIA 248 sin_receta +20=18 Dry Aspear tree +30=1 +38=10
+  DISCREPANCIA 247 sin_receta +20=18 Dry Pecha tree +30=1 +38=10
+  DISCREPANCIA 251 sin_receta +20=18 Dry Lum tree +30=1 +38=10
+  DISCREPANCIA 1232 sin_receta +20=18 Dry pointy tree +30=1 +38=10
+  DISCREPANCIA 282 sin_receta +20=231 Dry wildflowers +30=10 +38=10
+  DISCREPANCIA 286 sin_receta +20=233 Dry adorable hedge +30=10 +38=10
+  DISCREPANCIA 910 sin_receta +20=233 Dry healthy hedge +30=10 +38=10
+  DISCREPANCIA 915 sin_receta +20=233 Dry damp hedge +30=10 +38=10
+  DISCREPANCIA 920 sin_receta +20=233 Dry stylish hedge +30=10 +38=10
+  DISCREPANCIA 403 sin_receta +20=237 Dry bean plant +30=10 +38=10
+  DISCREPANCIA 402 sin_receta +20=237 Dry tomato plant +30=10 +38=10
+  DISCREPANCIA 798 sin_receta +20=237 Dry wheat plant +30=10 +38=10
+  DISCREPANCIA 405 sin_receta +20=237 Dry potato plant +30=10 +38=10
+  DISCREPANCIA 1599 sin_receta +20=18 Mud +30=1 +38=10
+  DISCREPANCIA 95 sin_receta +20=18 Leaf den kit +30=1 +38=14
+  DISCREPANCIA 96 sin_receta +20=18 Leaf hut kit +30=1 +38=14
+  DISCREPANCIA 2900 sin_receta +20=18 Leaf cottage kit +30=1 +38=14
+  DISCREPANCIA 2901 sin_receta +20=18 Leaf house kit +30=1 +38=14
+  DISCREPANCIA 2902 sin_receta +20=18 Sand den kit +30=1 +38=14
+  DISCREPANCIA 2903 sin_receta +20=18 Sand hut kit +30=1 +38=14
+  DISCREPANCIA 2904 sin_receta +20=18 Sand cottage kit +30=1 +38=14
+  DISCREPANCIA 2905 sin_receta +20=18 Sand house kit +30=1 +38=14
+  DISCREPANCIA 2916 sin_receta +20=18 Stone den kit +30=1 +38=14
+  DISCREPANCIA 2917 sin_receta +20=18 Stone hut kit +30=1 +38=14
+  DISCREPANCIA 2918 sin_receta +20=18 Stone cottage kit +30=1 +38=14
+  DISCREPANCIA 2919 sin_receta +20=18 Stone house kit +30=1 +38=14
+  DISCREPANCIA 2920 sin_receta +20=18 City den kit +30=1 +38=14
+  DISCREPANCIA 2921 sin_receta +20=18 City hut kit +30=1 +38=14
+  DISCREPANCIA 2922 sin_receta +20=18 City cottage kit +30=1 +38=14
+  DISCREPANCIA 2923 sin_receta +20=18 City house kit +30=1 +38=14
+  DISCREPANCIA 841 sin_receta +20=18 Imperial cottage kit +30=1 +38=14
+  DISCREPANCIA 842 sin_receta +20=18 Imperial house kit +30=1 +38=14
+  DISCREPANCIA 2940 sin_receta +20=18 Poké Ball house kit +30=1 +38=14
+  DISCREPANCIA 2941 sin_receta +20=18 Poké Mart kit +30=1 +38=14
+  DISCREPANCIA 2939 sin_receta +20=18 Tent kit +30=1 +38=14
+  DISCREPANCIA 516 sin_receta +20=18 Submarine kit +30=1 +38=14
+  DISCREPANCIA 99 sin_receta +20=18 Wasteland Pokémon Center kit +30=1 +38=14
+  DISCREPANCIA 2906 sin_receta +20=18 Beach Pokémon Center kit +30=1 +38=14
+  DISCREPANCIA 2915 sin_receta +20=18 Ridge Pokémon Center kit +30=1 +38=14
+  DISCREPANCIA 2936 sin_receta +20=18 Skyland Pokémon Center kit +30=1 +38=14
+  DISCREPANCIA 472 sin_receta +20=18 Basin Pokémon Center kit +30=1 +38=14
+  DISCREPANCIA 2908 sin_receta +20=18 Windmill kit +30=1 +38=14
+  DISCREPANCIA 2909 sin_receta +20=18 Waterwheel kit +30=1 +38=14
+  DISCREPANCIA 2910 sin_receta +20=18 Furnace kit +30=1 +38=14
+  DISCREPANCIA 2943 sin_receta +20=18 Charging station kit +30=1 +38=14
+  DISCREPANCIA 2912 sin_receta +20=18 Pikachu fountain kit +30=1 +38=14
+  DISCREPANCIA 2937 sin_receta +20=18 Moonlight dance statue kit +30=1 +38=14
+  DISCREPANCIA 473 sin_receta +20=18 Clock tower kit +30=1 +38=14
+  DISCREPANCIA 294 sin_receta +20=18 Pink hut kit +30=1 +38=14
+  DISCREPANCIA 2926 sin_receta +20=18 Pink cottage kit +30=1 +38=14
+  DISCREPANCIA 2944 sin_receta +20=18 Orange hut kit +30=1 +38=14
+  DISCREPANCIA 2894 sin_receta +20=18 Orange cottage kit +30=1 +38=14
+  DISCREPANCIA 295 sin_receta +20=18 Gray hut kit +30=1 +38=14
+  DISCREPANCIA 2896 sin_receta +20=18 Gray cottage kit +30=1 +38=14
+  DISCREPANCIA 296 sin_receta +20=18 Yellow hut kit +30=1 +38=14
+  DISCREPANCIA 2898 sin_receta +20=18 Yellow cottage kit +30=1 +38=14
+  DISCREPANCIA 838 sin_receta +20=18 Aqua cottage kit +30=1 +38=14
+  DISCREPANCIA 2892 sin_receta +20=18 Log cabin kit +30=1 +38=14
+  DISCREPANCIA 2897 sin_receta +20=18 Small office kit +30=1 +38=14
+  DISCREPANCIA 840 sin_receta +20=18 Supermarket kit +30=1 +38=14
+  DISCREPANCIA 839 sin_receta +20=18 Laboratory kit +30=1 +38=14
+  DISCREPANCIA 2925 sin_receta +20=18 Relaxing park kit +30=1 +38=14
+  DISCREPANCIA 2893 sin_receta +20=18 Stylish café kit +30=1 +38=14
+  DISCREPANCIA 2895 sin_receta +20=18 Concert stage kit +30=1 +38=14
+  DISCREPANCIA 2899 sin_receta +20=18 Fountain plaza kit +30=1 +38=14
+  DISCREPANCIA 2933 sin_receta +20=18 Altar of Flame kit +30=1 +38=14
+  DISCREPANCIA 2934 sin_receta +20=18 Abandoned Power Plant kit +30=1 +38=14
+  DISCREPANCIA 2935 sin_receta +20=18 Freezing Chambers kit +30=1 +38=14
+  DISCREPANCIA 2942 sin_receta +20=18 Mysterious mural kit +30=1 +38=14
+  DISCREPANCIA 2872 sin_receta +20=18 Demolition kit +30=1 +38=14
+  DISCREPANCIA 448 sin_receta +20=18 Cooler +30=1 +38=4
+  DISCREPANCIA 1540 sin_receta +20=18 Berry case +30=1 +38=4
+  DISCREPANCIA 557 sin_receta +20=18 Cofagrigus locker +30=1 +38=4
+  DISCREPANCIA 428 sin_receta +20=18 Star closet +30=1 +38=4
+  DISCREPANCIA 1916 sin_receta +20=18 Polygonal shelf +30=1 +38=4
+  DISCREPANCIA 304 sin_receta +20=18 Flower table +30=1 +38=4
+  DISCREPANCIA 425 sin_receta +20=18 Cloud table +30=1 +38=4
+  DISCREPANCIA 1401 sin_receta +20=18 Mysterious pedestal +30=1 +38=4
+  DISCREPANCIA 556 sin_receta +20=18 Huge table +30=1 +38=4
+  DISCREPANCIA 1836 sin_receta +20=18 Avalugg table +30=1 +38=4
+  DISCREPANCIA 302 sin_receta +20=18 Flower cushion +30=1 +38=4
+  DISCREPANCIA 314 sin_receta +20=18 Camping chair +30=1 +38=4
+  DISCREPANCIA 1835 sin_receta +20=18 Pikachu sofa +30=1 +38=4
+  DISCREPANCIA 445 sin_receta +20=18 Sand bed +30=1 +38=4
+  DISCREPANCIA 315 sin_receta +20=18 Sleeping bag +30=1 +38=4
+  DISCREPANCIA 426 sin_receta +20=18 Starry-sky bed +30=1 +38=4
+  DISCREPANCIA 1695 sin_receta +20=18 Naptime bed +30=1 +38=4
+  DISCREPANCIA 427 sin_receta +20=18 Star-shaped dresser +30=1 +38=4
+  DISCREPANCIA 1751 sin_receta +20=18 Wiggly mirror +30=1 +38=4
+  DISCREPANCIA 1811 sin_receta +20=18 Offering dish +30=1 +38=11
+  DISCREPANCIA 306 sin_receta +20=18 Flowery table setting +30=1 +38=11
+  DISCREPANCIA 303 sin_receta +20=18 Lunch box +30=1 +38=11
+  DISCREPANCIA 301 sin_receta +20=18 Hoppip water bottle +30=1 +38=11
+  DISCREPANCIA 305 sin_receta +20=18 Juice trio +30=1 +38=11
+  DISCREPANCIA 534 sin_receta +20=18 Apple pie +30=1 +38=11
+  DISCREPANCIA 555 sin_receta +20=18 Candy bucket +30=1 +38=11
+  DISCREPANCIA 560 sin_receta +20=18 Harvest basket +30=1 +38=11
+  DISCREPANCIA 1770 sin_receta +20=18 Leafy plant +30=1 +38=11
+  DISCREPANCIA 1543 sin_receta +20=18 Pitcher-plant pot +30=1 +38=11
+  DISCREPANCIA 1530 sin_receta +20=18 Tall potted plant +30=1 +38=11
+  DISCREPANCIA 1531 sin_receta +20=18 Flat-leaf plant +30=1 +38=11
+  DISCREPANCIA 1532 sin_receta +20=18 Twisted potted plant +30=1 +38=11
+  DISCREPANCIA 1860 sin_receta +20=18 Munna bank +30=1 +38=11
+  DISCREPANCIA 1989 sin_receta +20=18 Book pile +30=1 +38=11
+  DISCREPANCIA 526 sin_receta +20=18 Dipplin mixing bowl +30=1 +38=11
+  DISCREPANCIA 527 sin_receta +20=18 Kitchen scale +30=1 +38=11
+  DISCREPANCIA 524 sin_receta +20=18 Appley blender +30=1 +38=11
+  DISCREPANCIA 525 sin_receta +20=18 Cooking utensils +30=1 +38=11
+  DISCREPANCIA 1694 sin_receta +20=18 Bouncy blue bathtub +30=1 +38=11
+  DISCREPANCIA 1685 sin_receta +20=18 Arcade machine +30=1 +38=11
+  DISCREPANCIA 1696 sin_receta +20=18 Funky diffuser +30=1 +38=11
+  DISCREPANCIA 321 sin_receta +20=18 Digital camera +30=1 +38=11
+  DISCREPANCIA 430 sin_receta +20=18 Telescope +30=1 +38=11
+  DISCREPANCIA 1258 sin_receta +20=18 Gold Teeth +30=1 +38=11
+  DISCREPANCIA 1474 sin_receta +20=18 Repel +30=1 +38=11
+  DISCREPANCIA 1851 sin_receta +20=18 Big Nugget +30=1 +38=11
+  DISCREPANCIA 558 sin_receta +20=18 Fun balloons +30=1 +38=11
+  DISCREPANCIA 553 sin_receta +20=18 Ghost smoke projector +30=1 +38=11
+  DISCREPANCIA 601 sin_receta +20=18 Windup Inkay +30=1 +38=11
+  DISCREPANCIA 1760 sin_receta +20=18 Boo-in-the-box +30=1 +38=11
+  DISCREPANCIA 1761 sin_receta +20=18 Wobbuffet wobbler +30=1 +38=11
+  DISCREPANCIA 1259 sin_receta +20=18 Mysterious statue +30=1 +38=11
+  DISCREPANCIA 2056 sin_receta +20=18 Fiery Magby statue +30=1 +38=11
+  DISCREPANCIA 559 sin_receta +20=18 Eerie statue +30=1 +38=11
+  DISCREPANCIA 1690 sin_receta +20=18 Gym emblem statue +30=1 +38=11
+  DISCREPANCIA 2097 sin_receta +20=18 Spacesuit +30=1 +38=11
+  DISCREPANCIA 1684 sin_receta +20=18 Model space shuttle +30=1 +38=11
+  DISCREPANCIA 2098 sin_receta +20=18 Spaceship +30=1 +38=11
+  DISCREPANCIA 429 sin_receta +20=18 Moon clock +30=1 +38=11
+  DISCREPANCIA 1534 sin_receta +20=18 Berry clock +30=1 +38=11
+  DISCREPANCIA 1862 sin_receta +20=18 Rowlet clock +30=1 +38=11
+  DISCREPANCIA 309 sin_receta +20=18 Flower garland +30=1 +38=11
+  DISCREPANCIA 313 sin_receta +20=18 Jewel wall decoration +30=1 +38=11
+  DISCREPANCIA 422 sin_receta +20=18 Star wall decoration +30=1 +38=11
+  DISCREPANCIA 652 sin_receta +20=18 Wall plant +30=1 +38=11
+  DISCREPANCIA 624 sin_receta +20=18 Chimecho wind chime +30=1 +38=11
+  DISCREPANCIA 307 sin_receta +20=18 Flower backpack +30=1 +38=11
+  DISCREPANCIA 320 sin_receta +20=18 Adventure kit +30=1 +38=11
+  DISCREPANCIA 1263 sin_receta +20=18 Castform weather charm +30=1 +38=11
+  DISCREPANCIA 1565 sin_receta +20=18 Eevee doll +30=1 +38=11
+  DISCREPANCIA 1564 sin_receta +20=18 Pikachu doll +30=1 +38=11
+  DISCREPANCIA 1270 sin_receta +20=18 Clefairy doll +30=1 +38=11
+  DISCREPANCIA 1689 sin_receta +20=18 Arcanine doll +30=1 +38=11
+  DISCREPANCIA 1682 sin_receta +20=18 Dragonite doll +30=1 +38=11
+  DISCREPANCIA 1506 sin_receta +20=18 Ditto doll +30=1 +38=11
+  DISCREPANCIA 1508 sin_receta +20=18 Substitute doll +30=1 +38=11
+  DISCREPANCIA 540 sin_receta +20=18 Starmie doll +30=1 +38=11
+  DISCREPANCIA 1998 sin_receta +20=18 Grubby letter +30=1 +38=11
+  DISCREPANCIA 1997 sin_receta +20=18 Grubby notepad +30=1 +38=11
+  DISCREPANCIA 1996 sin_receta +20=18 Grubby book +30=1 +38=11
+  DISCREPANCIA 1999 sin_receta +20=18 Grubby papers +30=1 +38=11
+  DISCREPANCIA 1995 sin_receta +20=18 Grubby newspaper +30=1 +38=11
+  DISCREPANCIA 2000 sin_receta +20=18 Grubby tablet +30=1 +38=11
+  DISCREPANCIA 2001 sin_receta +20=18 Grubby cell phone +30=1 +38=11
+  DISCREPANCIA 4400 sin_receta +20=18 Jump rope trophy +30=1 +38=11
+  DISCREPANCIA 4500 sin_receta +20=18 Hide-and-sneak trophy +30=1 +38=11
+  DISCREPANCIA 250 sin_receta +20=18 Eerie candle +30=1 +38=19
+  DISCREPANCIA 443 sin_receta +20=18 Swim ring +30=1 +38=19
+  DISCREPANCIA 444 sin_receta +20=18 Big swim ring +30=1 +38=19
+  DISCREPANCIA 447 sin_receta +20=18 Beach volleyball set +30=1 +38=19
+  DISCREPANCIA 2049 sin_receta +20=18 Garden ornament +30=1 +38=19
+  DISCREPANCIA 319 sin_receta +20=18 Map and compass +30=1 +38=19
+  DISCREPANCIA 431 sin_receta +20=18 Cloud cannon +30=1 +38=19
+  DISCREPANCIA 1262 sin_receta +20=18 Horsea fountain +30=1 +38=19
+  DISCREPANCIA 611 sin_receta +20=18 Gyarados fountain +30=1 +38=19
+  DISCREPANCIA 610 sin_receta +20=18 Primarina statue +30=1 +38=19
+  DISCREPANCIA 1621 sin_receta +20=18 Raichu sign +30=1 +38=19
+  DISCREPANCIA 682 sin_receta +20=18 Cycle shop sign +30=1 +38=19
+  DISCREPANCIA 594 sin_receta +20=18 Supermarket sign +30=1 +38=19
+  DISCREPANCIA 597 sin_receta +20=18 Café sign +30=1 +38=19
+  DISCREPANCIA 596 sin_receta +20=18 Restaurant sign +30=1 +38=19
+  DISCREPANCIA 595 sin_receta +20=18 Gift shop sign +30=1 +38=19
+  DISCREPANCIA 2068 sin_receta +20=18 Photo cutout board +30=1 +38=19
+  DISCREPANCIA 2069 sin_receta +20=18 Inflatable Sudowoodo +30=1 +38=19
+  DISCREPANCIA 1394 sin_receta +20=18 Grubby rags +30=1 +38=19
+  DISCREPANCIA 109 sin_receta +20=35 Nonburnable garbage +30=0 +38=16
+  DISCREPANCIA 1297 sin_receta +20=18 Heat Rock +30=1 +38=19
+  DISCREPANCIA 1298 sin_receta +20=18 Icy Rock +30=1 +38=19
+  DISCREPANCIA 1299 sin_receta +20=18 Smooth Rock +30=1 +38=19
+  DISCREPANCIA 1300 sin_receta +20=18 Damp Rock +30=1 +38=19
+  DISCREPANCIA 316 sin_receta +20=18 Camping cooking pot +30=1 +38=13
+  DISCREPANCIA 1471 sin_receta +20=18 Security camera +30=1 +38=13
+  DISCREPANCIA 552 sin_receta +20=18 Trevenant streetlight +30=1 +38=13
+  DISCREPANCIA 446 sin_receta +20=18 Floating lantern +30=1 +38=13
+  DISCREPANCIA 423 sin_receta +20=18 Jirachi lamp +30=1 +38=13
+  DISCREPANCIA 1693 sin_receta +20=18 Red meteor lamp +30=1 +38=13
+  DISCREPANCIA 377 sin_receta +20=18 Orange meteor lamp +30=1 +38=13
+  DISCREPANCIA 378 sin_receta +20=18 Yellow meteor lamp +30=1 +38=13
+  DISCREPANCIA 379 sin_receta +20=18 Green meteor lamp +30=1 +38=13
+  DISCREPANCIA 380 sin_receta +20=18 Blue meteor lamp +30=1 +38=13
+  DISCREPANCIA 392 sin_receta +20=18 Indigo meteor lamp +30=1 +38=13
+  DISCREPANCIA 393 sin_receta +20=18 Violet meteor lamp +30=1 +38=13
+  DISCREPANCIA 623 sin_receta +20=18 Cursola light +30=1 +38=13
+  DISCREPANCIA 317 sin_receta +20=18 Oil lantern +30=1 +38=13
+  DISCREPANCIA 550 sin_receta +20=18 Pumpkin lantern +30=1 +38=13
+  DISCREPANCIA 551 sin_receta +20=18 Pumpkin lantern tower +30=1 +38=13
+  DISCREPANCIA 1282 sin_receta +20=18 Seedot lamp +30=1 +38=13
+  DISCREPANCIA 1002 sin_receta +20=1 Field grass +30=1 +38=8
+  DISCREPANCIA 1089 sin_receta +20=1 Seashore grass +30=1 +38=8
+  DISCREPANCIA 1037 sin_receta +20=1 Alpine grass +30=1 +38=8
+  DISCREPANCIA 1039 sin_receta +20=1 Sky-high grass +30=1 +38=8
+  DISCREPANCIA 500 sin_receta +20=1 Seafloor algae +30=1 +38=8
+  DISCREPANCIA 1001 sin_receta +20=1 Ordinary soil +30=1 +38=8
+  DISCREPANCIA 1088 sin_receta +20=1 Seashell soil +30=1 +38=8
+  DISCREPANCIA 1036 sin_receta +20=1 Striped soil +30=1 +38=8
+  DISCREPANCIA 1038 sin_receta +20=1 Pure-white soil +30=1 +38=8
+  DISCREPANCIA 1010 sin_receta +20=1 Ordinary sand +30=1 +38=8
+  DISCREPANCIA 1747 sin_receta +20=1 Beach sand +30=1 +38=8
+  DISCREPANCIA 1180 sin_receta +20=1 Skyland sand +30=1 +38=8
+  DISCREPANCIA 1083 sin_receta +20=1 Bumpy beach sand +30=1 +38=8
+  DISCREPANCIA 1019 sin_receta +20=1 Volcanic ash +30=1 +38=8
+  DISCREPANCIA 636 sin_receta +20=1 Sandstone +30=1 +38=8
+  DISCREPANCIA 1175 sin_receta +20=1 Skyland sandstone +30=1 +38=8
+  DISCREPANCIA 1923 sin_receta +20=1 Cliff rock +30=1 +38=8
+  DISCREPANCIA 2031 sin_receta +20=1 Spotted cliff rock +30=1 +38=8
+  DISCREPANCIA 1026 sin_receta +20=1 Red cliff rock +30=1 +38=8
+  DISCREPANCIA 1040 sin_receta +20=1 Red spotted cliff rock +30=1 +38=8
+  DISCREPANCIA 1027 sin_receta +20=1 Black cliff rock +30=1 +38=8
+  DISCREPANCIA 1041 sin_receta +20=1 Black spotted cliff rock +30=1 +38=8
+  DISCREPANCIA 1178 sin_receta +20=1 Skyland cliff rock +30=1 +38=8
+  DISCREPANCIA 1179 sin_receta +20=1 Skyland spotted cliff rock +30=1 +38=8
+  DISCREPANCIA 1007 sin_receta +20=1 White rock +30=1 +38=8
+  DISCREPANCIA 1748 sin_receta +20=1 Coarse rock +30=1 +38=8
+  DISCREPANCIA 1025 sin_receta +20=1 Light brown rock +30=1 +38=8
+  DISCREPANCIA 1013 sin_receta +20=1 Red rock +30=1 +38=8
+  DISCREPANCIA 1092 sin_receta +20=1 Yellow rock +30=1 +38=8
+  DISCREPANCIA 705 sin_receta +20=1 Blue rock +30=1 +38=8
+  DISCREPANCIA 1009 sin_receta +20=1 Black rock +30=1 +38=8
+  DISCREPANCIA 1024 sin_receta +20=1 Lava rock +30=1 +38=8
+  DISCREPANCIA 1132 sin_receta +20=1 Cave rock +30=1 +38=8
+  DISCREPANCIA 1133 sin_receta +20=1 Ocean rock +30=1 +38=8
+  DISCREPANCIA 1079 sin_receta +20=1 Reddish-brown cave rock +30=1 +38=8
+  DISCREPANCIA 706 sin_receta +20=1 Blue cave rock +30=1 +38=8
+  DISCREPANCIA 1078 sin_receta +20=1 Volcanic rock +30=1 +38=8
+  DISCREPANCIA 1091 sin_receta +20=1 Iron deposit +30=1 +38=8
+  DISCREPANCIA 1023 sin_receta +20=1 Gold deposit +30=1 +38=8
+  DISCREPANCIA 1167 sin_receta +20=1 Pokémetal deposit +30=1 +38=8
+  DISCREPANCIA 1093 sin_receta +20=1 Mossy soil +30=1 +38=8
+  DISCREPANCIA 698 sin_receta +20=1 Mossy ocean soil +30=1 +38=8
+  DISCREPANCIA 1035 sin_receta +20=1 Gravel +30=1 +38=8
+  DISCREPANCIA 1090 sin_receta +20=1 Limestone +30=1 +38=8
+  DISCREPANCIA 1094 sin_receta +20=1 Glowing stone +30=1 +38=8
+  DISCREPANCIA 501 sin_receta +20=1 Star-spotted rock +30=1 +38=8
+  DISCREPANCIA 1021 sin_receta +20=1 Barren ordinary soil +30=1 +38=8
+  DISCREPANCIA 990 sin_receta +20=1 Barren seashell soil +30=1 +38=8
+  DISCREPANCIA 991 sin_receta +20=1 Barren striped soil +30=1 +38=8
+  DISCREPANCIA 992 sin_receta +20=1 Barren pure-white soil +30=1 +38=8
+  DISCREPANCIA 1080 sin_receta +20=1 Dry field grass +30=1 +38=8
+  DISCREPANCIA 993 sin_receta +20=1 Dry seashore grass +30=1 +38=8
+  DISCREPANCIA 994 sin_receta +20=1 Dry alpine grass +30=1 +38=8
+  DISCREPANCIA 995 sin_receta +20=1 Dry sky-high grass +30=1 +38=8
+  DISCREPANCIA 1173 sin_receta +20=1 Muddy sand +30=1 +38=8
+  DISCREPANCIA 1022 sin_receta +20=1 Muddy seashell soil +30=1 +38=8
+  DISCREPANCIA 1174 sin_receta +20=1 Muddy tiling +30=1 +38=6
+  DISCREPANCIA 47 sin_receta +20=1 Muddy pure-white soil +30=1 +38=8
+  DISCREPANCIA 3960 sin_receta +20=18 Bouldery Badge +30=0 +38=17
+  DISCREPANCIA 3961 sin_receta +20=18 Cascade-like Badge +30=0 +38=17
+  DISCREPANCIA 3962 sin_receta +20=18 Thunderish Badge +30=0 +38=17
+  DISCREPANCIA 3963 sin_receta +20=18 Rainbowish Badge +30=0 +38=17
+  DISCREPANCIA 3964 sin_receta +20=18 Soul-like Badge +30=0 +38=17
+  DISCREPANCIA 3965 sin_receta +20=18 Marshy Badge +30=0 +38=17
+  DISCREPANCIA 3966 sin_receta +20=18 Volcanoey Badge +30=0 +38=17
+  DISCREPANCIA 433 sin_receta +20=276 Shining wish note +30=0 +38=6
+  DISCREPANCIA 723 sin_receta +20=266 Large lost sunken relic +30=0 +38=6
+  DISCREPANCIA 3998 sin_receta +20=50 Small lost relic +30=0 +38=6
+  DISCREPANCIA 3751 sin_receta +20=48 ♪ Title Screen +30=0 +38=6
+  DISCREPANCIA 3752 sin_receta +20=48 ♪ Pallet Town Theme +30=0 +38=6
+  DISCREPANCIA 3754 sin_receta +20=48 ♪ Road to Viridian City +30=0 +38=6
+  DISCREPANCIA 3755 sin_receta +20=48 ♪ Pewter City Theme +30=0 +38=6
+  DISCREPANCIA 3756 sin_receta +20=48 ♪ Pokémon Center +30=0 +38=6
+  DISCREPANCIA 3757 sin_receta +20=48 ♪ Caves of Mt. Moon +30=0 +38=6
+  DISCREPANCIA 3758 sin_receta +20=48 ♪ Road to Cerulean City +30=0 +38=6
+  DISCREPANCIA 3759 sin_receta +20=48 ♪ Fuchsia City Theme +30=0 +38=6
+  DISCREPANCIA 3760 sin_receta +20=48 ♪ Pokémon Gym +30=0 +38=6
+  DISCREPANCIA 3761 sin_receta +20=48 ♪ Road to Bill +30=0 +38=6
+  DISCREPANCIA 3762 sin_receta +20=48 ♪ Vermilion City Theme +30=0 +38=6
+  DISCREPANCIA 3763 sin_receta +20=48 ♪ The S.S. Anne +30=0 +38=6
+  DISCREPANCIA 3764 sin_receta +20=48 ♪ Rocket Hideout +30=0 +38=6
+  DISCREPANCIA 3765 sin_receta +20=48 ♪ Silph Co. +30=0 +38=6
+  DISCREPANCIA 3767 sin_receta +20=48 ♪ Union Cave +30=0 +38=6
+  DISCREPANCIA 3768 sin_receta +20=48 ♪ Ecruteak City +30=0 +38=6
+  DISCREPANCIA 3769 sin_receta +20=48 ♪ Bell Tower +30=0 +38=6
+  DISCREPANCIA 3770 sin_receta +20=48 ♪ Fortree City +30=0 +38=6
+  DISCREPANCIA 3771 sin_receta +20=48 ♪ Sootopolis City +30=0 +38=6
+  DISCREPANCIA 3773 sin_receta +20=48 ♪ Mt. Coronet +30=0 +38=6
+  DISCREPANCIA 3774 sin_receta +20=48 ♪ Game Corner +30=0 +38=6
+  DISCREPANCIA 3775 sin_receta +20=48 ♪ Driftveil City +30=0 +38=6
+  DISCREPANCIA 3777 sin_receta +20=48 ♪ Dress Up with Props +30=0 +38=6
+  DISCREPANCIA 3778 sin_receta +20=48 ♪ Snowbelle City +30=0 +38=6
+  DISCREPANCIA 3779 sin_receta +20=48 ♪ Boutique +30=0 +38=6
+  DISCREPANCIA 3780 sin_receta +20=48 ♪ Super Training! +30=0 +38=6
+  DISCREPANCIA 3781 sin_receta +20=48 ♪ Contest Spectacular! +30=0 +38=6
+  DISCREPANCIA 3783 sin_receta +20=48 ♪ Aether Paradise +30=0 +38=6
+  DISCREPANCIA 3784 sin_receta +20=48 ♪ Ultra Ruin +30=0 +38=6
+  DISCREPANCIA 3786 sin_receta +20=48 ♪ Wyndon +30=0 +38=6
+  DISCREPANCIA 3787 sin_receta +20=48 ♪ Rose Tower +30=0 +38=6
+  DISCREPANCIA 3789 sin_receta +20=48 ♪ Jubilife Village +30=0 +38=6
+  DISCREPANCIA 3790 sin_receta +20=48 ♪ South Province +30=0 +38=6
+  DISCREPANCIA 3798 sin_receta +20=48 ♪ The Academy +30=0 +38=6
+  DISCREPANCIA 3799 sin_receta +20=48 ♪ Area Zero +30=0 +38=6
+  DISCREPANCIA 2279 sin_receta +20=48 ♪ The Sea +30=0 +38=6
+  DISCREPANCIA 2280 sin_receta +20=48 ♪ Violet City +30=0 +38=6
+  DISCREPANCIA 2281 sin_receta +20=48 ♪ Dive +30=0 +38=6
+  DISCREPANCIA 2284 sin_receta +20=48 ♪ Lumiose City +30=0 +38=6
+  DISCREPANCIA 2285 sin_receta +20=48 ♪ Po Town +30=0 +38=6
+  DISCREPANCIA 2286 sin_receta +20=48 ♪ Stow-on-Side +30=0 +38=6
+  DISCREPANCIA 2287 sin_receta +20=48 ♪ Cascarrafa +30=0 +38=6
+  DISCREPANCIA 2288 sin_receta +20=48 ♪ Hotel Z +30=0 +38=6
+  DISCREPANCIA 3900 sin_receta +20=18 Nugget +30=0 +38=6
+  DISCREPANCIA 3904 sin_receta +20=18 Silver Bottle Cap +30=0 +38=6
+  DISCREPANCIA 3905 sin_receta +20=18 Gold Bottle Cap +30=0 +38=6
+  DISCREPANCIA 3906 sin_receta +20=18 Rare Bone +30=0 +38=6
+  DISCREPANCIA 3930 sin_receta +20=18 Heart Scale +30=0 +38=6
+  DISCREPANCIA 3907 sin_receta +20=18 Miracle Seed +30=0 +38=6
+  DISCREPANCIA 3908 sin_receta +20=18 Hard Stone +30=0 +38=6
+  DISCREPANCIA 3909 sin_receta +20=18 Mystic Water +30=0 +38=6
+  DISCREPANCIA 3910 sin_receta +20=18 Metal Coat +30=0 +38=6
+  DISCREPANCIA 3911 sin_receta +20=18 Twisted Spoon +30=0 +38=6
+  DISCREPANCIA 3912 sin_receta +20=18 Silver Powder +30=0 +38=6
+  DISCREPANCIA 3914 sin_receta +20=18 Black Glasses +30=0 +38=6
+  DISCREPANCIA 3915 sin_receta +20=18 Black Belt +30=0 +38=6
+  DISCREPANCIA 3916 sin_receta +20=18 Silk Scarf +30=0 +38=6
+  DISCREPANCIA 3917 sin_receta +20=18 Sharp Beak +30=0 +38=6
+  DISCREPANCIA 3920 sin_receta +20=18 Never-Melt Ice +30=0 +38=6
+  DISCREPANCIA 3919 sin_receta +20=18 Poison Barb +30=0 +38=6
+  DISCREPANCIA 3921 sin_receta +20=18 Spell Tag +30=0 +38=6
+  DISCREPANCIA 3922 sin_receta +20=18 Charcoal +30=0 +38=6
+  DISCREPANCIA 3923 sin_receta +20=18 Soft Sand +30=0 +38=6
+  DISCREPANCIA 3924 sin_receta +20=18 Fairy Feather +30=0 +38=6
+  DISCREPANCIA 3925 sin_receta +20=18 Dragon Fang +30=0 +38=6
+  DISCREPANCIA 3926 sin_receta +20=18 Leftovers +30=0 +38=6
+  DISCREPANCIA 3913 sin_receta +20=18 Black Sludge +30=0 +38=6
+  DISCREPANCIA 3927 sin_receta +20=18 Lucky Egg +30=0 +38=6
+  DISCREPANCIA 3928 sin_receta +20=18 Destiny Knot +30=0 +38=6
+  DISCREPANCIA 3929 sin_receta +20=18 Life Orb +30=0 +38=6
+  DISCREPANCIA 3918 sin_receta +20=18 Iron Ball +30=0 +38=6
+  DISCREPANCIA 3931 sin_receta +20=18 Metal Powder +30=0 +38=6
+  DISCREPANCIA 3932 sin_receta +20=18 Big Root +30=0 +38=6
+  DISCREPANCIA 3933 sin_receta +20=18 Adrenaline Orb +30=0 +38=6
+  DISCREPANCIA 3934 sin_receta +20=18 Weakness Policy +30=0 +38=6
+  DISCREPANCIA 3935 sin_receta +20=18 Terrain Extender +30=0 +38=6
+  DISCREPANCIA 3936 sin_receta +20=18 Wide Lens +30=0 +38=6
+  DISCREPANCIA 3937 sin_receta +20=18 Throat Spray +30=0 +38=6
+  DISCREPANCIA 3938 sin_receta +20=18 Light Clay +30=0 +38=6
+  DISCREPANCIA 3940 sin_receta +20=18 Loaded Dice +30=0 +38=6
+  DISCREPANCIA 3941 sin_receta +20=18 Sticky Barb +30=0 +38=6
+  DISCREPANCIA 3942 sin_receta +20=18 Quick Claw +30=0 +38=6
+  DISCREPANCIA 3943 sin_receta +20=18 Lagging Tail +30=0 +38=6
+  DISCREPANCIA 3944 sin_receta +20=18 Flame Orb +30=0 +38=6
+  DISCREPANCIA 3945 sin_receta +20=18 Ability Shield +30=0 +38=6
+  DISCREPANCIA 3946 sin_receta +20=18 Room Service +30=0 +38=6
+  DISCREPANCIA 3947 sin_receta +20=18 Ring Target +30=0 +38=6
+  DISCREPANCIA 3948 sin_receta +20=18 Clear Amulet +30=0 +38=6
+  DISCREPANCIA 3949 sin_receta +20=18 Zoom Lens +30=0 +38=6
+  DISCREPANCIA 100 sin_receta +20=262 Rainbow Feather +30=0 +38=6
+  DISCREPANCIA 122 sin_receta +20=261 Silver Feather +30=0 +38=6
+  DISCREPANCIA 1729 sin_receta +20=18 Party cooking pot +30=1 +38=6
+  DISCREPANCIA 1415 sin_receta +20=18 Wood fragments +30=1 +38=6
+  DISCREPANCIA 2536 sin_receta +20=18 Broken timber +30=1 +38=6
+  DISCREPANCIA 1250 sin_receta +20=18 Worn lumber +30=1 +38=6
+  DISCREPANCIA 2546 sin_receta +20=18 Stone fragments +30=1 +38=6
+  DISCREPANCIA 2534 sin_receta +20=18 Stone debris +30=1 +38=6
+  DISCREPANCIA 1762 sin_receta +20=18 Arched-tiling fragments +30=1 +38=6
+  DISCREPANCIA 2112 sin_receta +20=18 Metal fragments +30=1 +38=6
+  DISCREPANCIA 2535 sin_receta +20=18 Metal debris +30=1 +38=6
+  DISCREPANCIA 508 sin_receta +20=18 Worn treasure chest +30=1 +38=6
+  DISCREPANCIA 1867 sin_receta +20=18 Broken bookcase +30=1 +38=6
+  DISCREPANCIA 1865 sin_receta +20=18 Broken streetlight +30=1 +38=6
+  DISCREPANCIA 1866 sin_receta +20=18 Broken iron steps +30=1 +38=6
+  DISCREPANCIA 1738 sin_receta +20=18 Wastepaper +30=1 +38=6
+  DISCREPANCIA 1868 sin_receta +20=18 Broken window pane +30=1 +38=6
+  DISCREPANCIA 1110 sin_receta +20=1 Damaged wooden flooring +30=1 +38=6
+  DISCREPANCIA 1065 sin_receta +20=1 Damaged stone flooring +30=1 +38=6
+  DISCREPANCIA 1111 sin_receta +20=1 Damaged arched tiling +30=1 +38=6
+  DISCREPANCIA 1126 sin_receta +20=1 Damaged stone tiling +30=1 +38=6
+  DISCREPANCIA 1066 sin_receta +20=1 Damaged square tiling +30=1 +38=6
+  DISCREPANCIA 1064 sin_receta +20=1 Damaged mosaic tiling +30=1 +38=6
+  DISCREPANCIA 503 sin_receta +20=1 Damaged glossy tiling +30=1 +38=6
+  DISCREPANCIA 1067 sin_receta +20=1 Damaged asphalt road +30=1 +38=6
+  DISCREPANCIA 1116 sin_receta +20=1 Rusted iron-plate flooring +30=1 +38=6
+  DISCREPANCIA 1043 sin_receta +20=1 Rusted wall +30=1 +38=6
+  DISCREPANCIA 424 sin_receta +20=18 Star mat +30=1 +38=6
+  DISCREPANCIA 2004 sin_receta +20=18 Slowpoke rug +30=1 +38=6
+  DISCREPANCIA 2005 sin_receta +20=18 Charizard rug +30=1 +38=6
+  DISCREPANCIA 662 sin_receta +20=18 Swampert squad rug +30=1 +38=6
+  DISCREPANCIA 627 sin_receta +20=18 Ocean pals rug +30=1 +38=6
+  DISCREPANCIA 300 sin_receta +20=18 Picnic blanket +30=1 +38=6
+  DISCREPANCIA 625 sin_receta +20=18 Wig-Wug rug +30=1 +38=6
+  DISCREPANCIA 1683 sin_receta +20=18 Town map +30=1 +38=6
+  DISCREPANCIA 1691 sin_receta +20=18 Team Rocket wall hanging +30=1 +38=6
+  DISCREPANCIA 1667 sin_receta +20=52 Skull Fossil +30=1 +38=6
+  DISCREPANCIA 1666 sin_receta +20=52 Armor Fossil +30=1 +38=6
+  DISCREPANCIA 1668 sin_receta +20=52 Jaw Fossil +30=1 +38=6
+  DISCREPANCIA 1669 sin_receta +20=52 Sail Fossil +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 1925 sin_receta +20=18 Mysterious slate +30=1 +38=6
+  DISCREPANCIA 93 sin_receta +20=18 Diploma +30=1 +38=17
+  DISCREPANCIA 3999 sin_receta +20=95 Mysterious goggles +30=984 +38=17
+  DISCREPANCIA 434 sin_receta +20=18 Prism Scale +30=1 +38=10
+  DISCREPANCIA 438 sin_receta +20=18 Buried pearl +30=1 +38=10
+
+=== +24/+28/+30/+40/+44/+46/+52/+54 por receta ===
++24 REC={0: 738, 185: 13, 43: 2} | no={0: 601, 40: 235, 34: 2}
++28 REC={41: 735, 34: 14, 0: 4} | no={0: 388, 41: 387, 39: 58, 42: 5}
++30 REC={1: 735, 14: 13, 950: 2, 0: 2, 150: 1} | no={1: 387, 10: 155, 0: 151, 9: 80, 939: 34, 932: 24, 49: 5}
++36 REC={0: 709, 757: 13, 1282: 12, 945: 7, 1399: 2, 230: 2, 1205: 1} | no={0: 823, 1628: 7, 631: 2, 1375: 1, 2512: 1, 2513: 1, 1205: 1}
++40 REC={0: 753} | no={0: 755, 256: 7, 768: 7, 512: 7, 1024: 7, 1280: 6, 23: 5}
++44 REC={256: 602, 768: 128, 1536: 20, 0: 1, 512: 1, 285: 1} | no={256: 378, 0: 191, 768: 66, 512: 58, 291: 38, 282: 10, 259: 9}
++42 REC={1: 604, 10: 146, 9: 3} | no={1: 707, 10: 119, 9: 12}
++43 REC={0: 753} | no={0: 752, 1: 57, 8: 29}
++46 REC={2: 526, 1: 209, 6: 14, 8: 2, 7: 2} | no={2: 474, 7: 145, 6: 97, 1: 68, 8: 53, 0: 1}
++47 REC={2: 286, 4: 113, 5: 109, 3: 90, 6: 89, 0: 28, 7: 21} | no={0: 387, 6: 185, 4: 90, 8: 62, 7: 58, 2: 52, 3: 4}
++48 REC={0: 625, 1: 128} | no={0: 751, 1: 87}
++51 REC={0: 753} | no={0: 775, 3: 15, 4: 12, 6: 10, 2: 9, 1: 9, 5: 8}
++52 REC={0: 753} | no={0: 823, 1: 15}
++54 REC={8: 720, 0: 32, 4: 1} | no={8: 325, 4: 206, 0: 106, 12: 83, 1: 80, 10: 38}
+
+=== paint vs +52/+54/+42/+43/+46 (primarias) ===
++52 PINT={0: 391} | no={0: 1185, 1: 15}
++54 PINT={8: 388, 0: 3} | no={8: 657, 4: 207, 0: 135, 12: 83, 1: 80, 10: 38}
++42 PINT={1: 305, 10: 77, 9: 9} | no={1: 1006, 10: 188, 9: 6}
++43 PINT={0: 391} | no={0: 1114, 1: 57, 8: 29}
++46 PINT={2: 314, 1: 76, 6: 1} | no={2: 686, 1: 201, 7: 147, 6: 110, 8: 55, 0: 1}
++47 PINT={2: 138, 5: 72, 4: 63, 3: 48, 6: 42, 7: 27} | no={0: 414, 6: 232, 2: 200, 4: 140, 8: 79, 7: 52}
++48 PINT={0: 324, 1: 67} | no={0: 1052, 1: 148}
++51 PINT={0: 391} | no={0: 1137, 3: 15, 4: 12, 6: 10, 2: 9, 1: 9}
++44 PINT={256: 291, 768: 66, 512: 21, 0: 7, 1536: 6} | no={256: 689, 0: 185, 768: 128, 512: 38, 291: 38, 1536: 14}
++40 PINT={0: 391} | no={0: 1117, 256: 7, 768: 7, 512: 7, 1024: 7, 1280: 6}
++28 PINT={41: 390, 34: 1} | no={41: 732, 0: 392, 39: 58, 34: 13, 42: 5}
++30 PINT={1: 390, 14: 1} | no={1: 732, 10: 155, 0: 153, 9: 80, 939: 34, 932: 24}

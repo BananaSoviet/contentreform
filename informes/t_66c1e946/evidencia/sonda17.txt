@@ -1,0 +1,17 @@
+=== +52: cada bit ===
+bit  0 (0x0001) n=  20  pocket=[(17, 10), (14, 6), (6, 2)]  paint=0% recipe=0% twin18=0% desc=100%
+       93:diploma; 1439:trastos del profesor; 1471:cámara de seguridad; 1745:kit de traslado (rec; 1811:mesita de ofrenda; 1831:diploma; 2871:kit de traslado (rec; 2933:kit "Altar Ascuas"
+bit  8 (0x0100) n=  54  pocket=[(10, 54)]  paint=0% recipe=0% twin18=0% desc=100%
+       149:mata de haba madura; 150:mata de tomate madur; 152:mata de patata madur; 330:brote de árbol zanam; 331:arbolito zanama; 332:brote de árbol meloc; 333:arbolito meloc; 334:brote de árbol atani
+bit  9 (0x0200) n=  58  pocket=[(5, 36), (11, 6), (4, 6)]  paint=57% recipe=84% twin18=0% desc=93%
+       309:adorno floral; 313:adorno de gemas; 451:puerta oriental; 457:alero de escamas; 506:hiedra acuática; 561:valla de madera punt; 562:valla de vieira; 609:portón marino
+bit 10 (0x0400) n=  66  pocket=[(15, 63), (16, 3)]  paint=0% recipe=0% twin18=0% desc=100%
+bit 11 (0x0800) n=  35  pocket=[(10, 33), (15, 1), (0, 1)]  paint=0% recipe=0% twin18=0% desc=3%
+       252:; 253:; 254:; 255:; 256:; 257:; 258:; 259:
+bit 12 (0x1000) n= 417  pocket=[(10, 359), (15, 45), (16, 13)]  paint=0% recipe=0% twin18=0% desc=100%
+bit 13 (0x2000) n=1235  pocket=[(11, 436), (5, 172), (10, 153)]  paint=24% recipe=41% twin18=0% desc=95%
+bit 14 (0x4000) n= 136  pocket=[(10, 129), (15, 5), (6, 2)]  paint=0% recipe=1% twin18=0% desc=100%
+bit 15 (0x8000) n=  28  pocket=[(10, 28)]  paint=0% recipe=0% twin18=0% desc=100%
+       331:arbolito zanama; 333:arbolito meloc; 336:arbolito atania; 338:arbolito safre; 340:arbolito perasi; 342:arbolito ziuela; 344:arbolito picudo; 346:palmerita
+
+base: paint=15% recipe=36% twin18=23% desc=74%

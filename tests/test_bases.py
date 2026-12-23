@@ -129,11 +129,23 @@ def test_get_sirve_la_geometria_de_la_base_activa(nombre, base_restaurada):
         # docs/SPEC-ITEM-ROW.md: campos con nombre verificado
         # (t_59942542: variationIndex/familyHead/nameIndex/discOrdinal;
         #  t_02b42898: tradeValue/nameGroupHead/bagSortOrder/bagPocket)
+        # t_66c1e946: 12 campos con semantica inducida (confidence="inference")
         assert [f.name for f in spec_item.fields] == [
-            "tradeValue", "variationIndex", "nameGroupHead", "familyHead",
-            "bagSortOrder", "nameIndex", "bagPocket", "discOrdinal"]
-        assert [f.offset for f in spec_item.fields] == [8, 12, 18, 26, 32, 34, 38, 39]
-        assert all(f.confidence == "verified" for f in spec_item.fields)
+            "tradeValue", "variationIndex", "designId", "nameGroupHead",
+            "designGroupId", "templateId", "familyHead", "typeCode",
+            "bagSortOrder", "nameIndex", "variantGroupId", "bagPocket",
+            "discOrdinal", "dishKind", "classCode", "classSubCode",
+            "materialClass", "useKind", "useSubKind", "foodFlavor"]
+        assert [f.offset for f in spec_item.fields] == [
+            8, 12, 16, 18, 20, 22, 26, 30, 32, 34, 36, 38, 39, 41, 42, 43, 44,
+            46, 47, 51]
+        assert [f.confidence for f in spec_item.fields] == [
+            "verified", "verified", "inference", "verified", "inference",
+            "inference", "verified", "inference", "verified", "verified",
+            "inference", "verified", "verified", "inference", "inference",
+            "inference", "inference", "inference", "inference", "inference"]
+        # 14 B verificados + 17 B inducidos = 31 B con nombre de los 56 B
+        assert sum({"u8": 1, "u16": 2}[f.type] for f in spec_item.fields) == 31
     else:
         assert [f.name for f in spec_item.fields] == [
             "tradeValue", "nameGroupHead", "bagSortOrder", "nameIndex", "bagPocket"]

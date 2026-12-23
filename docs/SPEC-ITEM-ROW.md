@@ -7,6 +7,11 @@ marca como **desconocido** y el kit no le da nombre.
 Evidencia literal de los campos de 3.0.0: `informes/t_59942542/evidencia/resumen_verificacion.txt`
 (sondas en `informes/t_59942542/sondas/`); el informe de la tarjeta es
 `informes/t_59942542/INFORME.md`.
+Campos con semantica inducida (+16, +20, +22, +30, +36, +41, +42, +43, +44,
++46, +47, +51) y la fila gemela de objeto colocado (+38 = 18):
+`informes/t_66c1e946/INFORME.md`, sondas en `informes/t_66c1e946/sondas/`
+(`comun66.py`, `sonda01`..`sonda21`) y salidas en
+`informes/t_66c1e946/evidencia/` (`sonda01.txt`..`sonda21_resumen.txt`).
 
 Campos `tradeValue` (+8), `nameGroupHead` (+18), `bagSortOrder` (+32) y `bagPocket`
 (+38): `informes/t_02b42898/INFORME.md`, sondas en `informes/t_02b42898/sondas/`
@@ -51,6 +56,46 @@ o renumerados entre builds (4.302 de 4.600 filas conservan el mismo
 `256 * ordinal + 6`; fuera de los discos el byte alto es siempre 0 y el bajo
 toma 0..19 (ver tabla de desconocidos).
 
+### Fila gemela de objeto colocado (`+38 = 18`) — medido
+
+Las 1.007 filas con `+38 = 18` (vivas) son la fila de objeto colocado de un
+objeto que ya tiene su fila de bolsa: 914 `nameIndex` tienen exactamente dos
+filas vivas (una de bolsillo y una con `+38 = 18`), 55 gemelas no tienen
+primaria viva con el mismo `nameIndex` (0 con `nameIndex = 0`).
+Invariantes en las 1.007 (0 excepciones): `+8 = 1`, `+18 = 0`, `+20 = 0`,
+`+30 = 0`, `+43 = 0`, `+44 = 0`, `+45 = 0`, `+47 = 0`, `+48 = 0`, `+51 = 0`,
+`+52 = 0`, `+54 = 0`; `+46` es 15 (955) o 21 (52, los `set "…"`); `+32` es
+9.600 (821) o 9.999 (186); `+42` ∈ {1 (751), 10 (175), 11 (78), 9 (3)}; `+16`
+toma codigos de bloque 8.400 (497), 8.000 (120), 8.800 (108), 9.999 (80),
+8.900 (39) y 163 valores sueltos (722, 845…).
+Evidencia: `informes/t_66c1e946/evidencia/sonda21_resumen.txt` y `sonda13.txt`.
+
+### Campos con semantica inducida (`confidence="inference"`)
+
+Ninguna de estas lecturas esta demostrada contra el motor ni contra una tabla
+de catalogo localizada: son inducciones sobre los nombres ES del dump y censos
+de las 6.000 filas. El kit las declara `inference` y ningun mod debe usarlas
+como `verified`.
+
+| offset | tipo | nombre (kit) | medido | lectura inducida |
+|---|---|---|---|---|
+| +16 | u16 | `designId` | 2.162 valores vivos, max 9.900; 9.999 en 210 vivas + 1.822 vacias; 167 rachas consecutivas (116 de >=3: 2200..2289, 1201..1282, 2482..2563, 422..485, 1601..1661, 1001..1049, 1301..1346, 2156..2197); 2.127/2.161 valores con vecino +-1; mismo valor 2.0.1a<->3.0.0 en 2.254/2.256 `nameIndex` (99,9 %); bloques genericos 8.400/8.000/8.800/8.900/9.800/9.900 en gemelas y regalos | numero de diseno del objeto (enumeracion de autor por familias, no fila: 0/462 de `+22` y ninguno de `+16` es fila); 9.999 = ninguno |
+| +20 | u16 | `designGroupId` | 283 valores vivos; 0 en 1.452, 18 en 1.411, 99 en 376, 1 en 242, 58 en 119, 87 en 86, 48 en 58, 84 en 42, 52 en 22, 233 en 20; 70..73 = ensalada/pan/sopa/hamburguesa, 273 = batidos, 46..97 materiales 1:1, 121..156 flores 1:1, 300..368 accesorios 1:1; 48 en las 58 filas de disco | grupo de diseno: 18 generico, 1 terreno, 99 regalos, 58 papeles, 87 semillas, 48 discos, 84 brotes, 52 fosiles; numero propio en materiales, flores, cultivos y accesorios |
+| +22 | u16 | `templateId` | 462 filas, 434 valores, max 4.869; 10 valores repetidos: 3814 fosil alado (6), 1074 tierra labrada (5), 3812 fosil tirano (5), 1838 lienzos (4); `nombre(+22) == nombre(fila)` en 0/462 | agrupador de plantilla (misma plantilla: piezas de un fosil, lienzos, tierra labrada); no es fila de `#1097` |
+| +30 | u16 | `typeCode` | 33 valores (los mismos 33 en 2.0.1a y 3.0.0): 0 en 1.698, 1 en 1.552, 80 en 376, 10 en 233, 14 en 119, 9 en 101, 939 en 35, 932 en 25, 49/3/36 en 5, 950/922 en 2, 150 y 846..863 y 984 en 1 | codigo de tipo de objeto (familias por nombre); no es el Tag de las wikis |
+| +36 | u16 | `variantGroupId` | 45 valores, 552 filas; 0 en 3.626 vivas, 335 en 362 (todos `regalo de …`), 757 en 37 (papel de pared), 3.091..3.095 en 34/9/11/7/4 (accesorios por sitio), 1.282 posters 12, 1.953 vinilos 13, 1.628 peluches 8, 945 Poké Ball decorativas 7, 1.017/1.019 regalo Frillish/Jellicent | grupo de variante grafica (objetos que comparten plantilla/variante) |
+| +41 | u8 | `dishKind` | 6 valores, 35 filas, todas `+46 = 7` y `+43 = 8`: 1 ensalada (7), 2 pan (8), 3 sopa (7), 4 hamburguesa (7), 5 batido (6); 0 en las 4.143 restantes | tipo de plato cocinado |
+| +42 | u8 | `classCode` | 1 (3.107), 10 (605), 11 (347), 9 (119); `+42 == 0` ⇔ fila vacia (0 excepciones) | clase: 1 general; 9 evento/especial (set estrella-Jirachi, caras de Ditto, 103 de bolsillo 11); 10 tesoros y set de playa (escamas, perlas, corales, flotadores); 11 complementos vestibles (gafas, lazos, gorras, cofias, bolsas) |
+| +43 | u8 | `classSubCode` | 1 (75), 8 (30); pares: (10,8) 9 y (10,1) 5, (11,8) 1 | 1 materia prima/ingrediente (37 de bolsillo 16, 15 de 15, 23 de 6); 8 plato cocinado (los 30 con `+30 = 939` y bolsillo 15) |
+| +44 | u8 | `materialClass` | 32 valores, 185 filas: 0 en 3.993; 35 (67: perlas y CDs), 31 (26: pinturas), 29 (11: trozo de estrella, fragmento mineral, polvo estelar), 26 (10: cobre, hierro, oro, lingotes), 3 (8: ladrillo, hormigon, Tinkranaje, vieira), 2, 34, 41, 53… | clase de material: agrupa materias primas y objetos por material (maderas 6, piedra 7, metales 26, vidrio 27, pinturas 31, papel/regalos 53, reliquias 34) |
+| +46 | u8 | `useKind` | 17 valores: 2 (1.551), 15 (955), 7 (565), 1 (242), 6 (222), 13 (190), 14 (99), 8 (74), 5 (66), 18 (59), 21 (52), 12 (46), 19 (30), 20 (17); 2/15/7/1/6/13/14/8/5/18/21 son `+47 = 0`; Tag de Bulbapedia: Decoration/Toy/Relaxation 169/113/67 -> 2; Road 89 -> 1 (40) o 6 (33); Food 48 -> 7 (46) | clase de uso/colocacion: 15 mobiliario colocado, 7 comida, 2 desplegable/decoracion, 1 terreno y paramentos, 6 materiales, 13 diarios y notas, 14 pistas de habitat, 8 discos y reliquias, 5 accesorios, 18 guias, 21 sets |
+| +47 | u8 | `useSubKind` | 8 valores: 0 (2.651), 6 (362: kits de vivienda), 2 (353: paramentos y piezas), 4 (295: lienzos y planchas), 5 (177: accesorios), 7 (127: picnic), 3 (125), 8 (88) | subclase dentro de `+46` |
+| +51 | u8 | `foodFlavor` | 7 valores: 0 (4.114) y 1..6 en 64 filas, todas `+46 = 7`; reparto 1 (9), 2 (8), 3 (17), 4 (11), 5 (8), 6 (11); independiente de `+41` (todas las combinaciones 1..6 x 1..5 presentes) | sabor/atributo de comida (solo comida; 6 valores) |
+
+Evidencia de estas filas: `informes/t_66c1e946/evidencia/sonda19.txt`, `sonda20.txt`,
+`sonda21_resumen.txt`.
+
+
 ### Relación verificada: descripción = fila `nameIndex`
 
 La descripción NO tiene campo propio: `desc_ES[nameIndex]` es la descripción
@@ -86,68 +131,62 @@ el de `+32` en 2.132 filas (1.822 vacías + 310 vivas).
 - Ninguna herramienta oficial: los contrastes son de terceros, se citan con su URL
   y el formato de la fila se midió en el dump.
 
-## Campos medidos sin semántica demostrada (el kit no les da nombre)
+## Campos medidos sin semantica demostrada (el kit no les da nombre)
 
-`u16` en offset par salvo que se diga; recuentos sobre las 6.000 filas.
+Recuentos sobre las filas vivas (4.178) de 3.0.0.
 
 | offset | tipo | observado | estado |
 |---|---|---|---|
 | +0..+7 | — | 0 en 6.000/6.000 | **reservado** (cero verificado) |
-| +10 | u16 | 0 en 6.000/6.000 | **reservado** |
-| +14 | u16 | 0 en 6.000/6.000 | **reservado** |
-| +16 | u16 | 2.162 valores distintos, 0..9.999; 9.999 en 2.032, 8.400 en 497, 9.800 en 295, 7.999 en 219, 9.900 en 162; 529 filas con `+16 == fila` | desconocido («contador de serie») |
-| +20 | u16 | 283 valores, 0..368; 0 en 3.274, 18 en 1.411, 99 en 376, 1 en 242, 58 en 119; 48 en las 58 filas de disco; correlacionado con `+30` | desconocido |
-| +22 | u16 | 435 valores, 0..4.869; 5.538 ceros (462 con valor, casi uno por fila) | desconocido |
-| +24 | u16 | 5 valores: 0 (5.149), 34 (397), 40 (333), 185 (119), 43 (2); función de `+30`: 40 con `+30`∈{9 (101), 10 (232)}; 185 con `+30`=14 (119); 34 con `+30`∈{80 (376), 846..863, 922, 984}; 43 con `+30`=950 (2); 0 en el resto | **inferencia**: enumeración derivada del tipo `+30` |
-| +28 | u16 | 6 valores: 0 (4.240), 41 (1.570), 34 (120), 39 (60), 42 (5), 108 (5); función de `+30`: 41 con `+30`=1 (1.551/1.552) y =10 (19/233); 39 con `+30`∈{932 (25), 939 (35)}; 34 con `+30`∈{14 (119), 150 (1)}; 42 con `+30`=49 (5); 108 con `+30`=3 (5); 0 en el resto | **inferencia**: enumeración derivada del tipo `+30` |
-| +30 | u16 | 33 valores, 0..984; 0 en 3.520, 1 en 1.552, 80 en 376, 10 en 233, 14 en 119, 9 en 101, 49/3/36 en 5; particiona por clase de objeto (p. ej. 932 = materias primas de cosecha, 939 = platos cocinados, 9 = semillas, 10 = plantas maduras, 80 = regalos, 14 = papeles de pared, 49 = bebidas, 36 = pirotecnia) | **inferencia**: código de tipo (por correlación con los nombres; sin tabla de catálogo localizada) |
-| +36 | u16 | 45 valores, 0..3.095; 0 en 5.448, 335 en 362, 757 en 37, 3.091 en 34 | desconocido |
-| +40 | u16 | 58 valores, 0..1.280; 0 en 5.911, 512 en 8, 256/768/1.024 en 7 | desconocido |
-| +42 | u8 | clase mayor: 1 (3.107), 0 (1.822), 10 (605), 11 (347), 9 (119); `+42 == 0` ⇔ fila vacía | **medido** (código de clase; semántica desconocida) |
-| +43 | u8 | clase menor: 0 (5.895), 1 (75), 8 (30); pares `(+42,+43)`: (1,0) 3.017, (0,0) 1.822, (10,0) 591, (11,0) 346, (9,0) 119, (1,1) 70, (1,8) 20, (10,8) 9, (10,1) 5, (11,8) 1 | **medido** (código de clase; semántica desconocida) |
-| +44 | u16 | 47 valores, 0..1.577; 0 en 4.313, 256 en 1.036, 768 en 198, 1.024 en 147, 512 en 93 | desconocido |
-| +46 | u16 | 28 valores, 0..2.050; 0 en 1.824, 15 en 955, 7 en 565, 1.538 en 357, 1.026 en 277 | desconocido |
-| +48 | u8 | 0 (5.567), 1 (242), 2 (191) | desconocido |
+| +10, +11 | u16 | 0 en 6.000/6.000 | **reservado** |
+| +14, +15 | u16 | 0 en 6.000/6.000 | **reservado** |
+| +24 | u16 | 5 valores: 0 (5.149), 34 (397), 40 (333), 185 (119), 43 (2); funcion de `+30`: 40 con `+30`∈{9, 10}; 185 con `+30`=14; 34 con `+30`∈{80, 846..863, 922, 984}; 43 con `+30`=950; 0 en el resto; byte alto `+25` siempre 0 | **inferencia**: enumeracion derivada del tipo `+30`, sin nombre |
+| +28 | u16 | 6 valores: 0 (4.240), 41 (1.570), 34 (120), 39 (60), 42 (5), 108 (5); funcion de `+30`: 41 con `+30`=1 (1.551/1.552) y =10 (19/233); 39 con `+30`∈{932, 939}; 34 con `+30`=14; 42 con `+30`=49; 108 con `+30`=3; byte alto `+29` siempre 0 | **inferencia**: enumeracion derivada del tipo `+30`, sin nombre |
+| +40 | u8 | 53 valores, 54 filas: 42 (lingotes de cobre/hierro/oro, 3), 1, 49..52 (flores marinas) | desconocido |
+| +45 | u8 | 6 valores: 0 (2.492), 1 (1.195), 3 (211), 4 (153), 2 (98), 6 (29); no es la superficie de colocacion (los nombres con «pared/suelo/tejado/puerta» caen en 0, 1 y 3) | desconocido |
+| +48 | u8 | 0 (3.745), 1 (242), 2 (191); los 1 caen en `+42 = 10` (240/242) y los 2 en `+42 = 11` (191/191) | desconocido (subclase dentro de `+42`) |
 | +49, +50 | u8 | 0 en 6.000/6.000 | **reservado** |
-| +51 | u8 | 7 valores: 0 (5.936), 3 (17), 4 (11), 6 (11), 1 (9), 2 (8), 5 (8) | desconocido |
-| +52 | u16 | 22 valores, todos combinaciones de bits altos (0 en 4.395, 8.192 en 1.056, 4.096/20.480/12.288 en 100, 8.704 en 54…; máx 45.312) | desconocido (máscara de bits) |
-| +54 | u8 | 0 (3.811), 8 (1.256), 4 (624), 12 (153), 1 (86), 10 (70) | desconocido |
+| +52 | u16 | 22 valores en 1.605 filas; mascara de bits: 0x2000 (1.056), 0x1000 (100), 0x3000 (100), 0x5000 (100), 0x2200 (54), 0x1400 (48), 0x0800 (35), 0x5100 (29), 0x0001 (16), 0x0400 (13), 0x3100 (10), 0x9000/0x9100 (9), 0x4400 / 0xB000 / 0xB100 (5), 0x2001 (4), 0x0200 (3), 0x4000 (2), 0x3200 / 0x1100 (1); byte bajo `+52 = 1` en 20 filas | desconocido (mascara de bits) |
+| +54 | u8 | 6 valores: 0 (1.989), 8 (1.256), 4 (624), 12 (153), 1 (86), 10 (70); 4 en comida (+46=7), 8 en desplegables (+46=2), 0 en mobiliario (+46=15) | desconocido |
 | +55 | u8 | 0 en 6.000/6.000 | **reservado** |
 
 Bytes que son cero en las 6.000 filas: `0..7, 10, 11, 14, 15, 25, 29, 49, 50, 55`
 (17 bytes; `+25` y `+29` son el byte alto de los u16 `+24` y `+28`).
 
-### Qué no se ha demostrado
+### Que no se ha demostrado
 
-- Qué es `+16` (contador de serie): 2.162 valores distintos, no único por fila,
-  estable entre las dos bases (3.675/3.675 filas con el mismo `nameIndex` tienen
-  el mismo `+16`), en bloques consecutivos por grupo de nombre; ninguna columna de
-  las 5.165 tablas de 3.0.0 lo reproduce (barrido `scan_run2.py`).
-- El significado de `+30` (tipo) y de sus derivados `+24`, `+28`, `+20`: la
-  partición se ve en los nombres y `+30` es constante por grupo homónimo, pero no
-  se ha localizado tabla de catálogo que la defina; quedan como inferencia máxima.
-  `+30` tampoco coincide con la etiqueta de clasificación (Tag) de las wikis.
-- `+42`/`+43` (clases), `+36`, `+40`, `+44`, `+45`, `+46`, `+47`, `+48`, `+51`,
-  `+52` (máscara de bits), `+53`, `+54`: sin semántica demostrada. Medido: el u16
-  de `+46` se parte en dos bytes que parecen dos campos (`+46` bajo 1..15, `+47`
-  alto 1..8) y `+52` es una máscara de bits altos; ninguna columna de otra tabla
-  los reproduce.
+- La lectura inducida de `+16`/`+20`/`+22`/`+30`/`+36`/`+42`/`+43`/`+44`/`+46`/`+47`/`+51`
+  no la confirma ninguna tabla de catalogo localizada (5.165 tablas `records`
+  barridas en `informes/t_02b42898/sondas/scan_run2.py`) ni fuente externa:
+  los cruces con Bulbapedia (orden de bolsa, seccion de la Collection, Tag de
+  clasificacion; `sonda19.txt`) y Serebii dan coincidencia de grupo, no de
+  codigo. Quedan con nombre solo como `inference`.
+- `+24`, `+28`: se ve que son funcion de `+30`, pero no que codifican.
+- `+52`/`+53` (mascara), `+54` (0/1/4/8/10/12), `+45`, `+48`, `+40`: sin
+  semantica demostrada. `+52` no es pintable (`paint` de Bulbapedia da 0x2000
+  en 268 filas y 0x0 en 563, base 15 % de pintables: lift 3,8 en el bit 9 y 1,6
+  en el 13).
 - Las 119 filas cuyo `+26` no apunta a una cabeza (24 destinos; algunos son
   ciclos o filas con `+26 = 0`, p. ej. filas 3500, 3501, 3502, 3503, 806).
-- No hay un segundo índice de texto: las 18 tablas de texto son los 9 idiomas
-  de nombres y 9 de descripciones, y la descripción se direcciona con
+- No hay un segundo indice de texto: las 18 tablas de texto son los 9 idiomas
+  de nombres y 9 de descripciones, y la descripcion se direcciona con
   `nameIndex` (arriba).
 
 ### Hueco para «objeto nuevo = objeto entero»
 
-De los 56 B de la fila, **14 B tienen nombre verificado** (`+8, +12, +18, +26,
-+32, +34, +38, +39`), **17 B son ceros medidos** en las 6.000 filas (`0..7, 10,
-11, 14, 15, 25, 29, 49, 50, 55`) y **25 B siguen sin nombre** (`+16, +20, +22,
-+24, +28, +30, +36, +40, +42, +43, +44, +46, +47, +48, +51, +52, +53, +54` y los
-bytes altos de los u16 de `+46`/`+52`). Lo que bloquea `add`/`copy` de una fila
-completa es `+16` (identidad de serie), `+30` con sus derivados `+20/+24/+28` y
-`+46/+52/+54` (comportamiento y banderas): copiar una fila con esos valores
-repite su identidad de serie y su máscara.
+De los 56 B de la fila: **14 B tienen nombre verificado** (`+8, +12, +18, +26,
++32, +34, +38, +39`), **17 B tienen nombre inducido** (`+16, +20, +22, +30, +36,
++41, +42, +43, +44, +46, +47, +51`), **15 B son ceros medidos** en las 6.000
+filas (`0..7, 10, 11, 14, 15, 49, 50, 55`) y **10 B siguen sin nombre** (`+24`,
+`+28`, `+40`, `+45`, `+48`, `+52`, `+53`, `+54`; `+25` y `+29` son ceros).
+Con nombre (verificado o inducido) quedan 31 B = 55,4 % de la fila.
+
+Lo que bloquea `add`/`copy` de una fila completa son los 10 B sin nombre
+(comportamiento y banderas: `+24`, `+28`, `+40`, `+45`, `+48`, `+52`, `+54`) y,
+en los 17 B inducidos, que `+16`, `+20`, `+22`, `+30` y `+36` son numeros de
+autor que no se derivan de la fila: copiar una fila repite el numero de diseno
+y el grupo de su familia (y una fila con `+42 != 0` sin gemela deja el objeto
+sin fila de bolsa coherente).
 
 ## Leer
 
@@ -163,9 +202,13 @@ name_index = int.from_bytes(fila[34:36], "little")
 tabla_nombres = nombres.TEXT_TABLES["es"]              # #4919 / #4650
 ```
 
-Campos declarados en 3.0.0 (`pkp row 1097 <fila>`): `tradeValue` (+8),
-`variationIndex` (+12), `nameGroupHead` (+18), `familyHead` (+26),
-`bagSortOrder` (+32), `nameIndex` (+34), `bagPocket` (+38), `discOrdinal` (+39).
+Campos declarados en 3.0.0 (`pkp row 1097 <fila>`) — `verified`: `tradeValue`
+(+8), `variationIndex` (+12), `nameGroupHead` (+18), `familyHead` (+26),
+`bagSortOrder` (+32), `nameIndex` (+34), `bagPocket` (+38), `discOrdinal` (+39);
+`inference`: `designId` (+16), `designGroupId` (+20), `templateId` (+22),
+`typeCode` (+30), `variantGroupId` (+36), `dishKind` (+41), `classCode` (+42),
+`classSubCode` (+43), `materialClass` (+44), `useKind` (+46), `useSubKind` (+47),
+`foodFlavor` (+51).
 En 2.0.1a: `tradeValue`, `nameGroupHead`, `bagSortOrder`, `nameIndex`,
 `bagPocket` (mismos offsets dentro de `[0:44]`). El resto lo imprime `pkp` como no
 declarado: `campos no declarados: N B (sin esquema; ver docs/SPEC-ITEM-ROW.md)`.

@@ -1,0 +1,22 @@
+#44: filas pobladas 4096 / 4096 (100.0%)
+#45: filas pobladas 2163 / 4096 (52.8%)
+#46: filas pobladas 255 / 256 (99.6%)
+#47: filas pobladas 4095 / 4096 (100.0%)
+#48: filas pobladas 3856 / 4096 (94.1%)
+#23: filas pobladas 1001 / 1001 (100.0%)
+#537: filas pobladas 60 / 201 (29.9%)
+#69: filas pobladas 512 / 512 (100.0%)
+#1227: filas pobladas 1038 / 5500 (18.9%)
+
++12 (n=3334):  #45: enr=3334 hit=89.2% base=52.8% lift=1.69  #537: enr=987 hit=52.0% base=29.9% lift=1.74  #1227: enr=3334 hit=25.6% base=18.9% lift=1.36
++16 (n=4177):  #537: enr=60 hit=45.0% base=29.9% lift=1.51
++20 (n=2726):  #45: enr=2726 hit=95.5% base=52.8% lift=1.81  #537: enr=2542 hit=72.4% base=29.9% lift=2.43  #1227: enr=2726 hit=62.7% base=18.9% lift=3.32
++22 (n=462):
++24 (n=851):  #45: enr=851 hit=99.8% base=52.8% lift=1.89  #537: enr=851 hit=86.0% base=29.9% lift=2.88  #1227: enr=851 hit=86.0% base=18.9% lift=4.56
++28 (n=1760):  #45: enr=1760 hit=100.0% base=52.8% lift=1.89  #537: enr=1760 hit=99.7% base=29.9% lift=3.34  #1227: enr=1760 hit=100.0% base=18.9% lift=5.30
++30 (n=2480):  #45: enr=2480 hit=99.6% base=52.8% lift=1.89  #537: enr=2397 hit=84.1% base=29.9% lift=2.82  #1227: enr=2480 hit=33.8% base=18.9% lift=1.79
++36 (n=552):  #45: enr=552 hit=95.5% base=52.8% lift=1.81
++40 (n=89):  #45: enr=89 hit=82.0% base=52.8% lift=1.55  #537: enr=54 hit=87.0% base=29.9% lift=2.92  #1227: enr=89 hit=62.9% base=18.9% lift=3.33
++44 (n=1687):  #45: enr=1687 hit=89.0% base=52.8% lift=1.68  #537: enr=1 hit=100.0% base=29.9% lift=3.35
++46 (n=4176):  #45: enr=4176 hit=71.9% base=52.8% lift=1.36  #537: enr=2649 hit=100.0% base=29.9% lift=3.35  #1227: enr=4176 hit=61.7% base=18.9% lift=3.27
++52 (n=1605):  #537: enr=16 hit=100.0% base=29.9% lift=3.35  #1227: enr=216 hit=23.6% base=18.9% lift=1.25
