@@ -44,8 +44,7 @@
 
 ## Ficheros y tests
 - Nuevos: `informes/t_c2b8865b/` (sonda_a..x con `.txt`, este informe).
-- Editados: `pokopia/tables/pares.py` (solo docstring: descartes nuevos) y `docs/CENSO-3.0.0.md`
-  (§6.5: bullet con lo medido). Ojo: el bullet de `docs/` se lo llevó el commit concurrente
-  `255206e` (tarjeta `t_540631d4`, que lo añadió en el mismo momento); mi commit es `aba9374`.
+- Editados: `pokopia/tables/pares.py` (solo docstring) y `docs/CENSO-3.0.0.md` (§6.5). El bullet
+  de `docs/` se lo llevó el commit concurrente `255206e` (`t_540631d4`); mi commit, `aba9374`.
 - Tests: `informes/t_c2b8865b/suite.txt` (1290 passed, 3 fallos previos de `test_mixtapes_*` y
   `check_repo`; `tests/test_pares.py` 8/8). Dump solo lectura; sin push; commit en `master`.
