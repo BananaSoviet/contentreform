@@ -1,0 +1,48 @@
+dominios no-cero sobre 6000 filas:
+  +24 (4 valores): [34, 40, 43, 185]
+  +28 (5 valores): [34, 39, 41, 42, 108]
+  +45 (5 valores): [1, 2, 3, 4, 6]
+  +48 (2 valores): [1, 2]
+  +52 (21 valores): [1, 512, 1024, 2048, 4096, 4352, 5120, 8192, 8193, 8704, 12288, 12544, 12800, 16384, 17408, 20480, 20736, 36864, 37120, 45056, 45312]
+  +54 (5 valores): [1, 4, 8, 10, 12]
+tablas records barridas: 2463 (count 1..17239, stride 4..184)
+columnas barridas: u8=17600 u16=20603 ; tiempo 0.5 s
+
+== +24 (dominio 4 valores) ==
+  columnas cuyo dominio contiene el campo: 220 (u8 155 / u16 65)
+  menor |dominio| de una columna que lo contiene: 108
+  columnas con dominio IDENTICO al campo: 0
+== +28 (dominio 5 valores) ==
+  columnas cuyo dominio contiene el campo: 243 (u8 168 / u16 75)
+  menor |dominio| de una columna que lo contiene: 79
+  columnas con dominio IDENTICO al campo: 0
+== +45 (dominio 5 valores) ==
+  columnas cuyo dominio contiene el campo: 1835 (u8 1048 / u16 787)
+  menor |dominio| de una columna que lo contiene: 5
+  columnas con dominio IDENTICO al campo: 4
+    tabla=1641 count=1024 stride=64 col=1 u8 |dv|=5
+    tabla=1641 count=1024 stride=64 col=3 u8 |dv|=5
+    tabla=1641 count=1024 stride=64 col=20 u8 |dv|=5
+    tabla=1641 count=1024 stride=64 col=21 u8 |dv|=5
+== +48 (dominio 2 valores) ==
+  columnas cuyo dominio contiene el campo: 4198 (u8 2460 / u16 1738)
+  menor |dominio| de una columna que lo contiene: 2
+  columnas con dominio IDENTICO al campo: 530
+    tabla=1731 count=3 stride=4 col=0 u8 |dv|=2
+    tabla=1731 count=3 stride=4 col=0 u16 |dv|=2
+    tabla=1734 count=3 stride=4 col=0 u8 |dv|=2
+    tabla=1734 count=3 stride=4 col=0 u16 |dv|=2
+    tabla=1735 count=3 stride=4 col=0 u8 |dv|=2
+    tabla=1735 count=3 stride=4 col=0 u16 |dv|=2
+    tabla=1771 count=3 stride=4 col=0 u8 |dv|=2
+    tabla=1771 count=3 stride=4 col=0 u16 |dv|=2
+== +52 (dominio 21 valores) ==
+  columnas cuyo dominio contiene el campo: 2 (u8 0 / u16 2)
+  menor |dominio| de una columna que lo contiene: 373
+  columnas con dominio IDENTICO al campo: 0
+== +54 (dominio 5 valores) ==
+  columnas cuyo dominio contiene el campo: 1097 (u8 656 / u16 441)
+  menor |dominio| de una columna que lo contiene: 8
+  columnas con dominio IDENTICO al campo: 0
+
+tiempo total 0.5 s

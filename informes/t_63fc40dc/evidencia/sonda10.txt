@@ -1,0 +1,39 @@
+gemelas vivas 1007 ; pares 914
+
+=== (a) nameIndex con gemela: tamano del grupo y gemelas por grupo ===
+grupos con gemela: 989 ; por tamano: [(1, 55), (2, 914), (3, 20)]
+(tamano grupo, gemelas) -> grupos: [((1, 1), 55), ((2, 1), 914), ((3, 1), 2), ((3, 2), 18)]
+grupos >2 vivas con gemela: 20 ; con dos gemelas: 18 ; con una gemela: 2
+  ejemplo ni=700 filas=[(42, 8, 3422), (2305, 18, 2306), (2875, 18, 8000)]
+  ejemplo ni=348 filas=[(502, 8, 502), (863, 18, 8400), (2310, 18, 2311)]
+
+=== (b) pares cuyo bolsillo es clase 10 o 9 ===
+total clase 10 o 9: 136 (clase 10: 133, clase 9: 3)
+  clase 10: 133 -> +16 de bloque 11 [(8000, 1), (8400, 8), (9999, 2)] ; suelto 122
+  clase 9: 3 -> +16 de bloque 1 [(8800, 1)] ; suelto 2
+  total: de bloque 12 [(8000, 1), (8400, 8), (8800, 1), (9999, 2)] ; suelto 124
+
+=== (d) +32 de la gemela en los pares de clase 10/9 ===
++32 = 9999 en los 136: 132 ; en clase 10: 131/133 ; en clase 9: 1/3
++32 en los 136: [(9600, 4), (9999, 132)]
+
+=== (c) regla +16 por bloque del bolsillo (pares fuera de clase 10/9) ===
+pares fuera de clase 10/9 (derivables): 778
+aciertos 763, fallos 14, sin regla 1 ; evaluables 777
+tasa 763/777 = 98.2 %
+sin regla: [(3994, 2998, 205, 1, 7, 9999)]
+fallos (14):
+    (90, 3464, 9011, 1, 7, 9999, 8400)
+    (297, 2885, 3504, 1, 1, 8000, 8400)
+    (416, 2446, 416, 1, 2, 8400, 8000)
+    (417, 2447, 417, 1, 2, 8400, 8000)
+    (418, 2448, 418, 1, 2, 8400, 8000)
+    (419, 2449, 419, 1, 2, 8400, 8000)
+    (1149, 2790, 3514, 1, 1, 8000, 8400)
+    (1150, 2791, 3515, 1, 1, 8000, 8400)
+    (1151, 2792, 3516, 1, 1, 8000, 8400)
+    (1160, 2888, 3609, 1, 1, 8000, 8400)
+    (1161, 2889, 3610, 1, 1, 8000, 8400)
+    (1162, 2890, 3611, 1, 1, 8000, 8400)
+    (1918, 2450, 2705, 1, 2, 9999, 8000)
+    (3100, 2793, 9009, 1, 8, 9999, 8800)
