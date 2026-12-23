@@ -1,0 +1,31 @@
+==============================================================================
+A. #1097.+12 -> fila de #45
+filas #1097 con +12 != 0 : 3334 ; valores distintos 1961 ; min 1 max 3351
+valores < 4096: 3334 filas (100.0 %)
+filas #45 pobladas: 2163 / 4096
+filas #1097 cuyo +12 cae en fila poblada de #45: 2974 de 3334 (89.2 %); base 52.8 %
+filas distintas de #45 usadas: 1747 de 2163 pobladas
+pobladas de #45 que ningun +12 usa: 416
+==============================================================================
+B. #45.+4 partId -> #44
+filas pobladas #45: 2163 ; partId != 0: 2163 ; partId < 4096: 2163 (100.0 %)
+partId distintos: 1726 de 2163 ; valores 0: 0 ; max 4090
+==============================================================================
+C. #44.+6 item -> #1097
+#44 filas: 4096 ; +6 != 0: 2130 ; +6 < 6000: 2130 ; distintas 1942 ; max 4791
++6 cae en fila viva de #1097: 1859 de 2130 (87.3 %)
+==============================================================================
+D. ida y vuelta: #1097[r].+12 = v ; #45[v].+4 = p ; #44[p].+6 = ?
+objetos con cadena completa: 2974 ; #44[p].+6 == r: 1447 ; otro: 1527 ; partId fuera: 0
+   ej: item 6 (v=2, p=116) -> #44.+6 = 1202 setas de penumbra
+   ej: item 7 (v=4, p=1001) -> #44.+6 = 1306 algas
+   ej: item 8 (v=4, p=1001) -> #44.+6 = 1306 tomate
+   ej: item 14 (v=5, p=1002) -> #44.+6 = 1307 haba
+   ej: item 20 (v=30, p=1020) -> #44.+6 = 901 trigo
+   ej: item 21 (v=31, p=1021) -> #44.+6 = 902 patata
+   ej: item 22 (v=10, p=124) -> #44.+6 = 6 ensalada básica
+   ej: item 23 (v=11, p=1006) -> #44.+6 = 1311 ensalada de algas
+   ej: item 24 (v=12, p=1007) -> #44.+6 = 892 ensalada rallada
+   ej: item 25 (v=13, p=1008) -> #44.+6 = 893 ensalada triturada
+   ej: item 26 (v=14, p=1009) -> #44.+6 = 784 ensalada con picatostes
+   ej: item 28 (v=16, p=1011) -> #44.+6 = 1256 sopa de setas

@@ -1,0 +1,14 @@
+filas con +0 -> otra fila: 307
+u16 distintos frente al destino: min 0 mediana 3 max 19
+filas con <=3 u16 distintos: 274 ; <=6: 296 ; >15: 2
+offsets que suelen diferir (top): [(6, 267), (22, 229), (4, 201), (10, 29), (18, 29), (54, 22), (36, 22), (62, 15), (58, 14), (2, 14), (34, 11), (64, 11)]
+  fila 1847 -> 997 ; 0 difs en ()
+  fila 155 -> 2982 ; 1 difs en (22,)
+  fila 159 -> 2982 ; 1 difs en (22,)
+  fila 189 -> 2896 ; 1 difs en (22,)
+  fila 198 -> 1571 ; 1 difs en (58,)
+  fila 199 -> 1571 ; 1 difs en (58,)
+control (pares al azar): mediana 19 u16 distintos ; <=3: 67 de 300
+filas con +0==self que son destino de algun clon: 47
+filas con +0==0 que son destino de algun clon: 0
+filas destino distintas: 47

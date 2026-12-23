@@ -1,0 +1,133 @@
+==============================================================================
+A. +0 u16: auto-id, padre u otro
+propia=1257 otra=307 cero=2533
+en 'otra', #44[+0].+6 == #44[fila].+6: 40 de 307
+en 'otra', +0 apunta a fila menor: 219
+   fila 108 (item 1047 tierra labrada) -> +0=4 (item 1004 tierra labrada)
+   fila 109 (item 1047 tierra labrada) -> +0=793 (item 1004 tierra labrada)
+   fila 110 (item 1048 tierra labrada) -> +0=4 (item 1004 tierra labrada)
+   fila 111 (item 1048 tierra labrada) -> +0=793 (item 1004 tierra labrada)
+   fila 112 (item 1049 tierra labrada) -> +0=4 (item 1004 tierra labrada)
+   fila 113 (item 1049 tierra labrada) -> +0=793 (item 1004 tierra labrada)
+   fila 155 (item 1728 sensor) -> +0=2982 (item 1728 sensor)
+   fila 159 (item 1728 sensor) -> +0=2982 (item 1728 sensor)
+en 'cero', +6 != 0: 663 ; en 'propia', +6 != 0: 1175 ; en 'otra', +6 != 0: 292
+==============================================================================
+B. +2 u16 (316 valores, max 331): contra que se parece
+top: [(0, 3208), (269, 205), (197, 74), (169, 60), (209, 46), (62, 41), (190, 37), (208, 13), (4, 12), (5, 7), (64, 7), (57, 7)]
+filas con +2=269: 205 ; items distintos 205 ; ej [(900, 4616, ''), (901, 4617, ''), (902, 4618, ''), (903, 4619, ''), (2937, 1692, ''), (3270, 4400, 'trofeo de saltar a l')]
+  comparten +4? [(314, 100), (315, 100), (0, 5)] ; +24? [(400, 205)] ; +20? [(1, 205)]
+==============================================================================
+C. +24 u16: multiplos de 50 y relacion con el item
+valores: [(0, 1847), (300, 696), (400, 530), (200, 317), (1000, 250), (40, 174), (80, 75), (500, 64), (600, 43), (100, 25), (150, 21), (450, 12), (320, 12), (800, 12), (1200, 8), (3200, 4), (700, 3), (50, 2), (3000, 1)]
+==============================================================================
+D. +20 u16 frente a campos del item (#1097) y al grupo de la variacion
+  +20=1 -> grupo del item que usa la pieza: {1: 1047, 9: 111, 10: 173, 11: 151, 0: 10} (n=1492)
+  +20=5 -> grupo del item que usa la pieza: {1: 22, 10: 8} (n=30)
+  +20=10 -> grupo del item que usa la pieza: {1: 55, 10: 37} (n=92)
+  +20=1 -> useKind de los items: {2: 1454, 6: 22, 0: 12, 7: 3, 18: 1}
+  +20=5 -> useKind de los items: {2: 30}
+  +20=10 -> useKind de los items: {2: 92}
+==============================================================================
+E. +43 (2.0.1a +38) y la prueba 'soft' de PokoHex
+variaciones con #44[partId].+43==1 y #48[modelId].+0x5F==2: 58 de 2163 pobladas
+  +43==1: 191 variaciones ; +43==1 en #44: 224 filas
+==============================================================================
+F. filas de #44 con +6 == 0: que son
+filas +6 == 0: 1966
+  de ellas usadas como partId: 112 ; no usadas: 1854
+  +0 propia en las +6==0: 82 ; +20 == 1: 1965 ; +0 != 0: 96
+==============================================================================
+G. volcado de filas #44 clave
+  #44[2] len=84
+     +0  u16=2      bytes 0200     +2  u16=0      bytes 0000
+     +4  u16=0      bytes 0000     +6  u16=1002   bytes ea03
+     +8  u16=0      bytes 0000     +10 u16=0      bytes 0000
+     +12 u16=0      bytes 0000     +14 u16=0      bytes 0000
+     +16 u16=0      bytes 0000     +18 u16=0      bytes 0000
+     +20 u16=1      bytes 0100     +22 u16=0      bytes 0000
+     +24 u16=200    bytes c800     +26 u16=1      bytes 0100
+     +28 u16=4      bytes 0400     +30 u16=0      bytes 0000
+     +32 u16=1      bytes 0100     +34 u16=2      bytes 0200
+     +36 u16=1      bytes 0100     +38 u16=0      bytes 0000
+     +40 u16=0      bytes 0000     +42 u16=2304   bytes 0009
+     +44 u16=771    bytes 0303     +46 u16=2051   bytes 0308
+     +48 u16=3      bytes 0300     +50 u16=0      bytes 0000
+     +52 u16=2      bytes 0200     +54 u16=1      bytes 0100
+     +56 u16=65280  bytes 00ff     +58 u16=264    bytes 0801
+     +60 u16=1      bytes 0100     +62 u16=0      bytes 0000
+     +64 u16=0      bytes 0000     +66 u16=0      bytes 0000
+     +68 u16=1      bytes 0100     +70 u16=1      bytes 0100
+     +72 u16=0      bytes 0000     +74 u16=0      bytes 0000
+     +76 u16=0      bytes 0000     +78 u16=0      bytes 0000
+     +80 u16=2084   bytes 2408     +82 u16=4      bytes 0400
+
+  #44[116] len=84
+     +0  u16=116    bytes 7400     +2  u16=209    bytes d100
+     +4  u16=0      bytes 0000     +6  u16=1202   bytes b204
+     +8  u16=0      bytes 0000     +10 u16=5003   bytes 8b13
+     +12 u16=0      bytes 0000     +14 u16=0      bytes 0000
+     +16 u16=0      bytes 0000     +18 u16=5003   bytes 8b13
+     +20 u16=1      bytes 0100     +22 u16=0      bytes 0000
+     +24 u16=40     bytes 2800     +26 u16=84     bytes 5400
+     +28 u16=0      bytes 0000     +30 u16=0      bytes 0000
+     +32 u16=1      bytes 0100     +34 u16=0      bytes 0000
+     +36 u16=514    bytes 0202     +38 u16=0      bytes 0000
+     +40 u16=0      bytes 0000     +42 u16=4608   bytes 0012
+     +44 u16=776    bytes 0803     +46 u16=771    bytes 0303
+     +48 u16=8      bytes 0800     +50 u16=0      bytes 0000
+     +52 u16=0      bytes 0000     +54 u16=4      bytes 0400
+     +56 u16=65280  bytes 00ff     +58 u16=25     bytes 1900
+     +60 u16=7170   bytes 021c     +62 u16=15159  bytes 373b
+     +64 u16=0      bytes 0000     +66 u16=0      bytes 0000
+     +68 u16=1025   bytes 0104     +70 u16=1      bytes 0100
+     +72 u16=0      bytes 0000     +74 u16=0      bytes 0000
+     +76 u16=0      bytes 0000     +78 u16=0      bytes 0000
+     +80 u16=34816  bytes 0088     +82 u16=0      bytes 0000
+
+  #44[598] len=84
+     +0  u16=0      bytes 0000     +2  u16=266    bytes 0a01
+     +4  u16=0      bytes 0000     +6  u16=572    bytes 3c02
+     +8  u16=2      bytes 0200     +10 u16=0      bytes 0000
+     +12 u16=0      bytes 0000     +14 u16=0      bytes 0000
+     +16 u16=0      bytes 0000     +18 u16=0      bytes 0000
+     +20 u16=1      bytes 0100     +22 u16=503    bytes f701
+     +24 u16=1000   bytes e803     +26 u16=969    bytes c903
+     +28 u16=6      bytes 0600     +30 u16=0      bytes 0000
+     +32 u16=1      bytes 0100     +34 u16=0      bytes 0000
+     +36 u16=0      bytes 0000     +38 u16=256    bytes 0001
+     +40 u16=1      bytes 0100     +42 u16=2305   bytes 0109
+     +44 u16=8      bytes 0800     +46 u16=2048   bytes 0008
+     +48 u16=0      bytes 0000     +50 u16=0      bytes 0000
+     +52 u16=2      bytes 0200     +54 u16=4      bytes 0400
+     +56 u16=65280  bytes 00ff     +58 u16=768    bytes 0003
+     +60 u16=3      bytes 0300     +62 u16=0      bytes 0000
+     +64 u16=0      bytes 0000     +66 u16=0      bytes 0000
+     +68 u16=1      bytes 0100     +70 u16=1      bytes 0100
+     +72 u16=0      bytes 0000     +74 u16=0      bytes 0000
+     +76 u16=0      bytes 0000     +78 u16=0      bytes 0000
+     +80 u16=16512  bytes 8040     +82 u16=0      bytes 0000
+
+  #44[3857] len=84
+     +0  u16=3857   bytes 110f     +2  u16=0      bytes 0000
+     +4  u16=0      bytes 0000     +6  u16=0      bytes 0000
+     +8  u16=0      bytes 0000     +10 u16=1      bytes 0100
+     +12 u16=0      bytes 0000     +14 u16=0      bytes 0000
+     +16 u16=1      bytes 0100     +18 u16=1      bytes 0100
+     +20 u16=1      bytes 0100     +22 u16=0      bytes 0000
+     +24 u16=200    bytes c800     +26 u16=0      bytes 0000
+     +28 u16=5      bytes 0500     +30 u16=0      bytes 0000
+     +32 u16=1      bytes 0100     +34 u16=6      bytes 0600
+     +36 u16=0      bytes 0000     +38 u16=0      bytes 0000
+     +40 u16=0      bytes 0000     +42 u16=768    bytes 0003
+     +44 u16=2051   bytes 0308     +46 u16=776    bytes 0803
+     +48 u16=8      bytes 0800     +50 u16=0      bytes 0000
+     +52 u16=3      bytes 0300     +54 u16=4      bytes 0400
+     +56 u16=65280  bytes 00ff     +58 u16=256    bytes 0001
+     +60 u16=4      bytes 0400     +62 u16=0      bytes 0000
+     +64 u16=0      bytes 0000     +66 u16=0      bytes 0000
+     +68 u16=1      bytes 0100     +70 u16=1      bytes 0100
+     +72 u16=0      bytes 0000     +74 u16=0      bytes 0000
+     +76 u16=0      bytes 0000     +78 u16=0      bytes 0000
+     +80 u16=18432  bytes 0048     +82 u16=0      bytes 0000
+

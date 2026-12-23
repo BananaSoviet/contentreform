@@ -1,0 +1,9 @@
+2.0.1a #41 pobladas: 1963
+  +2 siempre 0: True
+  +0 modelId: distintos 1528, max 2982, ceros 0
+  +4 partId : distintos 1553, max 4090, ceros 0
+  modelId -> #44[+0x5B] -> #42 dims >0: 1528 de 1528 modelos distintos
+  +10: [(1, 1488), (10, 361), (9, 114)]
+#40 piezas: +6 item no nulo 1810 ; distintos 1711 ; max 4599
+#40 +0 == fila: 1257 ; +0 != 0 y != fila: 294 ; +0 == 0: 2546
+  clon: u16 distintos mediana 3 (de 294 filas)

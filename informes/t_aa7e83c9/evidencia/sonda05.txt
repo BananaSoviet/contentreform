@@ -1,0 +1,61 @@
+==============================================================================
+Muestras: objeto -> variacion -> pieza -> item de la pieza
+ obj 6    setas de penumbra          g=1  +12=2    #45[   2]=02000000740000001e01010000002020 #44[ 116]=7400d1000000b20400008b130000000000008b1301000000 -> +6=1202 hierba alta verde seca
+ obj 358  brote de arbusto adorable  g=1  +12=18   #45[  18]=17020000f50300001e01010000002020 #44[1013]=f5033e0000007f0300000100000066010000010001008f00 -> +6=895 brote de arbusto adora
+ obj 572  marmita de fiesta invernal g=11 +12=1035 #45[1035]=bd030000560200001e070b000000c022 #44[ 598]=00000a0100003c020200000000000000000000000100f701 -> +6=572 marmita de fiesta inve
+ obj 787  arbusto elegante           g=1  +12=746  #45[ 746]=ec0900007b0e73001e0101000000e020 #44[3707]=7b0e00000000130300002400000000000000240001000000 -> +6=787 arbusto elegante
+ obj 1017 agua termal                g=1  +12=384  #45[ 384]=17020000be0e00001e01010000002020 #44[3774]=be0e3e000000770300000100000064010000010001008f00 -> +6=887 brote de arbusto adora
+ obj 1289 musgo                      g=1  +12=126  #45[ 126]=7f0900002c0b00001e02010000002020 #44[2860]=2c0b00000000090500008b130000000000008b1301000000 -> +6=1289 musgo
+ obj 1535 mesa baya                  g=1  +12=2734 #45[2734]=c5080000020500001e03010000008023 #44[1282]=020500000000ff0500000000000000000000000001000000 -> +6=1535 mesa baya
+ obj 1767 neumáticos                 g=1  +12=3134 #45[3134]=830a0000030c18001e0401000000c023 #44[3075]=030c00000000e70600000000000000000000000001000000 -> +6=1767 neumáticos
+ obj 1980 tejado de lona plano       g=1  +12=2340 #45[2340]=56020000490c00001e05010000000022 #44[3145]=490c00000000bc070000000000000000000000000a000000 -> +6=1980 tejado de lona plano
+ obj 2310 baldosas lisas             g=10 +12=949  #45[ 949]=68090000fb0e00001e05010000004020 #44[3835]=fb0e00000000000000000100000000000100010001000000 -> +6=0 
+ obj 2580 Poké Ball decorativa       g=10 +12=1225 #45[1225]=f5060000b10089001e040a0000008023 #44[ 177]=000000000000140a00000000000000000000000001000000 -> +6=2580 Poké Ball decorativa
+ obj 2934 kit "Central de Energía"   g=1  +12=2863 #45[2863]=66090000290500001e05010000000022 #44[1321]=2905c5000000760b0000010000000000010001000100f701 -> +6=2934 kit "Central de Energí
+ obj 3198 pared mosaico de azulejos  g=1  +12=42   #45[  42]=2a0000009c0000001e01010000028020 #44[ 156]=9c00d0000400da040000ff00000000000000ff000100f801 -> +6=1242 árbol zanama seco
+ obj 3448 alto horno metálico        g=1  +12=291  #45[ 291]=c10600006007c3001e020a000000e021 #44[1888]=000000000000df0100000000000000000000000001000000 -> +6=479 coral pequeño
+ obj 3823 Publicación 30/07 18:00    g=1  +12=23   #45[  23]=ce070000640f0d001e0101000000e020 #44[3940]=640f00000000b9040000f212000000000000f21201000000 -> +6=1209 arbusto cuadrado
+ obj 4436 trofeo de saltar a la comb g=1  +12=1836 #45[1836]=f4090000ea0c89001e04010000008023 #44[3306]=790b0d013a01541102000000000000000000000001007100 -> +6=4436 trofeo de saltar a la 
+==============================================================================
+Cierres: la pieza p a la que apunta la variacion de r, su item i=#44[p].+6
+muestras cadena completa=2974 ; el item de la pieza tiene +12: 2672 ; y vuelve a la misma pieza: 2587
+piezas distintas referenciadas: 1566 ; con >1 objeto: 583
+max objetos por pieza: 50
+   pieza 3779 referenciada por 50 objetos ; su +6=0 
+       obj 256  (+12=416)
+       obj 257  (+12=417)
+       obj 258  (+12=418)
+       obj 259  (+12=419)
+       obj 260  (+12=420)
+       obj 261  (+12=421)
+   pieza 1768 referenciada por 20 objetos ; su +6=309 adorno floral
+       obj 2950  (+12=3)
+       obj 1170 pared de ruinas adornada (+12=69)
+       obj 1171 pared de ruinas (+12=70)
+       obj 3225 tronco horizontal (+12=69)
+       obj 3226 tronco vertical (+12=70)
+       obj 3869 Diseño peculiar (+12=69)
+   pieza 3857 referenciada por 19 objetos ; su +6=0 
+       obj 2320 bloque arrecife de coral (+12=959)
+       obj 2321 bloque corales coloridos (+12=960)
+       obj 2322 bloque olas de Ditto (+12=961)
+       obj 2323 bloque Transformación (+12=963)
+       obj 2324 bloque de oleaje (+12=964)
+       obj 2325 bloque a rayas ondulantes (+12=965)
+   pieza 3858 referenciada por 18 objetos ; su +6=0 
+       obj 2333 Sana Ball decorativa (+12=973)
+       obj 3142 utensilios de limpieza (+12=451)
+       obj 3143 váter (+12=452)
+       obj 3144 lavabo (+12=453)
+       obj 3145 espejo de pared (+12=454)
+       obj 3146 toallero (+12=455)
+   pieza 3833 referenciada por 16 objetos ; su +6=404 piedra
+       obj 3330 tejado de ladrillo inclinado (+12=174)
+       obj 3416 luz de neón Poké Ball (+12=259)
+       obj 3587 vinilo de corazones (+12=1027)
+       obj 4682 Furor y Fervor (mayo) (+12=189)
+       obj 3583 bloque cielo encantado (+12=1023)
+       obj 4683 Madera de líder (edición esp (+12=190)
+==============================================================================
+Cuanto #44.+6 coincide con un objeto de la misma pieza
+piezas cuyo +6 es uno de los objetos que apuntan a la pieza: 1447 de 1566

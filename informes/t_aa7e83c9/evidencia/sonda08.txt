@@ -1,0 +1,29 @@
+STGDAT02.BIN  ver 0x300018b  payload 138411448 B  md5(raw) 63979831
+  partes en el pool: 7004 ; variacion != 0: 7003 ; en fila poblada de #45: 7003 (100.0 %) ; distintas 267
+  direcciones: {0: 1884, 1: 1619, 2: 1794, 3: 1707} ; variacion == 0: 1
+  variacion -> #44.+6 -> item: 240 de 267 variaciones distintas ; item vivo en #1097: 240
+  variaciones usadas que NO caen en fila poblada de #45: 0 distintas ; ej []
+  rejilla: chunks 178 ; ids bajo 11 bits != 0 distintos 107 ; celdas 5963238 ; id en #45 poblada 76.0 %
+  ids fuera de #45 poblada: [(277, 747902), (389, 372273), (276, 242488), (271, 34553), (2047, 22505), (94, 6938), (134, 2192), (51, 1568), (2027, 765), (1602, 697), (2030, 336), (280, 333)]
+STGDAT03.BIN  ver 0x300018b  payload 138411448 B  md5(raw) afea86b4
+  partes en el pool: 4535 ; variacion != 0: 4534 ; en fila poblada de #45: 4534 (100.0 %) ; distintas 237
+  direcciones: {0: 1266, 1: 1042, 2: 1094, 3: 1133} ; variacion == 0: 1
+  variacion -> #44.+6 -> item: 207 de 237 variaciones distintas ; item vivo en #1097: 207
+  variaciones usadas que NO caen en fila poblada de #45: 0 distintas ; ej []
+  rejilla: chunks 158 ; ids bajo 11 bits != 0 distintos 91 ; celdas 8451793 ; id en #45 poblada 95.4 %
+  ids fuera de #45 poblada: [(278, 211270), (271, 70510), (134, 53284), (2047, 21675), (113, 17316), (273, 3594), (25, 3421), (272, 2870), (274, 1977), (279, 1622), (92, 1232), (411, 907)]
+STGDAT01.BIN  ver 0x300018b  payload 138411448 B  md5(raw) 4cfe51ab
+  partes en el pool: 5027 ; variacion != 0: 5026 ; en fila poblada de #45: 5026 (100.0 %) ; distintas 246
+  direcciones: {0: 1521, 1: 1129, 2: 1146, 3: 1231} ; variacion == 0: 1
+  variacion -> #44.+6 -> item: 194 de 246 variaciones distintas ; item vivo en #1097: 193
+  variaciones usadas que NO caen en fila poblada de #45: 0 distintas ; ej []
+  rejilla: chunks 164 ; ids bajo 11 bits != 0 distintos 104 ; celdas 5278746 ; id en #45 poblada 75.0 %
+  ids fuera de #45 poblada: [(22, 726493), (209, 321914), (389, 167091), (2047, 43291), (271, 32392), (284, 15171), (278, 2411), (276, 1709), (92, 1252), (71, 1222), (134, 940), (277, 939)]
+STGDAT01.BIN  ver 0x300025d  payload 138411448 B  md5(raw) 15fe5dd3
+  partes en el pool: 0 ; variacion != 0: 0 ; en fila poblada de #45: 0 (0.0 %) ; distintas 0
+  direcciones: {} ; variacion == 0: 0
+  variacion -> #44.+6 -> item: 0 de 0 variaciones distintas ; item vivo en #1097: 0
+  variaciones usadas que NO caen en fila poblada de #45: 0 distintas ; ej []
+  rejilla: chunks 4096 ; ids bajo 11 bits != 0 distintos 11 ; celdas 62025728 ; id en #45 poblada 91.0 %
+  ids fuera de #45 poblada: [(276, 3551232), (277, 1982464), (2047, 69632), (94, 4096)]
+TOTAL: variaciones != 0 16563 ; en fila poblada de #45 16563 (100.0 %)

@@ -5,7 +5,7 @@ Alcance deliberado: #40 (piezas), #41 (variaciones), #43 (tabla paralela),
 los demas bytes. La clave es `(entrada, fila)`, no un nombre: los nombres del
 juego son NO REPLICABLE (D-043).
 
-Medido (docs/CATALOGO-SISTEMAS.md §2.1, docs/CAMPO-ASPECTO.md §5, re-medido en
+Medido (docs/CATALOGO-SISTEMAS.md §2.1, docs/SPEC-PIEZA-VARIACION.md, re-medido en
 informes/lote-d/mediciones-pre.txt):
 
     #983 fila r -- +12 (u16) --> #41 fila -- +4 (u16) --> #40 fila
@@ -118,7 +118,7 @@ def variation_chain(item_blob: bytes, item_row: int, variations_blob: bytes,
                     pieces_blob: bytes) -> dict[str, int]:
     """Resuelve `#983[fila].+12` -> `#41[variacion].+4` -> `#40[pieza]`.
 
-    Los offsets son los medidos en docs/CAMPO-ASPECTO.md §5. El resultado
+    Los offsets son los medidos en docs/SPEC-PIEZA-VARIACION.md. El resultado
     describe la cadena de datos; NO afirma que el motor haya leido esa cadena
     en pantalla (eso exigiria banco con Edu).
     """

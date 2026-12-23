@@ -23,6 +23,10 @@ Campos `tradeValue` (+8), `nameGroupHead` (+18), `bagSortOrder` (+32) y `bagPock
 salidas en `informes/t_02b42898/evidencia/` (`medidas.txt`, `medidas.json`,
 `sb_parsed.json`, `scan_hits.json`).
 
+`+12 variationIndex` apunta a la tabla de variaciones (`#45` en 3.0.0, `#41` en
+2.0.1a) y ésta a la de piezas (`#44` / `#40`): la semántica de las dos tablas
+destino está en `docs/SPEC-PIEZA-VARIACION.md`.
+
 ## Geometría
 
 | base | tabla | bytes | cabecera | fila | count (+0) | version (+4) |

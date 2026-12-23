@@ -137,30 +137,96 @@ def _base_tables(base) -> dict[int, TableSpec]:
                           "(4 B de cola); 428 filas con cue_id != 0 (medido "
                           "19-dic-2026)"))
 
+    campos_pieza = (
+        FieldSpec(0, "u16", "basePieceId",
+                  note="pieza canonica de la que copia la fila: ==fila en 1257/4096; "
+                       "0 en 2533; otra fila en 307 (274 de los 307 difieren de su "
+                       "destino en <=3 u16, mediana 3 frente a 19 en pares al azar; "
+                       "307/307 destinos con +0==fila); #44[partId].+0 == partId en "
+                       "1410/1738 no nulos (81,1 %); igual en 2.0.1a; "
+                       "informes/t_aa7e83c9/evidencia/sonda14.txt",
+                  confidence="inference"),
+        FieldSpec(6, "u16", "item",
+                  note="fila de #1097/#983 del objeto: PokoHex GameMapDumper.cs "
+                       "'part[6]'; 3.0.0: 2130 no nulos, 1942 distintos, max 4791 < "
+                       "6000, 1859 (87,3 %) en fila viva; == #40.+6 de 2.0.1a en "
+                       "3776/4096; informes/t_aa7e83c9/evidencia/sonda03.txt",
+                  confidence="verified"),
+        FieldSpec(20, "u16", "placeClass",
+                  note="clase de colocacion: 1 en 3858 filas; 10 en 207 (paredes, "
+                       "tejados, cristales, aleros); 5 en 30 (escaleras, postes, "
+                       "cuerdas, focos, ventanas); 0 en 1; "
+                       "informes/t_aa7e83c9/evidencia/sonda17.txt",
+                  confidence="inference"),
+        FieldSpec(24, "u16", "categoryId",
+                  note="cubeta de categoria en decenas: 0 en 1847; 40 flores, 80 "
+                       "arbustos, 100 caminos, 200, 300 paredes/aleros, 400 "
+                       "cortinas/tejados, 500, 600, 1000 kits y liquidos; "
+                       "informes/t_aa7e83c9/evidencia/sonda17.txt",
+                  confidence="inference"),
+        FieldSpec(28, "u16", "surfaceId",
+                  note="familia de superficie/material (18 valores): 0 ninguna "
+                       "(2494), 18 paredes/alero, 9 mineral/hielo, 7 arena, 4 "
+                       "arbustos, 1 tierra labrada, 5, 6, 11, 2; "
+                       "informes/t_aa7e83c9/evidencia/sonda17.txt",
+                  confidence="inference"),
+    ) + ((FieldSpec(38, "u8", "new_38", note="3.0.0: 5 bytes nuevos en "
+                             "+38..+42 (valores 0/1/2; semantica desconocida); 1446 "
+                             "filas con alguno != 0; informes/t_aa7e83c9/evidencia/"
+                             "sonda02.txt",
+                             confidence="inference"),
+          FieldSpec(39, "u8", "new_39", confidence="inference"),
+          FieldSpec(40, "u8", "new_40", confidence="inference"),
+          FieldSpec(41, "u8", "new_41", confidence="inference"),
+          FieldSpec(42, "u8", "new_42", confidence="inference"),
+         ) if base.name == "3.0.0" else ())
     add(_records(base.pieces_table,
                  (84 if base.name == "3.0.0" else 80), 4096, confidence="inference",
-                 fields=(
-                     FieldSpec(38, "u8", "new_38", note="3.0.0: 5 bytes nuevos en "
-                               "+38..+42 (valores 0/1/2; semántica desconocida)",
-                               confidence="inference"),
-                     FieldSpec(39, "u8", "new_39", confidence="inference"),
-                     FieldSpec(40, "u8", "new_40", confidence="inference"),
-                     FieldSpec(41, "u8", "new_41", confidence="inference"),
-                     FieldSpec(42, "u8", "new_42", confidence="inference"),
-                 ) if base.name == "3.0.0" else (),
+                 fields=campos_pieza,
                  note=("3.0.0: 64 + 4096*84 = 344.128 B; fila = 2.0.1a #40 [0:38] + "
                        "5 B nuevos (+38..+42) + [38:79] (el +79 de 2.0.1a, siempre 0, "
                        "no se copia); 2.978/4.096 filas exactas byte a byte y el resto "
-                       "con datos actualizados (medido)"
+                       "con datos actualizados; fila = pieza colocable: 5 campos con "
+                       "nombre (0, 6, 20, 24, 28) = 10 de 84 B; "
+                       "docs/SPEC-PIEZA-VARIACION.md"
                        if base.name == "3.0.0" else
-                       "2.0.1a: 64 + 4096*80 = 327.744 B (medido)")))
+                       "2.0.1a: 64 + 4096*80 = 327.744 B; fila = pieza colocable; "
+                       "5 campos con nombre (0, 6, 20, 24, 28) = 10 de 80 B; "
+                       "docs/SPEC-PIEZA-VARIACION.md")))
     add(_records(base.variations_table, 16, 4096, version=3, confidence="inference",
-                 fields=(FieldSpec(4, "u16", "partId",
-                                   note="índice en la tabla de piezas; salto medido, "
-                                        "interpretación como geometría inferida "
-                                        "(docs/CAMPO-ASPECTO.md §5)",
-                                   confidence="inference"),),
-                 note="64 + 4096*16 = 65.600 B (medido)"))
+                 fields=(
+                     FieldSpec(0, "u16", "modelId",
+                               note="indice de la tabla de aspecto/modelo (#48 en 3.0.0, "
+                                    "#44 en 2.0.1a, 4096x100): PokoHex GameMapDumper.cs "
+                                    "'variation[0]' -> models[64+modelId*100], forma en "
+                                    "+0x5B -> #46 (w,h,d); 3.0.0: 1713 distintos "
+                                    "(1..3308), 1713/1713 con dimensiones validas; "
+                                    "2.0.1a: 1528 distintos, 1528/1528; "
+                                    "informes/t_aa7e83c9/evidencia/sonda06.txt",
+                               confidence="verified"),
+                     FieldSpec(2, "u16", "reservado",
+                               note="0 en las 4096 filas de las dos bases",
+                               confidence="verified"),
+                     FieldSpec(4, "u16", "partId",
+                               note="indice de la tabla de piezas (#44 en 3.0.0, #40 en "
+                                    "2.0.1a): PokoHex GameMapDumper.cs 'variation[4]'; "
+                                    "2163/2163 pobladas en rango (1726 distintos, max "
+                                    "4090), 1553 en 2.0.1a; el indice de fila es el "
+                                    "campo variation (12 bits bajos) de cada parte del "
+                                    "save: 16563/16563 variaciones != 0 de 3 zonas 3.0.0 "
+                                    "en fila poblada de #45; informes/t_aa7e83c9/"
+                                    "evidencia/sonda03.txt y sonda08.txt",
+                               confidence="verified"),
+                     FieldSpec(10, "u8", "group",
+                               note="mismo dominio que #1097.+42 (1: 1488, 10: 361, 11: "
+                                    "200, 9: 114) e igual a +42 en 2408/2974 objetos con "
+                                    "variacion poblada (81,0 %); "
+                                    "informes/t_aa7e83c9/evidencia/sonda09.txt",
+                               confidence="inference"),
+                 ),
+                 note="64 + 4096*16 = 65.600 B; fila = variacion colocable: modelId "
+                      "(+0), partId (+4), group (+10); +2 ceros medidos; +6, +8, +11, "
+                      "+12 y +14 sin semantica demostrada; docs/SPEC-PIEZA-VARIACION.md"))
     add(_records(base.dimensions_table, 4, 256, confidence="inference",
                  note="64 + 256*4 = 1.088 B; el u32 de +0 dice 255 y no 256 (medido)"))
     add(_records(base.table43, 8, 4096, confidence="inference",
