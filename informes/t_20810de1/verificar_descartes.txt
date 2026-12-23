@@ -1,0 +1,4 @@
+b distintos en las 17 (3.0.0): 1408
+catalogo kt_hash (2043) -> b: 0
+fdata name_hash (79710) -> b: 0 ; type_ktid (25) -> b: 0
+kidsobjdb type_hash (190) -> b: 0 ; pair hash (21) -> b: 0 ; id (294939) -> b: 0 ; valores (198966) -> b: 0

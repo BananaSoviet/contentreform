@@ -1,0 +1,48 @@
+== 3.0.0: 17 tablas de pares  ids=12878..12894
+  #12878 N=1810563 size=14484512 a=0..4125659 validar=0 rebuild_igual=True sha256=d5cc101ece0f94e5
+  #12879 N=1812830 size=14502648 a=0..4903300 validar=0 rebuild_igual=True sha256=ae0d502ce3f1edb1
+  #12880 N=1874 size=15000 a=0..48133634 validar=0 rebuild_igual=True sha256=86d831aae65e7a1a
+  #12881 N=798 size=6392 a=0..1171 validar=0 rebuild_igual=True sha256=974a8ba8afea190e
+  #12882 N=1812830 size=14502648 a=0..4903304 validar=0 rebuild_igual=True sha256=9fd8addd70ea1202
+  #12883 N=1840830 size=14726648 a=0..4972296 validar=0 rebuild_igual=True sha256=25de0b596776aefb
+  #12884 N=1842622 size=14740984 a=0..4975624 validar=0 rebuild_igual=True sha256=fd993769f9c45401
+  #12885 N=1811621 size=14492976 a=0..4127891 validar=0 rebuild_igual=True sha256=d7953fd3e8e7a96d
+  #12886 N=1850091 size=14800736 a=0..4989836 validar=0 rebuild_igual=True sha256=2d0eb30639cfcd4e
+  #12887 N=1566 size=12536 a=0..1939 validar=0 rebuild_igual=True sha256=e606765addd5aa36
+  #12888 N=1814129 size=14513040 a=0..4656364 validar=0 rebuild_igual=True sha256=bb4c68abd380a684
+  #12889 N=1866447 size=14931584 a=0..5797663 validar=0 rebuild_igual=True sha256=9ef5565a45d35d40
+  #12890 N=1568 size=12552 a=0..1944 validar=0 rebuild_igual=True sha256=8786633302961a0c
+  #12891 N=1783582 size=14268664 a=0..4700836 validar=0 rebuild_igual=True sha256=e4c24e2da36fa168
+  #12892 N=1891811 size=15134496 a=0..5842934 validar=0 rebuild_igual=True sha256=5125b74934879fe6
+  #12893 N=3547 size=28384 a=0..48204661 validar=0 rebuild_igual=True sha256=3841837fe277b306
+  #12894 N=1573 size=12592 a=0..1949 validar=0 rebuild_igual=True sha256=a36d8f1d5f565166
+  total: 17/17 validar=0 y rebuild identico
+== 2.0.1a: 13 tablas de pares  ids=12283..12295
+  #12283 N=1810563 size=14484512 a=0..4125659 validar=0 rebuild_igual=True sha256=d5cc101ece0f94e5
+  #12284 N=1812830 size=14502648 a=0..4903300 validar=0 rebuild_igual=True sha256=ae0d502ce3f1edb1
+  #12285 N=1874 size=15000 a=0..48133634 validar=0 rebuild_igual=True sha256=86d831aae65e7a1a
+  #12286 N=798 size=6392 a=0..1171 validar=0 rebuild_igual=True sha256=974a8ba8afea190e
+  #12287 N=1812830 size=14502648 a=0..4903304 validar=0 rebuild_igual=True sha256=9fd8addd70ea1202
+  #12288 N=1840830 size=14726648 a=0..4972296 validar=0 rebuild_igual=True sha256=25de0b596776aefb
+  #12289 N=1842622 size=14740984 a=0..4975624 validar=0 rebuild_igual=True sha256=fd993769f9c45401
+  #12290 N=1811621 size=14492976 a=0..4127891 validar=0 rebuild_igual=True sha256=d7953fd3e8e7a96d
+  #12291 N=1850091 size=14800736 a=0..4989836 validar=0 rebuild_igual=True sha256=2d0eb30639cfcd4e
+  #12292 N=1566 size=12536 a=0..1939 validar=0 rebuild_igual=True sha256=e606765addd5aa36
+  #12293 N=1814129 size=14513040 a=0..4656364 validar=0 rebuild_igual=True sha256=bb4c68abd380a684
+  #12294 N=1866447 size=14931584 a=0..5797663 validar=0 rebuild_igual=True sha256=9ef5565a45d35d40
+  #12295 N=1568 size=12552 a=0..1944 validar=0 rebuild_igual=True sha256=8786633302961a0c
+  total: 13/13 validar=0 y rebuild identico
+== correspondencia 2.0.1a -> 3.0.0 (3.0.0[i] == 2.0.1a[i-595]):
+  #12283 -> #12878  N=1810563/1810563 size=14484512/14484512  payload_identico=True
+  #12284 -> #12879  N=1812830/1812830 size=14502648/14502648  payload_identico=True
+  #12285 -> #12880  N=1874/1874 size=15000/15000  payload_identico=True
+  #12286 -> #12881  N=798/798 size=6392/6392  payload_identico=True
+  #12287 -> #12882  N=1812830/1812830 size=14502648/14502648  payload_identico=True
+  #12288 -> #12883  N=1840830/1840830 size=14726648/14726648  payload_identico=True
+  #12289 -> #12884  N=1842622/1842622 size=14740984/14740984  payload_identico=True
+  #12290 -> #12885  N=1811621/1811621 size=14492976/14492976  payload_identico=True
+  #12291 -> #12886  N=1850091/1850091 size=14800736/14800736  payload_identico=True
+  #12292 -> #12887  N=1566/1566 size=12536/12536  payload_identico=True
+  #12293 -> #12888  N=1814129/1814129 size=14513040/14513040  payload_identico=True
+  #12294 -> #12889  N=1866447/1866447 size=14931584/14931584  payload_identico=True
+  #12295 -> #12890  N=1568/1568 size=12552/12552  payload_identico=True
