@@ -1,0 +1,6 @@
+specs known 3.0.0: 5166
+check_header ok 5165 (52830928 B)  fallan 1 (1088 B) [(46, '#46: count del header 255 != 256 declarado')]
+censo 3.0.0: ok 5134 (46631832 B)  fallan 0 []
+textpool parse_textpool+slot_ordinal+block_sha256: 2684 tablas
+records64 read_row primera y ultima fila: 2450 tablas
+techo = EditImage 314713120 + specs ok 52830928 = 367544048 B = 60.99 % de 602619398 B

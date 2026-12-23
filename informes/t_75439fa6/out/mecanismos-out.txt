@@ -1,0 +1,29 @@
+DENOMINADORES  total payload raw 602619398 B / 10507 entradas no vacias / 12897 entradas totales
+               corpus no identificado 549787382 B / 5341 entradas (CENSO §6.3: 596.596.454 / 10.479;
+               la diferencia 177.240 B / 4 entradas = #23,#537,#69,#1227 ya en registry del arbol)
+registry 3.0.0: 5166 specs  check_header ok 5165 (52830928 B)  fallan {46: 1088}
+  records ok 2463 (7205240 B)  texto ok 2702 (45625688 B)
+  campos con nombre: 32 en tablas [23, 44, 45, 69, 1097, 1227] ; verified: [(1097, 'nameIndex')] ; resto inference
+  lote_tables [44, 45, 47, 48] -> 4 ids ok (852224 B)
+  g1t contenedor: 70 ficheros 1245 texturas; ENCODABLE_BC 819 (65.78%), crudas 426 (34.22%) {'0x0a': 20, '0x0d': 123, '0x0b': 283}
+
+Load           12897 / 602619398 B  100.00% del total
+EditData/edits 5165 / 52830928 B  8.77% del total
+EditImage      70 / 314713120 B  52.22% del total
+EditMap        4 / 852224 B  0.14% del total
+Include        0 / 0 B  0.00% del total
+When/tokens    5165 / 52830928 B  8.77% del total
+ConfigSchema   2702 / 45625688 B  7.57% del total
+i18n           2702 / 45625688 B  7.57% del total
+text_ops       2702 / 45625688 B  7.57% del total
+MigrateIds     0 / 0 B  0.00% del total
+aoc            0 / 0 B  0.00% del total
+doctor/validate 5165 / 52830928 B  8.77% del total
+mod_format/huella 12897 / 602619398 B  100.00% del total
+Update         2702 / 45625688 B  7.57% del total
+
+VEREDICTO: 100%% solo como bytes opacos (Load/mod_format). Con lector y escritor verificados sobre el
+contenido: EditImage 70/314713120 B (52.22% del total; 57.24% del corpus) + celdas de registry 5165/52830928 B (8.77%)
+  union disjunta (g1t + 13 records + 18 texto) = 367544048 B = 60.99% del total
+  resto sin lector de escritura: pares 161186392 B + otro resto 70047174 B + records64 0 B + textpool 0 B
+  (mas g1s 3831492 B y g1m 9204 B solo lectura) -> sin escritura 235074262 B / 602619398 B = 39.01%

@@ -16,6 +16,23 @@ import hashlib
 import struct
 from dataclasses import dataclass, field, replace
 
+from . import censo300
+
+#: Prefijo de `source` de las 5.134 specs generadas del censo 3.0.0 (textpool +
+#: records64): `cli.cmd_info` las resume en una linea por familia y los tests
+#: las distinguen por este prefijo.
+CENSO300_SOURCE = "censo 3.0.0"
+_NOTA_TEXTPOOL = ("censo 3.0.0: 64 + 8*count + pool contiguo; idioma y destino "
+                  "[NP]; sin campos nombrados")
+_NOTA_RECORDS64 = "censo 3.0.0: 64 + count*stride; sin campos nombrados"
+_NOTA_RECORDS64_COLA = ("censo 3.0.0: 64 + count*stride + 4 B de cola a cero; "
+                        "sin campos nombrados")
+_FUENTE_TEXTPOOL = ("censo 3.0.0: textpool.es_tabla, 0 problemas de validar "
+                    "(docs/CENSO-3.0.0.md §6.3; tools/gen_censo300_specs.py)")
+_FUENTE_RECORDS64 = ("censo 3.0.0: tamano exacto 64 + count*stride (o +4 de "
+                     "cola), version@+4 (docs/CENSO-3.0.0.md §6.3; "
+                     "tools/gen_censo300_specs.py)")
+
 
 @dataclass(frozen=True)
 class FieldSpec:
@@ -187,6 +204,23 @@ def _base_tables(base) -> dict[int, TableSpec]:
                       note=("3.0.0: 4000 filas; pool en 128.070 (=128.064+6, medido)"
                             if base.name == "3.0.0" else
                             "2.0.1a: 3001 filas; pool en 96.102 (6 ceros, medido)")))
+    # Censo 3.0.0 §6.3: las 2.684 textpool y las 2.450 records64 que la
+    # auditoria t_3b6193d7 clasifico por payload, declaradas con la geometria
+    # ya medida (sin RE nueva). Van SIN campos (`fields=()`) y con
+    # `confidence="inference"`: el idioma y el destino de un textpool y la
+    # semantica de un records64 NO estan demostrados (informes/t_75439fa6).
+    # Datos generados por `tools/gen_censo300_specs.py` en `censo300.py`.
+    if base.name == "3.0.0":
+        for index, count in censo300.TEXTPOOL:
+            add(TableSpec(index=index, kind="textpool", header=64, stride=8,
+                          count=count, version=2, pool_start=64 + 8 * count,
+                          language=None, confidence="inference",
+                          source=_FUENTE_TEXTPOOL, note=_NOTA_TEXTPOOL))
+        for index, count, stride, version, tail in censo300.RECORDS64:
+            add(TableSpec(index=index, kind="records", header=64, stride=stride,
+                          count=count, version=version, confidence="inference",
+                          source=_FUENTE_RECORDS64,
+                          note=(_NOTA_RECORDS64_COLA if tail else _NOTA_RECORDS64)))
     return out
 
 #: primera/ultima id de texto valida (`r` en 4..count+3, docs/SPEC-NAMES.md §6)
@@ -265,7 +299,9 @@ def table_name(index: int, base: str | None = None) -> str:
     if spec is None:
         return "#%d (sin geometria declarada)" % index
     if spec.kind in ("text", "textpool"):
-        return "#%d textos %s" % (index, spec.language)
+        if spec.language:
+            return "#%d textos %s" % (index, spec.language)
+        return "#%d textos (idioma sin declarar)" % index
     return "#%d registros de %d B" % (index, spec.stride)
 
 

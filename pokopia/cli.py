@@ -182,10 +182,21 @@ def cmd_info(args) -> int:
         % (doc["blocks"]["compressed"], doc["blocks"]["raw"]))
     out(sys.stdout, "problemas  : %d" % doc["problems"])
     out(sys.stdout, "tablas conocidas:")
+    censo = [s for s in tables.known()
+             if s.source.startswith(tables.CENSO300_SOURCE)]
     for spec in tables.known():
+        if spec.source.startswith(tables.CENSO300_SOURCE):
+            continue
         out(sys.stdout, "  %-46s %s" % (tables.table_name(spec.index), spec.confidence))
         if spec.note:
             out(sys.stdout, "      %s" % spec.note)
+    if censo:
+        for kind, etiqueta in (("textpool", "textpool"), ("records", "records64")):
+            grupo = [s for s in censo if s.kind == kind]
+            if grupo:
+                out(sys.stdout, "  censo 3.0.0: %d %s (ids %d..%d; geometria en "
+                                "pokopia/tables/censo300.py, sin campos nombrados)"
+                    % (len(grupo), etiqueta, grupo[0].index, grupo[-1].index))
     return EXIT_OK
 
 
@@ -270,8 +281,8 @@ def cmd_row(args) -> int:
         slots, terminated = tables.parse_pool(spec, blob)
         out(sys.stdout, "#%d textos %s (textpool): count %d, pool en %d, %d filas "
                         "(terminado=%s)"
-            % (args.table, spec.language, count, spec.pool_start, len(slots),
-               terminated))
+            % (args.table, spec.language or "sin idioma declarado", count,
+               spec.pool_start, len(slots), terminated))
         if not 0 <= args.row < count:
             raise UsageError("fila de texto %d fuera de rango (0..%d)"
                              % (args.row, count - 1), code="usage")

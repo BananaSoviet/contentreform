@@ -1,0 +1,41 @@
+tmp: C:\Users\eduar\AppData\Local\Temp\censo300_mod_yfzznkvn
+valores leidos para el expect: fila0=0 fila1=0 (no se imprimen mas)
+
+=== textpool: pkp mod validate ===
+mod: sonda-textpool-censo@0.1.0  (0 ediciones de bytes, 1 de texto, 0 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+resultado: OK (0 errores, 0 avisos)
+exit=0
+
+=== textpool: pkp mod validate --json (resumen) ===
+{
+  "ok": true,
+  "errors": []
+}
+exit=0
+
+=== textpool: pkp mod doctor ===
+ok    doctor.dump                                    C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+ok    doctor.paquete.sonda-textpool-censo            C:\Users\eduar\AppData\Local\Temp\censo300_mod_yfzznkvn\textpool
+resultado: sano (0 fallo(s), 0 aviso(s))
+exit=0
+
+=== records64: pkp mod validate ===
+mod: sonda-records64-censo@0.1.0  (1 ediciones de bytes, 0 de texto, 0 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+resultado: OK (0 errores, 0 avisos)
+exit=0
+
+=== records64: pkp mod validate --json (resumen) ===
+{
+  "ok": true,
+  "errors": []
+}
+exit=0
+
+=== records64: pkp mod doctor ===
+ok    doctor.dump                                    C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+ok    doctor.paquete.sonda-records64-censo           C:\Users\eduar\AppData\Local\Temp\censo300_mod_yfzznkvn\records64
+ok    tabla.#0                                       mod 'sonda-records64-censo': tabla #0 count 201, version 0, stride 4 B, payload 872 B
+resultado: sano (0 fallo(s), 0 aviso(s))
+exit=0
