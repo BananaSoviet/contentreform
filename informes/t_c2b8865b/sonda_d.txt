@@ -1,0 +1,11 @@
+b distintos: 1408
+barrido contenedor: t=11.5s
+entradas con algun b como u32 (excluidas las 17): 1
+  #6222 raw=10097480 flag=1 cabecera=comp  ocurrencias=2  b_distintos=1  muestra=['0x7afef8f8']
+
+exefs: True
+  main                       30244222 B  b_hits=168  distintos=2 ['0x3f4f9', '0x885401c0']
+  main.npdm                      1956 B  b_hits=0  distintos=0 []
+  rtld                          10477 B  b_hits=0  distintos=0 []
+  sdk                         7327611 B  b_hits=34  distintos=1 ['0x3f4f9']
+  subsdk0                      750812 B  b_hits=0  distintos=0 []

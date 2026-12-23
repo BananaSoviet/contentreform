@@ -1,0 +1,99 @@
+interprete : python 3.11.15 | zlib 1.3.2 (compilado 1.3.2)
+declarado  : requires-python >=3.11,<3.12 | zlib 1.3.2
+cwd        : C:\Proyectos\dev\contentreform-kit
+........................................................................ [  5%]
+............................s...................................sss..... [ 10%]
+..........F............F.....F..................................s....... [ 15%]
+..................................s..................................... [ 21%]
+.......................................................s.sssssssssssssss [ 26%]
+ssssssss...........s........sss......................................... [ 31%]
+....ss.........s.....s.................s................................ [ 37%]
+........................................................................ [ 42%]
+........................................................................ [ 47%]
+........................................................................ [ 53%]
+........................................................................ [ 58%]
+.........................................................s..s........... [ 63%]
+........................................................................ [ 69%]
+..............................................s....s...ssss............. [ 74%]
+.............................ss......................................... [ 79%]
+.....................................s........................ss........ [ 85%]
+......sssss............................................................. [ 90%]
+..............................ss........................................ [ 95%]
+........................................................                 [100%]
+================================== FAILURES ===================================
+_____________ test_los_tests_que_viajan_no_contienen_las_semillas _____________
+
+    def test_los_tests_que_viajan_no_contienen_las_semillas():
+        raiz = Path(__file__).resolve().parent.parent / "tests"
+        hallazgos, _leidos = cc.escanear(raiz)
+>       assert hallazgos == []
+E       assert ["test_mixtap...58: 'restos'"] == []
+E         
+E         Left contains one more item: "test_mixtapes_ui.py:258: 'restos'"
+E         Use -v to get more diff
+
+tests\test_check_contenido_juego.py:85: AssertionError
+______________ test_arbol_por_defecto_solo_audita_lo_publicable _______________
+
+capsys = <_pytest.capture.CaptureFixture object at 0x0000023351DB8790>
+
+    def test_arbol_por_defecto_solo_audita_lo_publicable(capsys):
+        """El barrido por defecto del repo revisa lo que viaja, y lo dice.
+    
+        La omision del material interno (informes/, tools/, docs con fecha) tiene que
+        ser **contada**: un guard silencioso que deja fuera el 70 % del arbol sin
+        decirlo es peor que uno que falla.
+        """
+        codigo = check_repo.main([])
+        salida = capsys.readouterr().out
+>       assert codigo == 0, salida
+E       AssertionError: FAIL - 9 problema(s):
+E         
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_biblioteca.py:25
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_iconos.py:14
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_iconos.py:15
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_reinstalar.py:98
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_reinstalar.py:188
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_reinstalar.py:192
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:275
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:292
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:354
+E         
+E              954 fichero(s) internos fuera de alcance (no viajan en la release): informes/ 876, tools/ 57, docs/ 6, (raiz) 5, contentreform.egg-info/ 5, vendor/ 4, fixtures/ 1
+E              para auditar tambien el cuaderno de trabajo: --todo
+E         
+E       assert 1 == 0
+
+tests\test_check_repo.py:186: AssertionError
+__________________ test_el_arbol_publicable_no_tiene_avisos ___________________
+
+capsys = <_pytest.capture.CaptureFixture object at 0x00000233514AB150>
+
+    def test_el_arbol_publicable_no_tiene_avisos(capsys):
+        """Los ejemplos del repo usan `expect_sha256`: el arbol limpio no avisa."""
+        codigo = check_repo.main([])
+        salida = capsys.readouterr().out
+>       assert codigo == 0, salida
+E       AssertionError: FAIL - 9 problema(s):
+E         
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_biblioteca.py:25
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_iconos.py:14
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_iconos.py:15
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_reinstalar.py:98
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_reinstalar.py:188
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_reinstalar.py:192
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:275
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:292
+E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:354
+E         
+E              954 fichero(s) internos fuera de alcance (no viajan en la release): informes/ 876, tools/ 57, docs/ 6, (raiz) 5, contentreform.egg-info/ 5, vendor/ 4, fixtures/ 1
+E              para auditar tambien el cuaderno de trabajo: --todo
+E         
+E       assert 1 == 0
+
+tests\test_check_repo.py:267: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_check_contenido_juego.py::test_los_tests_que_viajan_no_contienen_las_semillas
+FAILED tests/test_check_repo.py::test_arbol_por_defecto_solo_audita_lo_publicable
+FAILED tests/test_check_repo.py::test_el_arbol_publicable_no_tiene_avisos - A...
+3 failed, 1290 passed, 59 skipped in 271.10s (0:04:31)

@@ -1,0 +1,30 @@
+b distintos de las 17: 1408
+textpool detectadas en 3.0.0: 2693  b distintos en su columna b: 87
+  b de textpool mas frecuentes: [(0, 396760), (1, 220276), (10, 25228), (11, 23130), (9, 12024), (256, 7865), (8, 2313), (2816, 1917)]
+  interseccion con los 1408 b: 0 []
+  rango de b de textpool: min=0 max=2964
+
+bateria b=f(a) sobre #12881:
+   lineal       2/798
+   crc32(le4)   0/798
+   crc32(str)   0/798
+   fmix32(a)    0/798
+   fnv1a(le4)   0/798
+   fnv1a(str)   0/798
+
+bateria b=f(a) sobre #12880:
+   crc32(le4)   0/1874
+   crc32(str)   0/1874
+   fmix32(a)    0/1874
+   fnv1a(le4)   0/1874
+   fnv1a(str)   0/1874
+
+bateria b=f(a) sobre #12878:
+   lineal       2/1810563
+   crc32(le4)   0/1810563
+   crc32(str)   0/1810563
+   fmix32(a)    0/1810563
+   fnv1a(le4)   0/1810563
+   fnv1a(str)   0/1810563
+
+entradas (fuera de las 17) con un id 12878..12894 como u32: [(521, 22184, 1), (568, 19800, 9), (1717, 30072, 2), (2078, 82344, 1), (2079, 94712, 1), (2087, 81616, 1), (2091, 81224, 1), (2100, 82184, 1), (2114, 80600, 1), (2136, 82432, 1), (2149, 79928, 1), (2150, 82416, 1), (2162, 91568, 1), (2164, 98208, 4), (2165, 96264, 1), (2166, 85360, 1), (2175, 88544, 1), (2193, 83328, 1), (2196, 106328, 2), (2199, 92928, 1)] total 173

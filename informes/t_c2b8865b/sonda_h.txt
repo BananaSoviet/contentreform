@@ -1,0 +1,38 @@
+==== forma A
+  #12878 vs #12885: N=1810563/1811621 prefijo_igual=1044762  claves_comunes=1788936  b_iguales=1097616  b_distintos=691320  solo1=21627 solo2=22685
+  #12878 vs #12888: N=1810563/1814129 prefijo_igual=20  claves_comunes=1274612  b_iguales=680875  b_distintos=593737  solo1=535951 solo2=539517
+  #12878 vs #12891: N=1810563/1783582 prefijo_igual=20  claves_comunes=615531  b_iguales=34071  b_distintos=581460  solo1=1195032 solo2=1168051
+  #12885 vs #12888: N=1811621/1814129 prefijo_igual=20  claves_comunes=1278048  b_iguales=37571  b_distintos=1240477  solo1=533573 solo2=536081
+  #12885 vs #12891: N=1811621/1783582 prefijo_igual=20  claves_comunes=613236  b_iguales=100800  b_distintos=512436  solo1=1198385 solo2=1170346
+  #12888 vs #12891: N=1814129/1783582 prefijo_igual=78757  claves_comunes=732772  b_iguales=106225  b_distintos=626547  solo1=1081357 solo2=1050810
+==== forma B
+  #12879 vs #12882: N=1812830/1812830 prefijo_igual=263548  claves_comunes=1102248  b_iguales=412024  b_distintos=690224  solo1=710582 solo2=710582
+  #12879 vs #12883: N=1812830/1840830 prefijo_igual=263548  claves_comunes=1303455  b_iguales=395298  b_distintos=908157  solo1=509375 solo2=537375
+  #12879 vs #12884: N=1812830/1842622 prefijo_igual=263548  claves_comunes=1272919  b_iguales=335448  b_distintos=937471  solo1=539911 solo2=569703
+  #12879 vs #12886: N=1812830/1850091 prefijo_igual=263548  claves_comunes=1618738  b_iguales=1381896  b_distintos=236842  solo1=194092 solo2=231353
+  #12879 vs #12889: N=1812830/1866447 prefijo_igual=263548  claves_comunes=900885  b_iguales=264087  b_distintos=636798  solo1=911945 solo2=965562
+  #12879 vs #12892: N=1812830/1891811 prefijo_igual=49365  claves_comunes=658457  b_iguales=97705  b_distintos=560752  solo1=1154373 solo2=1233354
+  #12882 vs #12883: N=1812830/1840830 prefijo_igual=300459  claves_comunes=945145  b_iguales=323470  b_distintos=621675  solo1=867685 solo2=895685
+  #12882 vs #12884: N=1812830/1842622 prefijo_igual=300459  claves_comunes=1213437  b_iguales=317009  b_distintos=896428  solo1=599393 solo2=629185
+  #12882 vs #12886: N=1812830/1850091 prefijo_igual=300459  claves_comunes=1068805  b_iguales=396268  b_distintos=672537  solo1=744025 solo2=781286
+  #12882 vs #12889: N=1812830/1866447 prefijo_igual=300459  claves_comunes=916298  b_iguales=301466  b_distintos=614832  solo1=896532 solo2=950149
+  #12882 vs #12892: N=1812830/1891811 prefijo_igual=49365  claves_comunes=927750  b_iguales=97698  b_distintos=830052  solo1=885080 solo2=964061
+  #12883 vs #12884: N=1840830/1842622 prefijo_igual=300459  claves_comunes=1041467  b_iguales=307944  b_distintos=733523  solo1=799363 solo2=801155
+  #12883 vs #12886: N=1840830/1850091 prefijo_igual=300459  claves_comunes=1346290  b_iguales=491619  b_distintos=854671  solo1=494540 solo2=503801
+  #12883 vs #12889: N=1840830/1866447 prefijo_igual=300459  claves_comunes=959428  b_iguales=316594  b_distintos=642834  solo1=881402 solo2=907019
+  #12883 vs #12892: N=1840830/1891811 prefijo_igual=49365  claves_comunes=605346  b_iguales=97729  b_distintos=507617  solo1=1235484 solo2=1286465
+  #12884 vs #12886: N=1842622/1850091 prefijo_igual=315080  claves_comunes=1260410  b_iguales=384028  b_distintos=876382  solo1=582212 solo2=589681
+  #12884 vs #12889: N=1842622/1866447 prefijo_igual=300459  claves_comunes=933465  b_iguales=313048  b_distintos=620417  solo1=909157 solo2=932982
+  #12884 vs #12892: N=1842622/1891811 prefijo_igual=49365  claves_comunes=845944  b_iguales=97791  b_distintos=748153  solo1=996678 solo2=1045867
+  #12886 vs #12889: N=1850091/1866447 prefijo_igual=300459  claves_comunes=938548  b_iguales=301670  b_distintos=636878  solo1=911543 solo2=927899
+  #12886 vs #12892: N=1850091/1891811 prefijo_igual=49365  claves_comunes=664176  b_iguales=97775  b_distintos=566401  solo1=1185915 solo2=1227635
+  #12889 vs #12892: N=1866447/1891811 prefijo_igual=49365  claves_comunes=833445  b_iguales=99390  b_distintos=734055  solo1=1033002 solo2=1058366
+==== forma C
+  #12881 vs #12887: N=798/1566 prefijo_igual=264  claves_comunes=798  b_iguales=520  b_distintos=278  solo1=0 solo2=768
+  #12881 vs #12890: N=798/1568 prefijo_igual=264  claves_comunes=798  b_iguales=520  b_distintos=278  solo1=0 solo2=770
+  #12881 vs #12894: N=798/1573 prefijo_igual=264  claves_comunes=798  b_iguales=520  b_distintos=278  solo1=0 solo2=775
+  #12887 vs #12890: N=1566/1568 prefijo_igual=1566  claves_comunes=1566  b_iguales=1566  b_distintos=0  solo1=0 solo2=2
+  #12887 vs #12894: N=1566/1573 prefijo_igual=1566  claves_comunes=1566  b_iguales=1566  b_distintos=0  solo1=0 solo2=7
+  #12890 vs #12894: N=1568/1573 prefijo_igual=1566  claves_comunes=1568  b_iguales=1566  b_distintos=2  solo1=0 solo2=5
+==== forma D
+  #12880 vs #12893: N=1874/3547 prefijo_igual=196  claves_comunes=397  b_iguales=376  b_distintos=21  solo1=1477 solo2=3150

@@ -1,0 +1,4 @@
+b distintos: 1408
+save: C:\Users\eduar\AppData\Roaming\eden\nand\user\save\0000000000000000\F10E468CB820AC187BC31F0843C1398B\0400A3A01EE4C000 True
+  G00\SCSHDAT.BIN (4965776 B): 1 hits, 1 b distintos: ['0xafe14466']
+save total: 21410163

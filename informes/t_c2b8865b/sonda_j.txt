@@ -1,0 +1,49 @@
+b distintos: 1408
+yml lineas: 44475 tamano: 997995
+hashes en el yml: 8308 distintos: 4957
+interseccion con b: 0 []
+LocalName: 8307 distintos: 4849
+FullName: 1374 distintos: 1374
+kt_hash(nombres yml) -> b: 0 []
+
+--- ejemplo Properties ---
+Properties:
+  - ArrayLength: 1
+    Type: UInt32
+    Name:
+      LocalName: FramePerSecond
+      Hash: 0xBA590864
+- Name:
+    LocalName: Parallel
+    FullName: TypeInfo::Object::Param::Parallel
+    Hash: 0xEDDA84F3
+  Parents:
+  - *o7
+  Properties:
+  - ArrayLength: 1
+    Type: UInt32
+    Name:
+      LocalName: ParallelUnitNum
+      Hash: 0xD787B5A5
+  - ArrayLength: 1
+    Type: Int32
+    Name:
+      LocalName: ParallelType
+      Hash: 0x9749A0C1
+- &o8
+  Name:
+    LocalName: Map
+    FullName: TypeInfo::Object::Map
+    Hash: 0xDCA937CB
+  Parents:
+  - *o3
+  Properties: []
+- &o60
+  Name:
+    LocalName: 2D
+    FullName: TypeInfo::Object::Map::2D
+    Hash: 0x13696D79
+  Parents:
+  - *o8
+  Properties:
+

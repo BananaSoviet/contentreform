@@ -1,0 +1,13 @@
+b distintos: 1408
+fdata: 31
+  kids 500 u32 26319042 t=4.4s
+  kids 1000 u32 26449192 t=4.5s
+  kids 1500 u32 26555481 t=4.6s
+  kids 2000 u32 26654518 t=4.7s
+  kids 2500 u32 26752529 t=4.8s
+  kids 3000 u32 46448656 t=7.4s
+  kids 3500 u32 52927807 t=8.0s
+  kids 4000 u32 53031918 t=8.1s
+  kids 4500 u32 53245344 t=8.2s
+kidsobjdb entradas: 4894 u32 totales: 53648150 t=8.3s
+kidsobjdb con algun b como u32: 0

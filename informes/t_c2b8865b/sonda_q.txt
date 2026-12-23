@@ -1,0 +1,22 @@
+forma A: b_dist=459
+forma B: b_dist=882
+forma C: b_dist=40
+forma D: b_dist=27
+  interseccion A & B: 0
+  interseccion A & C: 0
+  interseccion A & D: 0
+  interseccion B & C: 0
+  interseccion B & D: 0
+  interseccion C & D: 0
+header C (12 primeros b): ['0x20c4100d', '0x9824183d', '0x76138099', '0x61c6bfb6', '0x5dc9bfd2', '0x9d5584d2', '0x41706422', '0x6e811a82', '0xffa6c8f4', '0xffa6c8f4', '0xffa6c8f4', '0xffa6c8f4']
+  firma C en #12878: None
+  firma C en #12885: None
+  firma C en #12888: None
+  firma C en #12891: None
+  firma C en #12879: None
+  firma C en #12882: None
+  firma C en #12883: None
+  firma C en #12884: None
+  firma C en #12886: None
+  firma C en #12889: None
+  firma C en #12892: None

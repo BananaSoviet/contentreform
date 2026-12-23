@@ -1,0 +1,9 @@
+b distintos: 1408
+pkp.exe tam=247734784 u32=61933696 hits=53 t=14.1s
+   b=0x85451fef x49 en offsets ['0xbd864', '0x3c7590', '0x4abb30', '0x61a054']
+   b=0x5860918d x1 en offsets ['0x5e610c0']
+   b=0xfedfcccc x1 en offsets ['0x91732e8']
+   b=0x9e9c850f x1 en offsets ['0x93a3d64']
+   b=0x0003f4f9 x1 en offsets ['0xcf91998']
+pkp_rt.dll tam=17077760 u32=4269440 hits=0 t=0.5s
+pkp_rt201.dll tam=17069056 u32=4267264 hits=0 t=0.5s

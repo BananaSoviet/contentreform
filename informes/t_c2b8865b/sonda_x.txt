@@ -1,0 +1,47 @@
+== #12878 N=1810563 a_max=4125659 densidad=0.4389
+   bloque 160   nb=25785  ocupacion top (veces, ocupacion): [(8222, 80), (7455, 100), (3140, 0), (1062, 5), (726, 16), (470, 160)]
+   bloque 320   nb=12892  ocupacion top (veces, ocupacion): [(4108, 160), (3202, 200), (1547, 0), (702, 21), (214, 320), (187, 163)]
+   bloque 512   nb=8057   ocupacion top (veces, ocupacion): [(2557, 256), (1612, 320), (956, 0), (315, 283), (314, 282), (287, 26)]
+   bloque 1024  nb=4028   ocupacion top (veces, ocupacion): [(1276, 512), (467, 0), (421, 602), (417, 603), (281, 640), (132, 63)]
+   bloque 4096  nb=1007   ocupacion top (veces, ocupacion): [(315, 2048), (108, 2448), (108, 2447), (106, 0), (84, 231), (64, 2485)]
+   autocorr top: [('0.9461', 8), ('0.9417', 16), ('0.9404', 24), ('0.9380', 32), ('0.9344', 40), ('0.9340', 56), ('0.9294', 48), ('0.9258', 80)]
+      p=373   ventana=4000000  iguales=0.5071
+      p=234   ventana=4000000  iguales=0.7573
+      p=160   ventana=4000000  iguales=0.9123
+      p=80    ventana=4000000  iguales=0.9329
+      p=1600  ventana=4000000  iguales=0.6841
+== #12879 N=1812830 a_max=4903300 densidad=0.3697
+   bloque 160   nb=30645  ocupacion top (veces, ocupacion): [(7549, 100), (3745, 0), (1081, 1), (1062, 5), (821, 2), (802, 40)]
+   bloque 320   nb=15322  ocupacion top (veces, ocupacion): [(3248, 200), (1716, 0), (703, 21), (651, 14), (409, 80), (317, 15)]
+   bloque 512   nb=9576   ocupacion top (veces, ocupacion): [(1629, 320), (1067, 0), (927, 16), (328, 274), (309, 282), (308, 283)]
+   bloque 1024  nb=4788   ocupacion top (veces, ocupacion): [(529, 0), (431, 32), (421, 602), (411, 603), (287, 640), (132, 63)]
+   bloque 4096  nb=1197   ocupacion top (veces, ocupacion): [(127, 0), (108, 2447), (106, 2448), (80, 231), (63, 2485), (60, 128)]
+   autocorr top: [('0.8121', 40), ('0.7876', 112), ('0.7867', 32), ('0.7831', 80), ('0.7813', 72), ('0.7767', 296), ('0.7725', 184), ('0.7653', 8)]
+      p=373   ventana=4000000  iguales=0.7359
+      p=234   ventana=4000000  iguales=0.6694
+      p=160   ventana=4000000  iguales=0.8247
+      p=80    ventana=4000000  iguales=0.8551
+      p=1600  ventana=4000000  iguales=0.6127
+== #12880 N=1874 a_max=48133634 densidad=0.0000
+   bloque 160   nb=300835 ocupacion top (veces, ocupacion): [(300798, 0), (12, 55), (10, 54), (4, 58), (4, 40), (2, 57)]
+   bloque 320   nb=150417 ocupacion top (veces, ocupacion): [(150398, 0), (8, 109), (2, 113), (2, 111), (2, 80), (1, 115)]
+   bloque 512   nb=94011  ocupacion top (veces, ocupacion): [(93999, 0), (6, 179), (1, 174), (1, 173), (1, 171), (1, 151)]
+   bloque 1024  nb=47005  ocupacion top (veces, ocupacion): [(46998, 0), (2, 358), (1, 353), (1, 352), (1, 279), (1, 171)]
+   bloque 4096  nb=11751  ocupacion top (veces, ocupacion): [(11748, 0), (1, 1342), (1, 529), (1, 2)]
+   autocorr top: [('0.9851', 52), ('0.9717', 104), ('0.9584', 156), ('0.9450', 208), ('0.9317', 260), ('0.9184', 312), ('0.9050', 364), ('0.8943', 26)]
+      p=373   ventana=4000000  iguales=0.9993
+      p=234   ventana=4000000  iguales=0.9999
+      p=160   ventana=4000000  iguales=0.9995
+      p=80    ventana=4000000  iguales=0.9996
+      p=1600  ventana=4000000  iguales=0.9994
+== #12881 N=798 a_max=1171 densidad=0.6809
+   bloque 160   nb=7      ocupacion top (veces, ocupacion): [(4, 160), (1, 107), (1, 48), (1, 1)]
+   bloque 320   nb=3      ocupacion top (veces, ocupacion): [(1, 320), (1, 267), (1, 208)]
+   bloque 512   nb=2      ocupacion top (veces, ocupacion): [(1, 459), (1, 336)]
+   bloque 1024  nb=1      ocupacion top (veces, ocupacion): [(1, 795)]
+   bloque 4096  nb=0      ocupacion top (veces, ocupacion): []
+   autocorr top: [('0.9850', 2), ('0.9825', 4), ('0.9799', 6), ('0.9774', 10), ('0.9774', 8), ('0.9749', 12), ('0.9737', 1), ('0.9724', 11)]
+      p=373   ventana=799      iguales=0.5319
+      p=234   ventana=938      iguales=0.6908
+      p=160   ventana=1012     iguales=0.7866
+      p=80    ventana=1092     iguales=0.8755

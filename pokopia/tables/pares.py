@@ -23,6 +23,16 @@ y hay islas periodicas exactas, pero la distribucion de `b` por `a` no cuadra
 con ninguna tabla del kit. Este modulo es SOLO LECTOR de geometria: no adivina
 semantica ni escribe en el dump.
 
+Segunda pasada de descartes (23-dic-2026, `informes/t_c2b8865b/`): `b` no es
+constante en el binario nativo (los aciertos en `pkp.exe`/`exefs` caen en
+bytes de instrucciones x86-64, p. ej. `41 c1 ef 1f` = `shr r15d, 31`), no es la
+columna de flags de las textpool (87 valores en 0..2964, interseccion 0), no es
+`crc32`/`fnv1a`/`fmix32` de `a` ni `K*a + C`, y `kt_hash` se verifico contra los
+8.308 pares nombre->hash de `kidstypeinfodb.yml` (LocalName 1.758/2.000,
+FullName 241/242). El conjunto de `a` es periodico a escala 8/52/160 y en
+bloques de 160 posiciones hay 8.222 con 80 ocupadas y 7.455 con 100; encaja
+con un indice de celdas en rejilla fija, sin demostrar. Sigue [NP].
+
 Solo stdlib. Nada de lo que hay aqui escribe en disco.
 """
 
