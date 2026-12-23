@@ -21,7 +21,7 @@
 ## Ficheros y pruebas
 - `tools/gen_censo300_specs.py` (emite `IDIOMAS`, `BLOQUES_IDIOMA`, `idioma()`; `--check` idempotente), `pokopia/tables/censo300.py`, `pokopia/tables/registry.py`, `pokopia/mod/load.py`, `tests/test_censo300_specs.py`, `informes/t_a7defe12/*`.
 - Target: `run-tests.py -q tests/test_censo300_specs.py tests/test_paridad_m_load.py tests/test_mod_m4_text.py tests/test_mod_lote_c_config_i18n.py` → **45 passed, 1 skipped in 6.36s**.
-- Suite completa: **5 failed, 1210 passed, 136 skipped in 117.94s**. Los 4 fallos previos de la tarjeta anterior (`check_contenido_juego` semillas, 2 `check_repo` por rutas mixtapes ajenas, `paridad_k_editarea` BC6H sin imagecodecs) más `test_modelos_g1m`, que aislado pasa (22 passed, 1 skipped). Sin relación con estos cambios.
+- Suite completa (dos pasadas con el árbol ajeno cambiando a la vez): **5 failed, 1210 passed, 136 skipped** y **6 failed, 1220 passed, 136 skipped**. Persisten los 4 fallos previos (`check_contenido_juego` semillas, 2 `check_repo` por rutas mixtapes ajenas, `paridad_k_editarea` BC6H sin imagecodecs); los extras fueron `test_modelos_g1m` (aislado: 22 passed, 1 skipped) y `test_pool8ptr`/`test_pool9ptr` (aislados: 4 passed), según la pasada. Ninguno toca las tablas del censo.
 - Se estacionan solo los hunks de esta tarjeta; no se revierte nada ajeno.
 
 ## Salida literal
