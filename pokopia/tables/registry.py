@@ -22,8 +22,12 @@ from . import censo300
 #: records64): `cli.cmd_info` las resume en una linea por familia y los tests
 #: las distinguen por este prefijo.
 CENSO300_SOURCE = "censo 3.0.0"
-_NOTA_TEXTPOOL = ("censo 3.0.0: 64 + 8*count + pool contiguo; idioma y destino "
-                  "[NP]; sin campos nombrados")
+_NOTA_TEXTPOOL = ("censo 3.0.0: 64 + 8*count + pool contiguo; idioma [NP] "
+                  "(bloque sin evidencia de guion); destino [NP]; sin campos "
+                  "nombrados")
+_NOTA_TEXTPOOL_IDIOMA = ("censo 3.0.0: 64 + 8*count + pool contiguo; idioma "
+                         "del bloque de 9 alineado (informes/t_a7defe12); "
+                         "destino [NP]; sin campos nombrados")
 _NOTA_RECORDS64 = "censo 3.0.0: 64 + count*stride; sin campos nombrados"
 _NOTA_RECORDS64_COLA = ("censo 3.0.0: 64 + count*stride + 4 B de cola a cero; "
                         "sin campos nombrados")
@@ -207,15 +211,20 @@ def _base_tables(base) -> dict[int, TableSpec]:
     # Censo 3.0.0 §6.3: las 2.684 textpool y las 2.450 records64 que la
     # auditoria t_3b6193d7 clasifico por payload, declaradas con la geometria
     # ya medida (sin RE nueva). Van SIN campos (`fields=()`) y con
-    # `confidence="inference"`: el idioma y el destino de un textpool y la
-    # semantica de un records64 NO estan demostrados (informes/t_75439fa6).
+    # `confidence="inference"`: la semantica de un records64 NO esta demostrada
+    # y el destino de un textpool sigue [NP] (informes/t_75439fa6). El idioma
+    # de un textpool se declara solo en los bloques alineados de 9 con
+    # evidencia de guion (283 de 298; informes/t_a7defe12).
     # Datos generados por `tools/gen_censo300_specs.py` en `censo300.py`.
     if base.name == "3.0.0":
         for index, count in censo300.TEXTPOOL:
+            lang = censo300.idioma(index)
             add(TableSpec(index=index, kind="textpool", header=64, stride=8,
                           count=count, version=2, pool_start=64 + 8 * count,
-                          language=None, confidence="inference",
-                          source=_FUENTE_TEXTPOOL, note=_NOTA_TEXTPOOL))
+                          language=lang, confidence="inference",
+                          source=_FUENTE_TEXTPOOL,
+                          note=(_NOTA_TEXTPOOL_IDIOMA if lang
+                                else _NOTA_TEXTPOOL)))
         for index, count, stride, version, tail in censo300.RECORDS64:
             add(TableSpec(index=index, kind="records", header=64, stride=stride,
                           count=count, version=version, confidence="inference",

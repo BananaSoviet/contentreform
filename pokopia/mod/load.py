@@ -197,19 +197,44 @@ def validar_loads(loads: list[Load], rep, nombres: set[str]) -> None:
 
 
 def _familia(indice: int) -> tuple[tuple[int, object], ...]:
-    """Corrida contigua de tablas de texto de la misma geometría verificada."""
+    """Corrida contigua de tablas de texto de la misma geometría verificada.
+
+    Si la tabla declara idioma y las nueve tablas del bloque ordenado de
+    NAMES_LANGS comparten geometría (nombres, descripciones y los bloques de
+    9 del censo 3.0.0 con idioma declarado), la familia es ese bloque de 9 y
+    no la corrida entera: dos bloques seguidos con el mismo `count` comparten
+    `pool_start` y no son variantes del mismo texto.
+    """
     spec = tables.get(indice)
-    if spec is None or spec.kind != "text":
+    if spec is None or spec.kind not in ("text", "textpool"):
         return ()
+
     def mismo(other) -> bool:
         return (other is not None and other.kind == spec.kind
                 and other.pool_start == spec.pool_start
                 and other.count == spec.count and other.version == spec.version)
+
+    idioma = _lenguaje(spec)
+    if idioma in tables.NAMES_LANGS:
+        inicio = indice - tables.NAMES_LANGS.index(idioma)
+        bloque = []
+        for k, codigo in enumerate(tables.NAMES_LANGS):
+            otro = tables.get(inicio + k)
+            if not mismo(otro) or _lenguaje(otro) != codigo:
+                break
+            bloque.append((inicio + k, otro))
+        if len(bloque) == len(tables.NAMES_LANGS):
+            return tuple(bloque)
+    # Sin bloque ordenado demostrado: corrida contigua, sin mezclar tablas con
+    # idioma declarado y tablas sin idioma (un bloque sin evidencia no hereda
+    # los códigos del vecino).
     lo = indice
-    while tables.get(lo - 1) and mismo(tables.get(lo - 1)):
+    while (tables.get(lo - 1) and mismo(tables.get(lo - 1))
+           and _lenguaje(tables.get(lo - 1)) == idioma):
         lo -= 1
     hi = indice
-    while tables.get(hi + 1) and mismo(tables.get(hi + 1)):
+    while (tables.get(hi + 1) and mismo(tables.get(hi + 1))
+           and _lenguaje(tables.get(hi + 1)) == idioma):
         hi += 1
     return tuple((i, tables.get(i)) for i in range(lo, hi + 1)
                  if tables.get(i) is not None)
@@ -250,7 +275,7 @@ def expansiones_locale(load: Load) -> tuple[tuple[int, str], ...]:
     elegido = next(i for i, spec in familia
                    if _lenguaje(spec).casefold() == locale.casefold())
     propia = tables.get(load.target)
-    if propia is not None and getattr(propia, "kind", "") == "text" \
+    if propia is not None and getattr(propia, "kind", "") in ("text", "textpool") \
             and _lenguaje(propia) \
             and _lenguaje(propia).casefold() != locale.casefold():
         raise ModError("Target=#%d está en %s, no en %r: TargetLocale no puede "

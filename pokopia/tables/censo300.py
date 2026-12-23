@@ -7,9 +7,11 @@ ni un texto del juego ni nombre de campo.
 
   textpool   `count` filas de 8 B (u32 a, u32 b) y pool contiguo; version 2;
              64 B de cabecera; pool en 64 + 8*count. Los campos NO se nombran:
-             el idioma y el destino de cada tabla son [NP] (ver
-             `informes/t_75439fa6/INFORME.md`). Geometria validada con
-             `textpool.validar` (0 problemas en las 2.684).
+             el destino de cada tabla es [NP] (`informes/t_75439fa6`). El
+             idioma se declara solo en los bloques alineados de 9 cuya firma
+             de guion coincide con la del bloque declarado `#4905`–`#4913`
+             (`BLOQUES_IDIOMA`, 283 de 298; `informes/t_a7defe12`).
+             Geometria validada con `textpool.validar` (0 problemas).
   records64  cabecera de 64 B (bytes 8..64 a cero), `count`@+0, `version`@+4
              en {0,2,3}, `count` filas de `stride` B y, en algunas, 4 B de
              cola a cero (`tail` = 4). Los campos NO se nombran: no hay
@@ -677,6 +679,33 @@ _RECORDS64 = """
 5916:14:32:0:0 5924:7:32:0:0
 """
 
+_BLOQUES_IDIOMA = """
+2070 2079 2088 2097 2106 2115 2124 2133 2142 2151 2160 2169
+2178 2187 2196 2205 2214 2223 2232 2241 2268 2277 2286 2295
+2304 2313 2322 2331 2340 2349 2385 2394 2403 2412 2421 2430
+2439 2448 2457 2466 2493 2502 2511 2529 2538 2556 2565 2574
+2583 2592 2601 2610 2619 2628 2646 2655 2664 2673 2682 2691
+2727 2736 2745 2754 2763 2772 2781 2799 2826 2835 2844 2853
+2862 2871 2880 2889 2898 2907 2916 2925 2934 2943 2952 2961
+2970 2979 2988 3006 3015 3024 3033 3051 3060 3069 3078 3087
+3096 3105 3114 3123 3132 3141 3150 3159 3168 3177 3186 3195
+3204 3213 3222 3231 3240 3249 3258 3276 3285 3294 3303 3312
+3321 3330 3339 3348 3357 3456 3474 3483 3492 3501 3519 3528
+3537 3582 3627 3726 3735 3744 3753 3762 3771 3780 3789 3798
+3807 3816 3825 3834 3843 3852 3861 3870 3879 3888 3897 3996
+4005 4014 4023 4032 4041 4050 4059 4068 4077 4086 4095 4104
+4113 4122 4347 4356 4365 4392 4401 4410 4419 4428 4437 4446
+4455 4464 4473 4482 4491 4500 4509 4518 4527 4536 4545 4554
+4563 4581 4590 4599 4608 4617 4626 4635 4644 4653 4662 4671
+4680 4689 4698 4707 4716 4725 4734 4743 4770 4788 4806 4815
+4824 4842 4851 4860 4869 4878 4887 4896 4923 4941 4950 4968
+4977 4986 4995 5004 5013 5022 5031 5040 5049 5058 5067 5076
+5085 5103 5112 5121 5130 5139 5148 5157 5166 5175 5193 5211
+5220 5229 5238 5247 5265 5274 5283 5292 5301 5310 5319 5328
+5337 5346 5355 5364 5373 5382 5391 5400 5409 5418 5427 5436
+5445 5454 5463 5472 5481 5490 5499
+"""
+
 TEXTPOOL: tuple[tuple[int, int], ...] = tuple(
     (int(a), int(b)) for a, b in (t.split(":") for t in _TEXTPOOL.split())
 )
@@ -685,6 +714,22 @@ RECORDS64: tuple[tuple[int, int, int, int, int], ...] = tuple(
     tuple(int(x) for x in t.split(":")) for t in _RECORDS64.split()
 )
 
+#: Orden de idiomas de los bloques alineados de 9 (igual que `registry.NAMES_LANGS`).
+IDIOMAS: tuple[str, ...] = ("jp", "en", "fr", "it", "de", "es", "zh-TW", "kr", "zh-CN")
+
+#: Primer indice de cada bloque de 9 con idioma declarado (283 de 298).
+BLOQUES_IDIOMA: tuple[int, ...] = tuple(
+    int(x) for x in _BLOQUES_IDIOMA.split()
+)
+
+_LANG_POR_ID = {inicio + k: lang for inicio in BLOQUES_IDIOMA
+                for k, lang in enumerate(IDIOMAS)}
+
+
+def idioma(index: int) -> str | None:
+    """Idioma del textpool `index` si su bloque de 9 tiene evidencia; si no None."""
+    return _LANG_POR_ID.get(index)
+
 
 def generado() -> dict[str, int]:
     """Cifras de control del propio modulo (para tests y para el informe)."""
@@ -692,4 +737,5 @@ def generado() -> dict[str, int]:
         "textpool": len(TEXTPOOL),
         "records64": len(RECORDS64),
         "records64_tail": sum(1 for *_, tail in RECORDS64 if tail),
+        "bloques_idioma": len(BLOQUES_IDIOMA),
     }

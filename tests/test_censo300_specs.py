@@ -1,9 +1,12 @@
 # -*- coding: utf-8 -*-
 """Specs del censo 3.0.0 en `registry`: 2.684 textpool + 2.450 records64.
 
-Cubre (t_75439fa6):
+Cubre (t_75439fa6 y t_a7defe12):
 - las cifras y la geometria declarada de las 5.134 specs generadas, que van
-  sin campos y con `confidence="inference"` (idioma y destino [NP]);
+  sin campos y con `confidence="inference"` (destino [NP]);
+- el idioma de los textpool del censo: declarado en los 283 bloques alineados
+  de 9 con evidencia de guion (2.547 tablas) y None en los 15 bloques sin
+  evidencia + los 2 sueltos (137 tablas);
 - lectura por id de un textpool del censo (check_header, parse_textpool,
   slot_ordinal, block_sha256, textpool.validar);
 - `read_row` de un records64 con cola y sin cola, y rechazo de version;
@@ -29,6 +32,9 @@ from tests import helpers
 
 #: textpool del censo mas pequeno (5 filas) y un records64 con/sin cola.
 TP_ID, TP_COUNT = min(censo300.TEXTPOOL, key=lambda ic: ic[1])
+#: Primer textpool del censo sin idioma declarado (bloque sin evidencia).
+TP_SIN_IDIOMA = next(i for i, _ in censo300.TEXTPOOL
+                     if censo300.idioma(i) is None)
 REC_COLA = next(tuple(r) for r in censo300.RECORDS64 if r[4] == 4 and r[1] >= 3)
 REC_SIN = next(tuple(r) for r in censo300.RECORDS64 if r[4] == 0 and r[1] >= 3)
 
@@ -100,7 +106,7 @@ def test_censo300_geometria_y_sin_campos(base_300):
         if s.kind == "textpool":
             assert s.stride == 8 and s.version == 2
             assert s.pool_start == 64 + 8 * s.count
-            assert s.language is None
+            assert s.language is None or s.language in tables.NAMES_LANGS
         else:
             assert s.kind == "records"
             assert 1 <= s.stride <= 256 and 1 <= s.count <= 20000
@@ -108,7 +114,8 @@ def test_censo300_geometria_y_sin_campos(base_300):
     # las 659 ambiguas (count en {1,2,4}) quedan con la forma medida: la cola
     # solo se declara si los 4 B finales son cero -> nunca stride+1 > 256
     assert censo300.generado() == {"textpool": 2684, "records64": 2450,
-                                   "records64_tail": 1059}
+                                   "records64_tail": 1059,
+                                   "bloques_idioma": 283}
 
 
 def test_censo300_no_pisa_las_specs_escritas_a_mano(base_300):
@@ -246,4 +253,85 @@ def test_censo300_el_registro_la_declara_en_known(base_300):
     """Lo que consultan `doctor`/`validate`/`when`/`config_i18n`: el mapa."""
     assert tables.TABLES.get(TP_ID) is tables.get(TP_ID)
     assert registry.get(REC_COLA[0]).kind == "records"
-    assert "idioma sin declarar" in tables.table_name(TP_ID)
+    assert tables.table_name(TP_ID) == "#%d textos %s" % (
+        TP_ID, censo300.idioma(TP_ID))
+    assert "idioma sin declarar" in tables.table_name(TP_SIN_IDIOMA)
+
+
+# --------------------------------------------------------------------------
+# Idioma de los textpool: bloque alineado de 9 (t_a7defe12)
+# --------------------------------------------------------------------------
+
+#: Bloques de 9 sin evidencia de guion (15): 8 con texto identico en las 9
+#: posiciones, 5 solo ASCII sin marcas de idioma y 2 de texto minimo.
+BLOQUES_SIN_IDIOMA = (
+    2358, 2475, 2484, 3591, 4131, 4176, 4374, 4752, 4761, 4833, 4932, 4959,
+    5094, 5184, 5202,
+)
+SUELTOS_SIN_IDIOMA = (1625, 1722)
+
+
+def test_censo300_idioma_de_los_bloques_de_9(base_300):
+    assert censo300.IDIOMAS == tables.NAMES_LANGS
+    assert len(censo300.BLOQUES_IDIOMA) == 283
+    assert all(inicio % 9 == 0 for inicio in censo300.BLOQUES_IDIOMA)
+    # Bloque 2070-#2078 y 2079-#2087: mismos codigos en las 9 posiciones.
+    for inicio in (2070, 2079, 5463):
+        assert inicio in censo300.BLOQUES_IDIOMA
+        for k, lang in enumerate(tables.NAMES_LANGS):
+            spec = tables.get(inicio + k)
+            assert (spec.kind, spec.language, spec.confidence) == (
+                "textpool", lang, "inference")
+            assert spec.note == registry._NOTA_TEXTPOOL_IDIOMA
+    # Las 9 descripciones declaradas conservan su idioma.
+    for k, lang in enumerate(tables.NAMES_LANGS):
+        assert tables.get(4905 + k).language == lang
+    # Cifras: 283 bloques x 9 = 2.547 con idioma; 15 x 9 + 2 = 137 sin el.
+    tp = [s for s in tables.known()
+          if s.source.startswith(tables.CENSO300_SOURCE) and s.kind == "textpool"]
+    assert len(tp) == 2684
+    con_idioma = [s for s in tp if s.language]
+    sin_idioma = [s for s in tp if s.language is None]
+    assert len(con_idioma) == 2547 and len(sin_idioma) == 137
+    assert {s.index for s in sin_idioma} == {
+        inicio + k for inicio in BLOQUES_SIN_IDIOMA for k in range(9)
+    } | set(SUELTOS_SIN_IDIOMA)
+    assert all(s.note == registry._NOTA_TEXTPOOL for s in sin_idioma)
+    # Un rechazado concreto: bloque identico en las 9 posiciones.
+    assert tables.get(2358).language is None
+    assert censo300.idioma(2358) is None and censo300.idioma(2070) == "jp"
+    assert tables.table_name(2075) == "#2075 textos es"
+
+
+def test_censo300_target_locale_resuelve_bloque_de_textpool(base_300):
+    """El idioma declarado desbloquea `TargetLocale` sobre un bloque del censo."""
+    from pokopia.mod import load as loadmod
+
+    def carga(target, locale=None):
+        return loadmod.Load(index=0, target=target, from_file="dato.bin",
+                            priority_level="Exclusive", priority_score=0,
+                            priority_raw="Exclusive", target_locale=locale)
+
+    inicio = 2079
+    es = inicio + 5
+    assert tables.get(es).language == "es"
+    assert loadmod.expansiones_locale(carga(es, "es")) == ((es, "es"),)
+    todos = loadmod.expansiones_locale(carga(es))
+    assert len(todos) == 9
+    assert [cod for _, cod in todos] == list(tables.NAMES_LANGS)
+    assert [idx for idx, _ in todos] == list(range(inicio, inicio + 9))
+    # La familia es el bloque de 9, no la corrida de 180 tablas con count 1000.
+    assert loadmod.expansiones_locale(carga(inicio, "jp")) == ((inicio, "jp"),)
+    # Un idioma que no es el de la tabla se rechaza (no se adivina).
+    with pytest.raises(loadmod.ModError) as exc:
+        loadmod.expansiones_locale(carga(es, "fr"))
+    assert exc.value.code == "load.locale.match"
+    # Un bloque sin evidencia no hereda el idioma del vecino.
+    with pytest.raises(loadmod.ModError) as exc2:
+        loadmod.expansiones_locale(carga(5184, "es"))
+    assert exc2.value.code == "load.locale"
+    # Sin TargetLocale, un bloque sin evidencia sigue siendo su propia familia
+    # de 9, sin códigos (no hereda los del bloque vecino de mismo count).
+    sin = loadmod.expansiones_locale(carga(5184))
+    assert len(sin) == 9 and [i for i, _ in sin] == list(range(5184, 5193))
+    assert all(cod == "" for _, cod in sin)

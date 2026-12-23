@@ -1,0 +1,6 @@
+bloques de 9 censo: 298 ; declarados: 283 ; sin declarar: 15
+tablas censo con idioma: 2547 ; sin idioma: 137 (de 2684)
+discrepancias firma<->idioma: 0 []
+bloques declarados sin marca directa (solo guion): 1 [2313]
+notas de las tablas sin idioma: [('censo 3.0.0: 64 + 8*count + pool contiguo; idioma [NP] (bloque sin evidencia de guion); destino [NP]; sin campos nombrados', 137)]
+muestra tabla_nombre: #2070 textos jp | #5427 textos jp

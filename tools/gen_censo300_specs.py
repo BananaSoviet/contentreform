@@ -48,9 +48,11 @@ ni un texto del juego ni nombre de campo.
 
   textpool   `count` filas de 8 B (u32 a, u32 b) y pool contiguo; version 2;
              64 B de cabecera; pool en 64 + 8*count. Los campos NO se nombran:
-             el idioma y el destino de cada tabla son [NP] (ver
-             `informes/t_75439fa6/INFORME.md`). Geometria validada con
-             `textpool.validar` (0 problemas en las 2.684).
+             el destino de cada tabla es [NP] (`informes/t_75439fa6`). El
+             idioma se declara solo en los bloques alineados de 9 cuya firma
+             de guion coincide con la del bloque declarado `#4905`–`#4913`
+             (`BLOQUES_IDIOMA`, 283 de 298; `informes/t_a7defe12`).
+             Geometria validada con `textpool.validar` (0 problemas).
   records64  cabecera de 64 B (bytes 8..64 a cero), `count`@+0, `version`@+4
              en {0,2,3}, `count` filas de `stride` B y, en algunas, 4 B de
              cola a cero (`tail` = 4). Los campos NO se nombran: no hay
@@ -79,6 +81,22 @@ RECORDS64: tuple[tuple[int, int, int, int, int], ...] = tuple(
     tuple(int(x) for x in t.split(":")) for t in _RECORDS64.split()
 )
 
+#: Orden de idiomas de los bloques alineados de 9 (igual que `registry.NAMES_LANGS`).
+IDIOMAS: tuple[str, ...] = ("jp", "en", "fr", "it", "de", "es", "zh-TW", "kr", "zh-CN")
+
+#: Primer indice de cada bloque de 9 con idioma declarado (283 de 298).
+BLOQUES_IDIOMA: tuple[int, ...] = tuple(
+    int(x) for x in _BLOQUES_IDIOMA.split()
+)
+
+_LANG_POR_ID = {inicio + k: lang for inicio in BLOQUES_IDIOMA
+                for k, lang in enumerate(IDIOMAS)}
+
+
+def idioma(index: int) -> str | None:
+    """Idioma del textpool `index` si su bloque de 9 tiene evidencia; si no None."""
+    return _LANG_POR_ID.get(index)
+
 
 def generado() -> dict[str, int]:
     """Cifras de control del propio modulo (para tests y para el informe)."""
@@ -86,6 +104,7 @@ def generado() -> dict[str, int]:
         "textpool": len(TEXTPOOL),
         "records64": len(RECORDS64),
         "records64_tail": sum(1 for *_, tail in RECORDS64 if tail),
+        "bloques_idioma": len(BLOQUES_IDIOMA),
     }
 '''
 
@@ -95,6 +114,88 @@ def _tokens(items: list[str], por_linea: int = 8) -> str:
     for k in range(0, len(items), por_linea):
         lineas.append(" ".join(items[k:k + por_linea]))
     return "\n".join(lineas)
+
+
+def _guion(textos: list[str]) -> dict[str, int]:
+    """Recuento por clase de guion (sin guardar ni imprimir texto del juego)."""
+    c = {"kana": 0, "cjk": 0, "hangul": 0, "latin_ext": 0, "ascii": 0, "otro": 0}
+    for s in textos:
+        for ch in s:
+            o = ord(ch)
+            if 0x3040 <= o <= 0x30FF:
+                c["kana"] += 1
+            elif 0x4E00 <= o <= 0x9FFF or 0x3400 <= o <= 0x4DBF:
+                c["cjk"] += 1
+            elif 0xAC00 <= o <= 0xD7A3:
+                c["hangul"] += 1
+            elif 0x00C0 <= o <= 0x024F:
+                c["latin_ext"] += 1
+            elif o < 128:
+                c["ascii"] += 1
+            else:
+                c["otro"] += 1
+    return c
+
+
+def _es_bloque_idioma(gs: list[dict[str, int]]) -> bool:
+    """Firma de guion canonica jp, Latin x5, zh-TW, kr, zh-CN por posicion.
+
+    Solo se declara idioma cuando el guion dominante de las nueve posiciones
+    coincide con el del bloque declarado `#4905`–`#4913`: kana en 0, cjk en 6
+    y 8, hangul en 7 y latin (ascii + latin_ext) dominando en 1..5. Los
+    bloques con contenido identico en las nueve posiciones, solo ASCII o de
+    texto minimo no pasan y quedan con `language=None`.
+    """
+    def g(p, k):
+        return gs[p].get(k, 0)
+
+    if not (g(0, "kana") and g(0, "kana") > g(0, "cjk")
+            and g(0, "kana") > g(0, "hangul")):
+        return False
+    if not (g(6, "cjk") and g(6, "cjk") > g(6, "kana")
+            and g(6, "cjk") > g(6, "hangul")):
+        return False
+    if not (g(7, "hangul") and g(7, "hangul") > g(7, "cjk")
+            and g(7, "hangul") > g(7, "kana")):
+        return False
+    if not (g(8, "cjk") and g(8, "cjk") > g(8, "kana")
+            and g(8, "cjk") > g(8, "hangul")):
+        return False
+    for p in range(1, 6):
+        latin = g(p, "ascii") + g(p, "latin_ext")
+        if latin <= g(p, "kana") + g(p, "cjk") + g(p, "hangul"):
+            return False
+    return True
+
+
+def _bloques_idioma(tp: dict[int, int], guion: dict[int, dict[str, int]],
+                    desc_start: int) -> tuple[int, ...]:
+    """Primeres ids de los bloques alineados de 9 con idioma demostrado.
+
+    Los tramos son corridas de ids consecutivos de textpool (censo + las 9
+    descripciones `#4905`–`#4913`); dentro de cada tramo los bloques empiezan
+    al inicio y avanzan de 9 en 9. Solo cuentan bloques cuyos 9 miembros son
+    textpool del censo y pasan `_es_bloque_idioma`.
+    """
+    todos = sorted(set(tp) | set(range(desc_start, desc_start + 9)))
+    tramos = []
+    ini = prev = todos[0]
+    for i in todos[1:]:
+        if i == prev + 1:
+            prev = i
+            continue
+        tramos.append((ini, prev))
+        ini = prev = i
+    tramos.append((ini, prev))
+    bloques = []
+    for a, b in tramos:
+        k = a
+        while k + 8 <= b:
+            g = list(range(k, k + 9))
+            if all(i in tp for i in g) and _es_bloque_idioma([guion[i] for i in g]):
+                bloques.append(k)
+            k += 9
+    return tuple(bloques)
 
 
 def medir(romfs: str):
@@ -116,6 +217,7 @@ def medir(romfs: str):
         pass
     tp: dict[int, int] = {}
     rec: dict[int, tuple[int, int, int, int]] = {}
+    guion: dict[int, dict[str, int]] = {}
     ambiguas = 0
     for i, e in enumerate(entries):
         if e.raw_size == 0 or i in ya:
@@ -135,6 +237,7 @@ def medir(romfs: str):
                     raise SystemExit("#%d: textpool.validar da %d problemas: %s"
                                      % (i, len(problemas), problemas[:3]))
                 tp[i] = t.count
+                guion[i] = _guion(t.textos(blob))
                 continue
         if n < 64:
             continue
@@ -164,15 +267,18 @@ def medir(romfs: str):
             else:
                 s, tail = s_mayor, t_mayor
         rec[i] = (c0, s, c1, tail)
-    return tp, rec, ambiguas
+    bloques = _bloques_idioma(tp, guion, base.text_desc_start)
+    return tp, rec, ambiguas, bloques
 
 
-def construir(tp, rec) -> str:
+def construir(tp, rec, bloques) -> str:
     tok_tp = ["%d:%d" % (i, c) for i, c in sorted(tp.items())]
     tok_rec = ["%d:%d:%d:%d:%d" % ((i,) + rec[i]) for i in sorted(rec)]
+    tok_bloques = [str(i) for i in bloques]
     partes = [CABECERA,
               '_TEXTPOOL = """\n' + _tokens(tok_tp) + '\n"""\n\n',
               '_RECORDS64 = """\n' + _tokens(tok_rec) + '\n"""\n\n',
+              '_BLOQUES_IDIOMA = """\n' + _tokens(tok_bloques, 12) + '\n"""\n\n',
               PLANTILLA]
     return "".join(partes)
 
@@ -183,10 +289,12 @@ def main() -> int:
                     help="compara con el modulo existente sin escribirlo")
     ap.add_argument("--romfs", default=ROMFS)
     args = ap.parse_args()
-    tp, rec, ambiguas = medir(args.romfs)
-    texto = construir(tp, rec)
-    print("textpool %d  records64 %d (ambiguas %d)  -> %d B de modulo"
-          % (len(tp), len(rec), ambiguas, len(texto.encode("utf-8"))))
+    tp, rec, ambiguas, bloques = medir(args.romfs)
+    texto = construir(tp, rec, bloques)
+    print("textpool %d  records64 %d (ambiguas %d)  bloques con idioma %d"
+          "  -> %d B de modulo"
+          % (len(tp), len(rec), ambiguas, len(bloques),
+             len(texto.encode("utf-8"))))
     if args.check:
         with open(DESTINO, encoding="utf-8") as fh:
             actual = fh.read()

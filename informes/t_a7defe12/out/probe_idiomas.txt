@@ -1,0 +1,23 @@
+textpool 2684 + desc 9 = 2693 ; tramos 29 ; bloques de 9 299 (censo 298 + desc 1) ; sueltos [1625, 1722]
+mismo count: 299/299 ; mismo mapa no vacias: 299/299
+bloques con texto identico en las 9 posiciones: 8/299
+== agregado_censo ==
+  pos 0 tablas=298 chars=2921542 no_vacias=31397 guion={'ascii': 2019387, 'kana': 688865, 'otro': 125515, 'cjk': 87761, 'latin_ext': 11, 'hangul': 3} testigos={'tradicional': 6313, 'simplificado': 714, 'es': 2, 'ñ': 2, 'fr': 1, 'ç': 1}
+  pos 1 tablas=298 chars=3650442 no_vacias=31397 guion={'ascii': 3615405, 'otro': 24877, 'latin_ext': 2791, 'cjk': 1540, 'kana': 5826, 'hangul': 3} testigos={'it': 2782, 'simplificado': 7, 'tradicional': 56, 'es': 2, 'ñ': 2, 'fr': 1, 'ç': 1}
+  pos 2 tablas=298 chars=3863048 no_vacias=31397 guion={'ascii': 3801561, 'latin_ext': 51074, 'otro': 3045, 'cjk': 1540, 'kana': 5825, 'hangul': 3} testigos={'fr': 13666, 'ç': 4788, 'it': 38346, 'œ': 260, 'simplificado': 7, 'tradicional': 56, 'de': 4, 'es': 2, 'ñ': 2}
+  pos 3 tablas=298 chars=3694458 no_vacias=31397 guion={'ascii': 3662772, 'otro': 2951, 'latin_ext': 21362, 'cjk': 1540, 'kana': 5830, 'hangul': 3} testigos={'it': 21353, 'ò': 2095, 'ì': 2482, 'fr': 2, 'simplificado': 7, 'tradicional': 56, 'es': 2, 'ñ': 2, 'ç': 1}
+  pos 4 tablas=298 chars=3947727 no_vacias=31397 guion={'ascii': 3900911, 'latin_ext': 32031, 'otro': 7401, 'cjk': 1540, 'kana': 5841, 'hangul': 3} testigos={'de': 29364, 'ß': 3406, 'it': 2660, 'simplificado': 7, 'tradicional': 56, 'es': 2, 'ñ': 2, 'fr': 1, 'ç': 1}
+  pos 5 tablas=298 chars=3765002 no_vacias=31397 guion={'ascii': 3687607, 'otro': 26326, 'latin_ext': 43686, 'cjk': 1540, 'kana': 5840, 'hangul': 3} testigos={'es': 26570, '¿¡': 24432, 'it': 31533, 'ñ': 2108, 'de': 38, 'simplificado': 7, 'tradicional': 56, 'fr': 1, 'ç': 1}
+  pos 6 tablas=298 chars=2470836 no_vacias=31397 guion={'ascii': 1919211, 'cjk': 453504, 'otro': 92256, 'kana': 5851, 'latin_ext': 11, 'hangul': 3} testigos={'tradicional': 49269, 'simplificado': 7, 'es': 2, 'ñ': 2, 'fr': 1, 'ç': 1}
+  pos 7 tablas=298 chars=2530084 no_vacias=31397 guion={'ascii': 1985059, 'hangul': 523488, 'otro': 14139, 'cjk': 1540, 'kana': 5849, 'latin_ext': 9} testigos={'simplificado': 7, 'tradicional': 56, 'es': 2, 'ñ': 2, 'fr': 1, 'ç': 1}
+  pos 8 tablas=298 chars=2431059 no_vacias=31397 guion={'ascii': 1891326, 'cjk': 442694, 'otro': 91177, 'kana': 5849, 'latin_ext': 10, 'hangul': 3} testigos={'simplificado': 48263, 'tradicional': 56, 'es': 2, 'ñ': 2, 'fr': 1, 'ç': 1}
+== agregado_desc ==
+  pos 0 tablas=1 chars=102150 no_vacias=1746 guion={'ascii': 29896, 'cjk': 10032, 'kana': 55435, 'otro': 6787} testigos={'tradicional': 479, 'simplificado': 12}
+  pos 1 tablas=1 chars=147781 no_vacias=1746 guion={'ascii': 147147, 'otro': 394, 'latin_ext': 240} testigos={'it': 240}
+  pos 2 tablas=1 chars=159920 no_vacias=1746 guion={'ascii': 155518, 'latin_ext': 4336, 'otro': 66} testigos={'it': 3719, 'fr': 624, 'de': 1, 'ç': 28, 'œ': 16}
+  pos 3 tablas=1 chars=153820 no_vacias=1746 guion={'ascii': 152790, 'latin_ext': 972, 'otro': 58} testigos={'it': 972, 'ò': 94, 'ì': 35}
+  pos 4 tablas=1 chars=159055 no_vacias=1746 guion={'ascii': 156069, 'latin_ext': 2965, 'otro': 21} testigos={'de': 2731, 'it': 234, 'ß': 309}
+  pos 5 tablas=1 chars=154423 no_vacias=1746 guion={'ascii': 151667, 'latin_ext': 2580, 'otro': 176} testigos={'es': 497, '¿¡': 118, 'it': 1458, 'ñ': 379, 'de': 1}
+  pos 6 tablas=1 chars=49155 no_vacias=1746 guion={'cjk': 37445, 'otro': 4422, 'ascii': 7288} testigos={'tradicional': 3208}
+  pos 7 tablas=1 chars=66894 no_vacias=1746 guion={'hangul': 43060, 'ascii': 23829, 'otro': 5} testigos={}
+  pos 8 tablas=1 chars=47346 no_vacias=1746 guion={'cjk': 35615, 'otro': 4445, 'ascii': 7286} testigos={'simplificado': 3035}
