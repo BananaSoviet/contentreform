@@ -274,6 +274,14 @@ def _base_tables(base) -> dict[int, TableSpec]:
                        "6000, 1859 (87,3 %) en fila viva; == #40.+6 de 2.0.1a en "
                        "3776/4096; informes/t_aa7e83c9/evidencia/sonda03.txt",
                   confidence="verified"),
+        FieldSpec(14, "u16", "sameNameItemRow",
+                  note="fila de #1097 del mismo nombre que +6: 59 filas != 0 en "
+                       "3.0.0, 54 con destino vivo y 54/54 con el mismo nombre; de "
+                       "esos 54 pares la fila destino difiere de la del +6 solo en "
+                       "los bytes 16, 32 y 53 de #1097 (53 pares; 1 ademas en 33 y "
+                       "45); 2.0.1a: 54 != 0 y 54/54 mismo nombre; +14 igual entre "
+                       "bases en 4091/4096; informes/t_eeef5063/evidencia/sonda15.txt",
+                  confidence="inference"),
         FieldSpec(20, "u16", "placeClass",
                   note="clase de colocacion: 1 en 3858 filas; 10 en 207 (paredes, "
                        "tejados, cristales, aleros); 5 en 30 (escaleras, postes, "
@@ -292,6 +300,18 @@ def _base_tables(base) -> dict[int, TableSpec]:
                        "arbustos, 1 tierra labrada, 5, 6, 11, 2; "
                        "informes/t_aa7e83c9/evidencia/sonda17.txt",
                   confidence="inference"),
+        FieldSpec(30, "i16", "temperature",
+                  note="valor termico con signo: 0 en 4064 filas; +12 (13: lava, "
+                       "antorcha, fogata, canon de fuego, estufa, chimenea); -12 "
+                       "(8: neveras, expositor de pasteles, roca helada, "
+                       "ventilador); -2 (6: hielo, copa de postre, carambanos); "
+                       "+2 (3: roca con magma, velas); +6 (2: pedrusco ardiente, "
+                       "agua termal). Prediccion por lexico de nombre+descripcion: "
+                       "+30>0 calor 17/18, +30<0 frio 11/13; control +30==0 "
+                       "59/1828 y 11/1828; mismo dominio en 2.0.1a (4096/4096 "
+                       "iguales); informes/t_eeef5063/evidencia/sonda14.txt y "
+                       "sonda15.txt",
+                  confidence="inference"),
     ) + ((FieldSpec(38, "u8", "new_38", note="3.0.0: 5 bytes nuevos en "
                              "+38..+42 (valores 0/1/2; semantica desconocida); 1446 "
                              "filas con alguno != 0; informes/t_aa7e83c9/evidencia/"
@@ -308,13 +328,13 @@ def _base_tables(base) -> dict[int, TableSpec]:
                  note=("3.0.0: 64 + 4096*84 = 344.128 B; fila = 2.0.1a #40 [0:38] + "
                        "5 B nuevos (+38..+42) + [38:79] (el +79 de 2.0.1a, siempre 0, "
                        "no se copia); 2.978/4.096 filas exactas byte a byte y el resto "
-                       "con datos actualizados; fila = pieza colocable: 5 campos con "
-                       "nombre (0, 6, 20, 24, 28) = 10 de 84 B; "
+                       "con datos actualizados; fila = pieza colocable: 7 campos con "
+                       "nombre (0, 6, 14, 20, 24, 28, 30) = 14 de 84 B (16,7 %); "
                        "docs/SPEC-PIEZA-VARIACION.md"
                        if base.name == "3.0.0" else
                        "2.0.1a: 64 + 4096*80 = 327.744 B; fila = pieza colocable; "
-                       "5 campos con nombre (0, 6, 20, 24, 28) = 10 de 80 B; "
-                       "docs/SPEC-PIEZA-VARIACION.md")))
+                       "7 campos con nombre (0, 6, 14, 20, 24, 28, 30) = 14 de 80 B "
+                       "(17,5 %); docs/SPEC-PIEZA-VARIACION.md")))
     add(_records(base.variations_table, 16, 4096, version=3, confidence="inference",
                  fields=(
                      FieldSpec(0, "u16", "modelId",

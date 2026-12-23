@@ -1,0 +1,23 @@
+
+== base 3.0.0
+  +10 u16: nz=441  destino #1097 vivo=140  mismo nombre que +6=0
+  +12 u16: nz=12  destino #1097 vivo=9  mismo nombre que +6=0
+  +14 u16: nz=59  destino #1097 vivo=54  mismo nombre que +6=54
+  +16 u16: nz=149  destino #1097 vivo=19  mismo nombre que +6=0
+  +18 u16: nz=441  destino #1097 vivo=140  mismo nombre que +6=0
+
+== base 2.0.1a
+  +10 u16: nz=406  destino #1097 vivo=125  mismo nombre que +6=0
+  +12 u16: nz=12  destino #1097 vivo=9  mismo nombre que +6=0
+  +14 u16: nz=54  destino #1097 vivo=54  mismo nombre que +6=54
+  +16 u16: nz=137  destino #1097 vivo=17  mismo nombre que +6=0
+  +18 u16: nz=406  destino #1097 vivo=125  mismo nombre que +6=0
+
+== +14 3.0.0: diferencias de la fila destino frente a la fila +6 (#1097)
+  difiere en (16, 32, 53)         : 53 pares
+  difiere en (16, 32, 33, 45, 53) : 1 pares
+  pares vivos con +14: 54  patrones distintos: 2
+
+== +14 y +30 iguales entre bases
+  +14 iguales 3.0.0/2.0.1a: 4091/4096 (2.0.1a nz=54)
+  +30 iguales 3.0.0/2.0.1a: 4096/4096

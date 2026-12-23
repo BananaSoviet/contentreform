@@ -1,0 +1,467 @@
+
++02 u16 : 316 valores
+  v=0     n=3208 pocket=[(-1, 2138), (8, 241)] use=[(-1, 2138), (2, 805)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=269   n=205  pocket=[(11, 201), (-1, 4)] use=[(2, 201), (-1, 4)]  trofeo de saltar a la comba | trofeo de escondite camuflado
+  v=197   n=74   pocket=[(14, 66), (-1, 8)] use=[(2, 66), (-1, 8)]  kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | kit "casa señorial" | kit "casoplón señorial"
+  v=169   n=60   pocket=[(13, 40), (-1, 9)] use=[(2, 51), (-1, 9)]  lámpara Seedot | lámpara flotante | corazón de luces | foco de estudio | lámpara dulce
+  v=209   n=46   pocket=[(10, 41), (-1, 5)] use=[(2, 41), (-1, 5)]  hierba alta verde seca | hiedra marchita | hierba alta amarilla seca | hierba alta roja seca | hierba alta rosa seca
+  v=62    n=41   pocket=[(10, 35), (-1, 6)] use=[(2, 35), (-1, 6)]  brote de sandía | brote de manzano meloso | brote de árbol ziuela | brote de arbusto adorable | brote de arbusto robusto
+  v=190   n=37   pocket=[(4, 31), (19, 3)] use=[(2, 34), (-1, 3)]  sofá marino | silla oriental | sofá dulce | asiento dulce | flotador
+  v=208   n=13   pocket=[(10, 13)] use=[(2, 13)]  árbol zanama seco | árbol ziuela seco | árbol atania seco | árbol meloc seco | árbol safre seco
+  v=4     n=12   pocket=[(-1, 12)] use=[(-1, 12)]  
+
++04 u16 : 22 valores
+  v=0     n=3810 pocket=[(-1, 2224), (11, 242)] use=[(-1, 2224), (2, 1314)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=314   n=100  pocket=[(11, 100)] use=[(2, 100)]  trofeo de saltar a la comba
+  v=315   n=100  pocket=[(11, 100)] use=[(2, 100)]  trofeo de escondite camuflado
+  v=52    n=21   pocket=[(10, 16), (-1, 5)] use=[(2, 16), (-1, 5)]  brote de sandía | mata de sandía en flor | mata de sandía madura | tallo de uvas de mar | mata de trigo en flor
+  v=4     n=13   pocket=[(10, 13)] use=[(2, 13)]  árbol zanama seco | árbol ziuela seco | árbol atania seco | árbol meloc seco | árbol safre seco
+  v=50    n=11   pocket=[(13, 11)] use=[(2, 11)]  olla | olla refinada | sartén refinada | olla de acampada | horno de pan
+  v=349   n=9    pocket=[(11, 9)] use=[(2, 9)]  peluche de Butterfree | peluche de Starmie | peluche de Ditto | peluche de sustituto | peluche de Pikachu
+  v=25    n=9    pocket=[(14, 4), (12, 4)] use=[(2, 8), (-1, 1)]  kit "Centro Pokémon de la estepa" | kit "Centro Pokémon de la bahía" | kit "Centro Pokémon de los riscos" | Centro Pokémon de la estepa | Centro Pokémon de la bahía
+  v=46    n=5    pocket=[(-1, 5)] use=[(-1, 5)]  
+
++08 u16 : 6 valores
+  v=0     n=3503 pocket=[(-1, 2235), (10, 244)] use=[(-1, 2235), (2, 996)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=2     n=564  pocket=[(11, 325), (4, 91)] use=[(2, 560), (6, 2)]  marmita de tarta de fiesta | café con leche | lámpara Seedot | monitor de pared enorme | monitor de pared vertical
+  v=42    n=12   pocket=[(12, 11), (4, 1)] use=[(2, 12)]  Centro Pokémon de la cuenca | casita Poké Ball | casita de arena | casita de piedra | Centro Pokémon de la estepa
+  v=16    n=6    pocket=[(12, 5), (-1, 1)] use=[(2, 5), (-1, 1)]  choza de hojas | choza de piedra | torre del reloj Dewgong | choza urbana | choza de arena
+  v=194   n=6    pocket=[(12, 6)] use=[(2, 6)]  submarino Sharpedo | casoplón de arena | casoplón señorial | casoplón de piedra | casoplón urbano
+  v=61    n=5    pocket=[(12, 5)] use=[(2, 5)]  casa señorial | casa de arena | casa de piedra | casa urbana | casa de hojas
+
++10 u16 : 164 valores
+  v=0     n=3655 pocket=[(-1, 2112), (11, 456)] use=[(-1, 2112), (2, 1315)]  tierra normal | césped de prado | sedimento marino agrietado | roca blanca | roca negra
+  v=1     n=193  pocket=[(-1, 107), (10, 58)] use=[(-1, 107), (2, 75)]  tierra blanca embarrada | lava | arena embarrada | suelo de losas embarrado | agua
+  v=5003  n=15   pocket=[(10, 12), (-1, 3)] use=[(2, 12), (-1, 3)]  hierba alta verde | hierba alta verde seca | hierba alta marina | hierba alta amarilla seca | hierba alta roja seca
+  v=251   n=11   pocket=[(6, 8), (-1, 2)] use=[(1, 7), (-1, 2)]  escombros de ladrillos en arco | baldosas lisas rotas | piedra | baldosas en mosaico rotas | suelo de piedra roto
+  v=902   n=8    pocket=[(10, 8)] use=[(2, 8)]  árbol picudo | árbol zanama | manzano meloso | árbol ziuela | árbol atania
+  v=901   n=8    pocket=[(10, 8)] use=[(2, 8)]  manzanito meloso | arbolito ziuela | arbolito picudo | arbolito zanama | arbolito meloc
+  v=4994  n=5    pocket=[(16, 2), (6, 2)] use=[(6, 2), (2, 2)]  madera | caja de madera desgastada | madera rota | tarima desgastada
+  v=1368  n=5    pocket=[(6, 3), (8, 1)] use=[(1, 3), (6, 1)]  mena de hierro | hierro | pared oxidada | escalera metálica rota | suelo metálico oxidado
+  v=5308  n=5    pocket=[(8, 4), (-1, 1)] use=[(1, 4), (-1, 1)]  mena de cobre
+
++12 u16 : 13 valores
+  v=0     n=4084 pocket=[(-1, 2237), (11, 456)] use=[(-1, 2237), (2, 1574)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=91    n=1    pocket=[(10, 1)] use=[(2, 1)]  árbol picudo
+  v=92    n=1    pocket=[(10, 1)] use=[(2, 1)]  palmera
+  v=85    n=1    pocket=[(10, 1)] use=[(2, 1)]  árbol zanama
+  v=251   n=1    pocket=[(16, 1)] use=[(6, 1)]  piedra
+  v=247   n=1    pocket=[(16, 1)] use=[(6, 1)]  rama gruesa
+  v=4800  n=1    pocket=[(10, 1)] use=[(2, 1)]  hojas de zanahoria madura
+  v=211   n=1    pocket=[(10, 1)] use=[(2, 1)]  manzano meloso
+  v=90    n=1    pocket=[(10, 1)] use=[(2, 1)]  árbol ziuela
+
++14 u16 : 59 valores
+  v=0     n=4037 pocket=[(-1, 2232), (11, 456)] use=[(-1, 2232), (2, 1530)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=4784  n=2    pocket=[(-1, 2)] use=[(-1, 2)]  
+  v=346   n=1    pocket=[(10, 1)] use=[(2, 1)]  palmerita
+  v=4786  n=1    pocket=[(-1, 1)] use=[(-1, 1)]  
+  v=496   n=1    pocket=[(10, 1)] use=[(2, 1)]  brote de sandía
+  v=497   n=1    pocket=[(10, 1)] use=[(2, 1)]  mata de sandía en flor
+  v=498   n=1    pocket=[(10, 1)] use=[(2, 1)]  mata de sandía madura
+  v=513   n=1    pocket=[(10, 1)] use=[(2, 1)]  tallo de uvas de mar
+  v=352   n=1    pocket=[(10, 1)] use=[(2, 1)]  mata de trigo en flor
+
++16 u16 : 24 valores
+  v=0     n=3947 pocket=[(-1, 2136), (11, 456)] use=[(-1, 2136), (2, 1566)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=1     n=124  pocket=[(-1, 100), (14, 7)] use=[(-1, 100), (2, 17)]  lava | agua | submarino Sharpedo | bloque flotante | agua embarrada
+  v=67    n=2    pocket=[(16, 2)] use=[(6, 2)]  basura reciclable
+  v=68    n=2    pocket=[(16, 2)] use=[(6, 2)]  madera
+  v=50    n=2    pocket=[(-1, 1), (8, 1)] use=[(-1, 1), (1, 1)]  roca arenisca agrietada
+  v=61    n=1    pocket=[(15, 1)] use=[(7, 1)]  setas de penumbra
+  v=64    n=1    pocket=[(16, 1)] use=[(6, 1)]  piedra
+  v=197   n=1    pocket=[(16, 1)] use=[(6, 1)]  escama bella
+  v=218   n=1    pocket=[(16, 1)] use=[(6, 1)]  perla sucia
+
++22 u16 : 273 valores
+  v=0     n=3074 pocket=[(-1, 2116), (8, 240)] use=[(-1, 2116), (2, 690)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=113   n=100  pocket=[(11, 100)] use=[(2, 100)]  trofeo de saltar a la comba
+  v=114   n=100  pocket=[(11, 100)] use=[(2, 100)]  trofeo de escondite camuflado
+  v=61    n=71   pocket=[(4, 48), (-1, 11)] use=[(2, 60), (-1, 11)]  tocón de palmera | tocón de árbol zanama | sofá marino | silla marina | silla oriental
+  v=495   n=71   pocket=[(13, 40), (19, 15)] use=[(2, 59), (-1, 12)]  lámpara Seedot | corazón de luces | foco de estudio | lámpara dulce | globos rechulones
+  v=503   n=67   pocket=[(14, 57), (-1, 8)] use=[(2, 59), (-1, 8)]  kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | kit "casa señorial" | kit "casoplón señorial"
+  v=143   n=52   pocket=[(10, 49), (-1, 3)] use=[(2, 49), (-1, 3)]  palmerita | brote de sandía | mata de sandía en flor | mata de trigo en flor | manzanito meloso
+  v=40    n=28   pocket=[(4, 24), (-1, 3)] use=[(2, 25), (-1, 3)]  cama oriental | cama dulce | cama de hojas secas | cama metálica | cama antigua
+  v=511   n=22   pocket=[(12, 13), (-1, 4)] use=[(2, 18), (-1, 4)]  choza de hojas | choza de piedra | Centro Pokémon de la cuenca | casita de arena | casita de piedra
+
++25 u8 : 7 valores
+  v=0     n=2461 pocket=[(-1, 1935), (10, 211)] use=[(-1, 1935), (2, 443)]  tierra normal | césped de prado | arcilla | sedimento marino agrietado | arena normal
+  v=1     n=1314 pocket=[(11, 327), (-1, 193)] use=[(2, 960), (-1, 193)]  tierra labrada | pared elegante baja | pared elegante media | pared elegante alta | pared antigua alta
+  v=3     n=262  pocket=[(-1, 105), (14, 74)] use=[(2, 144), (-1, 105)]  lava | kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | kit "casa señorial"
+  v=2     n=46   pocket=[(8, 17), (19, 6)] use=[(2, 28), (1, 14)]  roca blanca | roca negra | roca con magma | roca de cueva marrón | corazón de luces
+  v=4     n=8    pocket=[(19, 3), (8, 3)] use=[(2, 8)]  escenario para fotos A | escultura lúgubre | máquina de pirotecnia | escenario para fotos B | roca rugosa tallada
+  v=12    n=4    pocket=[(8, 3), (6, 1)] use=[(1, 4)]  tierra blanca embarrada | arena embarrada | suelo de losas embarrado | sedimento marino embarrado
+  v=11    n=1    pocket=[(4, 1)] use=[(2, 1)]  caja fuerte
+
++26 u16 : 135 valores
+  v=0     n=2113 pocket=[(-1, 2063), (12, 36)] use=[(-1, 2063), (2, 46)]  generador eólico | choza de hojas | submarino Sharpedo | casoplón de arena | choza de piedra
+  v=84    n=1023 pocket=[(11, 330), (10, 222)] use=[(2, 931), (-1, 77)]  kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | kit "casa señorial" | kit "casoplón señorial"
+  v=1     n=300  pocket=[(8, 235), (-1, 50)] use=[(1, 247), (-1, 50)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=88    n=107  pocket=[(6, 63), (11, 14)] use=[(2, 97), (-1, 10)]  señal con flecha derecha | escalera de mano de madera | antorcha de pared | tela decorativa | póster de bici
+  v=87    n=91   pocket=[(6, 22), (11, 19)] use=[(2, 69), (-1, 17)]  marca de posición grande | marca de posición | máquina de humo espectral | caminito de piedra | bordillo luminoso recto
+  v=539   n=68   pocket=[(5, 19), (11, 14)] use=[(2, 64), (-1, 4)]  hiedra | poste inalámbrico | poste inalámbrico interrumpible | lámpara Seedot | monitor de pared enorme
+  v=85    n=58   pocket=[(4, 36), (10, 12)] use=[(2, 57), (-1, 1)]  pedrusco | cama oriental | mesa oriental | escenario para fotos A | cama dulce
+  v=89    n=38   pocket=[(5, 25), (19, 7)] use=[(2, 36), (-1, 2)]  panel de cristal roto | ventana oriental | valla de vieira | valla en arco | red
+  v=67    n=30   pocket=[(4, 15), (19, 4)] use=[(2, 29), (-1, 1)]  madera de poca calidad | mueble para tele oriental | estante metálico | cofre del tesoro dañado | tejado acanalado con adorno
+
++27 u8 : 6 valores
+  v=0     n=3804 pocket=[(-1, 2223), (11, 387)] use=[(-1, 2223), (2, 1308)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=2     n=127  pocket=[(11, 29), (13, 23)] use=[(2, 120), (-1, 7)]  hiedra | poste inalámbrico | poste inalámbrico interrumpible | lámpara Seedot | monitor de pared enorme
+  v=1     n=52   pocket=[(4, 12), (13, 11)] use=[(2, 48), (-1, 3)]  tronco varado | tronco varado blanco | poste inalámbrico | poste inalámbrico interrumpible | farolillo de nácar
+  v=3     n=46   pocket=[(11, 15), (19, 8)] use=[(2, 44), (-1, 1)]  tabique mediano | marmita de tarta de fiesta | probador de ropa | megarrecorte de cartón para fotos | cama de arena
+  v=5     n=42   pocket=[(6, 42)] use=[(2, 42)]  vinilo de Gengar | vinilo de Pikachu | vinilo de Psyduck | vinilo de Slowpoke | vinilo de Meowth
+  v=4     n=25   pocket=[(11, 18), (4, 3)] use=[(2, 22), (-1, 3)]  café con leche | perchero en arco | trenes de juguete | futón | joyero
+
++30 u16 : 6 valores
+  v=0     n=4064 pocket=[(-1, 2236), (11, 443)] use=[(-1, 2236), (2, 1557)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=12    n=13   pocket=[(19, 6), (11, 5)] use=[(2, 12), (1, 1)]  lava | antorcha | antorcha de pared | fogata | cañón de fuego
+  v=65524 n=8    pocket=[(11, 5), (4, 2)] use=[(2, 8)]  nevera portátil | expositor de pasteles | nevera de tienda | roca helada | nevera gaming
+  v=65534 n=6    pocket=[(11, 3), (-1, 1)] use=[(2, 4), (-1, 1)]  hielo | copa de postre Buneary | refresco con helado | hielo raspado con sirope | carámbanos
+  v=2     n=3    pocket=[(19, 2), (8, 1)] use=[(2, 2), (1, 1)]  roca con magma | vela extraña | vela alta
+  v=6     n=2    pocket=[(10, 1), (8, 1)] use=[(2, 1), (1, 1)]  pedrusco ardiente | agua termal
+
++32 u8 : 5 valores
+  v=1     n=3652 pocket=[(-1, 2234), (8, 241)] use=[(-1, 2234), (2, 1145)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=2     n=380  pocket=[(11, 274), (4, 33)] use=[(2, 375), (-1, 3)]  Poké Ball decorativa | Super Ball decorativa | Sana Ball decorativa | Veloz Ball decorativa | Buceo Ball decorativa
+  v=3     n=56   pocket=[(11, 27), (10, 9)] use=[(2, 56)]  árbol picudo | palmera | árbol zanama | cama de arena | pack de vóley playa
+  v=4     n=7    pocket=[(19, 3), (12, 3)] use=[(2, 7)]  arbusto de Chansey | hoguera | fuente de Pikachu | estatua baile lunar | transbordador espacial a escala
+  v=5     n=1    pocket=[(11, 1)] use=[(2, 1)]  Pokéseñuelo
+
++34 u16 : 8 valores
+  v=0     n=2547 pocket=[(-1, 2165), (10, 145)] use=[(-1, 2165), (2, 358)]  lava | marmita de tarta de fiesta | hierba alta verde | hierba alta verde seca | árbol picudo
+  v=5     n=637  pocket=[(11, 345), (13, 74)] use=[(2, 615), (-1, 17)]  tabique mediano | tabique pequeño | café con leche | plancha de cristal | plancha de cristal horizontal
+  v=6     n=596  pocket=[(4, 145), (11, 102)] use=[(2, 555), (-1, 29)]  kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | kit "casa señorial" | kit "casoplón señorial"
+  v=1     n=192  pocket=[(8, 133), (-1, 22)] use=[(1, 133), (2, 37)]  tierra normal | tierra labrada | roca blanca | roca negra | arena normal
+  v=2     n=102  pocket=[(8, 76), (6, 10)] use=[(1, 86), (2, 16)]  césped de prado | arcilla | pared elegante baja | pared elegante media | pared elegante alta
+  v=3     n=16   pocket=[(8, 9), (-1, 4)] use=[(1, 10), (-1, 4)]  césped de costa seco | césped de montaña seco | césped celestial seco | tierra blanca embarrada | arena embarrada
+  v=4     n=5    pocket=[(8, 4), (6, 1)] use=[(1, 4), (2, 1)]  sedimento marino agrietado | tierra rayada agrietada | tierra blanca agrietada | tierra normal agrietada | trastos del profesor
+  v=256   n=1    pocket=[(8, 1)] use=[(1, 1)]  agua
+
++36 u16 : 49 valores
+  v=0     n=3086 pocket=[(-1, 2189), (11, 191)] use=[(-1, 2189), (2, 858)]  roca blanca | kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | kit "casa señorial"
+  v=1     n=453  pocket=[(11, 235), (8, 94)] use=[(2, 327), (1, 92)]  tierra normal | césped de prado | tierra labrada | arena normal | hielo
+  v=3     n=141  pocket=[(8, 29), (10, 29)] use=[(2, 101), (1, 33)]  arcilla | sedimento marino agrietado | césped de costa seco | suelo de pelusa | moqueta mullida
+  v=4     n=133  pocket=[(8, 41), (10, 28)] use=[(2, 83), (1, 40)]  roca negra | tierra rayada agrietada | césped de montaña seco | lava | roca con magma
+  v=2     n=133  pocket=[(10, 62), (8, 19)] use=[(2, 103), (1, 22)]  tierra normal agrietada | pared de madera | tarima | suelo de ladrillo en arco | suelo adoquinado
+  v=5     n=103  pocket=[(8, 33), (10, 23)] use=[(2, 66), (1, 35)]  tierra blanca agrietada | césped celestial seco | tierra blanca embarrada | pared Centro Pokémon alta | pared Centro Pokémon media
+  v=1026  n=5    pocket=[(10, 5)] use=[(2, 5)]  flores silvestres marchitas
+  v=258   n=1    pocket=[(10, 1)] use=[(2, 1)]  hierba alta verde
+  v=514   n=1    pocket=[(10, 1)] use=[(2, 1)]  hierba alta verde seca
+
++37 u8 : 39 valores
+  v=0     n=4049 pocket=[(-1, 2236), (11, 456)] use=[(-1, 2236), (2, 1538)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=2     n=5    pocket=[(10, 4), (-1, 1)] use=[(2, 4), (-1, 1)]  hierba alta verde seca | hierba alta amarilla seca | hierba alta roja seca | hierba alta rosa seca
+  v=4     n=5    pocket=[(10, 5)] use=[(2, 5)]  flores silvestres marchitas
+  v=5     n=2    pocket=[(10, 2)] use=[(2, 2)]  barro denso
+  v=1     n=1    pocket=[(10, 1)] use=[(2, 1)]  hierba alta verde
+  v=34    n=1    pocket=[(10, 1)] use=[(2, 1)]  flores alegres
+  v=35    n=1    pocket=[(10, 1)] use=[(2, 1)]  flores alegres
+  v=36    n=1    pocket=[(10, 1)] use=[(2, 1)]  flores alegres
+  v=37    n=1    pocket=[(10, 1)] use=[(2, 1)]  flores alegres
+
++38 u8 : 3 valores
+  v=0     n=3123 pocket=[(-1, 2230), (8, 235)] use=[(-1, 2230), (2, 621)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=1     n=664  pocket=[(11, 295), (6, 94)] use=[(2, 654), (-1, 7)]  café con leche | panel de cristal | panel de cristal horizontal | árbol zanama | sensor
+  v=2     n=309  pocket=[(5, 115), (4, 76)] use=[(2, 309)]  tabique mediano | tabique pequeño | plancha de cristal | plancha de cristal horizontal | alero de escamas
+
++39 u8 : 3 valores
+  v=0     n=2987 pocket=[(-1, 2233), (8, 241)] use=[(-1, 2233), (2, 488)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=1     n=862  pocket=[(11, 320), (10, 172)] use=[(2, 849), (6, 7)]  marmita de tarta de fiesta | hierba alta verde | café con leche | hiedra | setas de penumbra
+  v=2     n=247  pocket=[(5, 101), (4, 60)] use=[(2, 247)]  tabique mediano | tabique pequeño | alero de escamas | escalera de mano de madera | ornamento de tejado
+
++40 u8 : 3 valores
+  v=0     n=3269 pocket=[(-1, 2232), (11, 288)] use=[(-1, 2232), (2, 771)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=1     n=477  pocket=[(10, 120), (11, 119)] use=[(2, 464), (6, 8)]  marmita de tarta de fiesta | café con leche | arbusto adorable | Poké Ball decorativa | Super Ball decorativa
+  v=2     n=350  pocket=[(5, 149), (4, 88)] use=[(2, 349), (-1, 1)]  tabique mediano | tabique pequeño | plancha de cristal | plancha de cristal horizontal | panel de cristal
+
++41 u8 : 3 valores
+  v=0     n=3158 pocket=[(-1, 2226), (8, 241)] use=[(-1, 2226), (2, 659)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=1     n=612  pocket=[(11, 363), (6, 76)] use=[(2, 599), (-1, 11)]  café con leche | setas de penumbra | señal con flecha derecha | panel de cristal | panel de cristal horizontal
+  v=2     n=326  pocket=[(5, 142), (4, 87)] use=[(2, 326)]  tabique mediano | tabique pequeño | plancha de cristal | plancha de cristal horizontal | alero de escamas
+
++42 u8 : 3 valores
+  v=0     n=2991 pocket=[(-1, 2229), (8, 235)] use=[(-1, 2229), (2, 497)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=1     n=735  pocket=[(11, 267), (10, 187)] use=[(2, 718), (6, 7)]  marmita de tarta de fiesta | hierba alta verde | hiedra | setas de penumbra | arbusto adorable
+  v=2     n=370  pocket=[(5, 122), (4, 111)] use=[(2, 369), (-1, 1)]  tabique mediano | tabique pequeño | plancha de cristal | plancha de cristal horizontal | panel de cristal
+
++43 u8 : 89 valores
+  v=0     n=1978 pocket=[(-1, 1969), (8, 5)] use=[(-1, 1969), (1, 5)]  lava | agua | agua embarrada | portón marino | puerta de habitación
+  v=9     n=781  pocket=[(11, 153), (-1, 146)] use=[(2, 498), (-1, 146)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=10    n=450  pocket=[(11, 237), (13, 49)] use=[(2, 390), (-1, 43)]  pared dorada | pared dorada elegante | pared de advertencia | suelo hexagonal | chatarra
+  v=3     n=259  pocket=[(14, 70), (4, 38)] use=[(2, 219), (-1, 26)]  kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | kit "casa señorial" | pared de madera
+  v=1     n=224  pocket=[(6, 95), (4, 29)] use=[(2, 183), (-1, 24)]  suelo de pelusa | moqueta mullida | moqueta | suelo de césped | setas de penumbra
+  v=11    n=95   pocket=[(13, 36), (5, 21)] use=[(2, 79), (-1, 10)]  hielo | pared mineral | plancha de cristal | plancha de cristal horizontal | panel de cristal
+  v=19    n=81   pocket=[(10, 74), (-1, 6)] use=[(2, 75), (-1, 6)]  hiedra | arbusto adorable | brote de sandía | mata de sandía en flor | mata de sandía madura
+  v=61    n=31   pocket=[(8, 18), (10, 5)] use=[(1, 20), (2, 8)]  suelo de piedra elegante | pared de ruinas adornada | pared de ruinas | suelo de ruinas | suelo adoquinado
+  v=62    n=20   pocket=[(8, 16), (6, 2)] use=[(1, 17), (2, 3)]  roca blanca | roca arenisca isleña | roca de risco isleña | roca clástica de risco isleña | baldosas lisas
+
++44 u8 : 5 valores
+  v=0     n=1847 pocket=[(-1, 1846), (5, 1)] use=[(-1, 1846), (2, 1)]  ventana de cristal
+  v=3     n=1700 pocket=[(11, 455), (-1, 247)] use=[(2, 1212), (-1, 247)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=8     n=518  pocket=[(10, 232), (-1, 144)] use=[(2, 358), (-1, 144)]  lava | kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | kit "casa señorial"
+  v=4     n=30   pocket=[(8, 18), (10, 6)] use=[(1, 15), (2, 12)]  roca blanca | roca negra | roca con magma | roca de cueva marrón | madera de poca calidad
+  v=5     n=1    pocket=[(10, 1)] use=[(2, 1)]  roca Fuerza
+
++45 u8 : 5 valores
+  v=0     n=3629 pocket=[(-1, 2192), (11, 432)] use=[(-1, 2192), (2, 1278)]  sedimento marino agrietado | tierra rayada agrietada | tierra blanca agrietada | césped de costa seco | césped de montaña seco
+  v=2     n=283  pocket=[(10, 63), (4, 54)] use=[(2, 196), (1, 56)]  tocón de palmera | caja de madera | ornamento de tejado | antorcha de pared | lámpara Seedot
+  v=3     n=154  pocket=[(8, 39), (10, 26)] use=[(2, 96), (1, 41)]  tierra normal | césped de prado | tierra labrada | arcilla | roca blanca
+  v=8     n=24   pocket=[(-1, 8), (8, 5)] use=[(2, 11), (-1, 8)]  lava | agua | árbol picudo | palmerita | palmera
+  v=1     n=6    pocket=[(-1, 2), (10, 2)] use=[(2, 3), (-1, 2)]  hiedra | setas de penumbra | hiedra marchita | casoplón de arena
+
++46 u8 : 6 valores
+  v=0     n=3627 pocket=[(-1, 2191), (11, 432)] use=[(-1, 2191), (2, 1277)]  sedimento marino agrietado | tierra rayada agrietada | tierra blanca agrietada | césped de costa seco | césped de montaña seco
+  v=2     n=282  pocket=[(10, 63), (4, 54)] use=[(2, 196), (1, 56)]  tocón de palmera | caja de madera | ornamento de tejado | antorcha de pared | lámpara Seedot
+  v=3     n=145  pocket=[(8, 39), (10, 30)] use=[(2, 93), (1, 41)]  tierra normal | césped de prado | tierra labrada | arcilla | roca blanca
+  v=8     n=35   pocket=[(-1, 16), (12, 9)] use=[(-1, 16), (2, 14)]  lava | agua | generador eólico | choza de hojas | caminito de piedra
+  v=1     n=6    pocket=[(-1, 2), (10, 2)] use=[(2, 3), (-1, 2)]  hiedra | setas de penumbra | hiedra marchita | casoplón de arena
+  v=4     n=1    pocket=[(10, 1)] use=[(2, 1)]  pedrusco musgoso marino
+
++47 u8 : 4 valores
+  v=0     n=1847 pocket=[(-1, 1846), (5, 1)] use=[(-1, 1846), (2, 1)]  ventana de cristal
+  v=8     n=1301 pocket=[(11, 336), (-1, 230)] use=[(2, 885), (-1, 230)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=3     n=872  pocket=[(10, 179), (-1, 154)] use=[(2, 630), (-1, 154)]  pared elegante baja | pared elegante media | pared elegante alta | pared antigua alta | pared antigua media
+  v=4     n=76   pocket=[(5, 22), (13, 22)] use=[(2, 68), (-1, 7)]  hielo | plancha de cristal | plancha de cristal horizontal | panel de cristal | panel de cristal horizontal
+
++48 u8 : 5 valores
+  v=0     n=3627 pocket=[(-1, 2191), (11, 432)] use=[(-1, 2191), (2, 1277)]  sedimento marino agrietado | tierra rayada agrietada | tierra blanca agrietada | césped de costa seco | césped de montaña seco
+  v=2     n=260  pocket=[(10, 62), (8, 52)] use=[(2, 177), (1, 55)]  asfalto con raya vertical | bloque luminiscente | asfalto con raya horizontal | mena de hierro | baldosa metálica
+  v=8     n=152  pocket=[(8, 36), (-1, 23)] use=[(2, 91), (1, 36)]  arcilla | roca blanca | hielo | tierra normal agrietada | lava
+  v=3     n=52   pocket=[(10, 14), (8, 9)] use=[(2, 37), (1, 11)]  tierra normal | césped de prado | tierra labrada | roca negra | arena normal
+  v=1     n=5    pocket=[(-1, 2), (10, 1)] use=[(-1, 2), (2, 2)]  hiedra | setas de penumbra | casoplón de arena
+
++49 u8 : 4 valores
+  v=0     n=4084 pocket=[(-1, 2237), (11, 456)] use=[(-1, 2237), (2, 1572)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=1     n=8    pocket=[(13, 6), (12, 2)] use=[(2, 8)]  farola chic | fuente de Pikachu | farola urbana | farola doble | lámpara natural
+  v=2     n=3    pocket=[(13, 2), (19, 1)] use=[(2, 3)]  máquina expendedora | caja registradora
+  v=5     n=1    pocket=[(13, 1)] use=[(2, 1)]  farola marítima
+
++50 u8 : 24 valores
+  v=0     n=3783 pocket=[(-1, 2236), (11, 374)] use=[(-1, 2236), (2, 1272)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=2     n=83   pocket=[(10, 81), (11, 2)] use=[(2, 83)]  arbusto adorable | flores alegres | flores marinas | mata de sandía en flor | mata de sandía madura
+  v=18    n=59   pocket=[(11, 19), (19, 18)] use=[(2, 59)]  lámpara Seedot | megarrecorte de cartón para fotos | peluche de Butterfree | pedestal extraño | Inkay mecánico
+  v=1     n=52   pocket=[(10, 47), (11, 5)] use=[(2, 52)]  hierba alta verde | hiedra | hierba alta marina | algas frondosas | hiedra acuática
+  v=23    n=52   pocket=[(11, 27), (13, 14)] use=[(2, 51), (-1, 1)]  tela decorativa | corazón de luces | bocina de juguete | foco de estudio | figura de globos
+  v=3     n=20   pocket=[(10, 18), (19, 2)] use=[(2, 20)]  árbol picudo | palmerita | palmera | árbol zanama | manzano meloso
+  v=22    n=19   pocket=[(11, 13), (19, 3)] use=[(2, 19)]  peluche de Starmie | peluche de Ditto | peluche de sustituto | mesa para comida | Sudowoodo inflable
+  v=4     n=4    pocket=[(12, 2), (19, 1)] use=[(2, 4)]  fuente de Pikachu | boca de agua caliente | aspersor
+  v=27    n=4    pocket=[(11, 4)] use=[(2, 4)]  ducha | fregadero | váter | lavabo
+
++51 u8 : 5 valores
+  v=0     n=3994 pocket=[(-1, 2236), (11, 452)] use=[(-1, 2236), (2, 1483)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=3     n=64   pocket=[(13, 42), (19, 17)] use=[(2, 63), (-1, 1)]  lámpara Seedot | corazón de luces | foco de estudio | lámpara dulce | farola de perla
+  v=2     n=17   pocket=[(13, 9), (19, 4)] use=[(2, 17)]  antorcha | antorcha de pared | fogata | lámpara flotante | farolillo de nácar
+  v=1     n=12   pocket=[(13, 10), (19, 2)] use=[(2, 12)]  poste inalámbrico | poste inalámbrico interrumpible | calabaza iluminada | calabazas iluminadas apiladas | farola de Trevenant
+  v=4     n=9    pocket=[(12, 8), (13, 1)] use=[(2, 9)]  lámpara de araña antigua | Centro Pokémon de la cuenca | torre del reloj Dewgong | Centro Pokémon de la estepa | Centro Pokémon de la bahía
+
++52 u8 : 15 valores
+  v=0     n=2149 pocket=[(-1, 1970), (10, 158)] use=[(-1, 1970), (2, 164)]  lava | agua | hierba alta verde | hierba alta verde seca | hiedra
+  v=2     n=680  pocket=[(8, 167), (-1, 129)] use=[(2, 377), (1, 170)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=4     n=551  pocket=[(11, 255), (13, 77)] use=[(2, 468), (-1, 52)]  hielo | pared dorada | pared dorada elegante | pared de advertencia | pared mineral
+  v=3     n=271  pocket=[(14, 70), (4, 37)] use=[(2, 227), (-1, 25)]  kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | pared antigua alta | pared antigua media
+  v=5     n=224  pocket=[(6, 95), (4, 35)] use=[(2, 185), (-1, 24)]  suelo de pelusa | moqueta mullida | moqueta | pared de camarote | suelo de césped
+  v=1     n=162  pocket=[(11, 70), (-1, 33)] use=[(2, 120), (-1, 33)]  café con leche | sensor | antorcha | antorcha de pared | fogata
+  v=13    n=21   pocket=[(10, 21)] use=[(2, 21)]  arbusto adorable | arbusto robusto | arbusto delicado | arbusto elegante | arbusto cuadrado
+  v=6     n=19   pocket=[(8, 9), (-1, 4)] use=[(1, 9), (-1, 4)]  arena normal | arena embarrada | arena isleña | roca volcánica | basura reciclable
+  v=7     n=7    pocket=[(10, 7)] use=[(2, 7)]  árbol zanama | manzano meloso | árbol ziuela | árbol atania | árbol meloc
+
++53 u8 : 16 valores
+  v=0     n=3974 pocket=[(-1, 2237), (11, 415)] use=[(-1, 2237), (2, 1462)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=2     n=45   pocket=[(11, 26), (13, 10)] use=[(2, 45)]  antorcha de pared | lámpara Seedot | fotos pegadas con celo | flotador | calcetín
+  v=5     n=18   pocket=[(6, 16), (19, 2)] use=[(2, 18)]  señal con flecha derecha | póster de vigilancia | póster de combate | póster de sorpresa | póster de Onda Trueno
+  v=6     n=15   pocket=[(6, 7), (11, 3)] use=[(2, 15)]  toldo festivo | póster de mar embravecido | póster de calor abrasador | pizarra con menú colgante | diploma
+  v=9     n=10   pocket=[(6, 10)] use=[(2, 10)]  vinilo de Psyduck | vinilo de Slowpoke | vinilo de Meowth | vinilo de Porygon | vinilo de corazones
+  v=7     n=7    pocket=[(6, 7)] use=[(2, 7)]  póster del tipo Lucha | póster de safari | póster del atardecer | póster salvaje | póster apasionado
+  v=14    n=6    pocket=[(11, 5), (19, 1)] use=[(2, 6)]  monitor de pared vertical | reloj antiguo | fuente de Gyarados | manuscrito decorativo | reloj lunar
+  v=3     n=5    pocket=[(11, 3), (19, 2)] use=[(2, 5)]  antorcha | globos divertidos | veleta | globos | estatua de gimnasio
+  v=15    n=4    pocket=[(11, 2), (19, 1)] use=[(2, 4)]  flotador gigante | panel de herramientas | tablón de corcho | cuadro del Team Rocket
+
++54 u8 : 36 valores
+  v=0     n=1848 pocket=[(-1, 1847), (5, 1)] use=[(-1, 1847), (2, 1)]  ventana de cristal
+  v=4     n=736  pocket=[(10, 211), (11, 113)] use=[(2, 621), (-1, 89)]  lava | marmita de tarta de fiesta | agua | hierba alta verde | hierba alta verde seca
+  v=21    n=734  pocket=[(11, 316), (-1, 95)] use=[(2, 635), (-1, 95)]  kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | kit "casa señorial" | kit "casoplón señorial"
+  v=1     n=494  pocket=[(8, 233), (-1, 171)] use=[(1, 239), (-1, 171)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=7     n=70   pocket=[(5, 32), (13, 13)] use=[(2, 64), (-1, 6)]  escalera de mano de madera | poste inalámbrico | poste inalámbrico interrumpible | puerta oriental | barra de foco de estudio
+  v=2     n=36   pocket=[(-1, 13), (4, 9)] use=[(2, 23), (-1, 13)]  farolillo de nácar | cajonera marina | mueble para tele oriental | biombo oriental | trípode de foco de estudio
+  v=17    n=27   pocket=[(5, 21), (-1, 3)] use=[(2, 24), (-1, 3)]  plancha de cristal horizontal | panel de cristal horizontal | ornamento de tejado | tejado de escamas plano | tejado de escamas hundido
+  v=18    n=18   pocket=[(5, 17), (6, 1)] use=[(2, 18)]  escalera de piedra | tejado de escamas inclinado | tejado de ladrillo inclinado | escalera de madera | tejado de ladrillo triangular
+  v=30    n=16   pocket=[(5, 15), (-1, 1)] use=[(2, 15), (-1, 1)]  cortina grande izquierda | cortina grande derecha | riel para cortinas grandes | cortina sencilla izquierda | cortina sencilla derecha
+
++55 u8 : 7 valores
+  v=0     n=4075 pocket=[(-1, 2234), (11, 449)] use=[(-1, 2234), (2, 1566)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=31    n=9    pocket=[(11, 6), (5, 1)] use=[(2, 8), (-1, 1)]  tela decorativa | guirnalda de aros de papel | guirnalda con lazo | adorno floral | adorno de gemas
+  v=3     n=5    pocket=[(5, 3), (-1, 1)] use=[(2, 4), (-1, 1)]  escotilla | troncos flotantes | trampilla con cubierta | tapa de alcantarilla
+  v=1     n=3    pocket=[(5, 3)] use=[(2, 3)]  cerca metálica | cerca de madera | andamio metálico
+  v=7     n=2    pocket=[(-1, 1), (11, 1)] use=[(-1, 1), (2, 1)]  estandarte colgante
+  v=24    n=1    pocket=[(5, 1)] use=[(2, 1)]  madero horizontal
+  v=30    n=1    pocket=[(5, 1)] use=[(2, 1)]  puertas de vaivén
+
++58 u16 : 145 valores
+  v=0     n=1928 pocket=[(-1, 1869), (10, 45)] use=[(-1, 1869), (2, 58)]  hiedra | flores alegres | algas frondosas | brote de sandía | mata de sandía en flor
+  v=768   n=637  pocket=[(-1, 177), (4, 138)] use=[(2, 456), (-1, 177)]  kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | kit "casa señorial" | kit "casoplón señorial"
+  v=1536  n=449  pocket=[(11, 359), (13, 31)] use=[(2, 429), (-1, 20)]  café con leche | sensor | caja de madera | Poké Ball decorativa | Super Ball decorativa
+  v=256   n=135  pocket=[(-1, 83), (6, 28)] use=[(-1, 83), (2, 51)]  tabique mediano | tabique pequeño | escalera de mano de madera | generador eólico | capitel de columna en espiral
+  v=512   n=99   pocket=[(10, 62), (6, 22)] use=[(2, 87), (-1, 11)]  arbusto adorable | tocón de palmera | tocón de árbol zanama | perla sucia | marca de posición grande
+  v=1024  n=87   pocket=[(6, 36), (11, 24)] use=[(2, 78), (-1, 9)]  señal con flecha derecha | antorcha de pared | fotos pegadas con celo | calcetín | guirnalda con lazo
+  v=278   n=46   pocket=[(8, 46)] use=[(1, 46)]  suelo de pelusa | moqueta mullida | moqueta | pared de camarote | suelo de césped
+  v=280   n=38   pocket=[(8, 28), (-1, 7)] use=[(1, 31), (-1, 7)]  suelo de piedra elegante | cimiento | pared de ruinas adornada | pared de ruinas | suelo de ruinas
+  v=1280  n=38   pocket=[(-1, 17), (19, 6)] use=[(2, 19), (-1, 17)]  poste inalámbrico | poste inalámbrico interrumpible | lámpara Seedot | monitor de pared vertical | globos rechulones
+
++59 u8 : 63 valores
+  v=0     n=1978 pocket=[(-1, 1872), (10, 92)] use=[(-1, 1872), (2, 105)]  hierba alta verde | hierba alta verde seca | hiedra | flores alegres | flores marinas
+  v=3     n=672  pocket=[(-1, 177), (4, 138)] use=[(2, 491), (-1, 177)]  kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | kit "casa señorial" | kit "casoplón señorial"
+  v=6     n=449  pocket=[(11, 359), (13, 31)] use=[(2, 429), (-1, 20)]  café con leche | sensor | caja de madera | Poké Ball decorativa | Super Ball decorativa
+  v=1     n=399  pocket=[(8, 233), (-1, 98)] use=[(1, 245), (-1, 98)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=2     n=145  pocket=[(10, 93), (6, 22)] use=[(2, 130), (-1, 14)]  arbusto adorable | tocón de palmera | tocón de árbol zanama | perla sucia | marca de posición grande
+  v=4     n=87   pocket=[(6, 36), (11, 24)] use=[(2, 78), (-1, 9)]  señal con flecha derecha | antorcha de pared | fotos pegadas con celo | calcetín | guirnalda con lazo
+  v=23    n=68   pocket=[(5, 48), (-1, 16)] use=[(2, 52), (-1, 16)]  plancha de cristal horizontal | panel de cristal horizontal | escalera de piedra | ornamento de tejado | tejado de escamas plano
+  v=5     n=38   pocket=[(-1, 17), (19, 6)] use=[(2, 19), (-1, 17)]  poste inalámbrico | poste inalámbrico interrumpible | lámpara Seedot | monitor de pared vertical | globos rechulones
+  v=8     n=23   pocket=[(16, 14), (19, 4)] use=[(6, 14), (2, 6)]  setas de penumbra | polvo estelar | piedra | escama bella | rama gruesa
+
++60 u8 : 10 valores
+  v=0     n=1951 pocket=[(-1, 1937), (11, 7)] use=[(-1, 1937), (2, 11)]  Poké Ball decorativa | Super Ball decorativa | Sana Ball decorativa | Veloz Ball decorativa | Buceo Ball decorativa
+  v=3     n=499  pocket=[(11, 255), (13, 64)] use=[(2, 432), (-1, 47)]  marmita de tarta de fiesta | pared dorada | pared dorada elegante | pared de advertencia | suelo hexagonal
+  v=1     n=478  pocket=[(-1, 116), (11, 102)] use=[(2, 319), (-1, 116)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=6     n=416  pocket=[(8, 100), (-1, 67)] use=[(2, 239), (1, 103)]  roca blanca | roca negra | pared elegante baja | pared elegante media | pared elegante alta
+  v=4     n=336  pocket=[(14, 70), (4, 55)] use=[(2, 288), (-1, 26)]  kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | pared antigua alta | pared antigua media
+  v=2     n=236  pocket=[(10, 192), (-1, 24)] use=[(2, 201), (-1, 24)]  césped de costa seco | césped de montaña seco | césped celestial seco | césped de prado seco | hierba alta verde
+  v=5     n=150  pocket=[(8, 49), (11, 29)] use=[(2, 84), (1, 49)]  suelo de pelusa | moqueta mullida | moqueta | pared de camarote | suelo de césped
+  v=7     n=18   pocket=[(8, 8), (19, 5)] use=[(1, 8), (2, 6)]  arena normal | arena embarrada | arena isleña | roca volcánica | polvo estelar
+  v=9     n=7    pocket=[(10, 3), (8, 2)] use=[(2, 4), (1, 2)]  hielo | pared mineral | mineral | pila de tesoros | mineral rojo
+
++61 u8 : 40 valores
+  v=0     n=2603 pocket=[(-1, 2213), (8, 231)] use=[(-1, 2213), (1, 243)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=26    n=285  pocket=[(11, 232), (13, 20)] use=[(2, 281), (-1, 4)]  sensor | perchero en arco | corazón de luces | trenes de juguete | bocina de juguete
+  v=28    n=276  pocket=[(10, 239), (11, 9)] use=[(2, 262), (6, 7)]  hierba alta verde | hierba alta verde seca | hiedra | setas de penumbra | arbusto adorable
+  v=63    n=170  pocket=[(5, 167), (19, 2)] use=[(2, 170)]  plancha de cristal | plancha de cristal horizontal | panel de cristal | panel de cristal horizontal | alero de escamas
+  v=6     n=132  pocket=[(4, 46), (11, 40)] use=[(2, 128), (6, 2)]  madera de poca calidad | caja de madera | madera | expositor de accesorios | estante de pared
+  v=3     n=111  pocket=[(6, 35), (4, 21)] use=[(2, 109), (6, 2)]  café con leche | panel de cristal roto | silla marina | cañón de humo | estante metálico
+  v=11    n=82   pocket=[(13, 42), (11, 20)] use=[(2, 78), (-1, 4)]  lámpara Seedot | monitor de pared enorme | monitor de pared vertical | lámpara flotante | televisión retro
+  v=25    n=50   pocket=[(4, 29), (11, 15)] use=[(2, 50)]  tabique mediano | tabique pequeño | probador de ropa | tela decorativa | peluche de Butterfree
+  v=2     n=50   pocket=[(6, 15), (5, 10)] use=[(2, 47), (-1, 2)]  telas sucias | cama de arena | sofá marino | cama oriental | silla oriental
+
++62 u8 : 42 valores
+  v=0     n=2653 pocket=[(-1, 2214), (8, 235)] use=[(-1, 2214), (1, 247)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=3     n=290  pocket=[(11, 206), (5, 34)] use=[(2, 285), (6, 3)]  alero de escamas | ornamento de tejado | piedra | pedrusco | tejado de escamas plano
+  v=53    n=122  pocket=[(5, 42), (6, 33)] use=[(2, 117), (-1, 3)]  tabique mediano | tabique pequeño | señal con flecha derecha | plancha de cristal | plancha de cristal horizontal
+  v=26    n=104  pocket=[(5, 33), (4, 24)] use=[(2, 104)]  panel de cristal roto | mesa oriental | biombo oriental | caja mágica | cañón de humo
+  v=6     n=97   pocket=[(10, 41), (5, 25)] use=[(2, 97)]  árbol picudo | palmerita | palmera | tocón de palmera | árbol zanama
+  v=7     n=81   pocket=[(6, 28), (11, 15)] use=[(2, 79), (6, 1)]  café con leche | escalera de piedra | bonsái de Torterra | roca azul tallada | escultura lúgubre
+  v=25    n=60   pocket=[(4, 22), (6, 15)] use=[(2, 60)]  perchero en arco | cama oriental | silla oriental | futón | bolsa de estudiante
+  v=4     n=58   pocket=[(10, 57), (19, 1)] use=[(2, 58)]  flores alegres | flores marinas | mata de sandía en flor | flores silvestres | flores costeras
+  v=19    n=58   pocket=[(6, 40), (11, 16)] use=[(2, 58)]  vinilo de Gengar | vinilo de Pikachu | vinilo de Psyduck | vinilo de Slowpoke | vinilo de Meowth
+
++63 u8 : 44 valores
+  v=0     n=2769 pocket=[(-1, 2223), (8, 240)] use=[(-1, 2223), (2, 291)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=51    n=209  pocket=[(11, 203), (5, 3)] use=[(2, 209)]  tela decorativa | panel informativo | persiana metálica | cartel direccional | estatua de gimnasio
+  v=19    n=115  pocket=[(10, 72), (6, 27)] use=[(2, 115)]  arbusto adorable | Poké Ball decorativa | Super Ball decorativa | Sana Ball decorativa | Veloz Ball decorativa
+  v=53    n=81   pocket=[(4, 21), (11, 19)] use=[(2, 79), (-1, 1)]  nevera portátil | mueble para tele oriental | futón | fotos pegadas con celo | separador
+  v=16    n=78   pocket=[(6, 35), (11, 21)] use=[(2, 78)]  lámpara Seedot | vinilo de Pikachu | vinilo de Psyduck | vinilo de Meowth | vinilo de Drifloon
+  v=35    n=74   pocket=[(10, 24), (11, 11)] use=[(2, 70), (-1, 3)]  setas de penumbra | tocón de palmera | árbol zanama | tocón de árbol zanama | mesa de tronco
+  v=3     n=74   pocket=[(5, 47), (13, 11)] use=[(2, 71), (-1, 3)]  escalera de piedra | tejado de ladrillo plano | tejado de ladrillo inclinado | tejado de ladrillo saliente | tejado de ladrillo hundido
+  v=31    n=67   pocket=[(11, 25), (19, 13)] use=[(2, 65), (6, 2)]  perchero en arco | escama bella | coral pequeño | corales coloridos | coral vertical
+  v=34    n=67   pocket=[(11, 24), (6, 23)] use=[(2, 65), (-1, 1)]  tocador marino | pedestal extraño | tumba | cajita de música | póster de danza
+
++64 u8 : 42 valores
+  v=0     n=2981 pocket=[(-1, 2226), (8, 241)] use=[(-1, 2226), (2, 493)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=32    n=239  pocket=[(11, 209), (4, 15)] use=[(2, 239)]  café con leche | cama oriental | silla oriental | estantería decorativa oriental | cofre del tesoro
+  v=31    n=163  pocket=[(10, 71), (11, 31)] use=[(2, 163)]  arbusto adorable | flores alegres | flores marinas | mesa oriental | biombo oriental
+  v=53    n=56   pocket=[(4, 19), (11, 14)] use=[(2, 56)]  panel de cristal roto | cama de arena | tejado de escamas plano | separador con estante | tejado acanalado plano
+  v=35    n=55   pocket=[(5, 15), (4, 14)] use=[(2, 52), (6, 3)]  piedra | quemaincienso de Poliwag | cama dulce | sofá dulce | lámpara dulce
+  v=34    n=48   pocket=[(6, 30), (11, 10)] use=[(2, 48)]  cañón de humo | máquina de burbujas | cañón de confeti | terminal de almacenaje | servidor
+  v=3     n=39   pocket=[(13, 16), (5, 13)] use=[(2, 39)]  farolillo de nácar | farolillo | puerta de submarino | escotilla | portillo de submarino
+  v=16    n=35   pocket=[(6, 18), (4, 6)] use=[(2, 34), (-1, 1)]  vinilo de Gengar | sofá marino | vinilo de Slowpoke | vinilo de Porygon | vinilo de estrellas
+  v=49    n=34   pocket=[(6, 13), (5, 7)] use=[(2, 34)]  tronco varado | tronco varado blanco | tejado de escamas inclinado | vinilo de Hiperrayo | tejado acanalado inclinado
+
++66 u8 : 40 valores
+  v=0     n=3496 pocket=[(-1, 2236), (8, 241)] use=[(-1, 2236), (2, 987)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=29    n=213  pocket=[(11, 205), (4, 5)] use=[(2, 213)]  cajonera marina | armario marino | calcetín | farola con lámparas colgantes | cascabel claro
+  v=59    n=63   pocket=[(10, 52), (11, 9)] use=[(2, 63)]  flores alegres | flores marinas | estantería decorativa oriental | fumarolas submarinas | accesorios brillantes
+  v=52    n=44   pocket=[(6, 28), (11, 8)] use=[(2, 44)]  poste inalámbrico | poste inalámbrico interrumpible | estantería con libros | panel informativo | revistero
+  v=61    n=30   pocket=[(11, 20), (4, 5)] use=[(2, 30)]  joyero | bolsa de estudiante | cofre del tesoro | cesta de dulces | taquilla de Cofagrigus
+  v=53    n=22   pocket=[(11, 16), (4, 3)] use=[(2, 22)]  monitor de pared enorme | monitor de pared vertical | caja mágica | televisión retro | mesa enorme
+  v=63    n=21   pocket=[(13, 9), (6, 5)] use=[(2, 21)]  panel de cristal roto | biombo oriental | foco de estudio | estantería industrial | panel de herramientas
+  v=31    n=18   pocket=[(11, 6), (5, 5)] use=[(2, 17), (7, 1)]  setas de penumbra | megarrecorte de cartón para fotos | puerta oriental | ventana oriental | peluche de Ditto
+  v=54    n=16   pocket=[(4, 7), (11, 3)] use=[(2, 15), (6, 1)]  silla oriental | mueble para tele oriental | fotos pegadas con celo | cofre del tesoro dañado | tallo de uvas de mar
+
++67 u8 : 8 valores
+  v=0     n=3985 pocket=[(-1, 2236), (11, 456)] use=[(-1, 2236), (2, 1474)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=1     n=54   pocket=[(4, 47), (19, 6)] use=[(2, 54)]  cama de arena | sofá marino | cama oriental | futón | cama dulce
+  v=5     n=24   pocket=[(10, 9), (5, 8)] use=[(2, 24)]  tocón de palmera | tocón de árbol zanama | escalera de mano de madera | puerta oriental | estantería industrial
+  v=4     n=14   pocket=[(4, 14)] use=[(2, 14)]  silla marina | silla antigua | sofá antiguo | banco de piedra | banqueta de baño
+  v=2     n=10   pocket=[(5, 7), (4, 2)] use=[(2, 9), (-1, 1)]  taburete metálico | banco metálico | puerta de submarino | puerta metálica | escalera de mano metálica
+  v=3     n=5    pocket=[(4, 3), (10, 2)] use=[(2, 5)]  hiedra | hiedra marchita | cama de hojas secas | cama de troncos | cama de madera
+  v=6     n=3    pocket=[(4, 3)] use=[(2, 3)]  silla gaming | silla estilosa | sofá lujoso
+  v=7     n=1    pocket=[(4, 1)] use=[(2, 1)]  silla de oficina
+
++68 u8 : 4 valores
+  v=1     n=4014 pocket=[(-1, 2206), (11, 455)] use=[(-1, 2206), (2, 1533)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=0     n=63   pocket=[(-1, 31), (12, 27)] use=[(2, 32), (-1, 31)]  generador eólico | choza de hojas | submarino Sharpedo | casoplón de arena | choza de piedra
+  v=2     n=16   pocket=[(4, 15), (11, 1)] use=[(2, 16)]  silla antigua | cama metálica | cama antigua | sofá antiguo | silla de playa
+  v=3     n=3    pocket=[(4, 3)] use=[(2, 3)]  cama industrial | cama pop | cama lujosa
+
++69 u8 : 17 valores
+  v=0     n=3674 pocket=[(-1, 2195), (11, 415)] use=[(-1, 2195), (2, 1210)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=6     n=125  pocket=[(6, 50), (11, 41)] use=[(2, 122), (-1, 3)]  señal con flecha derecha | antorcha | antorcha de pared | lámpara Seedot | monitor de pared enorme
+  v=4     n=114  pocket=[(10, 90), (-1, 23)] use=[(2, 90), (-1, 23)]  hierba alta verde | hierba alta verde seca | flores alegres | flores marinas | hierba alta marina
+  v=14    n=70   pocket=[(14, 62), (-1, 8)] use=[(2, 62), (-1, 8)]  kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | kit "casa señorial" | kit "casoplón señorial"
+  v=13    n=30   pocket=[(5, 25), (-1, 5)] use=[(2, 25), (-1, 5)]  ornamento de tejado | tejado de escamas plano | tejado de escamas saliente | tejado de escamas hundido | ornamento de tejado de escamas
+  v=7     n=27   pocket=[(6, 27)] use=[(2, 27)]  pieza misteriosa
+  v=9     n=18   pocket=[(5, 16), (-1, 1)] use=[(2, 17), (-1, 1)]  escalera de piedra | tejado de escamas inclinado | tejado de ladrillo inclinado | escalera de madera | tejado de ladrillo triangular
+  v=1     n=10   pocket=[(13, 10)] use=[(2, 10)]  olla | olla refinada | sartén refinada | olla de acampada | sartén
+  v=3     n=8    pocket=[(19, 4), (10, 2)] use=[(2, 8)]  lámpara flotante | flotador | flotador gigante | troncos flotantes | tumbona hinchable
+
++70 u8 : 5 valores
+  v=1     n=3494 pocket=[(-1, 2199), (11, 380)] use=[(-1, 2199), (2, 1132)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=2     n=291  pocket=[(8, 105), (5, 69)] use=[(2, 153), (1, 112)]  pared elegante baja | pared elegante media | pared elegante alta | pared antigua alta | pared antigua media
+  v=3     n=227  pocket=[(5, 81), (4, 61)] use=[(2, 216), (-1, 11)]  panel de cristal | panel de cristal horizontal | alero de escamas | escalera de mano de madera | poste inalámbrico
+  v=4     n=83   pocket=[(4, 34), (11, 30)] use=[(2, 83)]  perchero en arco | tocador marino | cajonera marina | armario marino | cama oriental
+  v=0     n=1    pocket=[(-1, 1)] use=[(-1, 1)]  
+
++71 u8 : 2 valores
+  v=0     n=3620 pocket=[(-1, 2236), (10, 244)] use=[(-1, 2236), (2, 1109)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=1     n=476  pocket=[(11, 312), (13, 60)] use=[(2, 475), (-1, 1)]  café con leche | señal con flecha derecha | caja de madera | Poké Ball decorativa | Super Ball decorativa
+
++72 u8 : 2 valores
+  v=0     n=3891 pocket=[(-1, 2235), (11, 323)] use=[(-1, 2235), (2, 1381)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=1     n=205  pocket=[(11, 133), (19, 35)] use=[(2, 203), (-1, 2)]  monitor de pared enorme | monitor de pared vertical | megarrecorte de cartón para fotos | cama de arena | pack de vóley playa
+
++73 u8 : 3 valores
+  v=0     n=4009 pocket=[(-1, 2237), (11, 455)] use=[(-1, 2237), (2, 1497)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=1     n=86   pocket=[(4, 76), (19, 9)] use=[(2, 86)]  antorcha | fogata | sofá marino | silla marina | cama oriental
+  v=9     n=1    pocket=[(19, 1)] use=[(2, 1)]  posadero
+
++76 u8 : 4 valores
+  v=0     n=4009 pocket=[(-1, 2237), (11, 455)] use=[(-1, 2237), (2, 1497)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=1     n=37   pocket=[(4, 36), (19, 1)] use=[(2, 37)]  silla marina | silla oriental | asiento dulce | cojín bivalvo | flotador
+  v=3     n=27   pocket=[(4, 18), (19, 8)] use=[(2, 27)]  antorcha | fogata | sofá marino | cama dulce | flotador
+  v=2     n=23   pocket=[(4, 22), (19, 1)] use=[(2, 23)]  cama oriental | futón | sofá dulce | banco metálico | cama metálica
+
++80 u8 : 17 valores
+  v=0     n=3262 pocket=[(-1, 2125), (11, 247)] use=[(-1, 2125), (2, 1123)]  tabique mediano | tabique pequeño | hierba alta verde | hierba alta verde seca | café con leche
+  v=4     n=246  pocket=[(8, 169), (-1, 46)] use=[(1, 172), (-1, 46)]  tierra blanca embarrada | pared Centro Pokémon alta | pared Centro Pokémon media | pared Centro Pokémon baja | roca de risco isleña
+  v=2     n=217  pocket=[(11, 205), (4, 8)] use=[(2, 217)]  tocador marino | tocador antiguo | marco con pie | diploma | Game Boy
+  v=32    n=145  pocket=[(14, 70), (-1, 32)] use=[(2, 111), (-1, 32)]  kit "casa celeste" | kit "centro de investigación" | kit "supermercado" | kit "casa señorial" | kit "casoplón señorial"
+  v=36    n=63   pocket=[(8, 55), (6, 5)] use=[(1, 58), (-1, 2)]  césped de prado | arcilla | sedimento marino agrietado | roca blanca | roca negra
+  v=96    n=57   pocket=[(10, 40), (-1, 7)] use=[(2, 45), (-1, 7)]  agua | cofre del tesoro | hojas de zanahoria madura | zanahoria madura | choza de piedra
+  v=128   n=53   pocket=[(5, 16), (12, 13)] use=[(2, 42), (-1, 11)]  marmita de tarta de fiesta | valla de madera puntiaguda | valla de vieira | marmita de fiesta invernal | árbol decorativo
+  v=160   n=15   pocket=[(12, 7), (14, 4)] use=[(2, 14), (1, 1)]  lava | antorcha | antorcha de pared | vela extraña | casa de arena
+  v=100   n=11   pocket=[(8, 11)] use=[(1, 11)]  tierra normal | tierra labrada
+
++81 u8 : 9 valores
+  v=8     n=3703 pocket=[(-1, 2139), (11, 454)] use=[(-1, 2139), (2, 1343)]  tierra normal | césped de prado | tierra labrada | arcilla | sedimento marino agrietado
+  v=64    n=104  pocket=[(-1, 53), (12, 37)] use=[(-1, 53), (2, 49)]  marmita de tarta de fiesta | megarrecorte de cartón para fotos | generador eólico | corazón de luces | escenario para fotos A
+  v=24    n=65   pocket=[(8, 45), (5, 13)] use=[(1, 45), (2, 13)]  suelo de piedra elegante | tarima | suelo de pelusa | moqueta mullida | suelo de ladrillo en arco
+  v=72    n=60   pocket=[(-1, 38), (13, 10)] use=[(-1, 38), (2, 15)]  lava | agua | fogata | hojas de zanahoria madura | zanahoria madura
+  v=12    n=51   pocket=[(10, 51)] use=[(2, 51)]  flores alegres | flores marinas | flores silvestres | flores costeras | flores rocosas
+  v=40    n=44   pocket=[(5, 43), (19, 1)] use=[(2, 44)]  alero de escamas | ornamento de tejado | tejado de escamas plano | tejado de escamas inclinado | tejado de escamas saliente
+  v=136   n=37   pocket=[(5, 19), (10, 18)] use=[(2, 37)]  hierba alta verde seca | puerta oriental | hierbajos marinos | portón marino | puerta de habitación
+  v=0     n=27   pocket=[(6, 14), (5, 9)] use=[(2, 27)]  monitor de pared enorme | probador de ropa | vinilo de Gengar | vinilo de Pikachu | vinilo de Psyduck
+  v=56    n=5    pocket=[(5, 5)] use=[(2, 5)]  rejilla metálica | plancha de andamio metálico | tablado de pasarela | cubierta de hormigón | placa ondulada
+
++82 u8 : 5 valores
+  v=0     n=3962 pocket=[(-1, 2237), (11, 452)] use=[(-1, 2237), (2, 1491)]  tierra labrada | arcilla | roca blanca | roca negra | tierra blanca embarrada
+  v=8     n=86   pocket=[(4, 43), (5, 24)] use=[(2, 86)]  tabique mediano | tabique pequeño | probador de ropa | perchero en arco | farolillo de nácar
+  v=4     n=38   pocket=[(8, 38)] use=[(1, 38)]  tierra normal | césped de prado | sedimento marino agrietado | arena normal | tierra rayada agrietada
+  v=1     n=8    pocket=[(19, 7), (6, 1)] use=[(2, 7), (6, 1)]  antorcha | antorcha de pared | fogata | vela extraña | vela alta
+  v=2     n=2    pocket=[(8, 2)] use=[(1, 2)]  agua | agua de mar

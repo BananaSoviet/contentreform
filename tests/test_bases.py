@@ -187,14 +187,16 @@ def test_las_tablas_nuevas_de_300_son_inferencia_y_los_items_verified(base_resta
     assert item.confidence == "inference"
     assert item.fields[0].confidence == "verified"
     assert tables.get(44).confidence == "inference"
-    # docs/SPEC-PIEZA-VARIACION.md: 5 campos con nombre en la pieza (10 B de 84)
+    # docs/SPEC-PIEZA-VARIACION.md: 7 campos con nombre en la pieza (14 B de 84)
     piezas = tables.get(44).fields
     assert [f.name for f in piezas] == [
-        "basePieceId", "item", "placeClass", "categoryId", "surfaceId",
-        "new_38", "new_39", "new_40", "new_41", "new_42"]
-    assert [f.offset for f in piezas] == [0, 6, 20, 24, 28, 38, 39, 40, 41, 42]
+        "basePieceId", "item", "sameNameItemRow", "placeClass", "categoryId",
+        "surfaceId", "temperature", "new_38", "new_39", "new_40", "new_41",
+        "new_42"]
+    assert [f.offset for f in piezas] == [0, 6, 14, 20, 24, 28, 30, 38, 39, 40, 41, 42]
     assert [f.confidence for f in piezas] == [
         "inference", "verified", "inference", "inference", "inference",
+        "inference", "inference",
         "inference", "inference", "inference", "inference", "inference"]
     # y 3 campos con nombre en la variacion (5 B de 16)
     vari = tables.get(45).fields

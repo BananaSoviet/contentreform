@@ -1,0 +1,167 @@
+
+=== vtable 0x33c3a9c
+  +00 0x6d81f4: ret ; mov w0, wzr; ret ; mov w0, wzr
+  +08 0x6d83cc: mov w0, #1; ret ; mov w0, #0xe4f; movk w0, #0x1065, lsl #16
+  +10 0x5ac220: pacibsp ; stp x29, x30, [sp, #-0x60]!; str x27, [sp, #0x10]; stp x26, x25, [sp, #0x20]
+  +18 0x5ac3b8: pacibsp ; sub sp, sp, #0x60; stp x29, x30, [sp, #0x20]; str x23, [sp, #0x30]
+  +20 0x6d8570: mov w0, #1; ret ; ldrb w0, [x0, #0x30]; ret 
+  +28 0x5cbeb0: str x1, [x0, #0x28]; ret ; pacibsp ; stp x29, x30, [sp, #-0x10]!
+  +30 0x5ac518: ldr x8, [x0]; mov x1, x2; ldr x2, [x8, #0xf8]; br x2
+  +38 0x5ac528: ldr x8, [x0]; ldr x2, [x8, #0xf8]; br x2; pacibsp 
+  +40 0x6d8578: ldrb w0, [x0, #0x30]; ret ; strb w1, [x0, #0x30]; ret 
+  +48 0x5b8208: mov w0, #0x2c; ret ; pacibsp ; stp x29, x30, [sp, #-0x20]!
+  +50 0x5b8210: pacibsp ; stp x29, x30, [sp, #-0x20]!; stp x20, x19, [sp, #0x10]; mov x29, sp
+  +58 0x6d8580: strb w1, [x0, #0x30]; ret ; mov w0, wzr; ret 
+
+=== vtable 0x33c002c
+  +08 0x6d6fb0: ret ; b #0x288bed0; mov w0, #0x2b; ret 
+  +10 0x6d6fb4: b #0x288bed0; mov w0, #0x2b; ret ; ret 
+  +18 0x6d6fb8: mov w0, #0x2b; ret ; ret ; b #0x288bed0
+  +20 0x66e0c4: pacibsp ; stp x29, x30, [sp, #-0x40]!; str x23, [sp, #0x10]; stp x22, x21, [sp, #0x20]
+  +38 0x6d6fc0: ret ; b #0x288bed0; mov w0, #0x2c; ret 
+  +40 0x6d6fc4: b #0x288bed0; mov w0, #0x2c; ret ; ret 
+  +48 0x6d6fc8: mov w0, #0x2c; ret ; ret ; b #0x288bed0
+  +50 0x66f300: pacibsp ; stp x29, x30, [sp, #-0x30]!; stp x22, x21, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+
+=== vtable 0x33fe4dc
+  +00 0xb145c0: pacibsp ; stp x29, x30, [sp, #-0x40]!; str x23, [sp, #0x10]; stp x22, x21, [sp, #0x20]
+  +08 0xb146a0: pacibsp ; stp x29, x30, [sp, #-0x30]!; stp x22, x21, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+  +10 0xb14760: pacibsp ; stp x29, x30, [sp, #-0x30]!; str x21, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+  +18 0xb147e0: pacibsp ; stp x29, x30, [sp, #-0x20]!; str x19, [sp, #0x10]; mov x29, sp
+  +20 0xbab20c: ldr w0, [x0, #8]; ret ; mov w0, wzr; ret 
+  +28 0xbb5aac: mov w0, wzr; ret ; mov w0, #1; ret 
+  +30 0xbb5ab4: mov w0, #1; ret ; ldr x8, [x0, #0x10]; cmp w1, #0
+  +38 0xbb5abc: ldr x8, [x0, #0x10]; cmp w1, #0; csel x0, x8, xzr, eq; ret 
+  +40 0xbab21c: mov w0, wzr; ret ; ret ; udf #0x8002
+  +48 0xbb5acc: mov w0, #0x2c; ret ; ret ; b #0x288bed0
+  +50 0xbb5ad4: ret ; b #0x288bed0; ldr w8, [x0, #0x18]; cmp w8, w1
+  +58 0xbb5ad8: b #0x288bed0; ldr w8, [x0, #0x18]; cmp w8, w1; csel w8, w1, wzr, hi
+
+=== vtable 0x3400b6c
+  +00 0xb14300: pacibsp ; stp x29, x30, [sp, #-0x30]!; stp x22, x21, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+  +08 0xbabe0c: ldrb w0, [x0, #0x1c]; ret ; ldrb w0, [x0, #0x1d]; ret 
+  +10 0xbabe14: ldrb w0, [x0, #0x1d]; ret ; ldr w0, [x0, #0x18]; ret 
+  +18 0xbabe1c: ldr w0, [x0, #0x18]; ret ; mov x0, xzr; ret 
+  +20 0xb1451c: ldr x8, [x0, #8]; cbz x8, #0xb1452c; ldr w0, [x8, #0x30]; ret 
+  +28 0xb14534: mov x8, x0; mov x0, xzr; tbnz w1, #0x1f, #0xb1456c; ldr x9, [x8, #0x10]
+  +30 0xb14570: ldr x8, [x0, #8]; cbz x8, #0xb14584; ldrb w8, [x8, #0x34]; ubfx w0, w8, #1, #1
+  +38 0xc74814: adrp x8, #0x33fb000; add x8, x8, #0xa40; add x8, x8, #0x10; str x8, [x0]
+  +40 0xbbb384: pacibsp ; stp x29, x30, [sp, #-0x20]!; str x19, [sp, #0x10]; mov x29, sp
+  +48 0xbbb3c0: mov w0, #0x2c; ret ; pacibsp ; sub sp, sp, #0x30
+  +50 0xbbb3c8: pacibsp ; sub sp, sp, #0x30; stp x29, x30, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+
+=== vtable 0x34024cc
+  +00 0xb14300: pacibsp ; stp x29, x30, [sp, #-0x30]!; stp x22, x21, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+  +08 0xbabe0c: ldrb w0, [x0, #0x1c]; ret ; ldrb w0, [x0, #0x1d]; ret 
+  +10 0xbabe14: ldrb w0, [x0, #0x1d]; ret ; ldr w0, [x0, #0x18]; ret 
+  +18 0xbabe1c: ldr w0, [x0, #0x18]; ret ; mov x0, xzr; ret 
+  +20 0xb1451c: ldr x8, [x0, #8]; cbz x8, #0xb1452c; ldr w0, [x8, #0x30]; ret 
+  +28 0xb14534: mov x8, x0; mov x0, xzr; tbnz w1, #0x1f, #0xb1456c; ldr x9, [x8, #0x10]
+  +30 0xb14570: ldr x8, [x0, #8]; cbz x8, #0xb14584; ldrb w8, [x8, #0x34]; ubfx w0, w8, #1, #1
+  +38 0xc74814: adrp x8, #0x33fb000; add x8, x8, #0xa40; add x8, x8, #0x10; str x8, [x0]
+  +40 0xbbed44: pacibsp ; stp x29, x30, [sp, #-0x20]!; str x19, [sp, #0x10]; mov x29, sp
+  +48 0xbbed80: mov w0, #0x2c; ret ; pacibsp ; sub sp, sp, #0x30
+  +50 0xbbed88: pacibsp ; sub sp, sp, #0x30; stp x29, x30, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+
+=== vtable 0x3404bc4
+  +00 0xb14300: pacibsp ; stp x29, x30, [sp, #-0x30]!; stp x22, x21, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+  +08 0xbabe0c: ldrb w0, [x0, #0x1c]; ret ; ldrb w0, [x0, #0x1d]; ret 
+  +10 0xbabe14: ldrb w0, [x0, #0x1d]; ret ; ldr w0, [x0, #0x18]; ret 
+  +18 0xbabe1c: ldr w0, [x0, #0x18]; ret ; mov x0, xzr; ret 
+  +20 0xb1451c: ldr x8, [x0, #8]; cbz x8, #0xb1452c; ldr w0, [x8, #0x30]; ret 
+  +28 0xb14534: mov x8, x0; mov x0, xzr; tbnz w1, #0x1f, #0xb1456c; ldr x9, [x8, #0x10]
+  +30 0xb14570: ldr x8, [x0, #8]; cbz x8, #0xb14584; ldrb w8, [x8, #0x34]; ubfx w0, w8, #1, #1
+  +38 0xc74814: adrp x8, #0x33fb000; add x8, x8, #0xa40; add x8, x8, #0x10; str x8, [x0]
+  +40 0xbc45f4: pacibsp ; stp x29, x30, [sp, #-0x20]!; str x19, [sp, #0x10]; mov x29, sp
+  +48 0xbc4630: mov w0, #0x2c; ret ; pacibsp ; sub sp, sp, #0x30
+  +50 0xbc4638: pacibsp ; sub sp, sp, #0x30; stp x29, x30, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+
+=== vtable 0x34099b4
+  +00 0xb14300: pacibsp ; stp x29, x30, [sp, #-0x30]!; stp x22, x21, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+  +08 0xbabe0c: ldrb w0, [x0, #0x1c]; ret ; ldrb w0, [x0, #0x1d]; ret 
+  +10 0xbabe14: ldrb w0, [x0, #0x1d]; ret ; ldr w0, [x0, #0x18]; ret 
+  +18 0xbabe1c: ldr w0, [x0, #0x18]; ret ; mov x0, xzr; ret 
+  +20 0xb1451c: ldr x8, [x0, #8]; cbz x8, #0xb1452c; ldr w0, [x8, #0x30]; ret 
+  +28 0xb14534: mov x8, x0; mov x0, xzr; tbnz w1, #0x1f, #0xb1456c; ldr x9, [x8, #0x10]
+  +30 0xb14570: ldr x8, [x0, #8]; cbz x8, #0xb14584; ldrb w8, [x8, #0x34]; ubfx w0, w8, #1, #1
+  +38 0xc74814: adrp x8, #0x33fb000; add x8, x8, #0xa40; add x8, x8, #0x10; str x8, [x0]
+  +40 0xbcf824: pacibsp ; stp x29, x30, [sp, #-0x20]!; str x19, [sp, #0x10]; mov x29, sp
+  +48 0xbcf860: mov w0, #0x2c; ret ; pacibsp ; sub sp, sp, #0x30
+  +50 0xbcf868: pacibsp ; sub sp, sp, #0x30; stp x29, x30, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+
+=== vtable 0x340a1dc
+  +00 0xb14300: pacibsp ; stp x29, x30, [sp, #-0x30]!; stp x22, x21, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+  +08 0xbabe0c: ldrb w0, [x0, #0x1c]; ret ; ldrb w0, [x0, #0x1d]; ret 
+  +10 0xbabe14: ldrb w0, [x0, #0x1d]; ret ; ldr w0, [x0, #0x18]; ret 
+  +18 0xbabe1c: ldr w0, [x0, #0x18]; ret ; mov x0, xzr; ret 
+  +20 0xb1451c: ldr x8, [x0, #8]; cbz x8, #0xb1452c; ldr w0, [x8, #0x30]; ret 
+  +28 0xb14534: mov x8, x0; mov x0, xzr; tbnz w1, #0x1f, #0xb1456c; ldr x9, [x8, #0x10]
+  +30 0xb14570: ldr x8, [x0, #8]; cbz x8, #0xb14584; ldrb w8, [x8, #0x34]; ubfx w0, w8, #1, #1
+  +38 0xc74814: adrp x8, #0x33fb000; add x8, x8, #0xa40; add x8, x8, #0x10; str x8, [x0]
+  +40 0xbd0ab4: pacibsp ; stp x29, x30, [sp, #-0x20]!; str x19, [sp, #0x10]; mov x29, sp
+  +48 0xbd0af0: mov w0, #0x2c; ret ; pacibsp ; sub sp, sp, #0x30
+  +50 0xbd0af8: pacibsp ; sub sp, sp, #0x30; stp x29, x30, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+
+=== vtable 0x340df7c
+  +00 0xb14300: pacibsp ; stp x29, x30, [sp, #-0x30]!; stp x22, x21, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+  +08 0xbabe0c: ldrb w0, [x0, #0x1c]; ret ; ldrb w0, [x0, #0x1d]; ret 
+  +10 0xbabe14: ldrb w0, [x0, #0x1d]; ret ; ldr w0, [x0, #0x18]; ret 
+  +18 0xbabe1c: ldr w0, [x0, #0x18]; ret ; mov x0, xzr; ret 
+  +20 0xb1451c: ldr x8, [x0, #8]; cbz x8, #0xb1452c; ldr w0, [x8, #0x30]; ret 
+  +28 0xb14534: mov x8, x0; mov x0, xzr; tbnz w1, #0x1f, #0xb1456c; ldr x9, [x8, #0x10]
+  +30 0xb14570: ldr x8, [x0, #8]; cbz x8, #0xb14584; ldrb w8, [x8, #0x34]; ubfx w0, w8, #1, #1
+  +38 0xc74814: adrp x8, #0x33fb000; add x8, x8, #0xa40; add x8, x8, #0x10; str x8, [x0]
+  +40 0xbd96f4: pacibsp ; stp x29, x30, [sp, #-0x20]!; str x19, [sp, #0x10]; mov x29, sp
+  +48 0xbd9730: mov w0, #0x2c; ret ; pacibsp ; sub sp, sp, #0x30
+  +50 0xbd9738: pacibsp ; sub sp, sp, #0x30; stp x29, x30, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+
+=== vtable 0x341537c
+  +00 0xb14300: pacibsp ; stp x29, x30, [sp, #-0x30]!; stp x22, x21, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+  +08 0xbabe0c: ldrb w0, [x0, #0x1c]; ret ; ldrb w0, [x0, #0x1d]; ret 
+  +10 0xbabe14: ldrb w0, [x0, #0x1d]; ret ; ldr w0, [x0, #0x18]; ret 
+  +18 0xbabe1c: ldr w0, [x0, #0x18]; ret ; mov x0, xzr; ret 
+  +20 0xb1451c: ldr x8, [x0, #8]; cbz x8, #0xb1452c; ldr w0, [x8, #0x30]; ret 
+  +28 0xb14534: mov x8, x0; mov x0, xzr; tbnz w1, #0x1f, #0xb1456c; ldr x9, [x8, #0x10]
+  +30 0xb14570: ldr x8, [x0, #8]; cbz x8, #0xb14584; ldrb w8, [x8, #0x34]; ubfx w0, w8, #1, #1
+  +38 0xc74814: adrp x8, #0x33fb000; add x8, x8, #0xa40; add x8, x8, #0x10; str x8, [x0]
+  +40 0xbe9ef4: pacibsp ; stp x29, x30, [sp, #-0x20]!; str x19, [sp, #0x10]; mov x29, sp
+  +48 0xbe9f30: mov w0, #0x2c; ret ; pacibsp ; sub sp, sp, #0x30
+  +50 0xbe9f38: pacibsp ; sub sp, sp, #0x30; stp x29, x30, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+
+=== vtable 0x341c2f4
+  +00 0xb14300: pacibsp ; stp x29, x30, [sp, #-0x30]!; stp x22, x21, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+  +08 0xbabe0c: ldrb w0, [x0, #0x1c]; ret ; ldrb w0, [x0, #0x1d]; ret 
+  +10 0xbabe14: ldrb w0, [x0, #0x1d]; ret ; ldr w0, [x0, #0x18]; ret 
+  +18 0xbabe1c: ldr w0, [x0, #0x18]; ret ; mov x0, xzr; ret 
+  +20 0xb1451c: ldr x8, [x0, #8]; cbz x8, #0xb1452c; ldr w0, [x8, #0x30]; ret 
+  +28 0xb14534: mov x8, x0; mov x0, xzr; tbnz w1, #0x1f, #0xb1456c; ldr x9, [x8, #0x10]
+  +30 0xb14570: ldr x8, [x0, #8]; cbz x8, #0xb14584; ldrb w8, [x8, #0x34]; ubfx w0, w8, #1, #1
+  +38 0xc74814: adrp x8, #0x33fb000; add x8, x8, #0xa40; add x8, x8, #0x10; str x8, [x0]
+  +40 0xbf9ef4: pacibsp ; stp x29, x30, [sp, #-0x20]!; str x19, [sp, #0x10]; mov x29, sp
+  +48 0xbf9f30: mov w0, #0x2c; ret ; pacibsp ; sub sp, sp, #0x30
+  +50 0xbf9f38: pacibsp ; sub sp, sp, #0x30; stp x29, x30, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+
+=== vtable 0x341f214
+  +00 0xb14300: pacibsp ; stp x29, x30, [sp, #-0x30]!; stp x22, x21, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+  +08 0xbabe0c: ldrb w0, [x0, #0x1c]; ret ; ldrb w0, [x0, #0x1d]; ret 
+  +10 0xbabe14: ldrb w0, [x0, #0x1d]; ret ; ldr w0, [x0, #0x18]; ret 
+  +18 0xbabe1c: ldr w0, [x0, #0x18]; ret ; mov x0, xzr; ret 
+  +20 0xb1451c: ldr x8, [x0, #8]; cbz x8, #0xb1452c; ldr w0, [x8, #0x30]; ret 
+  +28 0xb14534: mov x8, x0; mov x0, xzr; tbnz w1, #0x1f, #0xb1456c; ldr x9, [x8, #0x10]
+  +30 0xb14570: ldr x8, [x0, #8]; cbz x8, #0xb14584; ldrb w8, [x8, #0x34]; ubfx w0, w8, #1, #1
+  +38 0xc74814: adrp x8, #0x33fb000; add x8, x8, #0xa40; add x8, x8, #0x10; str x8, [x0]
+  +40 0xc00a34: pacibsp ; stp x29, x30, [sp, #-0x20]!; str x19, [sp, #0x10]; mov x29, sp
+  +48 0xc00a70: mov w0, #0x2c; ret ; pacibsp ; sub sp, sp, #0x30
+  +50 0xc00a78: pacibsp ; sub sp, sp, #0x30; stp x29, x30, [sp, #0x10]; stp x20, x19, [sp, #0x20]
+
+=== vtable 0x35a8d84
+  +00 0x223842c: mov w0, #4; ret ; pacibsp ; stp x29, x30, [sp, #-0x10]!
+  +08 0x2237cd0: ret ; mov w0, #1; ret ; ret 
+  +10 0x2238400: pacibsp ; stp x29, x30, [sp, #-0x20]!; str x19, [sp, #0x10]; mov x29, sp
+  +18 0x2237cd4: mov w0, #1; ret ; ret ; ret 
+  +20 0x2237cdc: ret ; ret ; ret ; pacibsp 
+  +28 0x2238434: pacibsp ; stp x29, x30, [sp, #-0x10]!; mov x29, sp; ldr x8, [x0, #0x18]
+  +30 0x2238468: pacibsp ; stp x29, x30, [sp, #-0x10]!; mov x29, sp; ldr x8, [x0, #0x18]
+  +38 0x223849c: ldr x8, [x1]; ldur w9, [x1, #7]; stur w9, [x0, #0xf]; str x8, [x0, #8]
+  +40 0x22384b0: str x1, [x0, #0x18]; ret ; mov w0, #0x2c; ret 
+  +48 0x22384b8: mov w0, #0x2c; ret ; pacibsp ; stp x29, x30, [sp, #-0x20]!

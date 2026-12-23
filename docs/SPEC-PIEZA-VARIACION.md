@@ -93,25 +93,52 @@ todas las piezas con más de una variación probadas: las 3 mayores) [P:
 | +6 | u16 | `item` | **verified** | fila de `#1097` / `#983`: PokoHex `GameMapDumper.cs` `part[6]`. 3.0.0: 2.130 no nulos, 1.942 distintos (1..4.791), todos < 6.000, 1.859 (87,3 %) en fila viva de `#1097`; igual a `#40.+6` de 2.0.1a en 3.776/4.096 filas [P: `sonda03.txt`, `sonda07.txt`] |
 | +8 | u16 | — | **desconocido** | 2 en 564 filas, 42 en 12, 16 en 6 [P: `sonda02.txt`] |
 | +10 y +18 | u16 | — | **desconocido** | mismo valor en 4.095/4.096 filas; `+11` == `+19` en 4.095/4.096 (par duplicado, con 1 fila de diferencia) [P: `sonda02.txt`, `sonda07.txt`] |
+| +14 | u16 | `sameNameItemRow` | **inference** | fila de `#1097` del mismo nombre que `+6`: 59 filas != 0 en 3.0.0, 54 con destino vivo y las 54 con el mismo nombre que su `+6` (54/54); de esos 54 pares la fila destino difiere de la del `+6` sólo en los bytes 16, 32 y 53 de `#1097` (53 pares; 1 par además en 33 y 45). En 2.0.1a: 54 != 0 y 54/54 mismo nombre; `+14` igual entre bases en 4.091/4.096 filas [P: `sonda15.txt`] |
 | +20 | u16 | `placeClass` | **inference** | clase de colocación: 1 en 3.858 filas; **10 en 207** (paredes, tejados, cristales, aleros); **5 en 30** (escaleras, postes inalámbricos, cuerdas, focos, ventanas de guillotina, valla en arco); 0 en 1 [P: `sonda16.txt`, `sonda17.txt`] |
 | +24 | u16 | `categoryId` | **inference** | cubeta en decenas/millares que agrupa familias de objetos: 0 en 1.847; 40 flores (174), 80 arbustos (75), 400 cortinas y colgantes (530), 1.000 kits y corales (250), 300 paredes/aleros/menas (696), 200 juguetes y café (317), 500 (64), 600 (43), 100 piedra y arena (25) [P: `sonda17.txt`] |
 | +28 | u16 | `surfaceId` | **inference** | familia de superficie/material (18 valores): 0 ninguna (2.494), 18 paredes/alero (68), 9 mineral/hielo (8), 7 arena (13), 4 arbustos (81), 1 tierra labrada (84), 5, 6, 11, 2 (393) [P: `sonda17.txt`] |
+| +30 | i16 | `temperature` | **inference** | valor térmico con signo: 0 en 4.064 filas; +12 en 13 (lava, antorcha, fogata, cañón de fuego, estufa, chimenea); -12 en 8 (neveras, expositor de pasteles, roca helada, ventilador); -2 en 6 (hielo, copa de postre, carámbanos); +2 en 3 (roca con magma, velas); +6 en 2 (pedrusco ardiente, agua termal). Predicción por léxico de nombre+descripción: `+30>0` → léxico de calor 17/18, `+30<0` → léxico de frío 11/13; control `+30==0`: 59/1.828 y 11/1.828; 3 fallos (antorcha de pared, expositor de pasteles, copa de postre Buneary). Mismo dominio en 2.0.1a (4.096/4.096 filas iguales) [P: `sonda12.txt`, `sonda14.txt`, `sonda15.txt`] |
 | +32 | u8 | — | **desconocido** | 1 (3.652), 2 (380), 3 (56), 4 (7), 5 (1) [P: `sonda02.txt`] |
-| +38..+42 | 5×u8 | `new_38` … `new_42` | **desconocido** | bytes nuevos de 3.0.0; valores 0/1/2; 1.446 filas con alguno != 0 (top `00000` 2.650, `01011` 210, `01101` 140, `22222` 110); todas las filas con alguno != 0 son de objetos con `useKind == 2` [P: `sonda02.txt`, `sonda07.txt`, `sonda11.txt`] |
-| +43 | u8 | — | **desconocido** | es el `+38` de 2.0.1a (corrimiento de 5 B); 89 valores distintos (0 en 1.978, 9 en 781, 10 en 450, 3 en 259, 1 en 224, 11 en 95). El valor 1 es la condición que PokoHex prueba como `part[0x26] == 1` junto a `model[0x5F] == 2`: se cumple en 58 variaciones de 3.0.0 [P: `sonda10.txt`, `sonda07.txt`] |
+| +38..+42 | 5×u8 | `new_38` … `new_42` | **desconocido** | bytes nuevos de 3.0.0; valores 0/1/2; 1.446 filas con alguno != 0 (top `00000` 2.650, `01011` 210, `01101` 140, `22222` 110; 57 patrones distintos con item vivo); de las 1.446, 1.409 son de objetos con `useKind == 2`, 14 con `useKind == 6`, 3 con `7`, 1 con `18`, 12 sin item vivo y 7 con `+6 == 0` [P: `sonda02.txt`, `sonda07.txt`, `sonda11.txt`, `sonda14.txt`] |
+| +43 | u8 | — | **desconocido** | es el `+38` de 2.0.1a (corrimiento de 5 B); 89 valores distintos (0 en 1.978, 9 en 781, 10 en 450, 3 en 259, 1 en 224, 11 en 95, 19 en 81, 61/62 en 51). El valor 1 es la condición que PokoHex prueba como `part[0x26] == 1` junto a `model[0x5F] == 2`: se cumple en 58 variaciones de 3.0.0. Pista sin nombre: los 51 valores != 0 de `#1097.colorVariantId` (+40) caen en un único valor de `+43` distinto (51/51; las 5 flores de cada familia «flores bonitas/cuquis/elegantes/…» ocupan valores contiguos 39..93) [P: `sonda10.txt`, `sonda07.txt`, `sonda14.txt`] |
 | +44..+83 | — | — | **desconocido** | resto de la fila; dominios en `sonda02.txt`. Columnas idénticas en las 4.096 filas: u8 9/21/29/33/83, y u8 74 == 77 en 3.0.0 (en 2.0.1a 3.936/4.096) [P: `sonda07.txt`] |
 
-**Con nombre en `#44`: 5 de 42 u16 (0, 6, 20, 24, 28) = 10 B de 84 (11,9 %)**,
-de ellos 2 B `verified` (`item`) y 8 B `inference`; **74 B desconocidos**.
+**Con nombre en `#44`: 7 campos de 16 bits (0, 6, 14, 20, 24, 28, 30) = 14 B de
+84 (16,7 %)**; 2 B `verified` (`item`) y 12 B `inference`. En `#40` 2.0.1a son
+los mismos 7 campos = 14 B de 80 (17,5 %). **70 B de `#44` siguen desconocidos**
+(incluidos los 5 B nuevos `new_38..new_42`).
+
+## Búsqueda del consumidor de `#44` en el binario 3.0.0 (negativa)
+
+`t_25630c7e` localizó el consumidor de `#1227` (`Drops::Roll`) por su vtable
+(`+0x48` → getter que devuelve el índice de tabla). Para `#44` se hizo el mismo
+barrido: `sonda01`/`sonda02` dieron 13 vtables candidatas, 4 con `+0x48` →
+getter que devuelve `44` (`0x33fe518` y `0x33fe4dc` → `0xbb5acc`; `0x33c3a9c` →
+`0x5b8208`; `0x33c002c` → `0x6d6fc8`). Ninguna está referenciada: `sonda09` da
+0 punteros (qword/dword) a `0x33fe518` en text/rodata/data y 0 `adrp+add` en
+text; la extensión a las 13 candidatas y a la vtable conocida de `#1227`
+(`0x340fd20`) también da 0 (este binario no enlaza sus vtables por dirección
+explícita). `sonda05` (barrido lineal de 10.632.576 instrucciones de text) no
+encuentra pares de offsets de la prueba de `sonda10` (`#0x2b`=43 y `#0x5f`=95).
+`sonda13` (ventanas de accesos a offsets 0..83 sobre un mismo registro) sólo
+devuelve copias/loops de 54 offsets, no un consumidor de la fila de pieza.
+**No se ha localizado el consumidor de `#44`.**
 
 ## Lo que no se ha demostrado
 
 - De `#45`: qué son `+6`, `+8`, `+11` y las banderas de `+12`/`+14`.
-- De `#44`: casi toda la fila (74 B). Los nombres `basePieceId`, `placeClass`,
-  `categoryId` y `surfaceId` son **inducidos** por reparto de nombres de sus
-  filas; no hay prueba funcional.
+- De `#44`: 70 B siguen sin nombre. Los nombres `basePieceId`, `placeClass`,
+  `categoryId`, `surfaceId`, `sameNameItemRow` y `temperature` son **inducidos**
+  por reparto de nombres/descripciones y estadística, no por una prueba
+  funcional; `item` es el único con referencia externa (PokoHex).
+- El consumidor del binario 3.0.0 que lee `#44` no se ha localizado (ver arriba).
 - Por qué `#44.+18 == #44.+10` y `+11 == +19` (duplicados); no se explica.
+- Qué es `#44.+43` (89 valores; pista: 51/51 valores de `#1097.colorVariantId`
+  caen en un `+43` distinto) ni qué son los bloques de banderas `+38..+42` y
+  `+71..+79`.
 - Por qué `#1097.+42` y `#45.+10` discrepan en 566 de 2.974 objetos.
+- Por qué 18 de las 1.427 filas con item vivo y `+38..+42 != 0` no tienen
+  `useKind == 2` (aunque 1.409 sí lo tienen).
 
 ## Leer
 

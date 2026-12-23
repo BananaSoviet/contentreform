@@ -1,0 +1,28 @@
+filas con item vivo: 1859 de 4096
+
+A. columnas identicamente cero (u8, 4096 filas)
+  +09 : 0/4096
+  +21 : 0/4096
+  +29 : 0/4096
+  +33 : 0/4096
+  +83 : 0/4096
+
+B. +30 como i16 (temperatura)
+  dominios: [(0, 4064), (12, 13), (-12, 8), (-2, 6), (2, 3), (6, 2)]
+  +30>0: 18 filas, con léxico de calor en nombre/desc: 17
+  +30<0: 13 filas, con léxico de frío en nombre/desc: 11
+  sin léxico esperado: [(12, 'antorcha de pared'), (-12, 'expositor de pasteles'), (-2, 'copa de postre Buneary')]
+  control +30==0: calor 59/1828 ; frío 11/1828
+
+C. +43 frente a #1097 colourVariantId(+40)
+  colorVariantId != 0: 51 valores distintos, 51 filas
+  valores de colorVariantId que llevan a un único +43: 51/51
+  muestra: [(1, {71: 1}), (2, {44: 1}), (3, {45: 1}), (4, {46: 1}), (5, {47: 1}), (6, {48: 1}), (7, {39: 1}), (8, {40: 1})]
+
+D. patrones +38..+42 (solo items vivos)
+  distintos: 57  top: [((0, 0, 0, 0, 0), 432), ((1, 1, 0, 1, 1), 210), ((0, 1, 1, 0, 1), 137), ((2, 2, 2, 2, 2), 110), ((0, 1, 1, 0, 0), 75), ((2, 1, 2, 2, 2), 55), ((1, 0, 0, 0, 1), 55), ((1, 0, 0, 1, 1), 53)]
+  filas con alguno !=0 por useKind: {2: Counter({1: 1409}), 7: Counter({1: 3}), 6: Counter({1: 14}), 18: Counter({1: 1})}
+  total filas con alguno !=0: 1427
+
+E. recuento de bytes con nombre (propuesta)
+  rangos: 17 de 84 = 20.2 %
