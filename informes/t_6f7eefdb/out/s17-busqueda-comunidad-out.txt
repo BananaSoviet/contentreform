@@ -1,0 +1,117 @@
+## 1) donde estan las referencias locales
+$ ls -ld /c/Proyectos/dev/contentreform-kit/build/refs
+ls: cannot access '/c/Proyectos/dev/contentreform-kit/build/refs': No such file or directory
+$ ls /c/Proyectos/dev/pokopia-f2/taller/refs
+Kissaki
+RDBExplorer
+$ ls /c/Proyectos/dev/pokopia-f3/taller/refs
+vgmstream
+$ ls /c/Proyectos/dev/pokopia-tools/build/pokohex
+Directory.Build.props
+LICENSE.txt
+PokoHex
+PokoHex.Core
+PokoHex.Parsing
+PokoHex.slnx
+PokoHex.Tests
+PokoHex.Web
+README.md
+$ ls /c/Proyectos/dev/pokopia-stgdat/taller/pokohex
+Directory.Build.props
+LICENSE.txt
+PokoHex
+PokoHex.Core
+PokoHex.Parsing
+PokoHex.slnx
+PokoHex.Tests
+PokoHex.Web
+README.md
+$ cd /c/Proyectos/dev/pokopia-tools/build/pokohex; git log -1 --format=%h%x20%s; git remote get-url origin
+cd285bf Optimize editor rendering and lists to remove pages lag
+https://github.com/berichan/PokoHex
+
+## 2) textpool en las referencias locales (antes de la busqueda web): 0 lineas
+$ grep -rniE '\btextpool\b|\btext_pool\b' /c/Proyectos/dev/pokopia-tools/build/pokohex /c/Proyectos/dev/pokopia-f2/taller/refs /c/Proyectos/dev/pokopia-stgdat/taller/pokohex --include=*.cs --include=*.md --include=*.py --include=*.json | wc -l
+0
+
+## 3) PokoHex (main, commit del tarball 2de3651): ids de tabla que lee de fijo
+$ grep -rnE 'archive\.Read\(|ReadNames\(|ReadTable\(|GetItemList\(' .../PokoHex.Parsing
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameAbilityDumper.cs:18:    public static string[] GetSkillList(string path, string language = GameLanguage.DefaultLanguage) => ReadNames(path, language, 4942, 61, PlayerAbilities.SkillCount);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameAbilityDumper.cs:19:    public static string[] GetReactionList(string path, string language = GameLanguage.DefaultLanguage) => ReadNames(path, language, 2332, 128, PlayerAbilities.ReactionCount);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameAbilityDumper.cs:21:    private static string[] ReadNames(string path, string language, int first, int count, int capacity)
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameAbilityDumper.cs:28:        var data = archive.Read(first + shift);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameBuildingDumper.cs:15:        var buildings = archive.Read(51);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameBuildingDumper.cs:16:        var parts = archive.Read(40);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameBuildingDumper.cs:17:        var variations = archive.Read(41);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameCatalogueDumper.cs:14:        var table = ReadTable(path, 1066, 1024, 3, 104);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameCatalogueDumper.cs:35:        var table = ReadTable(path, index, count, 0, stride, padding);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameCatalogueDumper.cs:49:        var names = ReadNames(path, 4933 + GetLanguage(language), 1024, 8);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameCatalogueDumper.cs:60:    public static string[] GetHabitatList(string path, string language = GameLanguage.DefaultLanguage) => ReadNames(path, 4537 + GetLanguage(language), 501, 12);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameCatalogueDumper.cs:69:    private static string[] ReadNames(string path, int index, int count, int stride)
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameCatalogueDumper.cs:72:        var data = archive.Read(index);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameCatalogueDumper.cs:92:    private static byte[] ReadTable(string path, int index, int count, int version, int stride, int padding = 0)
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameCatalogueDumper.cs:95:        var data = archive.Read(index);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameItemDumper.cs:25:    public static string[] GetItemList(string path, string language = GameLanguage.DefaultLanguage)
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameItemDumper.cs:38:            var items = GetItemList(path, language);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameItemDumper.cs:57:        var items = archive.Read(itemTable);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameItemDumper.cs:58:        var names = archive.Read(nameTable + nameShift);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameMapDumper.cs:15:        var parts = archive.Read(40);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameMapDumper.cs:16:        var variations = archive.Read(41);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameMapDumper.cs:17:        var sizes = archive.Read(42);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GameMapDumper.cs:18:        var models = archive.Read(44);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GamePaintDumper.cs:15:        var items = archive.Read(983);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GamePaintDumper.cs:16:        var blocks = archive.Read(34);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GamePaintDumper.cs:17:        var parts = archive.Read(40);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GamePaintDumper.cs:18:        var variations = archive.Read(41);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GamePhotoDumper.cs:11:    public static string[] GetPhotoOpList(string path, string language = GameLanguage.DefaultLanguage) => ReadNames(path, language, 5059, 101, PhotoHistory.SIZE);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GamePhotoDumper.cs:12:    public static string[] GetFrameList(string path, string language = GameLanguage.DefaultLanguage) => ReadNames(path, language, 4870, PhotoStyleHistory.FrameCount, PhotoStyleHistory.FrameCount);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GamePhotoDumper.cs:13:    public static string[] GetFilterList(string path, string language = GameLanguage.DefaultLanguage) => ReadNames(path, language, 4141, PhotoStyleHistory.FilterCount, PhotoStyleHistory.FilterCount);
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GamePhotoDumper.cs:15:    private static string[] ReadNames(string path, string language, int first, int count, int capacity)
+pokohex-main/berichan-PokoHex-2de3651/PokoHex.Parsing/GamePhotoDumper.cs:26:        var data = archive.Read(first + shift);
+
+## 4) esas geometrias en el dump 3.0.0 de esta tarjeta (contradicen a PokoHex)
+  id raw_size es_tabla count/version
+  #4942 1208 (51, 2)
+  #2332 1232 (64, 2)
+  #4933 256 (11, 2)
+  #4537 4336 (201, 2)
+  #5059 2104 (64, 2)
+  #4870 480 (11, 2)
+  #4141 3680 None
+  #4454 4168 (201, 2)
+  #4646 808 (51, 2)
+  #4650 920 (51, 2)
+
+## 5) repos de la comunidad consultados por API (descripcion y ultimo push) y grep de textpool/pokopia
+$ gh api repos/{berichan/PokoHex,umin135/KashiraModManager,DeathChaos25/fdata_dump,eArmada8/yumia_fdata_tools} --jq ...
+  berichan/PokoHex | Pokopia Save Editor | pushed 2026-11-16T23:08:17Z
+  umin135/KashiraModManager | - | pushed 2026-07-22T21:53:56Z
+  DeathChaos25/fdata_dump | Koei Tecmo FData dumper | pushed 2026-12-15T14:54:45Z
+  eArmada8/yumia_fdata_tools | Tool to write custom fdata files for Atelier Yumia and inject them into root.rdb / root.rdx. | pushed 2026-12-09T05:22:45Z
+$ grep -rniE 'textpool|pokopia' /d/Proyectos-build/contentreform-kit-build/t_6f7eefdb/comunidad/KashiraModManager /d/Proyectos-build/contentreform-kit-build/t_6f7eefdb/comunidad/fdata_dump /d/Proyectos-build/contentreform-kit-build/t_6f7eefdb/comunidad/yumia_fdata_tools | wc -l (sin .git)
+  KashiraModManager: 0
+  fdata_dump: 0
+  yumia_fdata_tools: 0
+
+## 6) catalogo comunitario encontrado: ChicoEevee/PokopiaTexts
+$ gh api repos/ChicoEevee/PokopiaTexts/commits?per_page=3 --jq ...
+  49412827 2026-12-10T01:51:47Z 3.0.0 Update
+  ef434efc 2026-12-10T01:47:25Z rest of 2.0.1
+  50010022 2026-12-10T01:45:50Z 2.0.1 Upload
+$ tarball: sha256sum /d/Proyectos-build/contentreform-kit-build/t_6f7eefdb/comunidad/pokopia-texts.tar.gz
+65dbe035bff265781427cd5e8607c69d237afcf702c6c43eb9757bc1bb6dbbc8 */d/Proyectos-build/contentreform-kit-build/t_6f7eefdb/comunidad/pokopia-texts.tar.gz
+$ ls <tarball>: 9 dirs de idioma + all; ficheros JSON
+  all: 291
+  de: 291
+  en: 291
+  es: 291
+  fr: 291
+  it: 291
+  ja: 291
+  ko: 291
+  zh-Hans: 291
+  zh-Hant: 291
+
+## 7) eden/yuzu local (fork-src) y otros repos: sin datos de textpool
+$ grep -rniE '\btextpool\b|\btext_pool\b' /c/Proyectos/dev/Switch2/fork-src /c/Proyectos/dev/pokopia-native /c/Proyectos/dev/eden-trace | wc -l
+0

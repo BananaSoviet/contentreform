@@ -3,24 +3,24 @@ declarado  : requires-python >=3.11,<3.12 | zlib 1.3.2
 cwd        : C:\Proyectos\dev\contentreform-kit
 ..............................ss..........................sssss......... [  5%]
 .........................................................sss............ [ 10%]
-......F............F.....F...............ssss.s..........ssss........... [ 15%]
-...................sssss...........s...................ss............... [ 20%]
-..........................................................ssssssssssssss [ 26%]
-sssssssssss...........s........sss...................................... [ 31%]
-.......ss.........s....ss.........ss......ssss.......................... [ 36%]
-..................ss.s...............ss................................. [ 41%]
+.......F............F.....F...............ssss.s..........ssss.......... [ 15%]
+....................sssss...........s...................ss.............. [ 20%]
+...........................................................sssssssssssss [ 26%]
+ssssssssssss...........s........sss..................................... [ 31%]
+........ss.........s....ss.........ss......ssss......................... [ 36%]
+...................ss.s...............ss................................ [ 41%]
 ........................................................................ [ 47%]
-.......................s.....................s.......................... [ 52%]
+........................s.....................s......................... [ 52%]
 ........................................................................ [ 57%]
-................................................................ssssssss [ 62%]
-sssssssss............ss......................................s.......... [ 68%]
-...........................ss.............................s....s...ssss. [ 73%]
-......s......ss.........................Fss............................. [ 78%]
-.................................................sssss.................. [ 83%]
-......ss...............ssssss........................................... [ 89%]
-ssss.........................ssssss.............ss...................... [ 94%]
-.....s......................s.......s................................... [ 99%]
-.......                                                                  [100%]
+.................................................................sssssss [ 62%]
+ssssssssss............ss......................................s......... [ 68%]
+............................ss.............................s....s...ssss [ 73%]
+.......s......ss.........................Fss............................ [ 78%]
+..................................................sssss................. [ 83%]
+.......ss...............ssssss.......................................... [ 88%]
+.ssss.........................ssssss.............ss..................... [ 94%]
+......s......................s.......s.................................. [ 99%]
+........                                                                 [100%]
 ================================== FAILURES ===================================
 _____________ test_los_tests_que_viajan_no_contienen_las_semillas _____________
 
@@ -36,7 +36,7 @@ E         Use -v to get more diff
 tests\test_check_contenido_juego.py:85: AssertionError
 ______________ test_arbol_por_defecto_solo_audita_lo_publicable _______________
 
-capsys = <_pytest.capture.CaptureFixture object at 0x0000013BBDF04ED0>
+capsys = <_pytest.capture.CaptureFixture object at 0x00000206E9864850>
 
     def test_arbol_por_defecto_solo_audita_lo_publicable(capsys):
         """El barrido por defecto del repo revisa lo que viaja, y lo dice.
@@ -60,7 +60,7 @@ E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:275
 E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:292
 E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:354
 E         
-E              1276 fichero(s) internos fuera de alcance (no viajan en la release): informes/ 1195, tools/ 57, docs/ 9, (raiz) 5, contentreform.egg-info/ 5, vendor/ 4, fixtures/ 1
+E              1283 fichero(s) internos fuera de alcance (no viajan en la release): informes/ 1202, tools/ 57, docs/ 9, (raiz) 5, contentreform.egg-info/ 5, vendor/ 4, fixtures/ 1
 E              para auditar tambien el cuaderno de trabajo: --todo
 E         
 E       assert 1 == 0
@@ -68,7 +68,7 @@ E       assert 1 == 0
 tests\test_check_repo.py:186: AssertionError
 __________________ test_el_arbol_publicable_no_tiene_avisos ___________________
 
-capsys = <_pytest.capture.CaptureFixture object at 0x0000013BBDC50B90>
+capsys = <_pytest.capture.CaptureFixture object at 0x00000206C2D6CDD0>
 
     def test_el_arbol_publicable_no_tiene_avisos(capsys):
         """Los ejemplos del repo usan `expect_sha256`: el arbol limpio no avisa."""
@@ -87,7 +87,7 @@ E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:275
 E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:292
 E           - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:354
 E         
-E              1278 fichero(s) internos fuera de alcance (no viajan en la release): informes/ 1197, tools/ 57, docs/ 9, (raiz) 5, contentreform.egg-info/ 5, vendor/ 4, fixtures/ 1
+E              1283 fichero(s) internos fuera de alcance (no viajan en la release): informes/ 1202, tools/ 57, docs/ 9, (raiz) 5, contentreform.egg-info/ 5, vendor/ 4, fixtures/ 1
 E              para auditar tambien el cuaderno de trabajo: --todo
 E         
 E       assert 1 == 0
@@ -95,7 +95,7 @@ E       assert 1 == 0
 tests\test_check_repo.py:267: AssertionError
 ____________________ test_bc6h_con_helper_se_edita_y_relee ____________________
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000013BB9554B90>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000206E9395710>
 
     def test_bc6h_con_helper_se_edita_y_relee(monkeypatch):
         """BC6H (0x65) con el helper vendorizado: se sustituye el bloque y se relee."""
@@ -155,4 +155,4 @@ FAILED tests/test_check_contenido_juego.py::test_los_tests_que_viajan_no_contien
 FAILED tests/test_check_repo.py::test_arbol_por_defecto_solo_audita_lo_publicable
 FAILED tests/test_check_repo.py::test_el_arbol_publicable_no_tiene_avisos - A...
 FAILED tests/test_paridad_k_editarea.py::test_bc6h_con_helper_se_edita_y_relee
-4 failed, 1236 passed, 136 skipped in 96.40s (0:01:36)
+4 failed, 1237 passed, 136 skipped in 177.54s (0:02:57)

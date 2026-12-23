@@ -1,0 +1,336 @@
+catalogo: 291 ficheros por idioma, 299 grupos con variantes, 43894 claves ES no vacias
+
+== bloques con idioma (283) ==
+exactos contra catalogo: 283 bloques, 2547 tablas, 40188912 B = 98.51% de los 40795192 B textpool
+sin exacto: 0 bloques, 0 B
+exactos con empate ES a 1er voto: 0
+etiquetas repetidas entre bloques exactos: []
+
+== por familia (exactos / bloques con idioma) ==
+  dialogo          142/142 bloques   31565336 B
+  dialogo_parcial    2/  2 bloques     192208 B
+  etiqueta_corta    79/ 79 bloques    3078720 B
+  texto_con_marcas  41/ 41 bloques    4845424 B
+  texto_largo       19/ 19 bloques     507224 B
+
+== 15 bloques sin idioma ==
+  2358-2366 N=8 -> -                                    votos=0 exacto=no hits=0/7/0
+  2475-2483 N=256 -> -                                    votos=0 exacto=no hits=0/5/0
+  2484-2492 N=51 -> -                                    votos=0 exacto=no hits=0/3/0
+  3591-3599 N=196 -> -                                    votos=0 exacto=no hits=0/4/0
+  4131-4139 N=392 -> -                                    votos=0 exacto=no hits=0/97/0
+  4176-4184 N=192 -> -                                    votos=0 exacto=no hits=0/1/0
+  4374-4382 N=30 -> -                                    votos=0 exacto=no hits=0/4/0
+  4752-4760 N=51 -> PokemonRequest_Personality03         votos=1 exacto=no hits=9/9/81
+  4761-4769 N=51 -> PokemonRequest_Personality03         votos=1 exacto=no hits=9/9/81
+  4833-4841 N=30 -> -                                    votos=0 exacto=no hits=0/2/0
+  4932-4940 N=11 -> Language_Name                        votos=9 exacto=si hits=81/81/81
+  4959-4967 N=100 -> -                                    votos=0 exacto=no hits=0/99/0
+  5094-5102 N=30 -> -                                    votos=0 exacto=no hits=0/12/0
+  5184-5192 N=1000 -> -                                    votos=0 exacto=no hits=0/397/0
+  5202-5210 N=1000 -> -                                    votos=0 exacto=no hits=0/397/0
+
+== exactos (bloque, catalogo, votos, hits/ne/json, filas, B) ==
+   2070- 2078 N=1000 -> PokemonTalk_Personality00                v= 426 h=  3834/  3834/  3834 f= 426 B=  745280
+   2079- 2087 N=1000 -> PokemonTalk_Personality01                v= 429 h=  3861/  3861/  3861 f= 429 B=  740456
+   2088- 2096 N=1000 -> PokemonTalk_Personality02                v= 428 h=  3852/  3852/  3852 f= 428 B=  763064
+   2097- 2105 N=1000 -> PokemonTalk_Personality03                v= 425 h=  3825/  3825/  3825 f= 425 B=  757872
+   2106- 2114 N=1000 -> PokemonTalk_Personality04                v= 424 h=  3816/  3816/  3816 f= 424 B=  758632
+   2115- 2123 N=1000 -> PokemonTalk_Personality05                v= 431 h=  3879/  3879/  3879 f= 431 B=  856216
+   2124- 2132 N=1000 -> PokemonTalk_Personality06                v= 423 h=  3807/  3807/  3807 f= 423 B=  737272
+   2133- 2141 N=1000 -> PokemonTalk_Personality07                v= 429 h=  3861/  3861/  3861 f= 429 B=  757848
+   2142- 2150 N=1000 -> PokemonTalk_Personality08                v= 437 h=  3933/  3933/  3933 f= 437 B=  780536
+   2151- 2159 N=1000 -> PokemonTalk_Personality09                v= 428 h=  3852/  3852/  3852 f= 428 B=  823576
+   2160- 2168 N=1000 -> PokemonTalk_Personality10                v= 430 h=  3870/  3870/  3870 f= 430 B=  825872
+   2169- 2177 N=1000 -> PokemonTalk_Personality11                v= 428 h=  3852/  3852/  3852 f= 428 B=  851832
+   2178- 2186 N=1000 -> PokemonTalk_Personality12                v= 431 h=  3879/  3879/  3879 f= 431 B=  839144
+   2187- 2195 N=1000 -> PokemonTalk_Personality13                v= 425 h=  3825/  3825/  3825 f= 425 B=  774400
+   2196- 2204 N=1000 -> PokemonTalk_Personality14                v= 424 h=  3816/  3816/  3816 f= 424 B=  844480
+   2205- 2213 N=1000 -> PokemonTalk_Personality15                v= 432 h=  3888/  3888/  3888 f= 432 B=  820072
+   2214- 2222 N=1000 -> PokemonTalk_Personality16                v= 416 h=  3744/  3744/  3744 f= 416 B=  758640
+   2223- 2231 N=1000 -> PokemonTalk_Special01                    v= 105 h=   945/   945/   945 f= 105 B=  237448
+   2232- 2240 N=1000 -> PokemonTalk_Special02                    v= 149 h=  1341/  1341/  1341 f= 149 B=  323320
+   2241- 2249 N=1000 -> PokemonTalk_Personality17                v= 150 h=  1350/  1350/  1350 f= 150 B=  315480
+   2268- 2276 N=1024 -> PokemonCry_Short                         v= 398 h=  3582/  3582/  3582 f= 398 B=  108696
+   2277- 2285 N=1024 -> PokemonCry_Long                          v= 398 h=  3582/  3582/  3582 f= 398 B=  113472
+   2286- 2294 N=1024 -> PokemonCry_Soft                          v= 398 h=  3582/  3582/  3582 f= 398 B=  102128
+   2295- 2303 N=1024 -> PokemonCry_Loud                          v= 398 h=  3582/  3582/  3582 f= 398 B=  107344
+   2304- 2312 N=  16 -> EnvParam_Humidity                        v=   2 h=    18/    18/    18 f=   2 B=    2064
+   2313- 2321 N=  16 -> EnvParam_Brightness                      v=   2 h=    18/    18/    18 f=   2 B=    2024
+   2322- 2330 N=  16 -> EnvParam_Temperature                     v=   2 h=    18/    18/    18 f=   2 B=    2040
+   2331- 2339 N=  64 -> FavoriteCategory_Name                    v=  51 h=   459/   459/   459 f=  51 B=   12704
+   2340- 2348 N=  64 -> FavoriteCategory_InText                  v=  35 h=   315/   315/   315 f=  35 B=   10296
+   2349- 2357 N=  51 -> Accessory_Name                           v=  25 h=   225/   225/   225 f=  25 B=    8824
+   2385- 2393 N= 128 -> Building_Description                     v=  63 h=   567/   567/   567 f=  63 B=   68024
+   2394- 2402 N=  51 -> Objective_Title                          v=   1 h=     9/     9/     9 f=   1 B=    5016
+   2403- 2411 N=  51 -> Objective_Text                           v=   4 h=    36/    36/    36 f=   4 B=    6664
+   2412- 2420 N=1201 -> HabitatChallenge_Hint                    v= 614 h=  5526/  5526/  5526 f= 614 B=  522768
+   2421- 2429 N=1201 -> HabitatChallenge_Title                   v= 686 h=  6174/  6174/  6174 f= 686 B=  287408
+   2430- 2438 N=  51 -> Outfit_Name                              v=  32 h=   288/   288/   288 f=  32 B=    9776
+   2439- 2447 N=1024 -> SpeakerName                              v= 431 h=  3879/  3879/  3879 f= 431 B=  119680
+   2448- 2456 N=4000 -> PokemonRequest_Bubble                    v=1960 h= 17640/ 17640/ 17640 f=1960 B=  643240
+   2457- 2465 N=  32 -> TownType_Name                            v=   3 h=    27/    27/    27 f=   3 B=    3408
+   2466- 2474 N=  11 -> CollectionCategory_Name                  v=   9 h=    81/    81/    81 f=   9 B=    2512
+   2493- 2501 N=  64 -> PokemonTrait_Name                        v=  34 h=   306/   306/   306 f=  34 B=   10360
+   2502- 2510 N=   6 -> Style_Name                               v=   5 h=    45/    45/    45 f=   5 B=    1464
+   2511- 2519 N=  32 -> RequestItem_Name                         v=  21 h=   189/   189/   189 f=  21 B=    7856
+   2529- 2537 N= 701 -> FieldObject_Inspect                      v= 522 h=  4698/  4698/  4698 f= 522 B=  488000
+   2538- 2546 N= 254 -> Emote_Name                               v=  71 h=   639/   639/   639 f=  71 B=   28288
+   2556- 2564 N= 248 -> Story_Event001                           v=  73 h=   657/   657/   657 f=  73 B=  104720
+   2565- 2573 N=  73 -> Story_Event002                           v=  62 h=   558/   558/   558 f=  62 B=  108920
+   2574- 2582 N=  95 -> Story_Event003                           v=  74 h=   666/   666/   666 f=  74 B=  117112
+   2583- 2591 N= 112 -> Story_Event004                           v=  75 h=   675/   675/   675 f=  75 B=  121936
+   2592- 2600 N= 100 -> Story_Event005                           v=  58 h=   522/   522/   522 f=  58 B=   89848
+   2601- 2609 N= 100 -> Story_Event006                           v=  40 h=   360/   360/   360 f=  40 B=   63688
+   2610- 2618 N= 129 -> Story_Event007                           v=  76 h=   684/   684/   684 f=  76 B=  135064
+   2619- 2627 N= 190 -> Story_Event008                           v=  99 h=   891/   891/   891 f=  99 B=  221264
+   2628- 2636 N=  31 -> Story_Event009                           v=  12 h=   108/   108/   108 f=  12 B=   27144
+   2646- 2654 N= 225 -> Story_Event010                           v= 163 h=  1467/  1467/  1467 f= 163 B=  238344
+   2655- 2663 N=  67 -> Story_Event011                           v=  38 h=   342/   342/   342 f=  38 B=   68528
+   2664- 2672 N=  47 -> Story_Event012                           v=  31 h=   279/   279/   279 f=  31 B=   46928
+   2673- 2681 N= 103 -> Story_Event013                           v=  68 h=   612/   612/   612 f=  68 B=  140528
+   2682- 2690 N= 115 -> Story_Event014                           v=  80 h=   720/   720/   720 f=  80 B=  130368
+   2691- 2699 N=  57 -> Story_Event015                           v=  19 h=   171/   171/   171 f=  19 B=   31864
+   2727- 2735 N= 144 -> Story_Event016                           v=  72 h=   648/   648/   648 f=  72 B=  128520
+   2736- 2744 N= 102 -> Story_Event017                           v=  60 h=   540/   540/   540 f=  60 B=   88440
+   2745- 2753 N= 100 -> Story_Event018                           v=  74 h=   666/   666/   666 f=  74 B=  143216
+   2754- 2762 N=  59 -> Story_Event019                           v=  39 h=   351/   351/   351 f=  39 B=   87664
+   2763- 2771 N= 165 -> Story_Event020                           v= 102 h=   918/   918/   918 f= 102 B=  222304
+   2772- 2780 N=  80 -> Story_Event021                           v=  52 h=   468/   468/   468 f=  52 B=   82992
+   2781- 2789 N=  87 -> Story_Event022                           v=  42 h=   378/   378/   378 f=  42 B=   70848
+   2799- 2807 N=  46 -> Story_Event023                           v=  13 h=   117/   117/   117 f=  13 B=   23784
+   2826- 2834 N= 139 -> Story_Event024                           v=  59 h=   531/   531/   531 f=  59 B=   93184
+   2835- 2843 N= 201 -> Story_Event025                           v=  82 h=   738/   738/   738 f=  82 B=  151064
+   2844- 2852 N= 166 -> Story_Event026                           v=  60 h=   540/   540/   540 f=  60 B=  122800
+   2853- 2861 N= 183 -> Story_Event027                           v=  53 h=   477/   477/   477 f=  53 B=   95288
+   2862- 2870 N= 148 -> Story_Event028                           v=  61 h=   549/   549/   549 f=  61 B=  113376
+   2871- 2879 N= 105 -> Story_Event029                           v=  43 h=   387/   387/   387 f=  43 B=   58968
+   2880- 2888 N= 104 -> Story_Event030                           v=  49 h=   441/   441/   441 f=  49 B=   95648
+   2889- 2897 N= 253 -> Story_Event031                           v=  94 h=   846/   846/   846 f=  94 B=  138384
+   2898- 2906 N= 222 -> Story_Event032                           v=  97 h=   873/   873/   873 f=  97 B=  135296
+   2907- 2915 N= 106 -> Story_Event033                           v=  21 h=   189/   189/   189 f=  21 B=   43032
+   2916- 2924 N= 116 -> Story_Event034                           v=  46 h=   414/   414/   414 f=  46 B=  103896
+   2925- 2933 N= 121 -> Story_Event035                           v=  43 h=   387/   387/   387 f=  43 B=   89464
+   2934- 2942 N= 101 -> Story_Event036                           v=  39 h=   351/   351/   351 f=  39 B=   65560
+   2943- 2951 N= 148 -> Story_Event037                           v=  57 h=   513/   513/   513 f=  57 B=  125720
+   2952- 2960 N= 127 -> Story_Event038                           v=  66 h=   594/   594/   594 f=  66 B=  126664
+   2961- 2969 N=  55 -> Story_Event039                           v=  32 h=   288/   288/   288 f=  32 B=   72496
+   2970- 2978 N= 145 -> Story_Event040                           v=  72 h=   648/   648/   648 f=  72 B=  148520
+   2979- 2987 N=  77 -> Story_Event041                           v=  28 h=   252/   252/   252 f=  28 B=   56192
+   2988- 2996 N=  26 -> Story_Event042                           v=  15 h=   135/   135/   135 f=  15 B=   29112
+   3006- 3014 N=  89 -> Story_Event043                           v=  48 h=   432/   432/   432 f=  48 B=  102984
+   3015- 3023 N=  23 -> Story_Event044                           v=  10 h=    90/    90/    90 f=  10 B=   35168
+   3024- 3032 N=  53 -> Story_Event045                           v=  24 h=   216/   216/   216 f=  24 B=   53312
+   3033- 3041 N=  42 -> Story_Event046                           v=  26 h=   234/   234/   234 f=  26 B=   60688
+   3051- 3059 N=  77 -> Story_Event047                           v=  35 h=   315/   315/   315 f=  35 B=   58112
+   3060- 3068 N=  80 -> Story_Event048                           v=  35 h=   315/   315/   315 f=  35 B=   75880
+   3069- 3077 N= 103 -> Story_Event049                           v=  35 h=   315/   315/   315 f=  35 B=   56152
+   3078- 3086 N= 122 -> Story_Event050                           v=  53 h=   477/   477/   477 f=  53 B=  115112
+   3087- 3095 N=  89 -> Story_Event051                           v=  44 h=   396/   396/   396 f=  44 B=  112800
+   3096- 3104 N=  54 -> Story_Event052                           v=  21 h=   189/   189/   189 f=  21 B=   45744
+   3105- 3113 N=  69 -> Story_Event053                           v=  42 h=   378/   378/   378 f=  42 B=   99536
+   3114- 3122 N=  68 -> Story_Event054                           v=  30 h=   270/   270/   270 f=  30 B=   56928
+   3123- 3131 N=  92 -> Story_Event055                           v=  39 h=   351/   351/   351 f=  39 B=   92448
+   3132- 3140 N=  46 -> Story_Event056                           v=  18 h=   162/   162/   162 f=  18 B=   30168
+   3141- 3149 N=  69 -> Story_Event057                           v=  35 h=   315/   315/   315 f=  35 B=   61568
+   3150- 3158 N=  56 -> Story_Event058                           v=  20 h=   180/   180/   180 f=  20 B=   49904
+   3159- 3167 N=  54 -> Story_Event059                           v=  28 h=   252/   252/   252 f=  28 B=   40600
+   3168- 3176 N= 109 -> Story_Event060                           v=  45 h=   405/   405/   405 f=  45 B=   98864
+   3177- 3185 N=  73 -> Story_Event061                           v=  25 h=   225/   225/   225 f=  25 B=   52064
+   3186- 3194 N=  70 -> Story_Event062                           v=  33 h=   297/   297/   297 f=  33 B=   73872
+   3195- 3203 N=  76 -> Story_Event063                           v=  30 h=   270/   270/   270 f=  30 B=   58832
+   3204- 3212 N= 120 -> Story_Event064                           v=  13 h=   117/   117/   117 f=  13 B=   41016
+   3213- 3221 N=  33 -> Story_Event065                           v=  16 h=   144/   144/   144 f=  16 B=   32112
+   3222- 3230 N=  61 -> Story_Event066                           v=  18 h=   162/   162/   162 f=  18 B=   37328
+   3231- 3239 N=  75 -> Story_Event067                           v=  22 h=   198/   198/   198 f=  22 B=   49376
+   3240- 3248 N=  74 -> Story_Event068                           v=  31 h=   279/   279/   279 f=  31 B=   56504
+   3249- 3257 N=  36 -> Story_Event069                           v=  25 h=   225/   225/   225 f=  25 B=   61984
+   3258- 3266 N=  49 -> Story_Event070                           v=  16 h=   144/   144/   144 f=  16 B=   32424
+   3276- 3284 N=  75 -> Story_Event071                           v=  43 h=   387/   387/   387 f=  43 B=   72880
+   3285- 3293 N= 227 -> Story_Event072                           v=  79 h=   711/   711/   711 f=  79 B=  139960
+   3294- 3302 N=  79 -> Story_Event073                           v=  45 h=   405/   405/   405 f=  45 B=   53880
+   3303- 3311 N=  53 -> Story_Event074                           v=  18 h=   162/   162/   162 f=  18 B=   32752
+   3312- 3320 N= 206 -> Story_Event075                           v= 104 h=   936/   936/   936 f= 104 B=  162032
+   3321- 3329 N= 144 -> Story_Event076                           v=  75 h=   675/   675/   675 f=  75 B=  121848
+   3330- 3338 N=  82 -> Story_Event077                           v=  39 h=   351/   351/   351 f=  39 B=   66648
+   3339- 3347 N=  52 -> Story_Event078                           v=  25 h=   225/   225/   225 f=  25 B=   42336
+   3348- 3356 N=  45 -> Story_Event079                           v=  20 h=   180/   180/   180 f=  20 B=   28568
+   3357- 3365 N= 111 -> Story_Event080                           v=  71 h=   639/   639/   639 f=  71 B=  107024
+   3456- 3464 N= 391 -> Habitat_FirstMeet                        v= 371 h=  3339/  3339/  3339 f= 371 B= 1848952
+   3474- 3482 N=  39 -> Story_Gate                               v=  25 h=   225/   225/   225 f=  25 B=   35360
+   3483- 3491 N=  95 -> PokemonCenter_Dialogue                   v=  46 h=   414/   414/   414 f=  46 B=   56072
+   3492- 3500 N= 262 -> Professor_Talk                           v= 164 h=  1476/  1476/  1476 f= 164 B=  336144
+   3501- 3509 N= 399 -> Shop_Craft_Dialogue                      v= 315 h=  2835/  2835/  2835 f= 315 B=  632720
+   3519- 3527 N=  42 -> Story_Special                            v=  42 h=   378/   378/   378 f=  42 B=  207208
+   3528- 3536 N=  14 -> Professor_Research                       v=  14 h=   126/   126/   126 f=  14 B=   28288
+   3537- 3545 N= 105 -> Habitat_FirstMeet02                      v=  34 h=   306/   306/   306 f=  34 B=  114896
+   3582- 3590 N=  49 -> Story_Event098                           v=  14 h=   126/   126/   126 f=  14 B=   38560
+   3627- 3635 N= 274 -> Story_Event081                           v= 217 h=  1953/  1953/  1953 f= 217 B=  481144
+   3726- 3734 N= 145 -> Story_Event082                           v=  78 h=   702/   702/   702 f=  78 B=  139232
+   3735- 3743 N= 170 -> Story_Event083                           v=  87 h=   783/   783/   783 f=  87 B=  162904
+   3744- 3752 N= 119 -> Story_Event084                           v=  50 h=   450/   450/   450 f=  50 B=  113320
+   3753- 3761 N=  27 -> Story_Event085                           v=   5 h=    45/    45/    45 f=   5 B=    9896
+   3762- 3770 N= 129 -> Story_Event086                           v=  48 h=   432/   432/   432 f=  48 B=   83888
+   3771- 3779 N=  22 -> Story_Event087                           v=   4 h=    36/    36/    36 f=   4 B=    8528
+   3780- 3788 N= 178 -> Story_Event088                           v=  63 h=   567/   567/   567 f=  63 B=  129568
+   3789- 3797 N=  15 -> Story_Event089                           v=   3 h=    27/    27/    27 f=   3 B=    4944
+   3798- 3806 N= 126 -> Story_Event090                           v=  51 h=   459/   459/   459 f=  51 B=   68024
+   3807- 3815 N=  16 -> Story_Event091                           v=   4 h=    36/    36/    36 f=   4 B=    7200
+   3816- 3824 N= 100 -> Story_Event092                           v=  39 h=   351/   351/   351 f=  39 B=   72792
+   3825- 3833 N=  16 -> Story_Event093                           v=   3 h=    27/    27/    27 f=   3 B=    6144
+   3834- 3842 N= 129 -> Story_Event094                           v=  57 h=   513/   513/   513 f=  57 B=  115560
+   3843- 3851 N=  23 -> Story_Event095                           v=   4 h=    36/    36/    36 f=   4 B=    9032
+   3852- 3860 N= 208 -> Story_Event096                           v= 125 h=  1125/  1125/  1125 f= 125 B=  210832
+   3861- 3869 N= 145 -> Story_Event099                           v=  54 h=   486/   486/   486 f=  54 B=  134352
+   3870- 3878 N= 156 -> Story_Event100                           v= 101 h=   909/   909/   909 f= 101 B=  228320
+   3879- 3887 N= 152 -> Story_Event101                           v=  67 h=   603/   603/   603 f=  67 B=  164448
+   3888- 3896 N= 181 -> Story_Event102                           v=  74 h=   666/   666/   666 f=  74 B=  184952
+   3897- 3905 N= 115 -> Story_Event103                           v=  56 h=   504/   504/   504 f=  56 B=  140664
+   3996- 4004 N= 280 -> PokemonChat_Pair01                       v= 201 h=  1809/  1809/  1809 f= 201 B=  308816
+   4005- 4013 N= 401 -> PokemonChat_Pair02                       v= 207 h=  1863/  1863/  1863 f= 207 B=  329920
+   4014- 4022 N= 389 -> PokemonChat_Pair03                       v= 180 h=  1620/  1620/  1620 f= 180 B=  301544
+   4023- 4031 N= 389 -> PokemonChat_Pair04                       v= 169 h=  1521/  1521/  1521 f= 169 B=  276480
+   4032- 4040 N= 391 -> PokemonChat_Pair05                       v= 211 h=  1899/  1899/  1899 f= 211 B=  344792
+   4041- 4049 N= 392 -> PokemonChat_Pair06                       v= 216 h=  1944/  1944/  1944 f= 216 B=  330752
+   4050- 4058 N= 401 -> PokemonChat_Pair07                       v= 197 h=  1773/  1773/  1773 f= 197 B=  312568
+   4059- 4067 N= 391 -> PokemonChat_Pair08                       v= 192 h=  1728/  1728/  1728 f= 192 B=  327120
+   4068- 4076 N= 401 -> PokemonChat_Pair09                       v= 193 h=  1737/  1737/  1737 f= 193 B=  290600
+   4077- 4085 N= 400 -> PokemonChat_Pair10                       v= 205 h=  1845/  1845/  1845 f= 205 B=  341776
+   4086- 4094 N= 340 -> PokemonChat_Pair11                       v= 168 h=  1512/  1512/  1512 f= 168 B=  286720
+   4095- 4103 N= 401 -> PokemonChat_Pair12                       v= 191 h=  1719/  1719/  1719 f= 191 B=  367968
+   4104- 4112 N= 400 -> PokemonChat_Pair13                       v= 232 h=  2088/  2088/  2088 f= 232 B=  369456
+   4113- 4121 N= 331 -> PokemonChat_Pair14                       v= 178 h=  1602/  1602/  1602 f= 178 B=  329184
+   4122- 4130 N= 150 -> PokemonChat_Pair15                       v= 116 h=  1044/  1044/  1044 f= 116 B=  282440
+   4347- 4355 N=  30 -> Glasses_Name                             v=  12 h=   108/   108/   108 f=  12 B=    5552
+   4356- 4364 N=  16 -> PhotoFilter_Name                         v=   8 h=    72/    72/    72 f=   8 B=    2528
+   4365- 4373 N=  64 -> Pronoun_I                                v=  54 h=   486/   486/   486 f=  54 B=    7744
+   4392- 4400 N= 201 -> PokemonReaction_Personality00            v=  93 h=   837/   837/   837 f=  93 B=   36536
+   4401- 4409 N= 201 -> PokemonReaction_Personality01            v=  93 h=   837/   837/   837 f=  93 B=   36056
+   4410- 4418 N= 201 -> PokemonReaction_Personality02            v=  95 h=   855/   855/   855 f=  95 B=   37768
+   4419- 4427 N= 201 -> PokemonReaction_Personality03            v=  94 h=   846/   846/   846 f=  94 B=   38072
+   4428- 4436 N= 201 -> PokemonReaction_Personality04            v=  93 h=   837/   837/   837 f=  93 B=   38704
+   4437- 4445 N= 201 -> PokemonReaction_Personality05            v=  93 h=   837/   837/   837 f=  93 B=   39744
+   4446- 4454 N= 201 -> PokemonReaction_Personality06            v=  93 h=   837/   837/   837 f=  93 B=   39416
+   4455- 4463 N= 201 -> PokemonReaction_Personality07            v=  93 h=   837/   837/   837 f=  93 B=   38960
+   4464- 4472 N= 201 -> PokemonReaction_Personality08            v=  93 h=   837/   837/   837 f=  93 B=   41080
+   4473- 4481 N= 201 -> PokemonReaction_Personality09            v=  93 h=   837/   837/   837 f=  93 B=   40400
+   4482- 4490 N= 201 -> PokemonReaction_Personality10            v=  92 h=   828/   828/   828 f=  92 B=   41688
+   4491- 4499 N= 201 -> PokemonReaction_Personality11            v=  93 h=   837/   837/   837 f=  93 B=   42128
+   4500- 4508 N= 201 -> PokemonReaction_Personality12            v=  93 h=   837/   837/   837 f=  93 B=   39136
+   4509- 4517 N= 201 -> PokemonReaction_Personality13            v=  92 h=   828/   828/   828 f=  92 B=   40512
+   4518- 4526 N= 201 -> PokemonReaction_Personality14            v=  92 h=   828/   828/   828 f=  92 B=   42328
+   4527- 4535 N= 201 -> PokemonReaction_Personality15            v=  93 h=   837/   837/   837 f=  93 B=   40888
+   4536- 4544 N= 201 -> PokemonReaction_Personality16            v=  92 h=   828/   828/   828 f=  92 B=   39776
+   4545- 4553 N= 201 -> PokemonReaction_Personality17            v=  35 h=   315/   315/   315 f=  35 B=   24592
+   4554- 4562 N= 201 -> PokemonReaction_Personality18            v=  47 h=   423/   423/   423 f=  47 B=   28328
+   4563- 4571 N= 201 -> PokemonReaction_Personality19            v=  48 h=   432/   432/   432 f=  48 B=   28744
+   4581- 4589 N=  51 -> PokemonRequest_Type                      v=  10 h=    90/    90/    90 f=  10 B=   12576
+   4590- 4598 N=  51 -> PokemonRequest_Personality00             v=  10 h=    90/    90/    90 f=  10 B=    7160
+   4599- 4607 N=  51 -> PokemonRequest_Personality01             v=   9 h=    81/    81/    81 f=   9 B=    7104
+   4608- 4616 N=  51 -> PokemonRequest_Personality02             v=   9 h=    81/    81/    81 f=   9 B=    7200
+   4617- 4625 N=  51 -> PokemonRequest_Personality03             v=   9 h=    81/    81/    81 f=   9 B=    7496
+   4626- 4634 N=  51 -> PokemonRequest_Personality04             v=   9 h=    81/    81/    81 f=   9 B=    7696
+   4635- 4643 N=  51 -> PokemonRequest_Personality05             v=   9 h=    81/    81/    81 f=   9 B=    7856
+   4644- 4652 N=  51 -> PokemonRequest_Personality06             v=   9 h=    81/    81/    81 f=   9 B=    7816
+   4653- 4661 N=  51 -> PokemonRequest_Personality07             v=   9 h=    81/    81/    81 f=   9 B=    7616
+   4662- 4670 N=  51 -> PokemonRequest_Personality08             v=   9 h=    81/    81/    81 f=   9 B=    7696
+   4671- 4679 N=  51 -> PokemonRequest_Personality09             v=   9 h=    81/    81/    81 f=   9 B=    7816
+   4680- 4688 N=  51 -> PokemonRequest_Personality10             v=   9 h=    81/    81/    81 f=   9 B=    8088
+   4689- 4697 N=  51 -> PokemonRequest_Personality11             v=   9 h=    81/    81/    81 f=   9 B=    8448
+   4698- 4706 N=  51 -> PokemonRequest_Personality12             v=   9 h=    81/    81/    81 f=   9 B=    8800
+   4707- 4715 N=  51 -> PokemonRequest_Personality13             v=   9 h=    81/    81/    81 f=   9 B=    8128
+   4716- 4724 N=  51 -> PokemonRequest_Personality14             v=   9 h=    81/    81/    81 f=   9 B=    8144
+   4725- 4733 N=  51 -> PokemonRequest_Personality15             v=   9 h=    81/    81/    81 f=   9 B=    8616
+   4734- 4742 N=  51 -> PokemonRequest_Personality16             v=   9 h=    81/    81/    81 f=   9 B=    8248
+   4743- 4751 N=  51 -> PokemonRequest_Personality17             v=   9 h=    81/    81/    81 f=   9 B=    7624
+   4770- 4778 N=  51 -> PokemonRequest_PhotoScore                v=   2 h=    18/    18/    18 f=   2 B=    5664
+   4788- 4796 N= 101 -> Settings_Menu                            v=  69 h=   621/   621/   621 f=  69 B=   18504
+   4806- 4814 N= 501 -> Habitat_Description                      v= 277 h=  2493/  2493/  2493 f= 277 B=  281320
+   4815- 4823 N=  31 -> Hairstyle_Name                           v=  24 h=   216/   216/   216 f=  24 B=    5752
+   4824- 4832 N= 101 -> Hat_Name                                 v=  63 h=   567/   567/   567 f=  63 B=   20272
+   4842- 4850 N=  51 -> MainQuest_Description                    v=  44 h=   396/   396/   396 f=  44 B=   46512
+   4851- 4859 N=  51 -> MainQuest_Title                          v=  44 h=   396/   396/   396 f=  44 B=   21464
+   4860- 4868 N=  51 -> MainQuest_Hint                           v=  44 h=   396/   396/   396 f=  44 B=   32416
+   4869- 4877 N=  11 -> TextInput_Prompt                         v=   9 h=    81/    81/    81 f=   9 B=    4120
+   4878- 4886 N= 801 -> UI_System                                v= 662 h=  5958/  5958/  5958 f= 662 B=  254320
+   4887- 4895 N=  21 -> ItemCategory_Name                        v=  16 h=   144/   144/   144 f=  16 B=    3488
+   4896- 4904 N= 101 -> ItemTag_Name                             v=  77 h=   693/   693/   693 f=  77 B=   23704
+   4923- 4931 N= 401 -> UI_Button                                v= 265 h=  2385/  2385/  2385 f= 265 B=   61184
+   4941- 4949 N=  51 -> Pants_Name                               v=  46 h=   414/   414/   414 f=  46 B=   12376
+   4950- 4958 N=  21 -> MainMenu_Tab                             v=  10 h=    90/    90/    90 f=  10 B=    3376
+   4968- 4976 N=  81 -> Lore_Diary                               v=  43 h=   387/   387/   387 f=  43 B=  163128
+   4977- 4985 N=  64 -> Lore_Letter                              v=   7 h=    63/    63/    63 f=   7 B=   27440
+   4986- 4994 N= 128 -> Lore_Magazine                            v=  70 h=   630/   630/   630 f=  70 B=  254664
+   4995- 5003 N=  64 -> Lore_Memo                                v=  20 h=   180/   180/   180 f=  20 B=   67112
+   5004- 5012 N=  64 -> Lore_Newspaper                           v=  18 h=   162/   162/   162 f=  18 B=   60632
+   5013- 5021 N=  64 -> Lore_Article                             v=   4 h=    36/    36/    36 f=   4 B=   18432
+   5022- 5030 N=  64 -> Photo_Description                        v=  13 h=   117/   117/   117 f=  13 B=   16328
+   5031- 5039 N=  81 -> Lore_SocialMedia                         v=  29 h=   261/   261/   261 f=  29 B=  113424
+   5040- 5048 N=  64 -> Lore_Postcard                            v=   9 h=    81/    81/    81 f=   9 B=   35280
+   5049- 5057 N=  64 -> Lore_Notice                              v=   8 h=    72/    72/    72 f=   8 B=   30280
+   5058- 5066 N=  64 -> Lore_News                                v=   5 h=    45/    45/    45 f=   5 B=   20384
+   5067- 5075 N=  64 -> Photo_Caption                            v=   5 h=    45/    45/    45 f=   5 B=    7824
+   5076- 5084 N=  61 -> TreasureMap_Hint                         v=   1 h=     9/     9/     9 f=   1 B=    6888
+   5085- 5093 N= 256 -> Gift_Name                                v=  18 h=   162/   162/   162 f=  18 B=   25896
+   5103- 5111 N=  22 -> Error_Message                            v=   4 h=    36/    36/    36 f=   4 B=    5592
+   5112- 5120 N=  64 -> Online_Notification                      v=  51 h=   459/   459/   459 f=  51 B=   35384
+   5121- 5129 N=  21 -> CloudIsland_Menu                         v=  13 h=   117/   117/   117 f=  13 B=    5680
+   5130- 5138 N=  11 -> LinkPlay_Menu                            v=   7 h=    63/    63/    63 f=   7 B=    2752
+   5139- 5147 N=  11 -> LinkPlay_Prompt                          v=   6 h=    54/    54/    54 f=   6 B=    2904
+   5148- 5156 N=  64 -> Effect_Name                              v=  38 h=   342/   342/   342 f=  38 B=    9304
+   5157- 5165 N=  11 -> PC_Menu                                  v=   6 h=    54/    54/    54 f=   6 B=    2104
+   5166- 5174 N=1000 -> Pokedex_Entry                            v= 397 h=  3573/  3573/  3573 f= 397 B=  534232
+   5175- 5183 N=1000 -> Pokemon_FormName                         v=  22 h=   198/   198/   198 f=  22 B=   83800
+   5193- 5201 N=1000 -> Pokemon_Category                         v= 397 h=  3573/  3573/  3573 f= 397 B=  142864
+   5211- 5219 N=1024 -> Pokemon_Name                             v= 402 h=  3618/  3618/  3618 f= 402 B=  116064
+   5220- 5228 N=  61 -> Move_Name                                v=  11 h=    99/    99/    99 f=  11 B=    6392
+   5229- 5237 N=  61 -> Move_Description                         v=   8 h=    72/    72/    72 f=   8 B=   15832
+   5238- 5246 N=  32 -> Type_Name                                v=  18 h=   162/   162/   162 f=  18 B=    4152
+   5247- 5255 N=  11 -> Pokemon_StatusHint                       v=   2 h=    18/    18/    18 f=   2 B=    2488
+   5265- 5273 N=  32 -> DreamIsland_Name                         v=   7 h=    63/    63/    63 f=   7 B=    4392
+   5274- 5282 N=   6 -> Rating_Name                              v=   5 h=    45/    45/    45 f=   5 B=    1544
+   5283- 5291 N=  13 -> Favorite_Name                            v=  11 h=    99/    99/    99 f=  11 B=    2776
+   5292- 5300 N=  13 -> EnvChange_Indoor                         v=   6 h=    54/    54/    54 f=   6 B=    2552
+   5301- 5309 N=  13 -> EnvChange_Outdoor                        v=   6 h=    54/    54/    54 f=   6 B=    2536
+   5310- 5318 N=  16 -> PokemonMood_Bubble                       v=  10 h=    90/    90/    90 f=  10 B=    3672
+   5319- 5327 N=  64 -> Pronoun_You                              v=  29 h=   261/   261/   261 f=  29 B=    6672
+   5328- 5336 N=  51 -> Shoes_Name                               v=  38 h=   342/   342/   342 f=  38 B=   10984
+   5337- 5345 N= 101 -> Memory_Title                             v=  57 h=   513/   513/   513 f=  57 B=   21824
+   5346- 5354 N=1500 -> Field_ShortLine                          v= 398 h=  3582/  3582/  3582 f= 398 B=  203664
+   5355- 5363 N=  64 -> Specialty_Name                           v=  34 h=   306/   306/   306 f=  34 B=    8448
+   5364- 5372 N=  32 -> Area_Name                                v=   9 h=    81/    81/    81 f=   9 B=    4512
+   5373- 5381 N= 128 -> PhotoStamp_Name                          v=  20 h=   180/   180/   180 f=  20 B=   12904
+   5382- 5390 N= 101 -> PokemonEvent_Description                 v=  52 h=   468/   468/   468 f=  52 B=   58144
+   5391- 5399 N= 101 -> PokemonEvent_Title                       v=  52 h=   468/   468/   468 f=  52 B=   28928
+   5400- 5408 N= 101 -> PokemonEvent_Line                        v=  52 h=   468/   468/   468 f=  52 B=   50184
+   5409- 5417 N= 354 -> Specialty_Message                        v= 290 h=  2610/  2610/  2610 f= 290 B=  153536
+   5418- 5426 N=  31 -> Greeting                                 v=  21 h=   189/   189/   189 f=  21 B=    5808
+   5427- 5435 N=   5 -> Rank_Name                                v=   4 h=    36/    36/    36 f=   4 B=    1296
+   5436- 5444 N=1701 -> Tutorial_Text                            v= 320 h=  2880/  2880/  2880 f= 320 B=  763736
+   5445- 5453 N=  16 -> Tutorial_Category                        v=   9 h=    81/    81/    81 f=   9 B=    3048
+   5454- 5462 N= 501 -> Tips_Text                                v= 220 h=  1980/  1980/  1980 f= 220 B=  278096
+   5463- 5471 N= 501 -> Tips_Title                               v= 245 h=  2205/  2205/  2205 f= 245 B=   93664
+   5472- 5480 N= 251 -> SideQuest_Description                    v= 165 h=  1485/  1485/  1485 f= 165 B=  194096
+   5481- 5489 N= 251 -> SideQuest_Title                          v= 165 h=  1485/  1485/  1485 f= 165 B=   85984
+   5490- 5498 N= 251 -> SideQuest_Line                           v= 165 h=  1485/  1485/  1485 f= 165 B=  149584
+   5499- 5507 N=  51 -> Top_Name                                 v=  46 h=   414/   414/   414 f=  46 B=   12120
+
+== no exactos ==
+
+== etiquetas del catalogo sin bloque exacto ==
+16 de 299: Building_Name#AtLocation, Building_Name#Name, Habitat_Name#AtLocation, Habitat_Name#Name, Item_Description, Item_Name#Plural, Item_Name#Singular, Item_Name#SingularCase, Item_Name#Unit, Item_Name#UnitCase, Item_Name#UnitPlural, Language_Name, Location_Facility#AtLocation, Location_Facility#Name, Pokemon_SpeciesName, Story_Prologue
+
+== Item_Description: #4905-#4913 frente al catalogo ==
+  entrada #4905 (ja): catalogo=1746 filas=4000 match=1746 no_vacias=1746 -> exacto
+  entrada #4906 (en): catalogo=1746 filas=4000 match=1746 no_vacias=1746 -> exacto
+  entrada #4907 (fr): catalogo=1746 filas=4000 match=1746 no_vacias=1746 -> exacto
+  entrada #4908 (it): catalogo=1746 filas=4000 match=1746 no_vacias=1746 -> exacto
+  entrada #4909 (de): catalogo=1746 filas=4000 match=1746 no_vacias=1746 -> exacto
+  entrada #4910 (es): catalogo=1746 filas=4000 match=1746 no_vacias=1746 -> exacto
+  entrada #4911 (zh-Hant): catalogo=1746 filas=4000 match=1746 no_vacias=1746 -> exacto
+  entrada #4912 (ko): catalogo=1746 filas=4000 match=1746 no_vacias=1746 -> exacto
+  entrada #4913 (zh-Hans): catalogo=1746 filas=4000 match=1746 no_vacias=1746 -> exacto
+
+== sueltos frente al catalogo (cualquier idioma y etiqueta) ==
+  #1625 count=306 no_vacias=291 top=sin coincidencia >=3
+  #1722 count=256 no_vacias=72 top=sin coincidencia >=3

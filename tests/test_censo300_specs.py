@@ -320,6 +320,30 @@ def test_censo300_bloques_demostrados_en_registry(base_300):
     assert {r[1] for r in ver.values() if r[1]} == {"#70", "#1654", "#1187"}
 
 
+def test_censo300_catalogo_comunitario_de_los_bloques_con_idioma(base_300):
+    """Los 283 bloques con idioma tienen nombre del catalogo comunitario (contenido)."""
+    cat = registry.CATALOGO_TEXTPOOL
+    assert len(cat) == 283
+    assert set(cat) == set(censo300.BLOQUES_IDIOMA)
+    etiquetas = list(cat.values())
+    assert len(set(etiquetas)) == 283
+    assert all(e and e.replace("_", "").isalnum() for e in etiquetas)
+    # los 10 bloques con ficha de referente casan con el nombre del catalogo
+    esperado = {
+        2412: "HabitatChallenge_Hint", 2421: "HabitatChallenge_Title",
+        4806: "Habitat_Description", 5211: "Pokemon_Name", 5220: "Move_Name",
+        5229: "Move_Description", 5355: "Specialty_Name", 5409: "Specialty_Message",
+        5454: "Tips_Text", 5463: "Tips_Title",
+    }
+    for inicio, nombre in esperado.items():
+        assert cat[inicio] == nombre
+        assert inicio in registry.BLOQUES_TEXTPOOL
+    # fuera de los bloques de 9: descripciones de objeto y Language_Name (rechazado)
+    assert registry.CATALOGO_FUERA_DE_BLOQUES == {4905: "Item_Description",
+                                                   4932: "Language_Name"}
+    assert 4932 not in censo300.BLOQUES_IDIOMA
+
+
 def test_censo300_target_locale_resuelve_bloque_de_textpool(base_300):
     """El idioma declarado desbloquea `TargetLocale` sobre un bloque del censo."""
     from pokopia.mod import load as loadmod
