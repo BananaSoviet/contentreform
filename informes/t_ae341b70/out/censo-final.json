@@ -1,0 +1,61 @@
+{
+ "antes": {
+  "con_lector": [
+   6984,
+   586726090
+  ],
+  "sin_lector": [
+   1041,
+   3856484
+  ],
+  "records64": [
+   2454,
+   6013880
+  ]
+ },
+ "nuevo": {
+  "entradas": 1007,
+  "bytes": 981052,
+  "por_lector": {
+   "registro296": [
+    1,
+    296360
+   ],
+   "pool8ptr": [
+    1,
+    65728
+   ],
+   "matriz264": [
+    2,
+    135824
+   ],
+   "pool9ptr": [
+    1,
+    144240
+   ],
+   "tabla_offsets": [
+    1002,
+    338900
+   ]
+  }
+ },
+ "despues": {
+  "con_lector": [
+   7991,
+   587707142
+  ],
+  "sin_lector": [
+   34,
+   2875432
+  ],
+  "records64": [
+   2454,
+   6013880
+  ]
+ },
+ "denominador": 596596454,
+ "pct_con_lector": 98.51,
+ "pct_sin_lector": 0.482,
+ "pct_nuevo": 0.1644,
+ "cuadra": true
+}
