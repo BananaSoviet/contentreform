@@ -1,0 +1,392 @@
+==============================================================================
+060 modelos con campo flotante +0..+63 no nulo: item y campos
+  m=19   shape=45  b95=2 +64=97 +68=0 +70=0 +72=0 +74=213
+        floats(nz)=[(0, 0.16), (0, -0.35), (1, 0.16), (1, -0.35), (2, -25.0), (3, 0.16), (3, -0.35)]
+        items: 445(cama de arena)
+  m=20   shape=45  b95=2 +64=97 +68=0 +70=0 +72=0 +74=214
+        floats(nz)=[(0, 0.16), (0, -0.35), (1, 0.16), (1, -0.35), (2, -25.0), (3, 0.16), (3, -0.35)]
+        items: 445(cama de arena)
+  m=21   shape=45  b95=2 +64=97 +68=0 +70=0 +72=0 +74=215
+        floats(nz)=[(0, 0.16), (0, -0.35), (1, 0.16), (1, -0.35), (2, -25.0), (3, 0.16), (3, -0.35)]
+        items: 445(cama de arena)
+  m=23   shape=45  b95=2 +64=97 +68=0 +70=0 +72=0 +74=216
+        floats(nz)=[(0, 0.16), (0, -0.35), (1, 0.16), (1, -0.35), (2, -25.0), (3, 0.16), (3, -0.35)]
+        items: 445(cama de arena)
+  m=29   shape=4   b95=4 +64=1 +68=0 +70=23 +72=0 +74=29
+        floats(nz)=[(2, -125.0)]
+        items: 1229(árbol picudo)
+  m=35   shape=1   b95=2 +64=62 +68=0 +70=0 +72=0 +74=35
+        floats(nz)=[(0, -0.15), (0, 0.5), (0, -0.1), (0, -0.15), (1, 0.5), (1, -0.1), (3, -0.15), (3, 0.5), (3, -0.1)]
+        items: 1237(tocón de palmera)
+  m=38   shape=3   b95=4 +64=64 +68=0 +70=23 +72=0 +74=38
+        floats(nz)=[(2, 200.0)]
+        items: 1238(árbol zanama); 710(manzano meloso); 784(árbol ziuela); 0(); 780(árbol atania); 781(árbol meloc); 782(árbol safre); 783(árbol perasi)
+  m=39   shape=1   b95=2 +64=459 +68=0 +70=0 +72=0 +74=39
+        floats(nz)=[(0, 0.44), (1, 0.44), (3, 0.44)]
+        items: 1240(tocón de árbol zanama); 715(tocón de manzano meloso); 1256(tocón de árbol ziuela); 1252(tocón de árbol atania); 1253(tocón de árbol meloc); 1254(tocón de árbol safre); 1255(tocón de árbol perasi)
+  m=41   shape=9   b95=4 +64=0 +68=0 +70=0 +72=0 +74=223
+        floats(nz)=[(3, 10.0)]
+        items: 450(tela decorativa)
+  m=42   shape=3   b95=2 +64=7 +68=0 +70=0 +72=0 +74=42
+        floats(nz)=[(2, -125.0)]
+        items: 1242(árbol zanama seco); 251(árbol ziuela seco); 406(árbol zanama seco); 408(árbol atania seco); 409(árbol meloc seco); 410(árbol safre seco); 411(árbol perasi seco); 412(árbol ziuela seco); 0(); 220(árbol atania seco); 247(árbol meloc seco); 249(árbol safre seco); 248(árbol perasi seco)
+  m=50   shape=10  b95=2 +64=136 +68=0 +70=0 +72=0 +74=50
+        floats(nz)=[(2, -50.0)]
+        items: 1250(madera de poca calidad)
+  m=58   shape=13  b95=2 +64=461 +68=0 +70=0 +72=0 +74=232
+        floats(nz)=[(0, 0.42), (0, -0.1), (0, -0.4), (1, 0.42), (1, -0.1), (3, 0.4), (3, 0.42), (3, -0.1)]
+        items: 458(sofá marino)
+  m=62   shape=1   b95=2 +64=459 +68=0 +70=0 +72=0 +74=234
+        floats(nz)=[(0, 0.46), (1, 0.46), (3, 0.46)]
+        items: 460(silla marina)
+  m=66   shape=45  b95=2 +64=79 +68=0 +70=0 +72=0 +74=238
+        floats(nz)=[(0, 0.6), (0, -0.3), (1, 0.6), (1, -0.3), (3, 0.6), (3, -0.3)]
+        items: 464(cama oriental)
+  m=67   shape=1   b95=2 +64=459 +68=0 +70=0 +72=0 +74=239
+        floats(nz)=[(0, 0.46), (1, 0.46), (3, 0.46)]
+        items: 465(silla oriental)
+  m=82   shape=1   b95=2 +64=5 +68=0 +70=0 +72=0 +74=85
+        floats(nz)=[(1, 0.25), (2, -0.25)]
+        items: 1282(lámpara Seedot)
+  m=85   shape=3   b95=2 +64=436 +68=0 +70=0 +72=0 +74=3440
+        floats(nz)=[(1, 2.5)]
+        items: 661(farola con lámparas colgantes)
+  m=86   shape=120 b95=1 +64=0 +68=0 +70=0 +72=0 +74=3454
+        floats(nz)=[(2, 20.0)]
+        items: 0()
+  m=91   shape=171 b95=1 +64=0 +68=0 +70=0 +72=0 +74=299
+        floats(nz)=[(0, 2.5), (0, 1.0), (0, 2.5), (1, 1.0), (3, 2.5), (3, 1.0)]
+        items: 515(submarino Sharpedo)
+  m=123  shape=14  b95=2 +64=247 +68=0 +70=0 +72=0 +74=130
+        floats(nz)=[(2, -20.0)]
+        items: 1323(pedrusco)
+  m=431  shape=13  b95=2 +64=155 +68=0 +70=0 +72=0 +74=508
+        floats(nz)=[(0, 0.4), (0, -0.35), (1, 0.4), (1, -0.35), (2, 0.35), (3, 0.4), (3, -0.35)]
+        items: 1334(cama de hojas secas)
+  m=522  shape=1   b95=2 +64=459 +68=0 +70=0 +72=0 +74=595
+        floats(nz)=[(0, 0.45), (1, 0.45), (2, -0.3), (3, 0.45)]
+        items: 1985(silla de tronco)
+  m=566  shape=1   b95=2 +64=459 +68=0 +70=0 +72=0 +74=3061
+        floats(nz)=[(0, 0.47), (1, 0.47), (3, 0.47)]
+        items: 2071(cojín sencillo)
+  m=569  shape=1   b95=2 +64=57 +68=0 +70=0 +72=0 +74=3064
+        floats(nz)=[(2, -50.0)]
+        items: 2075(olla refinada)
+  m=570  shape=1   b95=2 +64=3 +68=0 +70=0 +72=0 +74=3065
+        floats(nz)=[(2, -25.0)]
+        items: 2075(olla refinada)
+  m=571  shape=1   b95=2 +64=3 +68=0 +70=0 +72=0 +74=3066
+        floats(nz)=[(2, -75.0)]
+        items: 2076(sartén refinada)
+  m=572  shape=1   b95=2 +64=157 +68=0 +70=0 +72=0 +74=3067
+        floats(nz)=[(2, -50.0)]
+        items: 2076(sartén refinada)
+  m=573  shape=1   b95=1 +64=57 +68=0 +70=0 +72=0 +74=3068
+        floats(nz)=[(1, 0.04)]
+        items: 2077(bandeja para fiestas)
+  m=582  shape=1   b95=4 +64=0 +68=0 +70=0 +72=0 +74=3077
+        floats(nz)=[(3, 10.0)]
+        items: 2087(marco de pared)
+  m=669  shape=2   b95=4 +64=0 +68=0 +70=0 +72=0 +74=3085
+        floats(nz)=[(3, 5.0)]
+        items: 2095(manuscrito decorativo)
+  m=673  shape=1   b95=2 +64=1 +68=0 +70=0 +72=0 +74=3089
+        floats(nz)=[(1, 0.5)]
+        items: 2099(planeta a escala)
+  m=677  shape=1   b95=2 +64=459 +68=0 +70=0 +72=0 +74=3093
+        floats(nz)=[(0, 0.46), (1, 0.46), (3, 0.46)]
+        items: 2103(banqueta de baño)
+  m=678  shape=10  b95=4 +64=0 +68=0 +70=0 +72=0 +74=3094
+        floats(nz)=[(3, 10.0)]
+        items: 2104(tablón de corcho)
+  m=680  shape=1   b95=4 +64=0 +68=0 +70=0 +72=0 +74=3096
+        floats(nz)=[(1, 0.5), (2, 0.25)]
+        items: 2105(aplique de pared)
+  m=684  shape=1   b95=2 +64=459 +68=0 +70=0 +72=0 +74=3100
+        floats(nz)=[(0, 0.46), (0, -0.05), (1, 0.46), (1, -0.05), (3, 0.46), (3, -0.05)]
+        items: 2046(silla de jardín)
+  m=685  shape=9   b95=2 +64=462 +68=0 +70=0 +72=0 +74=3101
+        floats(nz)=[(0, 0.45), (0, -0.5), (1, 0.45), (3, 0.5), (3, 0.45)]
+        items: 2047(banco de jardín)
+  m=700  shape=1   b95=2 +64=114 +68=0 +70=0 +72=0 +74=3104
+        floats(nz)=[(1, 0.45)]
+        items: 2050(farol de jardín)
+  m=702  shape=45  b95=2 +64=79 +68=0 +70=0 +72=0 +74=3106
+        floats(nz)=[(0, 0.6), (0, -0.3), (1, 0.6), (1, -0.3), (3, 0.6), (3, -0.3)]
+        items: 2052(camita natural)
+  m=708  shape=1   b95=2 +64=5 +68=0 +70=0 +72=0 +74=2475
+        floats(nz)=[(1, 0.5)]
+        items: 1638(lámpara Poké Ball)
+  m=709  shape=2   b95=2 +64=126 +68=0 +70=0 +72=0 +74=2528
+        floats(nz)=[(1, 0.5)]
+        items: 1656(lámpara pop)
+  m=710  shape=9   b95=4 +64=0 +68=0 +70=0 +72=0 +74=3142
+        floats(nz)=[(1, 0.5), (2, 0.45)]
+        items: 1779(lámpara fluorescente)
+  m=734  shape=20  b95=2 +64=1 +68=0 +70=0 +72=0 +74=2104
+        floats(nz)=[(2, -250.0)]
+        items: 0()
+  m=735  shape=20  b95=2 +64=1 +68=0 +70=0 +72=0 +74=2104
+        floats(nz)=[(2, -250.0)]
+        items: 0()
+  m=746  shape=9   b95=4 +64=0 +68=0 +70=0 +72=0 +74=3142
+        floats(nz)=[(1, 0.5), (2, 0.45)]
+        items: 1779(lámpara fluorescente)
+  m=747  shape=9   b95=4 +64=0 +68=0 +70=0 +72=0 +74=3143
+        floats(nz)=[(1, 0.95)]
+        items: 1779(lámpara fluorescente)
+  m=748  shape=1   b95=4 +64=0 +68=0 +70=0 +72=0 +74=3144
+        floats(nz)=[(1, 0.5), (2, 0.5), (3, 10.0)]
+        items: 1752(foco plano)
+  m=752  shape=1   b95=4 +64=0 +68=0 +70=0 +72=0 +74=3145
+        floats(nz)=[(1, 1.0)]
+        items: 1752(foco plano)
+  m=801  shape=1   b95=2 +64=711 +68=0 +70=0 +72=0 +74=3198
+        floats(nz)=[(0, 0.29), (1, 0.29), (3, 0.29)]
+        items: 302(cojín floral)
+  m=831  shape=1   b95=2 +64=459 +68=0 +70=0 +72=0 +74=3214
+        floats(nz)=[(0, 0.4735), (0, -0.109), (1, 0.4735), (1, -0.109), (3, 0.4735), (3, -0.109)]
+        items: 314(silla de acampada)
+  m=833  shape=45  b95=2 +64=386 +68=0 +70=0 +72=0 +74=3215
+        floats(nz)=[(0, 0.26), (0, -0.4), (1, 0.26), (1, -0.4), (3, 0.26), (3, -0.4)]
+        items: 315(saco de dormir)
+  m=834  shape=1   b95=2 +64=21 +68=0 +70=0 +72=0 +74=3216
+        floats(nz)=[(2, -50.0)]
+        items: 316(olla de acampada)
+  m=836  shape=1   b95=2 +64=130 +68=0 +70=0 +72=0 +74=3217
+        floats(nz)=[(2, -25.0)]
+        items: 316(olla de acampada)
+  m=844  shape=1   b95=2 +64=310 +68=0 +70=0 +72=0 +74=3223
+        floats(nz)=[(1, 0.5)]
+        items: 377(lámpara meteoro naranja)
+  m=845  shape=1   b95=2 +64=310 +68=0 +70=0 +72=0 +74=3224
+        floats(nz)=[(1, 0.5)]
+        items: 378(lámpara meteoro amarilla)
+  m=846  shape=1   b95=2 +64=310 +68=0 +70=0 +72=0 +74=3225
+        floats(nz)=[(1, 0.5)]
+        items: 379(lámpara meteoro verde)
+  m=847  shape=1   b95=2 +64=310 +68=0 +70=0 +72=0 +74=3226
+        floats(nz)=[(1, 0.5)]
+        items: 380(lámpara meteoro azul)
+  m=848  shape=1   b95=2 +64=310 +68=0 +70=0 +72=0 +74=3227
+        floats(nz)=[(1, 0.5)]
+        items: 392(lámpara meteoro añil)
+  m=849  shape=1   b95=2 +64=310 +68=0 +70=0 +72=0 +74=3228
+        floats(nz)=[(1, 0.5)]
+        items: 393(lámpara meteoro violeta)
+  m=882  shape=9   b95=2 +64=0 +68=0 +70=0 +72=0 +74=3246
+        floats(nz)=[(3, 10.0)]
+        items: 422(adorno de estrellas)
+  m=883  shape=1   b95=2 +64=138 +68=0 +70=0 +72=0 +74=3247
+        floats(nz)=[(1, 0.6)]
+        items: 423(lámpara de Jirachi)
+==============================================================================
+061 campos raros: +68, +70, +72, +74 (U), con nombre e item
+  --- +68 : 27 filas U no nulas
+    m=55   v=266   shape=1   b95=1 | items: 456(tejado de escamas hundido)
+    m=178  v=266   shape=1   b95=1 | items: 1421(tejado de ladrillo hundido)
+    m=542  v=266   shape=1   b95=1 | items: 1973(tejado de arcilla hundido)
+    m=549  v=499   shape=18  b95=2 | items: 2055(tobogán)
+    m=594  v=266   shape=1   b95=1 | items: 1979(tejado de piedra hundido)
+    m=599  v=266   shape=1   b95=1 | items: 1983(tejado de lona hundido)
+    m=855  v=197   shape=14  b95=1 | items: 416(roca rugosa tallada)
+    m=856  v=197   shape=14  b95=1 | items: 417(roca marrón claro tallada)
+    m=857  v=197   shape=14  b95=1 | items: 418(roca amarilla tallada)
+    m=858  v=197   shape=14  b95=1 | items: 419(roca roja tallada)
+    m=925  v=197   shape=14  b95=1 | items: 549(roca azul tallada)
+    m=950  v=266   shape=1   b95=1 | items: 567(tejado acanalado hundido)
+    m=959  v=403   shape=112 b95=2 | items: 574(trineo)
+    m=962  v=393   shape=9   b95=2 | items: 577(montaña de regalos)
+    m=963  v=395   shape=10  b95=2 | items: 578(adorno de Stantler)
+    m=1058 v=338   shape=10  b95=2 | items: 660(arpa)
+    m=2086 v=99    shape=45  b95=2 | items: 1393(silla de playa)
+    m=2125 v=183   shape=10  b95=2 | items: 2534(escombros)
+    m=2197 v=142   shape=14  b95=2 | items: 1548(sofá Poké Ball)
+    m=2266 v=325   shape=14  b95=4 | items: 1443(impresora 3D)
+    m=2363 v=99    shape=45  b95=2 | items: 1619(tumbona)
+    m=2515 v=146   shape=71  b95=2 | items: 1682(peluche de Dragonite)
+    m=2517 v=150   shape=22  b95=2 | items: 1684(transbordador espacial a escala)
+    m=2592 v=187   shape=9   b95=2 | items: 1719(cola de fósil tundra)
+    m=2608 v=190   shape=2   b95=2 | items: 1904(tronco de fósil alado)
+    m=2719 v=197   shape=14  b95=1 | items: 1918(roca blanca tallada)
+    m=2834 v=144   shape=10  b95=1 | items: 1857(puente en arco)
+  --- +70 : 107 filas U no nulas
+    m=1    v=20    shape=1   b95=4 | items: 1201(hierba alta verde)
+    m=7    v=61    shape=1   b95=1 | items: 1203(hiedra)
+    m=11   v=901   shape=1   b95=4 | items: 439(flores marinas); 0()
+    m=24   v=58    shape=1   b95=2 | items: 1210(arbusto adorable); 0()
+    m=29   v=23    shape=4   b95=4 | items: 1229(árbol picudo)
+    m=33   v=715   shape=3   b95=4 | items: 1236(palmerita)
+    m=34   v=714   shape=3   b95=4 | items: 1235(palmera)
+    m=36   v=63    shape=1   b95=4 | items: 713(brote de manzano meloso); 892(brote de árbol ziuela); 871(brote de árbol zanama); 873(brote de árbol meloc); 874(brote de árbol atania); 875(brote de árbol safre); 876(brote de árbol perasi)
+    m=37   v=60    shape=2   b95=4 | items: 711(manzanito meloso); 893(arbolito ziuela); 879(arbolito zanama); 881(arbolito meloc); 882(arbolito atania); 883(arbolito safre); 884(arbolito perasi)
+    m=38   v=23    shape=3   b95=4 | items: 1238(árbol zanama); 710(manzano meloso); 784(árbol ziuela); 0(); 780(árbol atania); 781(árbol meloc); 782(árbol safre); 783(árbol perasi)
+    m=300  v=913   shape=1   b95=4 | items: 499(hierba alta marina)
+    m=455  v=712   shape=1   b95=2 | items: 2550(); 2550()
+    m=525  v=635   shape=1   b95=4 | items: 752(flores elegantes)
+    m=526  v=632   shape=1   b95=4 | items: 753(flores elegantes)
+    m=527  v=634   shape=1   b95=4 | items: 754(flores elegantes)
+    m=528  v=633   shape=1   b95=4 | items: 755(flores elegantes)
+    m=535  v=63    shape=1   b95=4 | items: 894(brote de arbusto adorable); 895(brote de arbusto adorable); 896(brote de arbusto adorable); 897(brote de arbusto adorable); 898(brote de arbusto robusto); 899(brote de arbusto robusto); 900(brote de arbusto robusto); 901(brote de arbusto robusto); 902(brote de arbusto delicado); 903(brote de arbusto delicado); 904(brote de arbusto delicado); 905(brote de arbusto delicado); 906(brote de arbusto elegante); 907(brote de arbusto elegante); 908(brote de arbusto elegante); 909(brote de arbusto elegante); 886(brote de arbusto cuadrado); 887(brote de arbusto adorable); 888(brote de arbusto robusto); 889(brote de arbusto delicado); 890(brote de arbusto elegante)
+    m=643  v=642   shape=13  b95=2 | items: 2113(pedrusco ardiente enfriado)
+    m=765  v=807   shape=1   b95=4 | items: 310(flores serenas)
+    m=898  v=112   shape=1   b95=4 | items: 511(mata de sandía madura)
+    m=899  v=63    shape=1   b95=4 | items: 510(mata de sandía en flor)
+    m=900  v=1135  shape=1   b95=4 | items: 512(tallo de uvas de mar)
+    m=1061 v=22    shape=1   b95=4 | items: 2533(flores silvestres); 0()
+    m=1724 v=902   shape=1   b95=4 | items: 474(flores marinas)
+    m=1725 v=903   shape=1   b95=4 | items: 475(flores marinas)
+    m=1726 v=904   shape=1   b95=4 | items: 476(flores marinas)
+    m=1727 v=905   shape=1   b95=4 | items: 477(flores marinas)
+    m=1881 v=1171  shape=1   b95=4 | items: 2485(flores alegres); 0()
+    m=1882 v=1172  shape=1   b95=4 | items: 2486(flores alegres)
+    m=1883 v=1173  shape=1   b95=4 | items: 2487(flores alegres)
+    m=1884 v=1174  shape=1   b95=4 | items: 2488(flores alegres)
+    m=1885 v=1175  shape=1   b95=4 | items: 2489(flores alegres)
+    m=1998 v=58    shape=1   b95=2 | items: 1209(arbusto cuadrado)
+    m=2041 v=59    shape=1   b95=4 | items: 509(brote de sandía); 813(brote de tomate); 814(brote de trigo); 815(brote de haba); 816(brote de patata)
+    m=2049 v=59    shape=1   b95=4 | items: 1207(hierbajos verdes)
+    m=2050 v=63    shape=1   b95=4 | items: 807(mata de tomate en flor)
+    m=2051 v=112   shape=1   b95=4 | items: 808(mata de tomate madura)
+    m=2061 v=112   shape=1   b95=4 | items: 810(mata de haba madura)
+    m=2062 v=63    shape=1   b95=4 | items: 809(mata de haba en flor)
+    m=2064 v=621   shape=1   b95=4 | items: 0(); 1215(flores cuquis)
+  --- +72 : 13 filas U no nulas
+    m=1    v=25    shape=1   b95=4 | items: 1201(hierba alta verde)
+    m=2    v=30    shape=1   b95=4 | items: 1202(hierba alta verde seca); 1306(hierba alta amarilla seca); 1307(hierba alta roja seca); 1308(hierba alta rosa seca)
+    m=7    v=138   shape=1   b95=1 | items: 1203(hiedra)
+    m=300  v=1045  shape=1   b95=4 | items: 499(hierba alta marina)
+    m=923  v=1024  shape=1   b95=4 | items: 547(musgo marino)
+    m=2090 v=136   shape=1   b95=2 | items: 1221(lentejas de agua)
+    m=2091 v=137   shape=1   b95=2 | items: 1222(lentejas de agua en flor)
+    m=2093 v=142   shape=1   b95=4 | items: 2563(hierba alta roja)
+    m=2094 v=143   shape=1   b95=4 | items: 2564(hierba alta rosa)
+    m=2295 v=141   shape=1   b95=4 | items: 2558(hierba alta amarilla)
+    m=2431 v=107   shape=1   b95=4 | items: 1289(musgo)
+    m=2708 v=140   shape=1   b95=4 | items: 1721(enredadera)
+    m=2742 v=139   shape=1   b95=4 | items: 1722(helecho)
+  --- +74 : 1686 filas U no nulas
+    m=1    v=1     shape=1   b95=4 | items: 1201(hierba alta verde)
+    m=2    v=2     shape=1   b95=4 | items: 1202(hierba alta verde seca); 1306(hierba alta amarilla seca); 1307(hierba alta roja seca); 1308(hierba alta rosa seca)
+    m=3    v=3240  shape=12  b95=2 | items: 401(tabique grande)
+    m=5    v=202   shape=1   b95=2 | items: 404(piedra)
+    m=6    v=203   shape=1   b95=2 | items: 436(perla sucia); 404(piedra)
+    m=7    v=7     shape=1   b95=1 | items: 1203(hiedra)
+    m=8    v=204   shape=1   b95=4 | items: 437(escama bella)
+    m=9    v=205   shape=1   b95=4 | items: 436(perla sucia)
+    m=10   v=10    shape=1   b95=4 | items: 6(setas de penumbra)
+    m=11   v=206   shape=1   b95=4 | items: 439(flores marinas); 0()
+    m=12   v=207   shape=1   b95=2 | items: 440(coral pequeño)
+    m=13   v=208   shape=13  b95=2 | items: 441(corales coloridos)
+    m=14   v=209   shape=1   b95=4 | items: 442(coral vertical)
+    m=16   v=210   shape=1   b95=4 | items: 404(piedra)
+    m=19   v=213   shape=45  b95=2 | items: 445(cama de arena)
+    m=20   v=214   shape=45  b95=2 | items: 445(cama de arena)
+    m=21   v=215   shape=45  b95=2 | items: 445(cama de arena)
+    m=23   v=216   shape=45  b95=2 | items: 445(cama de arena)
+    m=24   v=24    shape=1   b95=2 | items: 1210(arbusto adorable); 0()
+    m=27   v=217   shape=2   b95=2 | items: 446(lámpara flotante)
+    m=28   v=218   shape=70  b95=2 | items: 447(pack de vóley playa)
+    m=29   v=29    shape=4   b95=4 | items: 1229(árbol picudo)
+    m=30   v=219   shape=1   b95=2 | items: 448(nevera portátil)
+    m=31   v=220   shape=1   b95=2 | items: 449(farolillo de nácar)
+    m=32   v=221   shape=1   b95=2 | items: 449(farolillo de nácar)
+    m=33   v=33    shape=3   b95=4 | items: 1236(palmerita)
+    m=34   v=34    shape=3   b95=4 | items: 1235(palmera)
+    m=35   v=35    shape=1   b95=2 | items: 1237(tocón de palmera)
+    m=36   v=36    shape=1   b95=4 | items: 713(brote de manzano meloso); 892(brote de árbol ziuela); 871(brote de árbol zanama); 873(brote de árbol meloc); 874(brote de árbol atania); 875(brote de árbol safre); 876(brote de árbol perasi)
+    m=37   v=37    shape=2   b95=4 | items: 711(manzanito meloso); 893(arbolito ziuela); 879(arbolito zanama); 881(arbolito meloc); 882(arbolito atania); 883(arbolito safre); 884(arbolito perasi)
+    m=38   v=38    shape=3   b95=4 | items: 1238(árbol zanama); 710(manzano meloso); 784(árbol ziuela); 0(); 780(árbol atania); 781(árbol meloc); 782(árbol safre); 783(árbol perasi)
+    m=39   v=39    shape=1   b95=2 | items: 1240(tocón de árbol zanama); 715(tocón de manzano meloso); 1256(tocón de árbol ziuela); 1252(tocón de árbol atania); 1253(tocón de árbol meloc); 1254(tocón de árbol safre); 1255(tocón de árbol perasi)
+    m=40   v=222   shape=1   b95=2 | items: 449(farolillo de nácar)
+    m=41   v=223   shape=9   b95=4 | items: 450(tela decorativa)
+    m=42   v=42    shape=3   b95=2 | items: 1242(árbol zanama seco); 251(árbol ziuela seco); 406(árbol zanama seco); 408(árbol atania seco); 409(árbol meloc seco); 410(árbol safre seco); 411(árbol perasi seco); 412(árbol ziuela seco); 0(); 220(árbol atania seco); 247(árbol meloc seco); 249(árbol safre seco); 248(árbol perasi seco)
+    m=45   v=224   shape=3   b95=1 | items: 451(puerta oriental)
+    m=46   v=225   shape=3   b95=1 | items: 451(puerta oriental)
+    m=47   v=226   shape=10  b95=1 | items: 452(ventana oriental)
+    m=49   v=3359  shape=1   b95=1 | items: 453(tejado de escamas plano)
+    m=50   v=50    shape=10  b95=2 | items: 1250(madera de poca calidad)
+==============================================================================
+062 byte75 y byte74 de +74 en U: cruce con shape/byte95/+70
+  byte75: [(11, 249), (10, 239), (12, 236), (13, 234), (9, 231), (8, 215), (0, 116), (7, 88), (1, 40), (14, 36), (3, 15), (2, 6), (4, 4), (5, 2), (6, 2)]
+  byte75=0   n=116  shape top=[(1, 56), (3, 11), (12, 10), (10, 9)] b95=[(2, 54), (1, 38), (4, 24)] +70 nz=11 +72 nz=4 b74 dv=82 items ej: 1201(hierba alta verde)
+  byte75=1   n=40   shape top=[(1, 16), (9, 6), (2, 5), (3, 2)] b95=[(2, 21), (1, 10), (4, 9)] +70 nz=0 +72 nz=0 b74 dv=37 items ej: 505(algas frondosas)
+  byte75=2   n=6    shape top=[(1, 5), (3, 1)] b95=[(2, 5), (4, 1)] +70 nz=1 +72 nz=0 b74 dv=6 items ej: 153(); 153()
+  byte75=3   n=15   shape top=[(1, 14), (2, 1)] b95=[(4, 12), (1, 3)] +70 nz=0 +72 nz=0 b74 dv=15 items ej: 679(valla de madera)
+  byte75=4   n=4    shape top=[(1, 3), (9, 1)] b95=[(4, 3), (2, 1)] +70 nz=1 +72 nz=0 b74 dv=4 items ej: 107(hierro)
+  byte75=5   n=2    shape top=[(10, 1), (1, 1)] b95=[(2, 2)] +70 nz=0 +72 nz=0 b74 dv=2 items ej: 616(máquina expendedora)
+  byte75=6   n=2    shape top=[(23, 1), (3, 1)] b95=[(1, 1), (2, 1)] +70 nz=0 +72 nz=0 b74 dv=2 items ej: 1378(generador hidráulico)
+  byte75=7   n=88   shape top=[(1, 51), (13, 7), (9, 7), (2, 5)] b95=[(2, 51), (1, 20), (4, 17)] +70 nz=2 +72 nz=0 b74 dv=83 items ej: 0()
+  byte75=8   n=215  shape top=[(1, 98), (2, 17), (13, 15), (9, 12)] b95=[(2, 94), (1, 63), (4, 46), (0, 12)] +70 nz=24 +72 nz=5 b74 dv=204 items ej: 1520(valla de piedra)
+  byte75=9   n=231  shape top=[(1, 125), (9, 29), (2, 17), (13, 7)] b95=[(2, 107), (1, 72), (4, 52)] +70 nz=21 +72 nz=1 b74 dv=220 items ej: 1624(pasamanos)
+  byte75=10  n=239  shape top=[(1, 159), (2, 19), (9, 11), (10, 5)] b95=[(2, 98), (1, 80), (4, 61)] +70 nz=28 +72 nz=1 b74 dv=211 items ej: 1625(barandilla de barco)
+  byte75=11  n=249  shape top=[(1, 123), (2, 32), (143, 14), (139, 13)] b95=[(1, 120), (2, 67), (4, 62)] +70 nz=6 +72 nz=1 b74 dv=229 items ej: 1859(ventana de guillotina)
+  byte75=12  n=236  shape top=[(1, 136), (2, 24), (9, 16), (34, 10)] b95=[(2, 103), (4, 67), (1, 66)] +70 nz=8 +72 nz=1 b74 dv=208 items ej: 401(tabique grande)
+  byte75=13  n=234  shape top=[(1, 138), (2, 20), (9, 11), (141, 10)] b95=[(2, 88), (4, 78), (1, 68)] +70 nz=5 +72 nz=0 b74 dv=218 items ej: 453(tejado de escamas plano)
+  byte75=14  n=36   shape top=[(1, 21), (45, 4), (2, 3), (11, 3)] b95=[(4, 32), (2, 3), (1, 1)] +70 nz=0 +72 nz=0 b74 dv=32 items ej: 3968(riel para cortinas sencillas)
+==============================================================================
+063 +74 como modelo destino: propiedades del destino
+  nz=1686 ; destino <4096: 1686 ; mismo shape: 879 ; mismo b95: 1024
+  destino en U: 1057 ; destino == m: 655 ; destino == 0: 0
+  m=3    -> 3240 | m: shape=12  b95=2 +64=1 +70=0 | v: shape=1   b95=4 +64=0 +70=59 +74=3762 | items v: -
+  m=5    -> 202  | m: shape=1   b95=2 +64=1 +70=0 | v: shape=0   b95=2 +64=0 +70=0 +74=0 | items v: -
+  m=6    -> 203  | m: shape=1   b95=2 +64=1 +70=0 | v: shape=0   b95=2 +64=0 +70=0 +74=0 | items v: -
+  m=8    -> 204  | m: shape=1   b95=4 +64=0 +70=0 | v: shape=0   b95=2 +64=0 +70=0 +74=0 | items v: -
+  m=9    -> 205  | m: shape=1   b95=4 +64=418 +70=0 | v: shape=0   b95=2 +64=0 +70=0 +74=0 | items v: -
+  m=11   -> 206  | m: shape=1   b95=4 +64=0 +70=901 | v: shape=0   b95=2 +64=0 +70=0 +74=0 | items v: -
+  m=12   -> 207  | m: shape=1   b95=2 +64=4 +70=0 | v: shape=1   b95=2 +64=16 +70=0 +74=245 | items v: 1405(escalera de madera)
+  m=13   -> 208  | m: shape=13  b95=2 +64=0 +70=0 | v: shape=0   b95=2 +64=0 +70=0 +74=0 | items v: -
+  m=14   -> 209  | m: shape=1   b95=4 +64=199 +70=0 | v: shape=0   b95=0 +64=0 +70=0 +74=0 | items v: -
+  m=16   -> 210  | m: shape=1   b95=4 +64=0 +70=0 | v: shape=1   b95=2 +64=57 +70=0 +74=248 | items v: 2045(baúl)
+  m=19   -> 213  | m: shape=45  b95=2 +64=97 +70=0 | v: shape=0   b95=2 +64=0 +70=0 +74=0 | items v: -
+  m=20   -> 214  | m: shape=45  b95=2 +64=97 +70=0 | v: shape=0   b95=0 +64=0 +70=0 +74=0 | items v: -
+  m=21   -> 215  | m: shape=45  b95=2 +64=97 +70=0 | v: shape=1   b95=4 +64=0 +70=0 +74=253 | items v: 0(); 0(); 0(); 0(); 0(); 0(); 0(); 0(); 0(); 0(); 
+  m=23   -> 216  | m: shape=45  b95=2 +64=97 +70=0 | v: shape=1   b95=4 +64=0 +70=0 +74=254 | items v: 0(); 0(); 0(); 0(); 0(); 0(); 0()
+  m=27   -> 217  | m: shape=2   b95=2 +64=114 +70=0 | v: shape=0   b95=0 +64=0 +70=0 +74=0 | items v: -
+  m=28   -> 218  | m: shape=70  b95=2 +64=0 +70=0 | v: shape=0   b95=0 +64=0 +70=0 +74=0 | items v: -
+  m=30   -> 219  | m: shape=1   b95=2 +64=114 +70=0 | v: shape=0   b95=2 +64=0 +70=0 +74=0 | items v: -
+  m=31   -> 220  | m: shape=1   b95=2 +64=209 +70=0 | v: shape=1   b95=1 +64=1 +70=0 +74=258 | items v: 1408(tejado de ladrillo triangular)
+  m=32   -> 221  | m: shape=1   b95=2 +64=210 +70=0 | v: shape=1   b95=4 +64=0 +70=0 +74=259 | items v: 1419(rama gruesa)
+  m=40   -> 222  | m: shape=1   b95=2 +64=211 +70=0 | v: shape=0   b95=2 +64=0 +70=0 +74=0 | items v: -
+  m=41   -> 223  | m: shape=9   b95=4 +64=0 +70=0 | v: shape=0   b95=2 +64=0 +70=0 +74=0 | items v: -
+  m=45   -> 224  | m: shape=3   b95=1 +64=1 +70=0 | v: shape=0   b95=2 +64=0 +70=0 +74=0 | items v: -
+  m=46   -> 225  | m: shape=3   b95=1 +64=1 +70=0 | v: shape=0   b95=2 +64=0 +70=0 +74=0 | items v: -
+  m=47   -> 226  | m: shape=10  b95=1 +64=1 +70=0 | v: shape=0   b95=0 +64=0 +70=0 +74=0 | items v: -
+  m=49   -> 3359 | m: shape=1   b95=1 +64=328 +70=0 | v: shape=0   b95=2 +64=0 +70=0 +74=0 | items v: -
+==============================================================================
+064 +70 / +72 valores: propiedades de la fila con ese indice en #48
+  +70 U valores=[20, 22, 23, 25, 58, 59, 60, 61, 63, 112, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 642, 712, 714, 715, 717, 807, 901, 902, 903, 904, 905, 913, 1135, 1171, 1172, 1173, 1174, 1175]
+    m=1    v=20   | A: shape=1   b95=4 +74=1 | B: shape=45  b95=2 +74=214 | itemsA=1201(hierba alta verde)
+    m=7    v=61   | A: shape=1   b95=1 +74=7 | B: shape=1   b95=1 +74=61 | itemsA=1203(hiedra)
+    m=11   v=901  | A: shape=1   b95=4 +74=206 | B: shape=1   b95=2 +74=0 | itemsA=439(flores marinas); 0()
+    m=24   v=58   | A: shape=1   b95=2 +74=24 | B: shape=13  b95=2 +74=232 | itemsA=1210(arbusto adorable); 0()
+    m=29   v=23   | A: shape=4   b95=4 +74=29 | B: shape=45  b95=2 +74=216 | itemsA=1229(árbol picudo)
+    m=33   v=715  | A: shape=3   b95=4 +74=33 | B: shape=1   b95=2 +74=3113 | itemsA=1236(palmerita)
+    m=34   v=714  | A: shape=3   b95=4 +74=34 | B: shape=1   b95=1 +74=3112 | itemsA=1235(palmera)
+    m=36   v=63   | A: shape=1   b95=4 +74=36 | B: shape=10  b95=2 +74=235 | itemsA=713(brote de manzano meloso); 892(brote de ár
+    m=37   v=60   | A: shape=2   b95=4 +74=37 | B: shape=1   b95=1 +74=60 | itemsA=711(manzanito meloso); 893(arbolito ziuela); 
+    m=38   v=23   | A: shape=3   b95=4 +74=38 | B: shape=45  b95=2 +74=216 | itemsA=1238(árbol zanama); 710(manzano meloso); 784(
+    m=300  v=913  | A: shape=1   b95=4 +74=200 | B: shape=0   b95=2 +74=0 | itemsA=499(hierba alta marina)
+    m=455  v=712  | A: shape=1   b95=2 +74=529 | B: shape=11  b95=1 +74=3110 | itemsA=2550(); 2550()
+    m=525  v=635  | A: shape=1   b95=4 +74=2816 | B: shape=0   b95=0 +74=0 | itemsA=752(flores elegantes)
+    m=526  v=632  | A: shape=1   b95=4 +74=2817 | B: shape=1   b95=2 +74=2942 | itemsA=753(flores elegantes)
+    m=527  v=634  | A: shape=1   b95=4 +74=2818 | B: shape=0   b95=0 +74=0 | itemsA=754(flores elegantes)
+    m=528  v=633  | A: shape=1   b95=4 +74=2819 | B: shape=0   b95=0 +74=0 | itemsA=755(flores elegantes)
+    m=535  v=63   | A: shape=1   b95=4 +74=2978 | B: shape=10  b95=2 +74=235 | itemsA=894(brote de arbusto adorable); 895(brote de 
+    m=643  v=642  | A: shape=13  b95=2 +74=2953 | B: shape=10  b95=2 +74=2952 | itemsA=2113(pedrusco ardiente enfriado)
+    m=765  v=807  | A: shape=1   b95=4 +74=3159 | B: shape=1   b95=4 +74=903 | itemsA=310(flores serenas)
+    m=898  v=112  | A: shape=1   b95=4 +74=3260 | B: shape=0   b95=2 +74=0 | itemsA=511(mata de sandía madura)
+  +72 U valores=[25, 30, 107, 136, 137, 138, 139, 140, 141, 142, 143, 1024, 1045]
+    m=1    v=25   | A: shape=1   b95=4 +74=1 | B: shape=0   b95=0 +74=0 | itemsA=1201(hierba alta verde)
+    m=2    v=30   | A: shape=1   b95=4 +74=2 | B: shape=1   b95=2 +74=219 | itemsA=1202(hierba alta verde seca); 1306(hierba alt
+    m=7    v=138  | A: shape=1   b95=1 +74=7 | B: shape=0   b95=2 +74=0 | itemsA=1203(hiedra)
+    m=300  v=1045 | A: shape=1   b95=4 +74=200 | B: shape=1   b95=2 +74=3358 | itemsA=499(hierba alta marina)
+    m=923  v=1024 | A: shape=1   b95=4 +74=3293 | B: shape=2   b95=4 +74=3422 | itemsA=547(musgo marino)
+    m=2090 v=136  | A: shape=1   b95=2 +74=2090 | B: shape=0   b95=2 +74=0 | itemsA=1221(lentejas de agua)
+    m=2091 v=137  | A: shape=1   b95=2 +74=2091 | B: shape=0   b95=2 +74=0 | itemsA=1222(lentejas de agua en flor)
+    m=2093 v=142  | A: shape=1   b95=4 +74=2093 | B: shape=0   b95=2 +74=0 | itemsA=2563(hierba alta roja)
+    m=2094 v=143  | A: shape=1   b95=4 +74=2094 | B: shape=0   b95=2 +74=0 | itemsA=2564(hierba alta rosa)
+    m=2295 v=141  | A: shape=1   b95=4 +74=2295 | B: shape=0   b95=2 +74=0 | itemsA=2558(hierba alta amarilla)
+    m=2431 v=107  | A: shape=1   b95=4 +74=2431 | B: shape=0   b95=2 +74=0 | itemsA=1289(musgo)
+    m=2708 v=140  | A: shape=1   b95=4 +74=2708 | B: shape=0   b95=2 +74=0 | itemsA=1721(enredadera)
+    m=2742 v=139  | A: shape=1   b95=4 +74=2882 | B: shape=0   b95=2 +74=0 | itemsA=1722(helecho)

@@ -369,12 +369,72 @@ def _base_tables(base) -> dict[int, TableSpec]:
                  note="64 + 4096*16 = 65.600 B; fila = variacion colocable: modelId "
                       "(+0), partId (+4), group (+10); +2 ceros medidos; +6, +8, +11, "
                       "+12 y +14 sin semantica demostrada; docs/SPEC-PIEZA-VARIACION.md"))
-    add(_records(base.dimensions_table, 4, 256, confidence="inference",
-                 note="64 + 256*4 = 1.088 B; el u32 de +0 dice 255 y no 256 (medido)"))
+    add(_records(base.dimensions_table, 4, 256, version=0, confidence="inference",
+                 fields=(
+                     FieldSpec(0, "u8", "width",
+                               note="ancho en celdas: PokoHex GameMapDumper.cs lee "
+                                    "sizes[64+shape*4] y MapPartInfo.cs lo publica como "
+                                    "Width (+4 de su fila de salida); sus DumpTests "
+                                    "fijan Width=2 para la variacion 1498 (shape 9) y "
+                                    "Width=1 para la 3197 (shape 1), replicados en "
+                                    "2.0.1a: informes/t_083ec3cc/evidencia/sonda05.txt",
+                               confidence="verified"),
+                     FieldSpec(1, "u8", "height",
+                               note="alto en celdas: MapPartInfo.cs lo publica como "
+                                    "Height (+5), sin test que lo fije; coherencia "
+                                    "geometrica en 3.0.0: arboles shape 3/4 -> 3/4, "
+                                    "ventana/telescopio shape 2 -> 2; "
+                                    "informes/t_083ec3cc/evidencia/sonda10.txt",
+                               confidence="inference"),
+                     FieldSpec(2, "u8", "depth",
+                               note="fondo en celdas: MapPartInfo.cs lo publica como "
+                                    "Depth (+6), sin test que lo fije; cama/saco "
+                                    "shape 45 -> 2, sofa shape 13 -> 2; "
+                                    "informes/t_083ec3cc/evidencia/sonda10.txt",
+                               confidence="inference"),
+                     FieldSpec(3, "u8", "reserved",
+                               note="0 en las 255 filas declaradas y en la 256 fisica",
+                               confidence="verified"),
+                 ),
+                 note="64 + 256*4 = 1.088 B; el u32 de +0 dice 255 (count) y +4 0 "
+                      "(version): filas 0..254 declaradas y fila fisica 255 toda a 0; "
+                      "las 255 filas tienen w,h,d >= 1 (w 1..28, h 1..15, d 1..16; "
+                      "184 tuplas distintas; (1,1,1) x72; filas 188..254 reservadas); "
+                      "los shapes usados de #48 son 101 (1..179); "
+                      "docs/SPEC-ASPECTO-MODELO.md"))
     add(_records(base.table43, 8, 4096, confidence="inference",
                  note="64 + 4096*8 = 32.832 B (medido); semántica NO demostrada"))
-    add(_records(base.aspect_table, 100, 4096, confidence="inference",
-                 note="64 + 4096*100 = 409.664 B (medido)"))
+    add(_records(base.aspect_table, 100, 4096, version=0, confidence="inference",
+                 fields=(
+                     FieldSpec(91, "u8", "shape",
+                               note="indice de la tabla de dimensiones (#46 3.0.0 / "
+                                    "#42 2.0.1a): PokoHex GameMapDumper.cs hace "
+                                    "shape=model[0x5B] -> sizes[64+shape*4]; en 3.0.0 "
+                                    "los 1713 modelos usados dan 101 shapes distintos "
+                                    "(1..179, ninguno 0 ni >=255) y 1713/1713 con dims "
+                                    "> 0; en 2.0.1a las 2 variaciones de DumpTests "
+                                    "reproducen item, shape y Width; "
+                                    "informes/t_083ec3cc/evidencia/sonda05.txt",
+                               confidence="verified"),
+                     FieldSpec(95, "u8", "modelClass",
+                               note="PokoHex GameMapDumper.cs lee model[0x5F]==2 junto a "
+                                    "part[0x26]==1 (3.0.0: #44.+43) para marcar "
+                                    "CanEdit ('soft furniture and toys'); en 3.0.0 esa "
+                                    "conjuncion son 58 variaciones (saco de dormir, "
+                                    "cama, sofa, cojin, peluche, cortina); valores en "
+                                    "modelos usados {2:951, 1:635, 4:563, 0:14}; el "
+                                    "resto de valores sin semantica demostrada; "
+                                    "informes/t_083ec3cc/evidencia/sonda05.txt",
+                               confidence="inference"),
+                 ),
+                 note="64 + 4096*100 = 409.664 B; count=4096 version=0; fila = modelo/"
+                      "aspecto al que apuntan #45.+0 (modelId) y #45.+4 (partId); 2 B de "
+                      "100 con nombre (shape verified + modelClass inference): "
+                      "+0..+63 bloque de 64 B desconocido (387 filas con algun byte "
+                      "!=0), +64/+66 u16 duplicado (mitades iguales de un u32), "
+                      "+68/+70/+72/+74 u16 dispersos, +76..+85 cinco u16 casi siempre "
+                      "0, +86..+90 y +92..+94 bytes, +96..+99 u32 de banderas; todo sin "
+                      "semantica demostrada; docs/SPEC-ASPECTO-MODELO.md"))
 
     # Tabla de items: campos demostrados (docs/SPEC-ITEM-ROW.md; 3.0.0 t_59942542).
     if base.name == "3.0.0":

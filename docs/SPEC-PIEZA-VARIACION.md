@@ -64,7 +64,7 @@ sólo en parte.
 
 | off | tipo | nombre | confianza | medida |
 |---|---|---|---|---|
-| +0 | u16 | `modelId` | **verified** | → tabla de aspecto/modelo (`#48` 3.0.0 / `#44` 2.0.1a, 4.096×100): forma en `+0x5B` → `#46` (4 B, `w,h,d`). PokoHex `GameMapDumper.cs` `variation[0]`. 3.0.0: 1.713 distintos (1..3.308), 0 fuera de rango, 1.713/1.713 con dimensiones > 0; 2.0.1a: 1.528 distintos, 1.528/1.528 [P: `sonda06.txt`, `sonda18.txt`] |
+| +0 | u16 | `modelId` | **verified** | → tabla de aspecto/modelo (`#48` 3.0.0 / `#44` 2.0.1a, 4.096×100): forma en `+0x5B` → `#46` (4 B, `w,h,d`). PokoHex `GameMapDumper.cs` `variation[0]`. 3.0.0: 1.713 distintos (1..3.308), 0 fuera de rango, 1.713/1.713 con dimensiones > 0; 2.0.1a: 1.528 distintos, 1.528/1.528 [P: `sonda06.txt`, `sonda18.txt`]. Detalle de `#48`/`#44` y `#46`/`#42`: `docs/SPEC-ASPECTO-MODELO.md` |
 | +2 | u16 | `reservado` | **verified** (cero) | 0 en las 4.096 filas de las dos bases [P: `sonda01.txt`] |
 | +4 | u16 | `partId` | **verified** | → tabla de piezas (`#44` 3.0.0 / `#40` 2.0.1a). PokoHex `GameMapDumper.cs` `variation[4]`. 2.163/2.163 en rango (1.726 distintos, máx 4.090); 1.553 distintos en 2.0.1a [P: `sonda03.txt`, `sonda18.txt`] |
 | +6 | u16 | — | **desconocido** | 980 filas != 0, 227 distintos (máx 60.650; top 137 en 210 filas, 24 en 93, 115 en 63); no es índice de `#44`/`#47`/`#48`/`#1097` (sólo 176/227 en rango y sin encaje de contenido) [P: `sonda06.txt`, `sonda09.txt`] |

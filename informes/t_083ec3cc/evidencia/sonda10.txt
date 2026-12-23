@@ -1,0 +1,55 @@
+pares #45 poblados: 2163
+shapes usados: 101
+shapes con una sola categoryId: 78 ; con un solo surfaceId: 71 ; con un solo placeClass: 98
+shape=1: categoryId distintos=12, placeClass distintos=3, surfaceId distintos=12
+categoryId globales=14 ; surfaceId globales=13 ; placeClass globales=3
+cruce clase95 (model) x placeClass (+20 de la pieza), top:
+  m95=2 place=1 : 922
+  m95=1 place=1 : 544
+  m95=4 place=1 : 523
+  m95=1 place=10 : 73
+  m95=4 place=10 : 26
+  m95=2 place=10 : 20
+  m95=1 place=5 : 18
+  m95=4 place=5 : 14
+  m95=0 place=1 : 14
+  m95=2 place=5 : 9
+cruce clase95 x categoryId (top 12):
+  m95=2 cat=144 : 399
+  m95=2 cat=44 : 255
+  m95=1 cat=232 : 210
+  m95=4 cat=200 : 196
+  m95=1 cat=200 : 146
+  m95=1 cat=44 : 129
+  m95=4 cat=40 : 128
+  m95=4 cat=44 : 109
+  m95=1 cat=144 : 102
+  m95=2 cat=200 : 82
+  m95=2 cat=80 : 58
+  m95=2 cat=244 : 56
+dims por shape: shapetuple -> dims (usados)
+  shape=1    n=1347 dims=(1, 1, 1)
+  shape=2    n=155  dims=(1, 2, 1)
+  shape=9    n=112  dims=(2, 1, 1)
+  shape=10   n=60   dims=(2, 2, 1)
+  shape=13   n=53   dims=(2, 1, 2)
+  shape=3    n=45   dims=(1, 3, 1)
+  shape=12   n=29   dims=(2, 4, 1)
+  shape=14   n=28   dims=(2, 2, 2)
+  shape=45   n=24   dims=(1, 1, 2)
+  shape=141  n=19   dims=(14, 1, 1)
+  shape=11   n=18   dims=(2, 3, 1)
+  shape=139  n=18   dims=(22, 1, 1)
+  shape=143  n=14   dims=(16, 1, 1)
+  shape=157  n=12   dims=(8, 6, 10)
+  shape=34   n=11   dims=(4, 2, 1)
+  shape=142  n=11   dims=(12, 1, 1)
+  shape=138  n=10   dims=(18, 1, 1)
+  shape=4    n=7    dims=(1, 4, 1)
+  shape=85   n=7    dims=(12, 4, 1)
+  shape=15   n=6    dims=(2, 3, 2)
+  shape=25   n=6    dims=(3, 1, 3)
+  shape=153  n=5    dims=(5, 4, 3)
+  shape=58   n=5    dims=(10, 1, 1)
+  shape=120  n=5    dims=(8, 3, 6)
+  shape=26   n=5    dims=(3, 2, 3)
