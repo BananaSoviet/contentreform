@@ -1,0 +1,49 @@
+### probe sin-spec (edits #12878, tabla sin spec)
+mod: probe-sin-spec@0.1.0  (1 ediciones de bytes, 0 de texto, 0 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+mod.json:21: aviso: la tabla #12878 no tiene geometria declarada; solo se comprobara offset+len contra el tamano del payload
+aviso: edits[0] #12878 fila 0 +0 u32: sin stride declarado, no se comprueba offset+len <= stride
+aviso: mod.json es el manifiesto legado: no es el formato adoptado (mod.toml, D-025/D-028)
+resultado: OK (0 errores, 3 avisos)
+
+### probe 46 (edits #46, check_header falla count 255!=256)
+mod: probe-46@0.1.0  (1 ediciones de bytes, 0 de texto, 0 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+aviso: mod.json es el manifiesto legado: no es el formato adoptado (mod.toml, D-025/D-028)
+resultado: OK (0 errores, 1 avisos)
+
+### probe load-any ([[load]] Target #12878 sin spec) validate + apply --dry-run
+mod: probe-load-any@0.1.0  (0 ediciones de bytes, 0 de texto, 0 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+aviso: mod.json es el manifiesto legado: no es el formato adoptado (mod.toml, D-025/D-028)
+resultado: OK (0 errores, 1 avisos)
+mod: probe-load-any@0.1.0
+contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs   [dry-run]
+md5 antes : BIN 13b92e73cb22de116762d9a838a7e4a3  IDX 4b20a3165d10e7eb672d527754a5e328
+tabla #12878: 14484512 -> 4 B  flag=0 blockSize=0x10000
+  reempaquetado: ok  prefijo de texto identico: n/a
+  dry-run: no se ha escrito nada
+resultado: OK
+
+### probe token-12878 ([[tokens]] sobre tabla sin spec)
+mod: probe-token-12878@0.1.0  (0 ediciones de bytes, 0 de texto, 0 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+mod.json:20: error: la tabla #12878 no tiene geometria declarada: no se puede leer un token sin stride
+aviso: el mod no declara ninguna edicion: no hace nada
+aviso: mod.json es el manifiesto legado: no es el formato adoptado (mod.toml, D-025/D-028)
+resultado: INVALIDO (1 errores, 2 avisos)
+
+### probe text-1625 ([[text]] sobre textpool sin spec)
+mod: probe-text-1625@0.1.0  (0 ediciones de bytes, 0 de texto, 0 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+mod.json:20: error: la tabla #1625 no tiene geometria declarada
+aviso: el mod no declara ninguna edicion: no hace nada
+aviso: mod.json es el manifiesto legado: no es el formato adoptado (mod.toml, D-025/D-028)
+resultado: INVALIDO (1 errores, 2 avisos)
+
+### probe image-6187 ([[edit_image]] base: entrada GT1G del contenedor)
+mod: probe-image-6187@0.1.0  (0 ediciones de bytes, 0 de texto, 0 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+mod.json:20: error: no se puede leer no-existe.png: [Errno 2] No such file or directory: 'C:\\tmp\\audit_probe\\image-6187\\no-existe.png'
+aviso: mod.json es el manifiesto legado: no es el formato adoptado (mod.toml, D-025/D-028)
+resultado: INVALIDO (1 errores, 1 avisos)

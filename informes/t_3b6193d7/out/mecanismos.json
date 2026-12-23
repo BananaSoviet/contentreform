@@ -1,0 +1,150 @@
+{
+ "denominadores": {
+  "total_bytes": 602619398,
+  "total_nonempty": 10507,
+  "corpus_bytes": 596419214,
+  "corpus_n": 10475
+ },
+ "filas": [
+  {
+   "mecanismo": "Load",
+   "base": "contenedor Ktgl",
+   "n": 12897,
+   "bytes": 602619398,
+   "pct_total": 100.0,
+   "ver": "100%: sustituye la entrada entera por indice (0..12896); sin leer el payload",
+   "inf": "cualquiera; no usa registry",
+   "no": "nada, salvo: TargetLocale solo en las 18 tablas de texto; conflicto con otra edicion de la misma entrada"
+  },
+  {
+   "mecanismo": "EditData/edits",
+   "base": "registry spec",
+   "n": 31,
+   "bytes": 6199096,
+   "pct_total": 1.0286917448349382,
+   "ver": "31 ids (6199096 B): 13 records 1368600 B + 18 texto 4830496 B; edicion por (fila,offset,tipo)",
+   "inf": "records64 2450 / 5836640 B + textpool 2684 / 40795192 B si se declaran specs por id",
+   "no": "pares_01000000 17/161186392 B; otro resto 5245/70047174 B; g1s 6/3831492 B; g1m 3/9204 B; g1t 70/314713120 B (solo offset absoluto ciego, warning mod.unknown_table)"
+  },
+  {
+   "mecanismo": "EditImage",
+   "base": "g1t.parse + codec",
+   "n": 70,
+   "bytes": 314713120,
+   "pct_total": 52.22419342033859,
+   "ver": "70 entradas GT1G del contenedor (1245 tex, 1245/1245 decodificables); ENCODABLE_BC 819 tex (65.78%), crudas 426 tex (34.22%) por rama raw",
+   "inf": ".fdata del romfs (fuera del contenedor): 16.332 g1t / 16.660 tex medidas con pkp tex stat; 16.637 escribibles (99,86%), 23 BC6H no (0,14%)",
+   "no": "0 en contenedor de BC6H; 5.245 otro resto; 17 pares; 2.450 records64 sin textura"
+  },
+  {
+   "mecanismo": "EditMap",
+   "base": "lote_tables + spec",
+   "n": 4,
+   "bytes": 852224,
+   "pct_total": 0.14141994148021103,
+   "ver": "solo properties[] por (fila, offset, tipo) en las 4 tablas del lote [44, 45, 47, 48] (852224 B)",
+   "inf": "records64 2450 / 5836640 B como mapas si se declaran",
+   "no": "areas/patch_mode de mapa: no hay geometria de mapa en el contenedor; rejilla STGDATnn vive en el save (0 B de contenedor)"
+  },
+  {
+   "mecanismo": "Include",
+   "base": "manifiesto JSON",
+   "n": 0,
+   "bytes": 0,
+   "pct_total": 0.0,
+   "ver": "portador: 0 B propios; puede llevar cualquier parche de los demas mecanismos",
+   "inf": "hasta el techo del mecanismo que incluya",
+   "no": "nada propio; herencia de When; rutas fuera del pack rechazadas"
+  },
+  {
+   "mecanismo": "When/tokens",
+   "base": "spec + celda",
+   "n": 31,
+   "bytes": 6199096,
+   "pct_total": 1.0286917448349382,
+   "ver": "tokens de celda sobre 31 ids (6199096 B) con spec; 1 campo verified (#1097 nameIndex), 31 inference",
+   "inf": "+ records64 2450 / 5836640 B si se declaran specs; token_context declarado por el autor (no es contenido)",
+   "no": "celdas de entradas sin spec no se pueden declarar (10475 entradas / 596419214 B)"
+  },
+  {
+   "mecanismo": "ConfigSchema",
+   "base": "config.json + text",
+   "n": 18,
+   "bytes": 4830496,
+   "pct_total": 0.8015832241762653,
+   "ver": "valores -> parches; demo solo escribe texto: 18 tablas de texto (4830496 B)",
+   "inf": "+ textpool 2684 / 40795192 B si se declaran specs; o cualquier parche via token",
+   "no": "no toca contenido por si mismo (0 B propios)"
+  },
+  {
+   "mecanismo": "i18n",
+   "base": "9 idiomas + 18 tablas",
+   "n": 18,
+   "bytes": 4830496,
+   "pct_total": 0.8015832241762653,
+   "ver": "18 tablas de texto en 9 idiomas verificados (4830496 B): nombre por bloque de 6 slots, descripcion por fila textpool",
+   "inf": "+ textpool 2684 / 40795192 B si se declaran specs por id",
+   "no": "tablas de texto sin spec (10475 / 596419214 B); resto de familias"
+  },
+  {
+   "mecanismo": "text_ops",
+   "base": "18 tablas de texto",
+   "n": 18,
+   "bytes": 4830496,
+   "pct_total": 0.8015832241762653,
+   "ver": "4 operaciones sobre slots de las 18 tablas (4830496 B)",
+   "inf": "+ textpool 2684 / 40795192 B si se declaran specs",
+   "no": "slots de las demas entradas (10475 / 596419214 B)"
+  },
+  {
+   "mecanismo": "MigrateIds",
+   "base": "save inventory",
+   "n": 0,
+   "bytes": 0,
+   "pct_total": 0.0,
+   "ver": "0 B del contenedor; region inventory del save 3.0.0 (0x479AA2, 130 records x 5 B = 650 B)",
+   "inf": "nada mas: solo tipo Items (sin recetas/eventos/correo)",
+   "no": "100% del contenedor: no opera sobre el contenedor"
+  },
+  {
+   "mecanismo": "aoc",
+   "base": "runtime aoc_dir",
+   "n": 0,
+   "bytes": 0,
+   "pct_total": 0.0,
+   "ver": "0 B del contenedor; add-on aoc/<id>/romfs con STGDATnn propios del save",
+   "inf": "cualquier fichero que se sirva por add-on (opaco para el kit)",
+   "no": "100% del contenedor: no toca LD_C0_R.BIN/LI_C0_R.IDX"
+  },
+  {
+   "mecanismo": "doctor/validate",
+   "base": "registry + md5",
+   "n": 31,
+   "bytes": 6199096,
+   "pct_total": 1.0286917448349382,
+   "ver": "31/32 specs cuadran y sus expect; #46 falla count; identidad del contenedor por md5 (2 ficheros)",
+   "inf": "records64/textpool si se declaran specs",
+   "no": "10475 entradas / 596419214 B (98.97%) no tienen spec con la que comprobar nada"
+  },
+  {
+   "mecanismo": "mod_format/huella",
+   "base": "bases.py + manifiesto",
+   "n": 12897,
+   "bytes": 602619398,
+   "pct_total": 100.0,
+   "ver": "huella 3.0.0 (12987/412704/281570304 + md5 IDX/BIN) identifica el contenedor entero; empaqueta cualquier fichero",
+   "inf": "nada semantico: el payload viaja opaco",
+   "no": "no interpreta contenido: 100% opaco"
+  },
+  {
+   "mecanismo": "Update",
+   "base": "when.Update + runtime",
+   "n": 18,
+   "bytes": 4830496,
+   "pct_total": 0.8015832241762653,
+   "ver": "celdas de texto con when+update en las 18 tablas (4830496 B); runtime.toml [source]",
+   "inf": "+ textpool 2684 / 40795192 B si se declaran specs",
+   "no": "requiere [new code] de Modtopia y runtime compilado (build/runtime/update_runtime.dll); sin el, el kit estatico no reevalua nada"
+  }
+ ]
+}
