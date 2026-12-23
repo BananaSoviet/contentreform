@@ -1,0 +1,19 @@
+items con +32!=9999: 1590
++32 vs orden bolsa: consecutivos invertidos 58/1589, empates 171, pares discordantes 21364/1263255 (98.31% concordantes)
++16 mismo test: pares discordantes 535572/1263255 (57.60% concordantes)
++38 -> Category Bulbapedia: 2930/4359 filas en la categoria dominante (67.2%); valores:
+   +38=4  -> Furniture   139/ 140
+   +38=5  -> Buildings   118/ 118
+   +38=6  -> Other      1001/1126
+   +38=8  -> Blocks      163/ 274
+   +38=10 -> Nature      717/1023
+   +38=11 -> N/A         200/ 383
+   +38=13 -> Utilities    83/  83
+   +38=14 -> Kits         55/  56
+   +38=15 -> Food         60/  62
+   +38=16 -> Materials    48/  57
+   +38=17 -> Key Items     8/  10
+   +38=18 -> Other       261/ 949
+   +38=19 -> Outdoor      77/  78
++8 == Serebii Trade Value Standard: 124/136 (91.2%); fallos: [('Large Lost Relic', 1, 10), ('Wooden Wall', 10, 20), ('Light wooden wall', 10, 20), ('Bronze wall', 25, 20), ('Stylish Bronze wall', 25, 20), ('Crystal wall', 30, 20), ('Cushy wall', 50, 20), ('Gold wall', 50, 20), ('Guest-room wall', 100, 20), ('Leppa salad', 100, 200), ('Crushed-berry salad', 500, 200), ('Crouton salad', 500, 200)]
++18: filas 145, grupos 30, destino en rango 145/145, mismo nameIndex 30/30 grupos, autocabeza 30, cabeza con +44&0x100 28/30, cabeza con +16 minimo 30/30

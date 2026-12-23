@@ -1,0 +1,159 @@
+{
+ "plus32": {
+  "n": 1590,
+  "inv": 58,
+  "ties": 171,
+  "disc": 21364,
+  "tot": 1263255
+ },
+ "plus16": {
+  "disc": 535572,
+  "tot": 1263255
+ },
+ "plus38": {
+  "ok": 2930,
+  "tot": 4359,
+  "det": {
+   "4": [
+    "Furniture",
+    139,
+    140
+   ],
+   "5": [
+    "Buildings",
+    118,
+    118
+   ],
+   "6": [
+    "Other",
+    1001,
+    1126
+   ],
+   "8": [
+    "Blocks",
+    163,
+    274
+   ],
+   "10": [
+    "Nature",
+    717,
+    1023
+   ],
+   "11": [
+    "N/A",
+    200,
+    383
+   ],
+   "13": [
+    "Utilities",
+    83,
+    83
+   ],
+   "14": [
+    "Kits",
+    55,
+    56
+   ],
+   "15": [
+    "Food",
+    60,
+    62
+   ],
+   "16": [
+    "Materials",
+    48,
+    57
+   ],
+   "17": [
+    "Key Items",
+    8,
+    10
+   ],
+   "18": [
+    "Other",
+    261,
+    949
+   ],
+   "19": [
+    "Outdoor",
+    77,
+    78
+   ]
+  }
+ },
+ "plus8": {
+  "ok": 124,
+  "n": 136,
+  "bad": [
+   [
+    "Large Lost Relic",
+    1,
+    10
+   ],
+   [
+    "Wooden Wall",
+    10,
+    20
+   ],
+   [
+    "Light wooden wall",
+    10,
+    20
+   ],
+   [
+    "Bronze wall",
+    25,
+    20
+   ],
+   [
+    "Stylish Bronze wall",
+    25,
+    20
+   ],
+   [
+    "Crystal wall",
+    30,
+    20
+   ],
+   [
+    "Cushy wall",
+    50,
+    20
+   ],
+   [
+    "Gold wall",
+    50,
+    20
+   ],
+   [
+    "Guest-room wall",
+    100,
+    20
+   ],
+   [
+    "Leppa salad",
+    100,
+    200
+   ],
+   [
+    "Crushed-berry salad",
+    500,
+    200
+   ],
+   [
+    "Crouton salad",
+    500,
+    200
+   ]
+  ]
+ },
+ "plus18": {
+  "rows": 145,
+  "groups": 30,
+  "inr": 145,
+  "same_ni": 30,
+  "selfh": 30,
+  "head44": 28,
+  "min16": 30
+ }
+}

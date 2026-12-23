@@ -171,11 +171,25 @@ def _base_tables(base) -> dict[int, TableSpec]:
     # Tabla de items: campos demostrados (docs/SPEC-ITEM-ROW.md; 3.0.0 t_59942542).
     if base.name == "3.0.0":
         campos_item = (
+            FieldSpec(8, "u16", "tradeValue",
+                      note="valor de intercambio (escalera 0,1,10,20,25,30,50,100,200,"
+                           "300,400,500,1000,2000): coincide con 'Trade Value Standard' de "
+                           "Serebii en 124/136 fichas muestreadas (91,2 %); 12 discrepan"
+                           "cias (muros, 2 ensaladas, 1 reliquia); informes/t_02b42898/"
+                           "evidencia/medidas.txt",
+                      confidence="verified"),
             FieldSpec(12, "u16", "variationIndex",
                       note="indice de fila de #45 (variaciones, 4096x16): 89,2 % de "
                            "los valores no nulos caen en fila poblada (base 52,8 %) y "
                            "el barrido de desplazamiento tiene su maximo en +0; "
                            "informes/t_59942542/evidencia/resumen_verificacion.txt",
+                      confidence="verified"),
+            FieldSpec(18, "u16", "nameGroupHead",
+                      note="fila cabeza (la de menor +16) del grupo de filas con el "
+                           "mismo nameIndex: 145 filas en 30 grupos, 145/145 apuntan a "
+                           "una fila en rango con el mismo nameIndex, 30/30 cabezas se "
+                           "apuntan a si mismas y no comparten familyHead (+26) (0/30); "
+                           "informes/t_02b42898/evidencia/medidas.txt",
                       confidence="verified"),
             FieldSpec(26, "u16", "familyHead",
                       note="= 11238 + fila de la fila cabeza de su familia: barrido de "
@@ -183,9 +197,26 @@ def _base_tables(base) -> dict[int, TableSpec]:
                            "apuntan a una (97,0 %); 119 filas en 24 destinos no-cabeza; "
                            "informes/t_59942542/evidencia/resumen_verificacion.txt",
                       confidence="verified"),
+            FieldSpec(32, "u16", "bagSortOrder",
+                      note="orden de la bolsa: ordenando por +32 los 1.590 objetos con "
+                           "+32 != 9999 sale 98,31 % de pares concordantes con la lista "
+                           "de Bulbapedia (ordenada como la bolsa; azar 50 %; +16 da "
+                           "57,6 %); 9999 = sin orden (310 filas vivas); informes/"
+                           "t_02b42898/evidencia/medidas.txt",
+                      confidence="verified"),
             FieldSpec(34, "u16", "nameIndex",
                       note="id de texto = nameIndex + 3 (docs/SPEC-NAMES.md §6.3); "
                            "la descripcion es la fila nameIndex del textpool",
+                      confidence="verified"),
+            FieldSpec(38, "u8", "bagPocket",
+                      note="bolsillo/categoria de bolsa: 4 Furniture, 5 Buildings, "
+                           "7 Accessories, 8 Blocks, 10 Nature, 11 Misc./Other, 13 "
+                           "Utilities, 14 Kits, 15 Food, 16 Materials, 17 Key Items, "
+                           "19 Outdoor (91-100 % coincide con la seccion de Serebii; "
+                           "6/11 mezclan Other/Misc./Lost Relics), 18 = fila secundaria "
+                           "sin bolsillo (1.007), 0 = 1.822 vacias + 101; el byte +39 "
+                           "es el ordinal de #537 (u16 = 256*ordinal + 6); informes/"
+                           "t_02b42898/evidencia/medidas.txt",
                       confidence="verified"),
             FieldSpec(39, "u8", "discOrdinal",
                       note="ordinal de fila de #537: las 58 filas con +39 != 0 caen "
@@ -193,9 +224,26 @@ def _base_tables(base) -> dict[int, TableSpec]:
                       confidence="verified"),
         )
     else:
+        # 2.0.1a: la fila [0:44] es la misma que 3.0.0 (ver geometria); los campos de
+        # abajo se midieron en 3.0.0 y sus valores coinciden en las 3.675 filas con
+        # el mismo nameIndex en las dos bases (salvo +32, que cambia en 1.322 filas).
         campos_item = (
+            FieldSpec(8, "u16", "tradeValue",
+                      note="ver 3.0.0; mismo valor que 3.0.0 en 3.675/3.675 filas "
+                           "con el mismo nameIndex; informes/t_02b42898/",
+                      confidence="verified"),
+            FieldSpec(18, "u16", "nameGroupHead",
+                      note="ver 3.0.0; mismo valor que 3.0.0 en 3.675/3.675 filas",
+                      confidence="verified"),
+            FieldSpec(32, "u16", "bagSortOrder",
+                      note="ver 3.0.0; 2.353/3.675 filas con el mismo valor que 3.0.0 "
+                           "(renumerado entre bases)",
+                      confidence="verified"),
             FieldSpec(34, "u16", "nameIndex",
                       note="id de texto = nameIndex + 3 (docs/SPEC-NAMES.md §6.3)",
+                      confidence="verified"),
+            FieldSpec(38, "u8", "bagPocket",
+                      note="ver 3.0.0; mismo valor que 3.0.0 en 3.675/3.675 filas",
                       confidence="verified"),
         )
     add(_records(

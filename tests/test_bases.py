@@ -126,14 +126,19 @@ def test_get_sirve_la_geometria_de_la_base_activa(nombre, base_restaurada):
     assert (spec_item.stride, spec_item.count) == (stride, count)
     assert spec_item.version == 3
     if nombre == "3.0.0":
-        # docs/SPEC-ITEM-ROW.md: campos con nombre verificado (t_59942542)
+        # docs/SPEC-ITEM-ROW.md: campos con nombre verificado
+        # (t_59942542: variationIndex/familyHead/nameIndex/discOrdinal;
+        #  t_02b42898: tradeValue/nameGroupHead/bagSortOrder/bagPocket)
         assert [f.name for f in spec_item.fields] == [
-            "variationIndex", "familyHead", "nameIndex", "discOrdinal"]
-        assert [f.offset for f in spec_item.fields] == [12, 26, 34, 39]
+            "tradeValue", "variationIndex", "nameGroupHead", "familyHead",
+            "bagSortOrder", "nameIndex", "bagPocket", "discOrdinal"]
+        assert [f.offset for f in spec_item.fields] == [8, 12, 18, 26, 32, 34, 38, 39]
         assert all(f.confidence == "verified" for f in spec_item.fields)
     else:
-        assert [f.name for f in spec_item.fields] == ["nameIndex"]
-        assert spec_item.fields[0].offset == 34
+        assert [f.name for f in spec_item.fields] == [
+            "tradeValue", "nameGroupHead", "bagSortOrder", "nameIndex", "bagPocket"]
+        assert [f.offset for f in spec_item.fields] == [8, 18, 32, 34, 38]
+        assert all(f.confidence == "verified" for f in spec_item.fields)
     assert (spec_text.stride, spec_text.count, spec_text.pool_start) == (32, tcount, pool)
     assert tables.get(bases.by_name(nombre).pieces_table).stride == pz
 

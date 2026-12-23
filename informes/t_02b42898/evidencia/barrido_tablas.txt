@@ -1,0 +1,102 @@
+tiempo 0.8 hits 5711
+hits por target: [(8, 240), (16, 1433), (20, 1321), (22, 332), (28, 70), (30, 355), (36, 49), (40, 973), (44, 244), (46, 621), (52, 73)]
+== target +8 : 116 hits filtrados
+    {'rate': 0.277, 'inter': 13, 'ndv': 47, 'rng': 0.005, 'table': 70, 'count': 1201, 'stride': 56, 'col': 8, 'target': 8}
+    {'rate': 0.333, 'inter': 11, 'ndv': 33, 'rng': 0.001, 'table': 70, 'count': 1201, 'stride': 56, 'col': 4, 'target': 8}
+    {'rate': 0.159, 'inter': 11, 'ndv': 69, 'rng': 0.001, 'table': 70, 'count': 1201, 'stride': 56, 'col': 2, 'target': 8}
+    {'rate': 0.028, 'inter': 11, 'ndv': 395, 'rng': 0.754, 'table': 1050, 'count': 501, 'stride': 12, 'col': 6, 'target': 8}
+    {'rate': 0.028, 'inter': 11, 'ndv': 397, 'rng': 0.692, 'table': 1186, 'count': 1024, 'stride': 104, 'col': 32, 'target': 8}
+    {'rate': 0.028, 'inter': 11, 'ndv': 398, 'rng': 0.442, 'table': 1186, 'count': 1024, 'stride': 104, 'col': 24, 'target': 8}
+    {'rate': 0.028, 'inter': 11, 'ndv': 398, 'rng': 0.442, 'table': 1186, 'count': 1024, 'stride': 104, 'col': 30, 'target': 8}
+    {'rate': 0.027, 'inter': 11, 'ndv': 413, 'rng': 0.458, 'table': 1186, 'count': 1024, 'stride': 104, 'col': 44, 'target': 8}
+== target +16 : 1020 hits filtrados
+    {'rate': 0.473, 'inter': 811, 'ndv': 1713, 'rng': 0.518, 'table': 45, 'count': 4096, 'stride': 16, 'col': 0, 'target': 16}
+    {'rate': 0.417, 'inter': 809, 'ndv': 1942, 'rng': 0.406, 'table': 44, 'count': 4096, 'stride': 84, 'col': 6, 'target': 16}
+    {'rate': 0.354, 'inter': 660, 'ndv': 1867, 'rng': 0.491, 'table': 48, 'count': 4096, 'stride': 100, 'col': 74, 'target': 16}
+    {'rate': 0.456, 'inter': 659, 'ndv': 1444, 'rng': 0.293, 'table': 538, 'count': 3000, 'stride': 36, 'col': 26, 'target': 16}
+    {'rate': 0.298, 'inter': 514, 'ndv': 1726, 'rng': 0.424, 'table': 45, 'count': 4096, 'stride': 16, 'col': 4, 'target': 16}
+    {'rate': 0.364, 'inter': 434, 'ndv': 1191, 'rng': 0.256, 'table': 75, 'count': 2048, 'stride': 36, 'col': 8, 'target': 16}
+    {'rate': 0.341, 'inter': 428, 'ndv': 1256, 'rng': 0.307, 'table': 44, 'count': 4096, 'stride': 84, 'col': 0, 'target': 16}
+    {'rate': 0.42, 'inter': 417, 'ndv': 992, 'rng': 0.209, 'table': 551, 'count': 1500, 'stride': 44, 'col': 18, 'target': 16}
+== target +20 : 871 hits filtrados
+    {'rate': 0.561, 'inter': 248, 'ndv': 442, 'rng': 0.491, 'table': 519, 'count': 1024, 'stride': 48, 'col': 18, 'target': 20}
+    {'rate': 0.586, 'inter': 242, 'ndv': 413, 'rng': 0.458, 'table': 1186, 'count': 1024, 'stride': 104, 'col': 44, 'target': 20}
+    {'rate': 0.575, 'inter': 229, 'ndv': 398, 'rng': 0.442, 'table': 1186, 'count': 1024, 'stride': 104, 'col': 24, 'target': 20}
+    {'rate': 0.575, 'inter': 229, 'ndv': 398, 'rng': 0.442, 'table': 1186, 'count': 1024, 'stride': 104, 'col': 30, 'target': 20}
+    {'rate': 0.574, 'inter': 229, 'ndv': 399, 'rng': 0.644, 'table': 1307, 'count': 6400, 'stride': 40, 'col': 0, 'target': 20}
+    {'rate': 0.574, 'inter': 228, 'ndv': 397, 'rng': 0.692, 'table': 1186, 'count': 1024, 'stride': 104, 'col': 32, 'target': 20}
+    {'rate': 0.666, 'inter': 227, 'ndv': 341, 'rng': 0.614, 'table': 1479, 'count': 391, 'stride': 16, 'col': 0, 'target': 20}
+    {'rate': 0.575, 'inter': 227, 'ndv': 395, 'rng': 0.754, 'table': 1050, 'count': 501, 'stride': 12, 'col': 6, 'target': 20}
+== target +22 : 285 hits filtrados
+    {'rate': 0.153, 'inter': 298, 'ndv': 1942, 'rng': 0.406, 'table': 44, 'count': 4096, 'stride': 84, 'col': 6, 'target': 22}
+    {'rate': 0.198, 'inter': 196, 'ndv': 992, 'rng': 0.209, 'table': 551, 'count': 1500, 'stride': 44, 'col': 18, 'target': 22}
+    {'rate': 0.112, 'inter': 194, 'ndv': 1726, 'rng': 0.424, 'table': 45, 'count': 4096, 'stride': 16, 'col': 4, 'target': 22}
+    {'rate': 0.107, 'inter': 184, 'ndv': 1713, 'rng': 0.518, 'table': 45, 'count': 4096, 'stride': 16, 'col': 0, 'target': 22}
+    {'rate': 0.098, 'inter': 141, 'ndv': 1444, 'rng': 0.293, 'table': 538, 'count': 3000, 'stride': 36, 'col': 26, 'target': 22}
+    {'rate': 0.117, 'inter': 139, 'ndv': 1191, 'rng': 0.256, 'table': 75, 'count': 2048, 'stride': 36, 'col': 8, 'target': 22}
+    {'rate': 0.305, 'inter': 121, 'ndv': 397, 'rng': 0.294, 'table': 1186, 'count': 1024, 'stride': 104, 'col': 36, 'target': 22}
+    {'rate': 0.096, 'inter': 120, 'ndv': 1256, 'rng': 0.307, 'table': 44, 'count': 4096, 'stride': 84, 'col': 0, 'target': 22}
+== target +24 : 0 hits filtrados
+== target +28 : 25 hits filtrados
+    {'rate': 0.053, 'inter': 5, 'ndv': 94, 'rng': 0.56, 'table': 1148, 'count': 1001, 'stride': 48, 'col': 4, 'target': 28}
+    {'rate': 0.052, 'inter': 5, 'ndv': 96, 'rng': 0.787, 'table': 1072, 'count': 101, 'stride': 4, 'col': 0, 'target': 28}
+    {'rate': 0.048, 'inter': 5, 'ndv': 104, 'rng': 0.505, 'table': 1148, 'count': 1001, 'stride': 48, 'col': 6, 'target': 28}
+    {'rate': 0.038, 'inter': 5, 'ndv': 132, 'rng': 0.002, 'table': 52, 'count': 182, 'stride': 16, 'col': 2, 'target': 28}
+    {'rate': 0.034, 'inter': 5, 'ndv': 148, 'rng': 0.002, 'table': 1171, 'count': 1001, 'stride': 4, 'col': 2, 'target': 28}
+    {'rate': 0.033, 'inter': 5, 'ndv': 151, 'rng': 0.448, 'table': 1148, 'count': 1001, 'stride': 48, 'col': 8, 'target': 28}
+    {'rate': 0.031, 'inter': 5, 'ndv': 163, 'rng': 0.03, 'table': 44, 'count': 4096, 'stride': 84, 'col': 10, 'target': 28}
+    {'rate': 0.031, 'inter': 5, 'ndv': 163, 'rng': 0.03, 'table': 44, 'count': 4096, 'stride': 84, 'col': 18, 'target': 28}
+== target +30 : 163 hits filtrados
+    {'rate': 0.018, 'inter': 30, 'ndv': 1713, 'rng': 0.518, 'table': 45, 'count': 4096, 'stride': 16, 'col': 0, 'target': 30}
+    {'rate': 0.051, 'inter': 26, 'ndv': 507, 'rng': 0.305, 'table': 1161, 'count': 1100, 'stride': 36, 'col': 0, 'target': 30}
+    {'rate': 0.048, 'inter': 25, 'ndv': 518, 'rng': 0.398, 'table': 579, 'count': 1024, 'stride': 36, 'col': 24, 'target': 30}
+    {'rate': 0.029, 'inter': 15, 'ndv': 525, 'rng': 0.1, 'table': 577, 'count': 2048, 'stride': 28, 'col': 10, 'target': 30}
+    {'rate': 0.022, 'inter': 15, 'ndv': 685, 'rng': 0.571, 'table': 70, 'count': 1201, 'stride': 56, 'col': 18, 'target': 30}
+    {'rate': 0.02, 'inter': 15, 'ndv': 761, 'rng': 0.229, 'table': 1112, 'count': 2000, 'stride': 4, 'col': 0, 'target': 30}
+    {'rate': 0.034, 'inter': 13, 'ndv': 387, 'rng': 0.12, 'table': 1078, 'count': 2048, 'stride': 16, 'col': 0, 'target': 30}
+    {'rate': 0.032, 'inter': 13, 'ndv': 412, 'rng': 0.128, 'table': 1113, 'count': 1250, 'stride': 24, 'col': 0, 'target': 30}
+== target +36 : 36 hits filtrados
+    {'rate': 0.012, 'inter': 23, 'ndv': 1942, 'rng': 0.406, 'table': 44, 'count': 4096, 'stride': 84, 'col': 6, 'target': 36}
+    {'rate': 0.012, 'inter': 21, 'ndv': 1726, 'rng': 0.424, 'table': 45, 'count': 4096, 'stride': 16, 'col': 4, 'target': 36}
+    {'rate': 0.011, 'inter': 19, 'ndv': 1713, 'rng': 0.518, 'table': 45, 'count': 4096, 'stride': 16, 'col': 0, 'target': 36}
+    {'rate': 0.009, 'inter': 17, 'ndv': 1867, 'rng': 0.491, 'table': 48, 'count': 4096, 'stride': 100, 'col': 74, 'target': 36}
+    {'rate': 0.013, 'inter': 16, 'ndv': 1256, 'rng': 0.307, 'table': 44, 'count': 4096, 'stride': 84, 'col': 0, 'target': 36}
+    {'rate': 0.015, 'inter': 15, 'ndv': 992, 'rng': 0.209, 'table': 551, 'count': 1500, 'stride': 44, 'col': 18, 'target': 36}
+    {'rate': 0.013, 'inter': 15, 'ndv': 1191, 'rng': 0.256, 'table': 75, 'count': 2048, 'stride': 36, 'col': 8, 'target': 36}
+    {'rate': 0.009, 'inter': 13, 'ndv': 1444, 'rng': 0.293, 'table': 538, 'count': 3000, 'stride': 36, 'col': 26, 'target': 36}
+== target +40 : 560 hits filtrados
+    {'rate': 0.09, 'inter': 55, 'ndv': 613, 'rng': 0.511, 'table': 70, 'count': 1201, 'stride': 56, 'col': 12, 'target': 40}
+    {'rate': 0.08, 'inter': 55, 'ndv': 685, 'rng': 0.571, 'table': 70, 'count': 1201, 'stride': 56, 'col': 18, 'target': 40}
+    {'rate': 0.803, 'inter': 53, 'ndv': 66, 'rng': 0.208, 'table': 0, 'count': 201, 'stride': 4, 'col': 0, 'target': 40}
+    {'rate': 0.754, 'inter': 52, 'ndv': 69, 'rng': 0.767, 'table': 1134, 'count': 300, 'stride': 32, 'col': 2, 'target': 40}
+    {'rate': 0.394, 'inter': 52, 'ndv': 132, 'rng': 0.002, 'table': 52, 'count': 182, 'stride': 16, 'col': 2, 'target': 40}
+    {'rate': 0.38, 'inter': 52, 'ndv': 137, 'rng': 0.018, 'table': 1186, 'count': 1024, 'stride': 104, 'col': 80, 'target': 40}
+    {'rate': 0.351, 'inter': 52, 'ndv': 148, 'rng': 0.002, 'table': 1171, 'count': 1001, 'stride': 4, 'col': 2, 'target': 40}
+    {'rate': 0.248, 'inter': 52, 'ndv': 210, 'rng': 0.003, 'table': 1076, 'count': 501, 'stride': 8, 'col': 2, 'target': 40}
+== target +44 : 181 hits filtrados
+    {'rate': 0.021, 'inter': 36, 'ndv': 1726, 'rng': 0.424, 'table': 45, 'count': 4096, 'stride': 16, 'col': 4, 'target': 44}
+    {'rate': 0.086, 'inter': 33, 'ndv': 382, 'rng': 0.616, 'table': 1079, 'count': 2048, 'stride': 40, 'col': 4, 'target': 44}
+    {'rate': 0.083, 'inter': 33, 'ndv': 399, 'rng': 0.644, 'table': 1307, 'count': 6400, 'stride': 40, 'col': 0, 'target': 44}
+    {'rate': 0.4, 'inter': 32, 'ndv': 80, 'rng': 0.031, 'table': 23, 'count': 1001, 'stride': 12, 'col': 8, 'target': 44}
+    {'rate': 0.115, 'inter': 32, 'ndv': 279, 'rng': 0.036, 'table': 1668, 'count': 502, 'stride': 12, 'col': 10, 'target': 44}
+    {'rate': 0.074, 'inter': 32, 'ndv': 434, 'rng': 0.628, 'table': 1201, 'count': 512, 'stride': 24, 'col': 0, 'target': 44}
+    {'rate': 0.477, 'inter': 31, 'ndv': 65, 'rng': 0.229, 'table': 70, 'count': 1201, 'stride': 56, 'col': 48, 'target': 44}
+    {'rate': 0.13, 'inter': 31, 'ndv': 239, 'rng': 0.468, 'table': 31, 'count': 4095, 'stride': 24, 'col': 12, 'target': 44}
+== target +46 : 387 hits filtrados
+    {'rate': 0.033, 'inter': 20, 'ndv': 613, 'rng': 0.511, 'table': 70, 'count': 1201, 'stride': 56, 'col': 12, 'target': 46}
+    {'rate': 0.029, 'inter': 20, 'ndv': 685, 'rng': 0.571, 'table': 70, 'count': 1201, 'stride': 56, 'col': 18, 'target': 46}
+    {'rate': 0.027, 'inter': 19, 'ndv': 702, 'rng': 0.343, 'table': 576, 'count': 2048, 'stride': 28, 'col': 0, 'target': 46}
+    {'rate': 0.04, 'inter': 18, 'ndv': 449, 'rng': 0.08, 'table': 70, 'count': 1201, 'stride': 56, 'col': 14, 'target': 46}
+    {'rate': 0.034, 'inter': 18, 'ndv': 525, 'rng': 0.008, 'table': 70, 'count': 1201, 'stride': 56, 'col': 22, 'target': 46}
+    {'rate': 0.236, 'inter': 17, 'ndv': 72, 'rng': 0.017, 'table': 519, 'count': 1024, 'stride': 48, 'col': 36, 'target': 46}
+    {'rate': 0.012, 'inter': 17, 'ndv': 1444, 'rng': 0.293, 'table': 538, 'count': 3000, 'stride': 36, 'col': 26, 'target': 46}
+    {'rate': 0.15, 'inter': 16, 'ndv': 107, 'rng': 0.008, 'table': 1659, 'count': 700, 'stride': 8, 'col': 4, 'target': 46}
+== target +52 : 73 hits filtrados
+    {'rate': 0.121, 'inter': 19, 'ndv': 157, 'rng': 0.003, 'table': 1307, 'count': 6400, 'stride': 40, 'col': 32, 'target': 52}
+    {'rate': 0.108, 'inter': 18, 'ndv': 166, 'rng': 0.004, 'table': 586, 'count': 201, 'stride': 16, 'col': 10, 'target': 52}
+    {'rate': 0.071, 'inter': 16, 'ndv': 225, 'rng': 0.004, 'table': 1674, 'count': 501, 'stride': 4, 'col': 2, 'target': 52}
+    {'rate': 0.114, 'inter': 15, 'ndv': 132, 'rng': 0.004, 'table': 52, 'count': 182, 'stride': 16, 'col': 8, 'target': 52}
+    {'rate': 0.217, 'inter': 13, 'ndv': 60, 'rng': 0.003, 'table': 1174, 'count': 101, 'stride': 24, 'col': 16, 'target': 52}
+    {'rate': 0.211, 'inter': 12, 'ndv': 57, 'rng': 0.004, 'table': 48, 'count': 4096, 'stride': 100, 'col': 92, 'target': 52}
+    {'rate': 0.154, 'inter': 12, 'ndv': 78, 'rng': 0.001, 'table': 1655, 'count': 235, 'stride': 8, 'col': 0, 'target': 52}
+    {'rate': 0.093, 'inter': 12, 'ndv': 129, 'rng': 0.004, 'table': 1069, 'count': 512, 'stride': 20, 'col': 16, 'target': 52}
