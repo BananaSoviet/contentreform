@@ -1,0 +1,96 @@
+=== #537 (3.0.0, 201 x 24 B) ===
+filas no nulas: 60 ; lista -> filas:
+  A: filas=60 valores=108 rango=126..610
+  B: filas=60 valores=108 rango=126..602
+  C: filas=60 valores=108 rango=126..618
+filas con item: 60 (discos=58 ; no discos=2 [50, 51]) ; problemas de forma: 0 []
+nvers por disco: {3: 16, 1: 26, 2: 16} ; posiciones (version) de disco: 106
+refs de discos a #23: 318 ; distintas: 318 ; en 300..618: 318/318 ; cue_id != 0: 318/318
+cue_id de esas filas distintos: 318 ; repetidos: 0 ; rango de filas: 300..618
+refs de no discos fuera de 300..618: [126]
+posiciones version de disco (fila, slot) con 3 listas: 106 ; {'mismo_dur_loop': 104, 'cue_ids_distintos': 106, 'distinto': 2} ; 3 cue_id distintos 106/106
+excepciones dur/loop entre listas: 2 [(17, 0, [444, 347, 542], [(57, 0), (64, 0), (57, 0)], [2816, 256, 2816]), (17, 1, [445, 346, 543], [(64, 0), (57, 0), (64, 0)], [2816, 256, 2816])]
+flags de #23 por lista (106 posiciones): {'A': {'0xb00': 106}, 'B': {'0x100': 83, '0xa00': 15, '0xb00': 8}, 'C': {'0xb00': 106}}
+cola 6 B (k, nvers): {(0, 1): 1, (1, 1): 9, (1, 2): 8, (1, 3): 3, (2, 1): 8, (2, 2): 3, (2, 3): 10, (3, 1): 6, (3, 2): 2, (3, 3): 3, (4, 1): 4, (4, 2): 3} ; anomalas: 0 []
+k rango: 0..4
+--- #486 (2.0.1a, 201 x 12 B) ---
+filas no nulas: 55 [1, 2, 3, 4, 5, 6, 7, 8, '...', 57, 58, 59, 60, 61, 62, 63, 64]
+486 == lista B+cola: 196/201 ; solo lista B: 196/201 ; == A+cola: 143 ; == C+cola: 143
+difs 486 vs B+cola: 5 -> [(70, '000000000000000000000000', '530254020000020200000000'), (71, '000000000000000000000000', '550256020000030300000000'), (72, '000000000000000000000000', '570258020000030300000000'), (73, '000000000000000000000000', '590200000000020000000000'), (74, '000000000000000000000000', '5a0200000000010000000000')]
+
+=== #69 (3.0.0, 512 x 12 B) ===
+filas: 512 ; con item: 288 ; distintas: 58 ; item 0: 224
+items en #1097: 58/58 ; con marca disco +20==48: 58/58 ; discos cubiertos: 58/58
+huerfanos (no disco): [] ; discos ausentes: []
+a de celdas con item: {1: 282, 12: 6}
+b de celdas con item: {3764: 6, 65535: 282}
+c de celdas con item: {65535: 288}
+d de celdas con item: {10: 288}
+e de celdas con item: {0: 288}
+formas de las 224 celdas sin item: {'00000000ffffffff00000000': 1, '00000000ffffffff0000000a': 223}
+grupos por u16@10 (filas, discos, ords):
+  0x0000:   1 filas,  0 discos, ords []
+  0x0009:   5 filas,  5 discos, ords [70, 71, 72, 73, 74] (bytes +10..11 = 09 00)
+  0x0100:  43 filas, 43 discos, ords 1..43
+  0x0200:  43 filas, 43 discos, ords 1..43
+  0x0300:  43 filas, 43 discos, ords 1..43
+  0x0400:  43 filas, 43 discos, ords 1..43
+  0x0500:  10 filas, 10 discos, ords [55, 56, 57, 58, 59, 60, 61, 62, 63, 64]
+  0x0a00: 223 filas,  0 discos, ords []
+  0x0c00:  43 filas, 43 discos, ords 1..43
+  0x1100:  58 filas, 58 discos, ords 1..74
+ocurrencias por item en #69: {2: 15, 6: 43}
+celdas de 3764: 6 -> [(14, 'b40e0c00b40effff0a000001'), (57, 'b40e0c00b40effff0a000002'), (100, 'b40e0c00b40effff0a000003'), (143, 'b40e0c00b40effff0a000004'), (186, 'b40e0c00b40effff0a00000c'), (229, 'b40e0c00b40effff0a000011')]
+e!=0: 0 ; c!=0xFFFF: 0 ; d!=10 y con item: 0
+--- #64 (2.0.1a, 512 x 12 B) ---
+con item: 278 ; distintos: 53 ; en #983: 53 ; discos cubiertos: 53/53 ; huerfanos: []
+grupos por u16@10:
+  0x0000:   1 filas,  0 discos, ords []
+  0x0001:  43 filas, 43 discos, ords 1..43
+  0x0002:  43 filas, 43 discos, ords 1..43
+  0x0003:  43 filas, 43 discos, ords 1..43
+  0x0004:  43 filas, 43 discos, ords 1..43
+  0x0005:  10 filas, 10 discos, ords [55, 56, 57, 58, 59, 60, 61, 62, 63, 64]
+  0x000a: 233 filas,  0 discos, ords []
+  0x000c:  43 filas, 43 discos, ords 1..43
+  0x0011:  53 filas, 53 discos, ords 1..64
+formas de celdas sin item: {'00000000ffffffff00000000': 1, '00000000ffffffff00000a00': 233}
+a/b/c/d/e con item: a={1: 272, 12: 6} b={65535: 272, 3764: 6} c={65535: 278} d={10: 278} e={0: 278}
+celdas de 3764 en #64: [(14, 'b40e0c00b40effff0a000100'), (57, 'b40e0c00b40effff0a000200'), (100, 'b40e0c00b40effff0a000300'), (143, 'b40e0c00b40effff0a000400'), (186, 'b40e0c00b40effff0a000c00'), (229, 'b40e0c00b40effff0a001100')]
+
+=== #1227 (3.0.0, 5500 x 28 B) ===
+filas con algun byte: 1038 ; con item: 1037 ; sin item pero con otros: 1
+filas 0 y 5499: 00000000000000000000000000000000000000000000000000000000 00000000000000000000000000000000000000000000000000000000
+flags: {0: 5231, 1: 269} ; bytes +25..27 distintos de 0: 0
+suma de weights por fila: {3000: 3, 5000: 1, 8300: 2, 10000: 764, 11000: 1, 15000: 1, 20000: 225, 30000: 33, 40000: 8}
+counts usados: max=50 ; weights usados: max=10000 ; items usados: max=4797 distintos=857
+count=0 con item>0: 1 ; count>0 con item=0: 3
+weight=0 con item>0: 0 ; weight>0 con item=0: 3
+slot con item pero count=0: filas [103]
+slot con count pero item=0: filas [3503, 4534, 5048]
+slot con item pero weight=0: filas []
+slot con weight pero item=0: filas [3503, 4534, 5048]
+flags=0: 5231 filas, suma weights <=10000: 5231 ; max suma=10000
+flags=1: 269 filas, cada weight <=10000: 269 ; max weight=10000
+slots activos por fila con item: {1: 749, 2: 229, 3: 42, 4: 17}
+sets con disco: 70 ; discos distintos: 58/58 ; ausentes: []
+forma de los sets de disco (counts, weights, n_items, flags): {((1, 0, 0, 0), (10000, 0, 0, 0), 1, 0): 70}
+ids de sets de disco (primeros/ultimos 10): [2171, 2172, 2173, 2291, 2292, 2374, 2375, 2376, 2457, 2458] ... [5483, 5484, 5485, 5486, 5487, 5488, 5489, 5490, 5491, 5492]
+sets con item 54: 0
+items fuera de #1097 (>=6000): 0
+--- #1107 (2.0.1a, 5500 x 28 B) ---
+filas identicas: 5437/5500 ; distintas: 63 ; rango difs: 224..5048
+2.0.1a: con item: 977 ; sets con disco: 65 ; discos distintos: 53/53 ; ausentes: []
+2.0.1a forma sets disco: {((1, 0, 0, 0), (10000, 0, 0, 0), 1, 0): 65}
+2.0.1a flags: {0: 5261, 1: 239} ; suma weights: {3000: 3, 5000: 1, 8300: 2, 10000: 733, 11000: 1, 15000: 1, 20000: 196, 30000: 32, 40000: 8}
+difs: solo 3.0.0 con contenido 61 ; solo 2.0.1a 0 ; ambas con contenido 2
+  primeras ambas: [(5041, '01000000000000001027000000000000470600000000000000000000', '01000000000000001027000000000000f90400000000000000000000'), (5048, '01000000000000001027000000000000000000000000000000000000', '01000000000000001027000000000000970f00000000000000000000')]
+
+=== cruce con save 3.0.0 (solo lectura) ===
+save: C:\games\switch2\Recompia-0.25.5\save\account\020000000000000070636552484e4341\G00\CMNDAT.BIN pagina G00 ; huecos ocupados: 114 ; ids distintos: 110
+ids de save: rango 1..3998
+ids de disco en inventario: [(3768, 1), (3764, 1), (3751, 1), (3760, 1)]
+de esos: en #69 [3751, 3760, 3764, 3768] ; en #1227 [3751, 3760, 3764, 3768] ; discos 3.0.0 totales 58
+ids de save fuera de #1097 (<6000): []
+ids de save que son disco pero no en #69: []
+regiones: inventory@0x479AA2 x130(5B,measured)

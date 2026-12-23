@@ -78,11 +78,11 @@ class TableSpec:
 
 
 def _records(index: int, stride: int, count: int, *, version=None,
-             fields=(), confidence="inference", note="") -> TableSpec:
+             fields=(), confidence="inference", note="",
+             source="docs/ARQUITECTURA-KIT.md §3") -> TableSpec:
     return TableSpec(index=index, kind="records", header=64, stride=stride,
                      count=count, version=version, fields=fields,
-                     confidence=confidence, source="docs/ARQUITECTURA-KIT.md §3",
-                     note=note)
+                     confidence=confidence, source=source, note=note)
 
 
 NAMES_LANGS = ("jp", "en", "fr", "it", "de", "es", "zh-TW", "kr", "zh-CN")
@@ -114,14 +114,25 @@ def _base_tables(base) -> dict[int, TableSpec]:
         add(_records(43, 4, 64, confidence="inference",
                      note="3.0.0: 64 + 64*4 = 320 B; count en +0=64 (medido); "
                           "tabla nueva, semántica desconocida"))
-        # Discos (H0, medido 19-dic-2026): #1097:+39 (ordinal) -> #537 fila ->
-        # #23 fila -> cue_id en el banco/srst. En 3.0.0 las dos viven en otros
-        # numeros que en 2.0.1a (#486 era la de cues).
+        # Discos (H0 19-dic-2026; cierre t_25630c7e 23-dic-2026): #1097:+39
+        # (ordinal) -> #537 fila -> 3 listas A/B/C -> #23 fila -> banco/srst.
+        # spec: docs/SPEC-DISCOS.md; evidencia: informes/t_25630c7e/evidencia/
         add(_records(537, 24, 201, confidence="inference",
-                     note="3.0.0: 64 + 201*24 = 4888 B; fila <12H: 3 tripletes de "
-                          "3 u16 (fila de #23) + cola (2,0,0) de los discos de 1 "
-                          "version; 58 filas no nulas (medido 19-dic-2026)"))
+                     source="docs/SPEC-DISCOS.md §1",
+                     fields=tuple(
+                         FieldSpec(6 * i + 2 * j, "u16",
+                                   "cue%s%d" % (n, j),
+                                   note="fila de #23 (cue) de la version %d de "
+                                        "la lista %s; 0 = sin version" % (j, n),
+                                   confidence="verified")
+                         for i, n in enumerate("ABC") for j in range(3)),
+                     note="3.0.0: 64 + 201*24 = 4888 B; 60 filas no nulas (58 "
+                          "discos + no discos 50, 51); 9 u16 = listas A/B/C x 3 "
+                          "versiones; 318 filas de #23 de disco, 318 cue_id "
+                          "distintos; cola 6 B = k repetido nvers veces y ceros "
+                          "(k 1..4; semantica desconocida)"))
         add(_records(23, 12, 1001, version=2, confidence="inference",
+                     source="docs/SPEC-DISCOS.md §1",
                      fields=(FieldSpec(0, "u32", "cue_id",
                                        note="sound_id del stream en el banco "
                                             "(externo) o del .srst",
@@ -134,8 +145,119 @@ def _base_tables(base) -> dict[int, TableSpec]:
                                        note="0xA00/0xB00/0x100 segun banco",
                                        confidence="inference")),
                      note="3.0.0: 64 + 1001*12 = 12076 B en payload de 12080 "
-                          "(4 B de cola); 428 filas con cue_id != 0 (medido "
-                          "19-dic-2026)"))
+                          "(4 B de cola); 428 filas con cue_id != 0; filas "
+                          "300..618 = cues de discos (318 usadas + 594 en el "
+                          "no-disco 51) (medido 19-dic-2026)"))
+
+    # Reparto de discos en tesoros (H3, informe copiado en
+    # informes/t_25630c7e/fuentes/t_c4abc095_INFORME_3.md; cierre t_25630c7e):
+    # #69 = celdas de disco por grupo (auxiliar, consumidor NO LOCALIZADO);
+    # #1227 = reward sets que lee Drops::Roll (desensamblado propio en
+    # informes/t_25630c7e/evidencia/sonda06_binario.txt).
+    if base.name == "3.0.0":
+        add(_records(69, 12, 512, confidence="inference",
+                     source="docs/SPEC-DISCOS.md §2",
+                     fields=(FieldSpec(0, "u16", "item",
+                                       note="fila de #1097 con marca de disco "
+                                            "(+20==48): 288 celdas, 58/58 "
+                                            "discos, 0 huerfanos; 2.0.1a #64 "
+                                            "278 celdas, 53/53 discos; 0 = "
+                                            "casilla vacia",
+                                       confidence="verified"),
+                             FieldSpec(2, "u16", "a",
+                                       note="medido: 1 en 282, 12 en 6 (las de "
+                                            "item 3764), 0 en vacias; "
+                                            "semantica desconocida",
+                                       confidence="unknown"),
+                             FieldSpec(4, "u16", "b",
+                                       note="medido: 0xFFFF en 282, 3764 en 6 "
+                                            "(las de a=12); semantica "
+                                            "desconocida",
+                                       confidence="unknown"),
+                             FieldSpec(6, "u16", "c",
+                                       note="0xFFFF en las 512 filas; "
+                                            "semantica desconocida",
+                                       confidence="unknown"),
+                             FieldSpec(8, "u8", "d",
+                                       note="10 en las 288 con disco, 0 en las "
+                                            "224 sin item; semantica desconocida",
+                                       confidence="unknown"),
+                             FieldSpec(9, "u8", "e",
+                                       note="0 en las 512 filas (medido cero); "
+                                            "semantica desconocida",
+                                       confidence="unknown"),
+                             FieldSpec(10, "u16", "grupo",
+                                       note="clave de agrupacion: 0x0100, "
+                                            "0x0200, 0x0300, 0x0400, 0x0C00 = "
+                                            "43 discos base; 0x0500 = 10 del "
+                                            "Pase; 0x1100 = los 58; 0x0009 = 5 "
+                                            "nuevos (bytes 09 00); 0x0A00 = "
+                                            "223 vacias; 0 = fila 0; que "
+                                            "agrupa, desconocido",
+                                       confidence="inference")),
+                     note="3.0.0: 64 + 512*12 = 6.208 B; 288 celdas con item "
+                          "(58 discos) + 223 vacias + fila 0; 2.0.1a #64 "
+                          "analogo (278 celdas, 53 discos). Quien lee la tabla "
+                          "y el significado de a..e y de la clave grupo: NO "
+                          "LOCALIZADOS (medido 23-dic-2026)"))
+        add(_records(1227, 28, 5500, confidence="inference",
+                     source="docs/SPEC-DISCOS.md §3",
+                     fields=tuple(
+                         [FieldSpec(2 * j, "u16", "count%d" % j,
+                                    note="count del slot %d (strb al stack "
+                                         "+0xc); 0..50; 1 fila con count=0 e "
+                                         "item>0 (103), 3 con count>0 e item=0 "
+                                         "(3503, 4534, 5048)" % j,
+                                    confidence="verified") for j in range(4)]
+                         + [FieldSpec(8 + 2 * j, "u16", "weight%d" % j,
+                                      note="peso del slot %d sobre 10000 "
+                                           "(rand(1..0x2710)); flags=0: suma<= "
+                                           "10000 (5231/5231); flags=1: cada "
+                                           "uno<= 10000 (269/269); 3 filas con "
+                                           "peso>0 e item=0 (3503, 4534, 5048)"
+                                           % j,
+                                      confidence="verified") for j in range(4)]
+                         + [FieldSpec(16 + 2 * j, "u16", "item%d" % j,
+                                      note="ItemId del slot %d = valor & "
+                                           "0x1fff; la funcion rechaza fuera de "
+                                           "1..0x176f; usados 2..4797 (857 "
+                                           "distintos), todos fila de #1097; "
+                                           "los 70 sets de disco = 58/58 discos"
+                                           % j,
+                                      confidence="verified") for j in range(4)]
+                         + [FieldSpec(24, "u16", "flags",
+                                      note="byte +24 = flags: solo 0/1; bit 0: "
+                                           "0 = un roll sustractivo (5231 "
+                                           "filas), 1 = un roll independiente "
+                                           "por slot (269); byte +25 siempre 0",
+                                      confidence="verified"),
+                            FieldSpec(26, "u16", "reservado",
+                                      note="0 en las 5500 filas (+25..+27)",
+                                      confidence="verified")]),
+                     note="3.0.0: 64 + 5500*28 = 154.064 B; leida por "
+                          "Drops::Roll (offsets y ramas releidos en "
+                          "sonda06_binario.txt); 1038 filas con contenido, "
+                          "1037 con item, 857 items distintos, 70 sets de "
+                          "disco; 2.0.1a #1107 identica en 5437/5500 filas"))
+    elif base.name == "2.0.1a":
+        # Anlogos 2.0.1a de las tablas de disco (solo geometria + nota; la
+        # semantica de campos esta en la spec, aun sin campos declarados).
+        add(_records(486, 12, 201, confidence="inference",
+                     source="docs/SPEC-DISCOS.md §1",
+                     note="2.0.1a: 64 + 201*12 = 2476 B en payload de 2480 "
+                          "(4 B de cola); 55 filas no nulas (53 discos + 50, "
+                          "51); 3 u16 = fila de #19 + cola 6 B; coincide con "
+                          "la lista B de #537 en 196/201 (faltan 70-74)"))
+        add(_records(64, 12, 512, confidence="inference",
+                     source="docs/SPEC-DISCOS.md §2",
+                     note="2.0.1a: 64 + 512*12 = 6208 B; analogo de #69: 278 "
+                          "celdas con item = los 53 discos de #983; 233 "
+                          "vacias + fila 0; grupos 1..17 y 10 (sin escalar)"))
+        add(_records(1107, 28, 5500, confidence="inference",
+                     source="docs/SPEC-DISCOS.md §3",
+                     note="2.0.1a: 64 + 5500*28 = 154064 B; analogo de #1227: "
+                          "5437/5500 filas identicas, 63 distintas, 977 con "
+                          "item, 65 sets de disco = 53 discos"))
 
     campos_pieza = (
         FieldSpec(0, "u16", "basePieceId",
