@@ -16,7 +16,7 @@ Fecha: 23-dic-2026. Worker. Dump 3.0.0 (`LD_C0_R.BIN`/`LI_C0_R.IDX`) en solo lec
 |---|---|---|---|---|
 | `hex:06000000` | 479 | 23.436.588 | 436 paquetes de 6 secciones + 9 tablas de texto con 6 punteros y pool vacío (1.080 B) + 34 sueltas (95.896 B) | sí (paquete/poolrel) |
 | `hex:e8030000` | 138 | 2.961.224 | 138 paquetes de 1.000 secciones dispersas (`#12670`–`#12854`) | sí (paquete) |
-| g1s/los 3 g1m + `#6208` `#6210` `#7490` | 12 | 4.079.608 | paquetes de 1–97 secciones (6 g1s + 3 g1m ya contados en §6.3) | sí (paquete) |
+| 6 g1s + 3 g1m + `#6208` `#6210` `#7490` | 12 | 4.079.608 | paquetes de 1–97 secciones (6 g1s + 3 g1m ya contados en §6.3) | sí (paquete) |
 | `hex:80800100` | 12 | 4.915.224 | rejilla de 16.384 celdas de 25 B tras 2 B (`80 80`): 174 celdas distintas, 87,2 % ceros, 12 md5 distintos | no |
 | `hex:00000000` | 1.132 | 3.044.326 | 564 de 4 B a cero; 437 de 4.200 B = 300 × 14 B (410 md5 distintos; `#6734` 183 B no nulos, u16 0x0192/0xfff1/…); 131 de 16–125.450 B | no |
 | `3SPK1000` | 1 | 2.050.432 | `#6211`: magic + `u32` = tamaño (coincide) + (20, 10, 0, 1, 116, 24, …); 61,8 % ceros | no |
