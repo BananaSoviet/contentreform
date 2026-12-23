@@ -47,4 +47,18 @@
    hex:09000000   n=1        65028 B N=[9]
    hex:01000000   n=4        55304 B N=[1]
    hex:02000000   n=1        16100 B N=[2]
-total bucket otro: 5254 | con lector nuevo: 879 / 31573492 B | 1.58s
+== rejilla25: 12 entradas / 4915224 B / 1 familias | rehace identico 12/12
+   hex:80800100   n=12     4915224 B
+== registro8: 839 entradas / 1704848 B / 1 familias | rehace identico 839/839
+   hex:21000000   n=839    1704848 B
+total bucket otro: 5254 | 73887870 B
+con lector nuevo: 1730 / 38193564 B | ya contadas: 9 / 3840696 B | nuevas: 1721 / 34352868 B
+sin lector: 3524 / 35694306 B
+  clase 0x0001xxxx             n=313    16694918 B
+  otros (familias <= 272 KB)   n=1636   11698296 B
+  u32 0 (hex:00000000)         n=1132    3044326 B
+  3SPK1000                     n=1       2050432 B
+  u32 0x33 (hex:33000000)      n=438     1394466 B
+  arrays float32               n=2        715776 B
+  u32 0x21 (hex:21000000)      n=2         96092 B
+total 2.47s

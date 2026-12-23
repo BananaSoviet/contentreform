@@ -5,10 +5,16 @@
  "poolrel_bytes": 1193048,
  "paquete_n": 586,
  "paquete_bytes": 30380444,
+ "rejilla25_n": 12,
+ "rejilla25_bytes": 4915224,
+ "registro8_n": 839,
+ "registro8_bytes": 1704848,
  "ya_n": 9,
  "ya_bytes": 3840696,
- "nuevos_n": 870,
- "nuevos_bytes": 27732796,
- "sin_n": 4375,
- "sin_bytes": 42314378
+ "nuevos_n": 1721,
+ "nuevos_bytes": 34352868,
+ "con_lector_n": 1730,
+ "con_lector_bytes": 38193564,
+ "sin_n": 3524,
+ "sin_bytes": 35694306
 }
