@@ -49,8 +49,12 @@ con ocupación exacta 80 (8.222 bloques) o 100 (7.455). Los 1.408 `b` parecen ha
   descartes, §reproducción).
 - Nota de árbol: los 114 cambios sin commitear de otras tarjetas no se tocaron; el commit lleva solo
   las rutas de esta tarjeta, sobre `master`, sin push.
-- Tests: `uv run --offline --with pytest python run-tests.py -q` (suite completa) y
-  `tests/test_pares.py` (8 tests: 7 pass + 1 skip sin `PKP_ROMFS`; con `PKP_ROMFS` a un dump, 8/8).
+- Tests: `tests/test_pares.py` = **8/8** con `PKP_ROMFS` apuntando al contenedor 3.0.0 y **8/8** con el
+  de 2.0.1a (7 pass + 1 skip sin dump). Suite completa:
+  `uv run --offline --with pytest --with numpy --with pillow --with imagecodecs python run-tests.py -q`
+  → **1.184 passed, 131 skipped, 3 failed**; los 3 fallos son de ficheros de otras tarjetas en el árbol
+  (`tests/test_mixtapes_*.py`: rutas absolutas y `restos`), ninguno de `pares.py`/`test_pares.py`.
+  Salida en `informes/t_20810de1/suite.txt`.
 
 ## Siguiente hueco
 1. Semántica de `a`/`b`: hace falta un consumidor en el binario que lea estas 17 entradas o una traza
