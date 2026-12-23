@@ -1,0 +1,100 @@
+dump base 3.0.0  idx_md5 4b20a3165d10e7eb672d527754a5e328  bin_md5 13b92e73cb22de116762d9a838a7e4a3
+entradas 12897  vacias 2390  no vacias 10507  raw_total 602619398
+registry 3.0.0: 5166 specs
+
+== cajones (denominador: 10507 entradas no vacias, 602619398 B raw) ==
+  a) lector + round-trip verificado (forma)       8031    593309634 B   98.46%
+  b) campo con nombre verified                       1       336064 B    0.06%
+  c) solo lectura (sin reconstruccion)               9       856384 B    0.14%
+  d) sin lector                                     12      2103436 B    0.35%
+  e) records64 (spec geometria, sin campos)       2454      6013880 B    1.00%
+  SUMA                                           10507    602619398 B  100.00%
+  cuadra: bytes=True (602619398 == 602619398)  entradas=True (10507 == 10507)
+
+== escritura de forma (a+b): 8032 entradas / 593645698 B = 98.5109% ==
+== edicion de campo con conocimiento (b): 1 entradas / 336064 B = 0.0558% ==
+   (a sola: 8031 / 593309634 B = 98.4551%)
+
+== detalle de los cajones ==
+  [a] g1t                                   70    314713120 B  52.22%  roundtrip 70/70
+  [a] pares                                 17    161186392 B  26.75%  roundtrip 17/17
+  [a] text_textpool                       2693     42567072 B   7.06%  roundtrip 2693/2693
+  [a] indice6                              800     28410202 B   4.71%  roundtrip 800/800
+  [a] paquete                              577     26539748 B   4.40%  roundtrip 577/577
+  [a] rejilla25                             12      4915224 B   0.82%  roundtrip 12/12
+  [a] g1s                                    6      3831492 B   0.64%  roundtrip 6/6
+  [a] text_text                              9      3058616 B   0.51%  roundtrip 9/9
+  [a] registro14                           437      1835400 B   0.30%  roundtrip 437/437
+  [a] registro8                            839      1704848 B   0.28%  roundtrip 839/839
+  [a] tabla33                              437      1392024 B   0.23%  roundtrip 437/437
+  [a] poolrel                              293      1193048 B   0.20%  roundtrip 293/293
+  [a] matrizf32                              2       715776 B   0.12%  roundtrip 2/2
+  [a] tabla_offsets                       1002       338900 B   0.06%  roundtrip 1002/1002
+  [a] registro296                            1       296360 B   0.05%  roundtrip 1/1
+  [a] dvs1000                                1       181636 B   0.03%  roundtrip 1/1
+  [a] pool9ptr                               1       144240 B   0.02%  roundtrip 1/1
+  [a] matriz264                              2       135824 B   0.02%  roundtrip 2/2
+  [a] pool8ptr                               1        65728 B   0.01%  roundtrip 1/1
+  [a] tabla_ids                             10        37740 B   0.01%  roundtrip 10/10
+  [a] ficha9                               808        18560 B   0.00%  roundtrip 808/808
+  [a] ficha56                               10        18480 B   0.00%  roundtrip 10/10
+  [a] g1m                                    3         9204 B   0.00%  roundtrip 3/3
+  [b] spec:1097                              1       336064 B   0.06%  roundtrip 0/0
+  [c] records_sin_serializador               8       855296 B   0.14%  roundtrip 0/0
+  [c] spec_no_cuadra                         1         1088 B   0.00%  roundtrip 0/0
+  [d] sin_lector                            12      2103436 B   0.35%  roundtrip 0/0
+  [e] records64                           2454      6013880 B   1.00%  roundtrip 0/0
+
+== round-trip por lector (sobre entradas que han caido en el) ==
+  g1t               70/70 identicos
+  g1s                6/6 identicos
+  g1m                3/3 identicos
+  pares             17/17 identicos
+  poolrel          293/293 identicos
+  paquete          577/577 identicos
+  rejilla25         12/12 identicos
+  registro8        839/839 identicos
+  indice6          800/800 identicos
+  tabla33          437/437 identicos
+  registro14       437/437 identicos
+  ficha9           808/808 identicos
+  dvs1000            1/1 identicos
+  tabla_offsets   1002/1002 identicos
+  registro296        1/1 identicos
+  pool9ptr           1/1 identicos
+  pool8ptr           1/1 identicos
+  matriz264          2/2 identicos
+  matrizf32          2/2 identicos
+  ficha56           10/10 identicos
+  tabla_ids         10/10 identicos
+  text_textpool   2693/2693 identicos
+  text_text          9/9 identicos
+  fallos de round-trip: []
+
+== lo que queda fuera ==
+  fuera de escritura de forma (a+b):
+    sin lector                                  12      2103436 B  0.3490%
+    records64 (spec geometria, sin campos)    2454      6013880 B  0.9980%
+    solo lectura (c)                             9       856384 B  0.1421%
+      c/records_sin_serializador             8       855296 B
+      c/spec_no_cuadra                       1         1088 B
+  fuera de campo con conocimiento (b): todo lo demas = 602283334 B (99.9442%)
+
+== campos con nombre en el registry 3.0.0 ==
+  specs con campos: [23, 44, 45, 69, 1097, 1227]  (campos 32)
+  verified: [(1097, 'nameIndex', 'verified')]
+  inference: 31 campos
+  spec #46 error: #46: count del header 255 != 256 declarado
+
+== contraste con el censo de lectura 3.0.0 (§6.10) ==
+  lectores externos al registry (a, sin text_*): 5329 / 547683946 B
+  + textpool del censo (censo300.TEXTPOOL): 2684 / 40795192 B
+  = con lector 8013 / 588479138 B   [censo §6.10: 8013 / 588479138]  coincide=True
+  sin lector 12 / 2103436 B   [censo: 12 / 2103436]  coincide=True
+  records64 2454 / 6013880 B   [censo: 2454 / 6013880]  coincide=True
+  foto t_4f9ec572 = 371384744 B (61.63 %) = g1t + registry ok 52830928 + g1s + g1m;
+    en v2 la forma (a+b) = 593645698 B (98.5109 %): +222260954 B, porque la foto no contaba
+    pares (161186392) ni los 17 lectores nuevos, y si contaba records64 y 8 records
+    que ahora van a e y c.
+
+elapsed 13.4 s

@@ -1,0 +1,265 @@
+{
+ "base": "3.0.0",
+ "idx_md5": "4b20a3165d10e7eb672d527754a5e328",
+ "bin_md5": "13b92e73cb22de116762d9a838a7e4a3",
+ "entradas": 12897,
+ "no_vacias": 10507,
+ "raw_total": 602619398,
+ "cajones": {
+  "a": {
+   "n": 8031,
+   "bytes": 593309634,
+   "pct": 98.4551
+  },
+  "b": {
+   "n": 1,
+   "bytes": 336064,
+   "pct": 0.0558
+  },
+  "c": {
+   "n": 9,
+   "bytes": 856384,
+   "pct": 0.1421
+  },
+  "d": {
+   "n": 12,
+   "bytes": 2103436,
+   "pct": 0.349
+  },
+  "e": {
+   "n": 2454,
+   "bytes": 6013880,
+   "pct": 0.998
+  }
+ },
+ "detalle": {
+  "e/records64": {
+   "n": 2454,
+   "bytes": 6013880
+  },
+  "a/poolrel": {
+   "n": 293,
+   "bytes": 1193048
+  },
+  "c/records_sin_serializador": {
+   "n": 8,
+   "bytes": 855296
+  },
+  "c/spec_no_cuadra": {
+   "n": 1,
+   "bytes": 1088
+  },
+  "a/tabla33": {
+   "n": 437,
+   "bytes": 1392024
+  },
+  "b/spec:1097": {
+   "n": 1,
+   "bytes": 336064
+  },
+  "a/registro296": {
+   "n": 1,
+   "bytes": 296360
+  },
+  "a/pool8ptr": {
+   "n": 1,
+   "bytes": 65728
+  },
+  "a/matriz264": {
+   "n": 2,
+   "bytes": 135824
+  },
+  "a/pool9ptr": {
+   "n": 1,
+   "bytes": 144240
+  },
+  "a/text_textpool": {
+   "n": 2693,
+   "bytes": 42567072
+  },
+  "a/text_text": {
+   "n": 9,
+   "bytes": 3058616
+  },
+  "a/g1t": {
+   "n": 70,
+   "bytes": 314713120
+  },
+  "a/g1m": {
+   "n": 3,
+   "bytes": 9204
+  },
+  "a/g1s": {
+   "n": 6,
+   "bytes": 3831492
+  },
+  "a/paquete": {
+   "n": 577,
+   "bytes": 26539748
+  },
+  "d/sin_lector": {
+   "n": 12,
+   "bytes": 2103436
+  },
+  "a/dvs1000": {
+   "n": 1,
+   "bytes": 181636
+  },
+  "a/matrizf32": {
+   "n": 2,
+   "bytes": 715776
+  },
+  "a/registro14": {
+   "n": 437,
+   "bytes": 1835400
+  },
+  "a/ficha56": {
+   "n": 10,
+   "bytes": 18480
+  },
+  "a/tabla_offsets": {
+   "n": 1002,
+   "bytes": 338900
+  },
+  "a/indice6": {
+   "n": 800,
+   "bytes": 28410202
+  },
+  "a/ficha9": {
+   "n": 808,
+   "bytes": 18560
+  },
+  "a/registro8": {
+   "n": 839,
+   "bytes": 1704848
+  },
+  "a/tabla_ids": {
+   "n": 10,
+   "bytes": 37740
+  },
+  "a/rejilla25": {
+   "n": 12,
+   "bytes": 4915224
+  },
+  "a/pares": {
+   "n": 17,
+   "bytes": 161186392
+  }
+ },
+ "roundtrip": {
+  "poolrel": {
+   "n": 293,
+   "ok": 293
+  },
+  "tabla33": {
+   "n": 437,
+   "ok": 437
+  },
+  "registro296": {
+   "n": 1,
+   "ok": 1
+  },
+  "pool8ptr": {
+   "n": 1,
+   "ok": 1
+  },
+  "matriz264": {
+   "n": 2,
+   "ok": 2
+  },
+  "pool9ptr": {
+   "n": 1,
+   "ok": 1
+  },
+  "text_textpool": {
+   "n": 2693,
+   "ok": 2693
+  },
+  "text_text": {
+   "n": 9,
+   "ok": 9
+  },
+  "g1t": {
+   "n": 70,
+   "ok": 70
+  },
+  "g1m": {
+   "n": 3,
+   "ok": 3
+  },
+  "g1s": {
+   "n": 6,
+   "ok": 6
+  },
+  "paquete": {
+   "n": 577,
+   "ok": 577
+  },
+  "dvs1000": {
+   "n": 1,
+   "ok": 1
+  },
+  "matrizf32": {
+   "n": 2,
+   "ok": 2
+  },
+  "registro14": {
+   "n": 437,
+   "ok": 437
+  },
+  "ficha56": {
+   "n": 10,
+   "ok": 10
+  },
+  "tabla_offsets": {
+   "n": 1002,
+   "ok": 1002
+  },
+  "indice6": {
+   "n": 800,
+   "ok": 800
+  },
+  "ficha9": {
+   "n": 808,
+   "ok": 808
+  },
+  "registro8": {
+   "n": 839,
+   "ok": 839
+  },
+  "tabla_ids": {
+   "n": 10,
+   "ok": 10
+  },
+  "rejilla25": {
+   "n": 12,
+   "ok": 12
+  },
+  "pares": {
+   "n": 17,
+   "ok": 17
+  }
+ },
+ "forma_a_mas_b": {
+  "n": 8032,
+  "bytes": 593645698,
+  "pct": 98.5109
+ },
+ "campo_b": {
+  "n": 1,
+  "bytes": 336064,
+  "pct": 0.0558
+ },
+ "cuadra_bytes": true,
+ "cuadra_entradas": true,
+ "campos_verified": [
+  [
+   1097,
+   "nameIndex",
+   "verified"
+  ]
+ ],
+ "campos_inference": 31,
+ "spec_46_error": "#46: count del header 255 != 256 declarado",
+ "fallos_roundtrip": []
+}
