@@ -1,0 +1,299 @@
+inicio	fin	count	ne_es	bytes_es	razon_ne	raw_bloque	familia	idioma	estado	referente	via	pct_scene	pct_macro	mean_len	maxlen
+2070	2078	1000	426	68626	0.426	745280	dialogo	si	sin_referente			1.0	1.0	158.8	564
+2079	2087	1000	429	70679	0.429	740456	dialogo	si	sin_referente			1.0	1.0	161.3	519
+2088	2096	1000	428	71865	0.428	763064	dialogo	si	sin_referente			1.0	1.0	164.8	497
+2097	2105	1000	425	71832	0.425	757872	dialogo	si	sin_referente			1.0	1.0	165.3	560
+2106	2114	1000	424	68493	0.424	758632	dialogo	si	sin_referente			1.0	1.0	159.3	589
+2115	2123	1000	431	79628	0.431	856216	dialogo	si	sin_referente			1.0	1.0	181.4	618
+2124	2132	1000	423	71641	0.423	737272	dialogo	si	sin_referente			1.0	1.0	166.0	506
+2133	2141	1000	429	71104	0.429	757848	dialogo	si	sin_referente			1.0	1.0	163.8	492
+2142	2150	1000	437	76274	0.437	780536	dialogo	si	sin_referente			1.0	1.0	170.6	516
+2151	2159	1000	428	80343	0.428	823576	dialogo	si	sin_referente			1.0	1.0	185.2	592
+2160	2168	1000	430	87199	0.43	825872	dialogo	si	sin_referente			1.0	1.0	199.1	627
+2169	2177	1000	428	85728	0.428	851832	dialogo	si	sin_referente			1.0	1.0	197.8	575
+2178	2186	1000	431	83560	0.431	839144	dialogo	si	sin_referente			1.0	1.0	190.9	661
+2187	2195	1000	425	75539	0.425	774400	dialogo	si	sin_referente			1.0	1.0	174.8	543
+2196	2204	1000	424	81713	0.424	844480	dialogo	si	sin_referente			1.0	1.0	189.4	597
+2205	2213	1000	432	81091	0.432	820072	dialogo	si	sin_referente			1.0	1.0	184.1	556
+2214	2222	1000	416	77147	0.416	758640	dialogo	si	sin_referente			1.0	1.0	182.6	547
+2223	2231	1000	105	17864	0.105	237448	dialogo	si	sin_referente			1.0	1.0	167.4	428
+2232	2240	1000	149	27665	0.149	323320	dialogo	si	sin_referente			1.0	1.0	183.1	454
+2241	2249	1000	150	27068	0.15	315480	dialogo	si	sin_referente			1.0	1.0	177.1	499
+2268	2276	1024	398	3012	0.389	108696	etiqueta_corta	si	candidato_mapa	#1715	mapa filas J=0.99	0.0	0.0	7.6	12
+2277	2285	1024	398	2394	0.389	113472	etiqueta_corta	si	candidato_mapa	#1715	mapa filas J=0.99	0.0	0.0	6.0	9
+2286	2294	1024	398	1521	0.389	102128	etiqueta_corta	si	candidato_mapa	#1715	mapa filas J=0.99	0.0	0.0	3.8	7
+2295	2303	1024	398	2016	0.389	107344	etiqueta_corta	si	candidato_mapa	#1715	mapa filas J=0.99	0.0	0.0	5.1	9
+2304	2312	16	2	11	0.125	2064	etiqueta_corta	si	sin_referente			0.0	0.0	5.0	7
+2313	2321	16	2	15	0.125	2024	etiqueta_corta	si	sin_referente			0.0	0.0	7.5	9
+2322	2330	16	2	18	0.125	2040	etiqueta_corta	si	sin_referente			0.0	0.0	9.0	9
+2331	2339	64	51	918	0.797	12704	etiqueta_corta	si	sin_referente			0.0	0.0	17.9	29
+2340	2348	64	35	561	0.547	10296	etiqueta_corta	si	candidato_mapa	#18	mapa filas J=1.00	0.0	0.0	15.9	23
+2349	2357	51	25	481	0.49	8824	etiqueta_corta	si	candidato_mapa	#20	mapa filas J=1.00	0.0	0.16	18.5	24
+2358	2366	8	7	86	0.875	2016	etiqueta_corta	no	sin_referente			0.0	0.0	4.6	16
+2385	2393	128	63	5965	0.492	68024	texto_con_marcas	si	candidato_mapa	#55	mapa filas J=0.94	0.0	1.0	93.0	119
+2394	2402	51	1	32	0.02	5016	texto_largo	si	sin_referente			0.0	0.0	31.0	32
+2403	2411	51	4	231	0.078	6664	texto_con_marcas	si	sin_referente			0.0	0.75	56.8	84
+2412	2420	1201	614	45039	0.511	522768	texto_con_marcas	si	verificado	#70 fila (1201; 614 con texto)	fila	0.0	0.86	72.6	173
+2421	2429	1201	686	20424	0.571	287408	etiqueta_corta	si	verificado	#70 fila (1201; 686 con titulo)	fila	0.0	0.51	29.5	46
+2430	2438	51	32	626	0.627	9776	etiqueta_corta	si	candidato_mapa	#80	mapa filas J=1.00	0.0	0.0	19.3	28
+2439	2447	1024	431	3439	0.421	119680	etiqueta_corta	si	candidato_mapa	#519	mapa filas J=0.98	0.0	0.0	8.0	21
+2448	2456	4000	1960	36103	0.49	643240	etiqueta_corta	si	sin_referente			0.0	0.05	17.5	78
+2457	2465	32	3	27	0.094	3408	etiqueta_corta	si	sin_referente			0.0	0.0	8.3	15
+2466	2474	11	9	123	0.818	2512	etiqueta_corta	si	sin_referente			0.0	0.0	13.2	21
+2475	2483	256	5	1209	0.02	32256	texto_con_marcas	no	sin_referente			0.0	1.0	90.6	277
+2484	2492	51	3	71	0.059	5400	etiqueta_corta	no	sin_referente			0.0	0.0	8.3	39
+2493	2501	64	34	560	0.531	10360	etiqueta_corta	si	candidato_mapa	#541	mapa filas J=1.00	0.0	0.0	16.3	24
+2502	2510	6	5	34	0.833	1464	etiqueta_corta	si	sin_referente			0.0	0.0	6.8	7
+2511	2519	32	21	775	0.656	7856	texto_con_marcas	si	candidato_mapa	#571	mapa filas J=1.00	0.0	0.9	36.9	39
+2529	2537	701	522	46893	0.745	488000	texto_con_marcas	si	candidato_mapa	#1374	mapa filas J=0.96	0.0	0.65	88.1	441
+2538	2546	254	71	813	0.28	28288	etiqueta_corta	si	candidato_mapa	#591	mapa filas J=1.00	0.0	0.0	10.9	24
+2556	2564	248	73	9175	0.294	104720	dialogo	si	candidato_columna	#57+4 u2	valores hitd=0.94 cov=0.84	0.92	0.99	123.2	486
+2565	2573	73	62	11586	0.849	108920	dialogo	si	candidato_mapa	#1380	mapa filas J=0.91	0.98	1.0	183.4	551
+2574	2582	95	74	11904	0.779	117112	dialogo	si	candidato_columna	#57+4 u2	valores hitd=0.91 cov=0.80	0.89	0.97	157.9	467
+2583	2591	112	75	11962	0.67	121936	dialogo	si	sin_referente			0.55	0.93	156.7	605
+2592	2600	100	58	9704	0.58	89848	dialogo	si	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.66	0.88	1.0	163.9	523
+2601	2609	100	40	6164	0.4	63688	dialogo_parcial	si	sin_referente			0.45	0.75	151.2	412
+2610	2618	129	76	13559	0.589	135064	dialogo	si	sin_referente			0.89	0.99	175.5	468
+2619	2627	190	99	23563	0.521	221264	dialogo	si	sin_referente			0.81	0.98	233.5	715
+2628	2636	31	12	2741	0.387	27144	dialogo	si	sin_referente			0.75	1.0	224.5	678
+2646	2654	225	163	25415	0.724	238344	dialogo	si	sin_referente			0.86	0.96	152.7	703
+2655	2663	67	38	6798	0.567	68528	dialogo	si	sin_referente			0.92	1.0	176.9	376
+2664	2672	47	31	4634	0.66	46928	dialogo	si	candidato_columna	#572+2 u2	valores hitd=0.95 cov=0.65	0.9	1.0	146.5	302
+2673	2681	103	68	15073	0.66	140528	dialogo	si	sin_referente			0.84	1.0	218.0	687
+2682	2690	115	80	13555	0.696	130368	dialogo	si	candidato_mapa	#1393	mapa filas J=0.94	0.96	1.0	166.3	540
+2691	2699	57	19	3024	0.333	31864	dialogo	si	sin_referente			1.0	1.0	156.2	346
+2727	2735	144	72	13060	0.5	128520	dialogo_parcial	si	sin_referente			0.22	0.85	177.2	718
+2736	2744	102	60	9094	0.588	88440	dialogo	si	sin_referente			0.85	0.98	148.8	453
+2745	2753	100	74	15721	0.74	143216	dialogo	si	sin_referente			0.93	1.0	208.4	934
+2754	2762	59	39	8911	0.661	87664	dialogo	si	candidato_columna	#572+2 u2	valores hitd=0.95 cov=0.51	1.0	1.0	225.3	1017
+2763	2771	165	102	23193	0.618	222304	dialogo	si	sin_referente			0.83	0.99	224.0	713
+2772	2780	80	52	8373	0.65	82992	dialogo	si	sin_referente			0.98	1.0	158.2	472
+2781	2789	87	42	6751	0.483	70848	dialogo	si	sin_referente			0.79	1.0	158.1	297
+2799	2807	46	13	2215	0.283	23784	dialogo	si	sin_referente			1.0	1.0	167.8	280
+2826	2834	139	59	9067	0.424	93184	dialogo	si	candidato_mapa	#1409	mapa filas J=0.91	0.86	0.88	151.1	483
+2835	2843	201	82	14889	0.408	151064	dialogo	si	sin_referente			0.95	0.98	178.4	568
+2844	2852	166	60	12348	0.361	122800	dialogo	si	sin_referente			0.97	1.0	202.1	457
+2853	2861	183	53	8335	0.29	95288	dialogo	si	sin_referente			0.87	1.0	154.8	547
+2862	2870	148	61	11147	0.412	113376	dialogo	si	sin_referente			0.97	1.0	180.4	581
+2871	2879	105	43	5411	0.41	58968	dialogo	si	candidato_mapa	#1414	mapa filas J=0.91	0.95	1.0	123.7	277
+2880	2888	104	49	10072	0.471	95648	dialogo	si	candidato_mapa	#1415	mapa filas J=0.94	0.96	1.0	202.1	812
+2889	2897	253	94	12326	0.372	138384	dialogo	si	sin_referente			0.93	0.97	128.9	315
+2898	2906	222	97	12415	0.437	135296	dialogo	si	sin_referente			0.94	0.97	125.6	346
+2907	2915	106	21	3748	0.198	43032	dialogo	si	sin_referente			1.0	1.0	176.3	300
+2916	2924	116	46	10339	0.397	103896	dialogo	si	candidato_mapa	#1419	mapa filas J=0.91	0.91	0.98	221.6	660
+2925	2933	121	43	8844	0.355	89464	dialogo	si	sin_referente			0.88	1.0	201.8	513
+2934	2942	101	39	6567	0.386	65560	dialogo	si	sin_referente			0.92	0.95	164.8	539
+2943	2951	148	57	12984	0.385	125720	dialogo	si	sin_referente			0.89	0.98	223.5	669
+2952	2960	127	66	13079	0.52	126664	dialogo	si	sin_referente			0.91	0.98	194.7	491
+2961	2969	55	32	7681	0.582	72496	dialogo	si	sin_referente			0.97	1.0	235.7	840
+2970	2978	145	72	15636	0.497	148520	dialogo	si	candidato_mapa	#1425	mapa filas J=0.92	0.92	0.97	213.9	546
+2979	2987	77	28	5412	0.364	56192	dialogo	si	sin_referente			0.71	0.96	190.0	603
+2988	2996	26	15	3354	0.577	29112	dialogo	si	sin_referente			0.87	0.87	218.7	576
+3006	3014	89	48	11433	0.539	102984	dialogo	si	candidato_mapa	#1429	mapa filas J=0.90	0.98	1.0	234.3	594
+3015	3023	23	10	3915	0.435	35168	dialogo	si	sin_referente			0.9	1.0	385.0	604
+3024	3032	53	24	5476	0.453	53312	dialogo	si	sin_referente			0.83	1.0	223.9	452
+3033	3041	42	26	6922	0.619	60688	dialogo	si	sin_referente			0.92	0.96	261.8	614
+3051	3059	77	35	6263	0.455	58112	dialogo	si	candidato_mapa	#1434	mapa filas J=0.95	1.0	1.0	174.2	540
+3060	3068	80	35	8303	0.438	75880	dialogo	si	candidato_mapa	#1435	mapa filas J=0.94	0.94	0.97	232.0	475
+3069	3077	103	35	4943	0.34	56152	dialogo	si	sin_referente			0.89	0.97	138.8	317
+3078	3086	122	53	12075	0.434	115112	dialogo	si	sin_referente			0.94	1.0	224.3	623
+3087	3095	89	44	11906	0.494	112800	dialogo	si	sin_referente			0.84	0.98	266.6	842
+3096	3104	54	21	4384	0.389	45744	dialogo	si	candidato_mapa	#1439	mapa filas J=0.91	0.95	1.0	204.4	426
+3105	3113	69	42	10946	0.609	99536	dialogo	si	sin_referente			0.9	1.0	255.5	623
+3114	3122	68	30	5822	0.441	56928	dialogo	si	sin_referente			0.93	1.0	190.4	472
+3123	3131	92	39	9420	0.424	92448	dialogo	si	candidato_mapa	#1442	mapa filas J=0.91	0.95	1.0	237.9	488
+3132	3140	46	18	2810	0.391	30168	dialogo	si	sin_referente			0.89	1.0	152.8	343
+3141	3149	69	35	6688	0.507	61568	dialogo	si	sin_referente			0.86	0.94	187.4	515
+3150	3158	56	20	5235	0.357	49904	dialogo	si	sin_referente			1.0	1.0	257.9	460
+3159	3167	54	28	4237	0.519	40600	dialogo	si	candidato_mapa	#1446	mapa filas J=0.90	1.0	1.0	147.9	364
+3168	3176	109	45	10191	0.413	98864	dialogo	si	sin_referente			0.91	1.0	222.4	472
+3177	3185	73	25	5175	0.342	52064	dialogo	si	sin_referente			0.96	1.0	204.2	426
+3186	3194	70	33	7875	0.471	73872	dialogo	si	candidato_mapa	#1449	mapa filas J=0.94	0.94	1.0	234.0	534
+3195	3203	76	30	5838	0.395	58832	dialogo	si	sin_referente			0.9	1.0	191.7	433
+3204	3212	120	13	3445	0.108	41016	dialogo	si	sin_referente			1.0	1.0	261.6	486
+3213	3221	33	16	3027	0.485	32112	dialogo	si	sin_referente			0.69	0.94	186.3	500
+3222	3230	61	18	3489	0.295	37328	dialogo	si	sin_referente			0.94	1.0	190.8	384
+3231	3239	75	22	4699	0.293	49376	dialogo	si	sin_referente			0.95	1.0	210.0	405
+3240	3248	74	31	5626	0.419	56504	dialogo	si	sin_referente			0.97	0.97	177.5	349
+3249	3257	36	25	6885	0.694	61984	dialogo	si	candidato_mapa	#1456	mapa filas J=0.96	0.96	1.0	270.1	528
+3258	3266	49	16	3375	0.327	32424	dialogo	si	sin_referente			1.0	1.0	207.4	353
+3276	3284	75	43	6919	0.573	72880	dialogo	si	sin_referente			0.86	1.0	158.2	374
+3285	3293	227	79	13411	0.348	139960	dialogo	si	sin_referente			0.94	1.0	167.1	384
+3294	3302	79	45	4848	0.57	53880	dialogo	si	candidato_mapa	#1461	mapa filas J=0.96	0.96	1.0	105.0	227
+3303	3311	53	18	3055	0.34	32752	dialogo	si	sin_referente			0.94	1.0	166.8	364
+3312	3320	206	104	17349	0.505	162032	dialogo	si	candidato_mapa	#1463	mapa filas J=0.96	1.0	1.0	163.9	348
+3321	3329	144	75	12130	0.521	121848	dialogo	si	candidato_mapa	#1464	mapa filas J=0.97	0.97	1.0	159.0	301
+3330	3338	82	39	6961	0.476	66648	dialogo	si	sin_referente			1.0	1.0	176.0	378
+3339	3347	52	25	3969	0.481	42336	dialogo	si	candidato_mapa	#1466	mapa filas J=1.00	1.0	1.0	155.4	370
+3348	3356	45	20	2519	0.444	28568	dialogo	si	candidato_mapa	#1467	mapa filas J=1.00	1.0	1.0	123.3	248
+3357	3365	111	71	11106	0.64	107024	dialogo	si	candidato_mapa	#1468	mapa filas J=0.94	0.9	0.96	153.3	345
+3456	3464	391	371	205030	0.949	1848952	dialogo	si	candidato_columna	#44+2 u2	valores hitd=0.94 cov=0.80	1.0	1.0	542.8	1156
+3474	3482	39	25	3595	0.641	35360	dialogo	si	sin_referente			0.56	0.88	140.2	387
+3483	3491	95	46	5412	0.484	56072	texto_con_marcas	si	sin_referente			0.0	0.8	115.5	310
+3492	3500	262	164	37669	0.626	336144	dialogo	si	sin_referente			0.81	0.98	225.5	736
+3501	3509	399	315	68661	0.789	632720	dialogo	si	sin_referente			0.89	0.98	214.6	809
+3519	3527	42	42	23764	1.0	207208	dialogo	si	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.91	1.0	1.0	556.3	873
+3528	3536	14	14	3255	1.0	28288	dialogo	si	sin_referente			1.0	1.0	227.6	367
+3537	3545	105	34	11944	0.324	114896	dialogo	si	sin_referente			1.0	1.0	345.4	709
+3582	3590	49	14	4319	0.286	38560	dialogo	si	sin_referente			0.79	1.0	304.3	765
+3591	3599	196	4	1192	0.02	27216	texto_con_marcas	no	sin_referente			0.0	1.0	135.5	448
+3627	3635	274	217	51600	0.792	481144	dialogo	si	sin_referente			0.85	1.0	234.2	870
+3726	3734	145	78	15090	0.538	139232	dialogo	si	candidato_mapa	#1509	mapa filas J=0.91	0.95	1.0	190.1	522
+3735	3743	170	87	17165	0.512	162904	dialogo	si	sin_referente			0.91	0.97	193.7	659
+3744	3752	119	50	11694	0.42	113320	dialogo	si	candidato_mapa	#1511	mapa filas J=0.96	1.0	1.0	230.1	446
+3753	3761	27	5	831	0.185	9896	dialogo	si	sin_referente			1.0	1.0	163.2	307
+3762	3770	129	48	8121	0.372	83888	dialogo	si	candidato_mapa	#1513	mapa filas J=0.92	0.98	1.0	166.3	316
+3771	3779	22	4	684	0.182	8528	dialogo	si	sin_referente			1.0	1.0	168.0	322
+3780	3788	178	63	12006	0.354	129568	dialogo	si	sin_referente			0.98	1.0	188.3	465
+3789	3797	15	3	401	0.2	4944	dialogo	si	sin_referente			1.0	1.0	129.7	201
+3798	3806	126	51	6632	0.405	68024	dialogo	si	sin_referente			0.98	0.98	126.9	306
+3807	3815	16	4	632	0.25	7200	dialogo	si	sin_referente			1.0	1.0	155.0	213
+3816	3824	100	39	6964	0.39	72792	dialogo	si	sin_referente			0.92	1.0	176.0	304
+3825	3833	16	3	527	0.188	6144	dialogo	si	sin_referente			1.0	1.0	173.3	211
+3834	3842	129	57	11707	0.442	115560	dialogo	si	sin_referente			0.91	0.98	200.9	426
+3843	3851	23	4	724	0.174	9032	dialogo	si	sin_referente			1.0	1.0	177.5	382
+3852	3860	208	125	20474	0.601	210832	dialogo	si	sin_referente			0.82	0.95	161.1	494
+3861	3869	145	54	14310	0.372	134352	dialogo	si	sin_referente			0.85	0.98	259.9	974
+3870	3878	156	101	25879	0.647	228320	dialogo	si	sin_referente			0.83	1.0	252.1	707
+3879	3887	152	67	16092	0.441	164448	dialogo	si	sin_referente			0.97	1.0	235.9	446
+3888	3896	181	74	17961	0.409	184952	dialogo	si	sin_referente			0.92	1.0	239.0	546
+3897	3905	115	56	15836	0.487	140664	dialogo	si	candidato_mapa	#1528	mapa filas J=0.96	0.98	1.0	278.7	797
+3996	4004	280	201	31836	0.718	308816	dialogo	si	candidato_mapa	#1539	mapa filas J=0.99	1.0	1.0	154.8	455
+4005	4013	401	207	32185	0.516	329920	dialogo	si	sin_referente			0.99	0.99	152.5	470
+4014	4022	389	180	30216	0.463	301544	dialogo	si	candidato_mapa	#1541	mapa filas J=0.98	1.0	1.0	164.4	505
+4023	4031	389	169	26613	0.434	276480	dialogo	si	candidato_mapa	#1542	mapa filas J=0.98	1.0	1.0	154.5	481
+4032	4040	391	211	35501	0.54	344792	dialogo	si	candidato_mapa	#1543	mapa filas J=1.00	1.0	1.0	164.9	536
+4041	4049	392	216	32336	0.551	330752	dialogo	si	candidato_mapa	#1544	mapa filas J=0.99	1.0	1.0	146.9	570
+4050	4058	401	197	30436	0.491	312568	dialogo	si	sin_referente			1.0	1.0	151.5	580
+4059	4067	391	192	32657	0.491	327120	dialogo	si	candidato_mapa	#1546	mapa filas J=0.94	1.0	1.0	166.8	438
+4068	4076	401	193	28068	0.481	290600	dialogo	si	sin_referente			1.0	1.0	142.3	523
+4077	4085	400	205	35733	0.512	341776	dialogo	si	sin_referente			0.99	1.0	171.1	489
+4086	4094	340	168	30218	0.494	286720	dialogo	si	sin_referente			1.0	1.0	176.0	642
+4095	4103	401	191	38917	0.476	367968	dialogo	si	sin_referente			1.0	1.0	200.3	654
+4104	4112	400	232	39347	0.58	369456	dialogo	si	candidato_mapa	#1551	mapa filas J=0.98	0.97	0.99	166.9	649
+4113	4121	331	178	35339	0.538	329184	dialogo	si	candidato_mapa	#1552	mapa filas J=0.97	1.0	1.0	195.2	655
+4122	4130	150	116	31064	0.773	282440	dialogo	si	candidato_mapa	#1553	mapa filas J=1.00	1.0	1.0	263.3	699
+4131	4139	392	97	13721	0.247	155880	texto_con_marcas	no	sin_referente			0.12	0.79	64.4	435
+4176	4184	192	1	115	0.005	17208	texto_con_marcas	no	sin_referente			0.0	1.0	45.0	115
+4347	4355	30	12	270	0.4	5552	etiqueta_corta	si	sin_referente			0.0	0.67	22.5	27
+4356	4364	16	8	96	0.5	2528	etiqueta_corta	si	sin_referente			0.0	0.0	11.6	16
+4365	4373	64	54	108	0.844	7744	etiqueta_corta	si	candidato_columna	#1168+0 u2	valores hitd=0.91 cov=0.96	0.0	0.0	2.0	2
+4374	4382	30	4	88	0.133	3880	etiqueta_corta	no	sin_referente			0.0	1.0	22.0	23
+4392	4400	201	93	2218	0.463	36536	etiqueta_corta	si	sin_referente			0.0	0.06	22.6	71
+4401	4409	201	93	2304	0.463	36056	etiqueta_corta	si	sin_referente			0.0	0.05	23.2	71
+4410	4418	201	95	2448	0.473	37768	etiqueta_corta	si	sin_referente			0.0	0.05	24.3	71
+4419	4427	201	94	2549	0.468	38072	etiqueta_corta	si	sin_referente			0.0	0.09	25.4	71
+4428	4436	201	93	2563	0.463	38704	etiqueta_corta	si	sin_referente			0.0	0.08	26.6	71
+4437	4445	201	93	2538	0.463	39744	texto_largo	si	sin_referente			0.0	0.08	25.7	87
+4446	4454	201	93	2770	0.463	39416	etiqueta_corta	si	sin_referente			0.0	0.09	28.2	80
+4455	4463	201	93	2418	0.463	38960	etiqueta_corta	si	sin_referente			0.0	0.09	25.2	71
+4464	4472	201	93	2908	0.463	41080	texto_largo	si	sin_referente			0.0	0.11	29.5	89
+4473	4481	201	93	2526	0.463	40400	etiqueta_corta	si	sin_referente			0.0	0.05	26.0	71
+4482	4490	201	92	3007	0.458	41688	texto_largo	si	sin_referente			0.0	0.08	31.1	90
+4491	4499	201	93	3090	0.463	42128	texto_largo	si	sin_referente			0.0	0.08	32.2	72
+4500	4508	201	93	2512	0.463	39136	etiqueta_corta	si	sin_referente			0.0	0.05	25.4	71
+4509	4517	201	92	2769	0.458	40512	etiqueta_corta	si	sin_referente			0.0	0.08	28.5	71
+4518	4526	201	92	2994	0.458	42328	texto_largo	si	sin_referente			0.0	0.09	30.9	71
+4527	4535	201	93	2919	0.463	40888	etiqueta_corta	si	sin_referente			0.0	0.08	29.6	71
+4536	4544	201	92	2757	0.458	39776	texto_largo	si	sin_referente			0.0	0.13	28.7	85
+4545	4553	201	35	817	0.174	24592	etiqueta_corta	si	sin_referente			0.0	0.09	22.0	71
+4554	4562	201	47	1297	0.234	28328	etiqueta_corta	si	sin_referente			0.0	0.06	26.8	71
+4563	4571	201	48	1270	0.239	28744	etiqueta_corta	si	sin_referente			0.0	0.08	25.1	74
+4581	4589	51	10	877	0.196	12576	texto_con_marcas	si	sin_referente			0.0	0.9	86.9	161
+4590	4598	51	10	228	0.196	7160	etiqueta_corta	si	sin_referente			0.0	0.1	22.2	46
+4599	4607	51	9	226	0.176	7104	etiqueta_corta	si	sin_referente			0.0	0.11	24.6	55
+4608	4616	51	9	235	0.176	7200	etiqueta_corta	si	sin_referente			0.0	0.0	24.3	40
+4617	4625	51	9	263	0.176	7496	etiqueta_corta	si	sin_referente			0.0	0.0	27.7	47
+4626	4634	51	9	278	0.176	7696	etiqueta_corta	si	sin_referente			0.0	0.0	29.1	48
+4635	4643	51	9	306	0.176	7856	texto_largo	si	sin_referente			0.0	0.11	32.6	100
+4644	4652	51	9	293	0.176	7816	texto_largo	si	sin_referente			0.0	0.11	30.9	71
+4653	4661	51	9	271	0.176	7616	etiqueta_corta	si	sin_referente			0.0	0.0	28.4	50
+4662	4670	51	9	252	0.176	7696	etiqueta_corta	si	sin_referente			0.0	0.0	27.3	54
+4671	4679	51	9	361	0.176	7816	texto_largo	si	sin_referente			0.0	0.11	38.2	86
+4680	4688	51	9	372	0.176	8088	texto_largo	si	sin_referente			0.0	0.11	40.3	83
+4689	4697	51	9	433	0.176	8448	texto_con_marcas	si	sin_referente			0.0	0.33	46.4	85
+4698	4706	51	9	539	0.176	8800	texto_con_marcas	si	sin_referente			0.0	0.56	58.3	99
+4707	4715	51	9	366	0.176	8128	texto_largo	si	sin_referente			0.0	0.11	39.4	79
+4716	4724	51	9	297	0.176	8144	texto_largo	si	sin_referente			0.0	0.11	31.2	76
+4725	4733	51	9	359	0.176	8616	texto_largo	si	sin_referente			0.0	0.11	38.4	104
+4734	4742	51	9	385	0.176	8248	texto_con_marcas	si	sin_referente			0.0	0.33	41.0	80
+4743	4751	51	9	391	0.176	7624	texto_largo	si	sin_referente			0.0	0.11	42.1	79
+4752	4760	51	1	3	0.02	4784	etiqueta_corta	no	sin_referente			0.0	0.0	3.0	3
+4761	4769	51	1	3	0.02	4784	etiqueta_corta	no	sin_referente			0.0	0.0	3.0	3
+4770	4778	51	2	74	0.039	5664	texto_con_marcas	si	sin_referente			0.0	0.5	35.5	71
+4788	4796	101	69	1186	0.683	18504	etiqueta_corta	si	candidato_columna	#14+18 u2	valores hitd=0.90 cov=0.80	0.0	0.03	16.9	39
+4806	4814	501	277	26259	0.553	281320	texto_con_marcas	si	verificado	id de habitat (501; 277 con texto)	fila	0.0	0.99	93.1	137
+4815	4823	31	24	294	0.774	5752	etiqueta_corta	si	candidato_mapa	#1083	mapa filas J=1.00	0.0	0.0	12.2	28
+4824	4832	101	63	1260	0.624	20272	etiqueta_corta	si	candidato_mapa	#1086	mapa filas J=1.00	0.0	0.43	19.7	31
+4833	4841	30	2	44	0.067	3480	etiqueta_corta	no	sin_referente			0.0	1.0	22.0	22
+4842	4850	51	44	4577	0.863	46512	texto_con_marcas	si	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.86	0.0	0.93	103.2	160
+4851	4859	51	44	1693	0.863	21464	texto_con_marcas	si	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.86	0.0	0.52	37.8	53
+4860	4868	51	44	3361	0.863	32416	texto_con_marcas	si	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.86	0.0	0.86	74.5	124
+4869	4877	11	9	331	0.818	4120	texto_largo	si	sin_referente			0.0	0.0	34.8	57
+4878	4886	801	662	20644	0.826	254320	texto_con_marcas	si	sin_referente			0.0	0.32	30.6	1009
+4887	4895	21	16	148	0.762	3488	etiqueta_corta	si	candidato_mapa	#1099	mapa filas J=0.94	0.0	0.0	9.1	15
+4896	4904	101	77	1789	0.762	23704	etiqueta_corta	si	candidato_mapa	#1111	mapa filas J=0.90	0.0	0.42	23.1	34
+4923	4931	401	265	3085	0.661	61184	etiqueta_corta	si	candidato_columna	#1671+0 u2	valores hitd=0.99 cov=0.97	0.0	0.0	11.4	32
+4932	4940	11	9	91	0.818	2304	etiqueta_corta	no	sin_referente			0.0	0.0	6.7	18
+4941	4949	51	46	980	0.902	12376	etiqueta_corta	si	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.83	0.0	0.0	19.8	29
+4950	4958	21	10	111	0.476	3376	etiqueta_corta	si	sin_referente			0.0	0.0	10.4	21
+4959	4967	100	99	13412	0.99	129384	texto_con_marcas	no	candidato_columna	#1134+0 u2	valores hitd=1.00 cov=0.82	0.0	0.73	54.3	463
+4968	4976	81	43	19471	0.531	163128	texto_con_marcas	si	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.88	0.0	1.0	443.5	598
+4977	4985	64	7	2719	0.109	27440	texto_con_marcas	si	sin_referente			0.0	1.0	377.7	412
+4986	4994	128	70	29401	0.547	254664	texto_con_marcas	si	candidato_columna	#1134+2 u2	valores hitd=0.99 cov=0.97	0.0	0.97	409.5	613
+4995	5003	64	20	7237	0.312	67112	texto_con_marcas	si	candidato_columna	#572+2 u2	valores hitd=0.91 cov=0.95	0.0	1.0	355.4	535
+5004	5012	64	18	6320	0.281	60632	texto_con_marcas	si	candidato_columna	#1635+8 u2	valores hitd=1.00 cov=1.00	0.0	1.0	339.5	522
+5013	5021	64	4	1668	0.062	18432	texto_con_marcas	si	sin_referente			0.0	1.0	410.8	576
+5022	5030	64	13	1327	0.203	16328	texto_con_marcas	si	sin_referente			0.0	0.77	97.8	119
+5031	5039	81	29	12703	0.358	113424	texto_con_marcas	si	candidato_columna	#1635+8 u2	valores hitd=0.94 cov=0.59	0.0	1.0	428.2	588
+5040	5048	64	9	3746	0.141	35280	texto_con_marcas	si	sin_referente			0.0	1.0	405.6	523
+5049	5057	64	8	2861	0.125	30280	texto_con_marcas	si	sin_referente			0.0	1.0	349.8	443
+5058	5066	64	5	1717	0.078	20384	texto_con_marcas	si	sin_referente			0.0	1.0	336.0	506
+5067	5075	64	5	226	0.078	7824	texto_largo	si	sin_referente			0.0	0.0	43.2	46
+5076	5084	61	1	143	0.016	6888	texto_con_marcas	si	sin_referente			0.0	1.0	140.0	143
+5085	5093	256	18	607	0.07	25896	texto_largo	si	candidato_columna	#1189+10 u2	valores hitd=1.00 cov=1.00	0.0	0.11	33.3	50
+5094	5102	30	12	269	0.4	5664	etiqueta_corta	no	sin_referente			0.0	1.0	22.4	23
+5103	5111	22	4	381	0.182	5592	texto_con_marcas	si	sin_referente			0.0	0.75	93.8	148
+5112	5120	64	51	3384	0.797	35384	texto_con_marcas	si	candidato_mapa	#1620	mapa filas J=1.00	0.0	0.88	65.5	108
+5121	5129	21	13	367	0.619	5680	etiqueta_corta	si	sin_referente			0.0	0.38	28.1	39
+5130	5138	11	7	133	0.636	2752	etiqueta_corta	si	sin_referente			0.0	0.0	18.9	28
+5139	5147	11	6	152	0.545	2904	etiqueta_corta	si	sin_referente			0.0	0.0	23.7	40
+5148	5156	64	38	421	0.594	9304	etiqueta_corta	si	candidato_mapa	#1169	mapa filas J=1.00	0.0	0.0	10.8	23
+5157	5165	11	6	76	0.545	2104	etiqueta_corta	si	sin_referente			0.0	0.0	12.3	18
+5166	5174	1000	397	47949	0.397	534232	texto_con_marcas	si	candidato_mapa	#1180	mapa filas J=1.00	0.0	0.99	119.2	200
+5175	5183	1000	22	195	0.022	83800	etiqueta_corta	si	sin_referente			0.0	0.0	8.7	15
+5184	5192	1000	397	1985	0.397	97456	etiqueta_corta	no	candidato_mapa	#1180	mapa filas J=1.00	0.0	0.0	5.0	5
+5193	5201	1000	397	6691	0.397	142864	etiqueta_corta	si	candidato_mapa	#1180	mapa filas J=1.00	0.0	0.0	15.6	26
+5202	5210	1000	397	2713	0.397	105280	etiqueta_corta	no	candidato_mapa	#1180	mapa filas J=1.00	0.0	0.0	6.8	8
+5211	5219	1024	402	3022	0.393	116064	etiqueta_corta	si	verificado	#1654 fila=id de especie (402 con nombre)	fila	0.0	0.0	7.5	11
+5220	5228	61	11	74	0.18	6392	etiqueta_corta	si	verificado	#1187 fila=id de movimiento (61; fila 6)	fila	0.0	0.0	6.6	12
+5229	5237	61	8	1174	0.131	15832	texto_con_marcas	si	verificado	#1187 fila=id de movimiento (61)	fila	0.0	1.0	144.2	163
+5238	5246	32	18	111	0.562	4152	etiqueta_corta	si	candidato_mapa	#1189	mapa filas J=1.00	0.0	0.0	6.0	10
+5247	5255	11	2	122	0.182	2488	texto_con_marcas	si	sin_referente			0.0	0.5	59.0	96
+5265	5273	32	7	154	0.219	4392	etiqueta_corta	si	sin_referente			0.0	0.0	20.6	24
+5274	5282	6	5	39	0.833	1544	etiqueta_corta	si	sin_referente			0.0	0.0	7.6	11
+5283	5291	13	11	126	0.846	2776	etiqueta_corta	si	sin_referente			0.0	0.0	10.6	18
+5292	5300	13	6	100	0.462	2552	etiqueta_corta	si	sin_referente			0.0	0.0	14.7	20
+5301	5309	13	6	90	0.462	2536	etiqueta_corta	si	sin_referente			0.0	0.0	14.7	17
+5310	5318	16	10	272	0.625	3672	etiqueta_corta	si	sin_referente			0.0	0.0	25.2	30
+5319	5327	64	29	87	0.453	6672	etiqueta_corta	si	candidato_columna	#1633+0 u2	valores hitd=0.93 cov=0.93	0.0	0.0	2.0	3
+5328	5336	51	38	768	0.745	10984	etiqueta_corta	si	candidato_mapa	#1300	mapa filas J=1.00	0.0	0.0	19.8	29
+5337	5345	101	57	1286	0.564	21824	etiqueta_corta	si	sin_referente			0.0	0.0	22.1	39
+5346	5354	1500	398	8795	0.265	203664	etiqueta_corta	si	candidato_columna	#538+28 u2	valores hitd=0.93 cov=0.89	0.0	0.06	20.8	75
+5355	5363	64	34	313	0.531	8448	etiqueta_corta	si	verificado	id de especialidad (64; 21 = pintar)	fila	0.0	0.0	9.2	16
+5364	5372	32	9	123	0.281	4512	etiqueta_corta	si	sin_referente			0.0	0.0	13.3	15
+5373	5381	128	20	224	0.156	12904	etiqueta_corta	si	candidato_mapa	#1342	mapa filas J=1.00	0.0	0.0	11.1	24
+5382	5390	101	52	5588	0.515	58144	texto_con_marcas	si	candidato_columna	#1633+0 u2	valores hitd=1.00 cov=0.56	0.0	0.96	106.5	177
+5391	5399	101	52	2079	0.515	28928	texto_con_marcas	si	candidato_columna	#1633+0 u2	valores hitd=1.00 cov=0.56	0.0	0.71	39.7	76
+5400	5408	101	52	4643	0.515	50184	texto_con_marcas	si	candidato_columna	#1633+0 u2	valores hitd=1.00 cov=0.56	0.0	0.9	87.2	175
+5409	5417	354	290	13569	0.819	153536	texto_largo	si	verificado	mensajes de pintura/ Camuflaje (354)	contenido	0.0	0.14	46.0	124
+5418	5426	31	21	305	0.677	5808	etiqueta_corta	si	candidato_mapa	#1626	mapa filas J=1.00	0.0	0.0	13.4	28
+5427	5435	5	4	41	0.8	1296	etiqueta_corta	si	sin_referente			0.0	0.0	10.0	11
+5436	5444	1701	320	67675	0.188	763736	texto_con_marcas	si	sin_referente			0.0	0.99	208.1	472
+5445	5453	16	9	129	0.562	3048	etiqueta_corta	si	sin_referente			0.0	0.0	13.9	29
+5454	5462	501	220	27187	0.439	278096	texto_con_marcas	si	verificado	cuerpo de la ayuda (501; 220 con texto)	contenido	0.0	1.0	122.0	234
+5463	5471	501	245	6168	0.489	93664	etiqueta_corta	si	verificado	titulos de la ayuda (501; 245 con texto)	contenido	0.0	0.38	24.9	62
+5472	5480	251	165	19761	0.657	194096	texto_con_marcas	si	candidato_columna	#1353+88 u2	valores hitd=0.92 cov=0.72	0.0	0.99	119.0	217
+5481	5489	251	165	6742	0.657	85984	texto_con_marcas	si	candidato_columna	#1353+88 u2	valores hitd=0.92 cov=0.72	0.0	0.64	40.6	72
+5490	5498	251	165	14403	0.657	149584	texto_con_marcas	si	candidato_columna	#1353+88 u2	valores hitd=0.92 cov=0.72	0.0	0.82	85.2	171
+5499	5507	51	46	891	0.902	12120	etiqueta_corta	si	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.83	0.0	0.0	18.9	27

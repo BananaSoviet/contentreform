@@ -1,0 +1,60 @@
+tablas textpool censo: 2684 -> 40795192 B
+298 bloques: 2682 tablas, 40785904 B (99.98%)
+283 con idioma: 2547 tablas, 40188912 B (98.51%)
+15 sin idioma: 135 tablas, 596992 B
+sueltos: 2 tablas, 9288 B
+
+== estado (283 con idioma) ==
+verificado         bloques= 10 tablas=  90 raw=  1763528 (4.32% textpool)
+candidato_mapa     bloques= 59 tablas= 531 raw=  7146096 (17.52% textpool)
+candidato_columna  bloques= 29 tablas= 261 raw=  4176864 (10.24% textpool)
+sin_referente      bloques=185 tablas=1665 raw= 27102424 (66.44% textpool)
+
+== familia de firma (283 con idioma) ==
+dialogo            bloques=142 tablas=1278 raw= 31565336 (77.38%)
+etiqueta_corta     bloques= 79 tablas= 711 raw=  3078720 (7.55%)
+texto_con_marcas   bloques= 41 tablas= 369 raw=  4845424 (11.88%)
+texto_largo        bloques= 19 tablas= 171 raw=   507224 (1.24%)
+dialogo_parcial    bloques=  2 tablas=  18 raw=   192208 (0.47%)
+
+== verificados ==
+  2412-2420 N=1201 ne=614 texto_con_marcas | #70 fila (1201; 614 con texto) | fila | 522768
+  2421-2429 N=1201 ne=686 etiqueta_corta | #70 fila (1201; 686 con titulo) | fila | 287408
+  4806-4814 N=501 ne=277 texto_con_marcas | id de habitat (501; 277 con texto) | fila | 281320
+  5211-5219 N=1024 ne=402 etiqueta_corta | #1654 fila=id de especie (402 con nombre) | fila | 116064
+  5220-5228 N=61 ne=11 etiqueta_corta | #1187 fila=id de movimiento (61; fila 6) | fila | 6392
+  5229-5237 N=61 ne=8 texto_con_marcas | #1187 fila=id de movimiento (61) | fila | 15832
+  5355-5363 N=64 ne=34 etiqueta_corta | id de especialidad (64; 21 = pintar) | fila | 8448
+  5409-5417 N=354 ne=290 texto_largo | mensajes de pintura/ Camuflaje (354) | contenido | 153536
+  5454-5462 N=501 ne=220 texto_con_marcas | cuerpo de la ayuda (501; 220 con texto) | contenido | 278096
+  5463-5471 N=501 ne=245 etiqueta_corta | titulos de la ayuda (501; 245 con texto) | contenido | 93664
+
+== candidatos mapa con mas de un socio ==
+bloques con >1 socio: 29
+
+== candidatos (mapa) fuera de dialogos: ==
+  2268-2276 N=1024 ne=398 etiqueta_corta -> #1715 (mapa filas J=0.99)
+  2277-2285 N=1024 ne=398 etiqueta_corta -> #1715 (mapa filas J=0.99)
+  2286-2294 N=1024 ne=398 etiqueta_corta -> #1715 (mapa filas J=0.99)
+  2295-2303 N=1024 ne=398 etiqueta_corta -> #1715 (mapa filas J=0.99)
+  2340-2348 N=64 ne=35 etiqueta_corta -> #18 (mapa filas J=1.00)
+  2349-2357 N=51 ne=25 etiqueta_corta -> #20 (mapa filas J=1.00)
+  2385-2393 N=128 ne=63 texto_con_marcas -> #55 (mapa filas J=0.94)
+  2430-2438 N=51 ne=32 etiqueta_corta -> #80 (mapa filas J=1.00)
+  2439-2447 N=1024 ne=431 etiqueta_corta -> #519 (mapa filas J=0.98)
+  2493-2501 N=64 ne=34 etiqueta_corta -> #541 (mapa filas J=1.00)
+  2511-2519 N=32 ne=21 texto_con_marcas -> #571 (mapa filas J=1.00)
+  2529-2537 N=701 ne=522 texto_con_marcas -> #1374 (mapa filas J=0.96)
+  2538-2546 N=254 ne=71 etiqueta_corta -> #591 (mapa filas J=1.00)
+  4815-4823 N=31 ne=24 etiqueta_corta -> #1083 (mapa filas J=1.00)
+  4824-4832 N=101 ne=63 etiqueta_corta -> #1086 (mapa filas J=1.00)
+  4887-4895 N=21 ne=16 etiqueta_corta -> #1099 (mapa filas J=0.94)
+  4896-4904 N=101 ne=77 etiqueta_corta -> #1111 (mapa filas J=0.90)
+  5112-5120 N=64 ne=51 texto_con_marcas -> #1620 (mapa filas J=1.00)
+  5148-5156 N=64 ne=38 etiqueta_corta -> #1169 (mapa filas J=1.00)
+  5166-5174 N=1000 ne=397 texto_con_marcas -> #1180 (mapa filas J=1.00)
+  5193-5201 N=1000 ne=397 etiqueta_corta -> #1180 (mapa filas J=1.00)
+  5238-5246 N=32 ne=18 etiqueta_corta -> #1189 (mapa filas J=1.00)
+  5328-5336 N=51 ne=38 etiqueta_corta -> #1300 (mapa filas J=1.00)
+  5373-5381 N=128 ne=20 etiqueta_corta -> #1342 (mapa filas J=1.00)
+  5418-5426 N=31 ne=21 etiqueta_corta -> #1626 (mapa filas J=1.00)

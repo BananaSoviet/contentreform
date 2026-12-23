@@ -625,6 +625,50 @@ Salida literal del resumen de `probe_misc.py`:
 {'count': 6836, 'bytes': 602161266, 'total_raw': 602619398}
 ```
 
+### 4.6 Bloques de 9 tablas: firma de contenido y referente
+
+**Medición:** 23-dic-2026, tarjeta `t_6f7eefdb`; sondas y salidas en `informes/t_6f7eefdb/` y tabla por bloque en `informes/t_6f7eefdb/censo-bloques-3.0.0.tsv` (solo ids, cifras y nombre de familia; ningún texto del juego). Ficha de lo demostrado: `registry.BLOQUES_TEXTPOOL`. Solo lectura.
+
+**Conjunto.** Los 2.684 `textpool` de `TEXTPOOL` forman 298 bloques alineados de 9 (2.682 tablas, 40.785.904 B raw) más 2 sueltos (`#1625`, `#1722`; 9.288 B). De los 298, 283 tienen idioma declarado (`BLOQUES_IDIOMA`: 2.547 tablas, 40.188.912 B = **98,51 %** de los 40.795.192 B de las 2.684) y 15 no (135 tablas, 596.992 B). Fuera de `TEXTPOOL` están las 9 descripciones `#4905`–`#4913` (1.771.880 B) y los 9 nombres `#4914`–`#4922` (3.058.616 B, `kind="text"`): ambas se indexan con `#1097.+34 nameIndex` (§4.4, `docs/SPEC-ITEM-ROW.md`; de los 2.554 `nameIndex` distintos de `#1097`, 1.733 caen en fila con texto de `#4910`) y no entran en los 298 bloques.
+
+**Firma de contenido** (tabla ES de cada bloque; `[P: s10_firma.py]`): `dialogo` = ≥50 % de las cadenas no vacías con marca de escena (`<$voicel`, `<$motion`, `<$emotion`, `<$facial`, `<$comeff`…); `texto_con_marcas` = sin escena y ≥30 % con macros/marcas; `etiqueta_corta` = sin escena, media ≤30 B y máxima ≤80 B; `texto_largo` = sin escena ni macros, media >30 B; `dialogo_parcial` = escena 20–50 %.
+
+| familia de firma | bloques | tablas | B raw | % textpool |
+|---|---:|---:|---:|---:|
+| `dialogo` | 142 | 1.278 | 31.565.336 | 77,38 |
+| `texto_con_marcas` | 41 | 369 | 4.845.424 | 11,88 |
+| `etiqueta_corta` | 79 | 711 | 3.078.720 | 7,55 |
+| `texto_largo` | 19 | 171 | 507.224 | 1,24 |
+| `dialogo_parcial` | 2 | 18 | 192.208 | 0,47 |
+
+**Referente** (283 bloques con idioma; `[P: s11_referentes.py, s13_mapas.py, s15_maestro.py]`):
+
+| estado | bloques | tablas | B raw | % textpool | criterio |
+|---|---:|---:|---:|---:|---|
+| verificado | 10 | 90 | 1.763.528 | 4,32 | ficha `registry.BLOQUES_TEXTPOOL` (tabla de abajo) |
+| candidato_mapa | 59 | 531 | 7.146.096 | 17,52 | tabla con el mismo `count` y una columna cuyo mapa de filas no nulas coincide con el texto no vacío (Jaccard ≥0,90; ≥15 filas con texto; `ne/count` ≤0,85) |
+| candidato_columna | 29 | 261 | 4.176.864 | 10,24 | columna con ≥10 valores distintos en `[0,count)`, ≥90 % en filas con texto y ≥50 % de las filas con texto cubiertas |
+| sin_referente | 185 | 1.665 | 27.102.424 | 66,44 | nada por encima de los umbrales en las 2.464 tablas estructuradas |
+
+Verificados (contenido y referente demostrados; cada fila cita su fuente):
+
+| bloque | qué es | referente | evidencia |
+|---|---|---|---|
+| `2412`–`2420` | descripciones de peticiones (1.201; ES `#2417`, 614 con texto) | `#70` fila | 614 = raíces de `#70` (609/614 coinciden, J=0,984); `t_43d3305e` |
+| `2421`–`2429` | títulos de peticiones (1.201; ES `#2426`, 686) | `#70` fila | 686 = filas con id propio (681/686, J=0,986); fila 963 = la del título que cita la ficha del vault; `t_43d3305e` |
+| `4806`–`4814` | descripciones de hábitat (501; ES `#4811`, 277) | [NP] | `t_43d3305e` §1.4; los nombres van en `#4797`–`#4805` (6 slots, fuera de textpool) |
+| `5211`–`5219` | nombres de especie (1.024; ES `#5216`, 402) | `#1654` fila = id de especie | fila 466; `t_43d3305e` §1.3 |
+| `5220`–`5228` | nombres de movimiento (61; ES `#5225`, 11) | `#1187` fila = id de movimiento | fila 6; `t_e9df3c44` |
+| `5229`–`5237` | descripciones de movimiento (61; ES `#5234`, 8) | `#1187` fila | `t_e9df3c44` |
+| `5355`–`5363` | nombres de especialidad (64; ES `#5360`, 34) | id de especialidad (fila 21 = pintar) | `t_e9df3c44` |
+| `5409`–`5417` | mensajes de pintura y Camuflaje (354; ES `#5414`, 290) | [NP] | `t_e9df3c44` §1 |
+| `5454`–`5462` | cuerpo de la ayuda (501; ES `#5459`, 220) | [NP] | `t_43d3305e` §1.4 |
+| `5463`–`5471` | títulos de la ayuda (501; ES `#5468`, 245) | [NP] | `t_43d3305e` §1.4 |
+
+Los dos estados `candidato_*` **no son uso demostrado**: no hay campo ni traza del binario que los lea; se anotan para la siguiente medición. De los 59 de mapa, 34 son bloques de diálogo emparejados con una tabla de 16 B/fila y `version=0` (`#1374`, `#1380`, `#1381`, `#1393`, …, `#1553`: su byte `+0` no nulo coincide con las filas con texto, J 0,90–1,00) y 2 bloques de 1.000 filas (`#5166`, `#5193`; los otros dos de esa serie, `#5184` y `#5202`, están entre los 15 sin idioma) con `#1180`. Entre los de columna destacan `#5346` (1.500 filas) ← `#538+28` (398 valores distintos) y `#5472`/`#5481`/`#5490` (251) ← `#1353+88`. El barrido usó las 2.464 tablas `records` del registry 3.0.0: 1.738 pares (bloque, columna) con J≥0,85 en 117 bloques antes de filtrar; 64 bloques tenían algún candidato por valor (689 pares) y quedan los 59 + 29 de la tabla al exigir ≥15 filas con texto.
+
+**Lo que queda**: 185 bloques (1.665 tablas, 27.102.424 B, 66,44 %) sin referente detectado y 88 bloques (792 tablas, 11.322.960 B, 27,76 %) con solo candidato, más los 15 bloques sin idioma (135 tablas, 596.992 B). Cerrar: probar en juego un candidato por familia, o encontrar el lector en el binario; no hay tabla de catálogo de bloques en el contenedor.
+
 ## 5. Qué queda sin identificar en 3.0.0
 
 - **Contenedor**: 12.869 entradas sin spec en `registry` (10.479 no vacías), 596.596.454 B raw = 99,00 % de los bytes raw; 2.390 vacías. **Clasificadas en §6** (19-dic-2026; lector de las tablas de pares añadido el 23-dic-2026): 2.780 entradas / 520.535.400 B (**87,25 %**) tienen lector de contenido en el kit y geometría medida — 70 `GT1G` = 314.713.120 B (`g1t.py`, 1.245 texturas), 2.684 tablas textpool = 40.795.192 B (`textpool.py`), 6 paquetes de shaders g1s = 3.831.492 B (`g1s.py`, 132 shaders), 3 modelos g1m anidados = 9.204 B (`tools/modelos/g1m.py`) y 17 tablas de pares = 161.186.392 B (`tables/pares.py`; estructura leída, semántica **[NP]**) — y 2.454 entradas / 6.013.880 B (1,01 %) son tablas de geometría consistente sin spec (`records64`). **Sin lector quedan 5.245 entradas / 70.047.174 B (11,74 %)**, todas del bucket `otro` de §6.6 (mayor: `hex:06000000`, 479 entradas / 23.436.588 B) [P: probe_esquemas.py/probe_crosstab.py, 2026-12-19; verificar_pares.py, 2026-12-23]. Cerrar: (a) la semántica de las 17 tablas de pares (estructura y lector medidos: `pares.py`, §6.5) y de las familias sin lector de §6.6; (b) declarar en `registry` lo que ya tiene lector (los 70 `GT1G`, los 2.684 textpool y, como geometría sin campos, las 17 de pares); (c) el uso en runtime de las texturas del contenedor (¿capa UI?) no está demostrado: **[NP]** [P: §6, 2026-12-19].

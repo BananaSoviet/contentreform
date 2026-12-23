@@ -1,0 +1,401 @@
+bloques con candidato estricto: 64
+blk 2268 N=1024 ne=398 
+   #1050 +6 u2 dist=395 hitd=1.00 cov=0.99
+   #1180 +0 u2 dist=300 hitd=0.92 cov=0.70
+   #1314 +0 u2 dist=278 hitd=0.96 cov=0.67
+   #1314 +2 u2 dist=278 hitd=0.96 cov=0.67
+   #1314 +4 u2 dist=278 hitd=0.96 cov=0.67
+   #1314 +6 u2 dist=278 hitd=0.96 cov=0.67
+blk 2277 N=1024 ne=398 
+   #1050 +6 u2 dist=395 hitd=1.00 cov=0.99
+   #1180 +0 u2 dist=300 hitd=0.92 cov=0.70
+   #1314 +0 u2 dist=278 hitd=0.96 cov=0.67
+   #1314 +2 u2 dist=278 hitd=0.96 cov=0.67
+   #1314 +4 u2 dist=278 hitd=0.96 cov=0.67
+   #1314 +6 u2 dist=278 hitd=0.96 cov=0.67
+blk 2286 N=1024 ne=398 
+   #1050 +6 u2 dist=395 hitd=1.00 cov=0.99
+   #1180 +0 u2 dist=300 hitd=0.92 cov=0.70
+   #1314 +0 u2 dist=278 hitd=0.96 cov=0.67
+   #1314 +2 u2 dist=278 hitd=0.96 cov=0.67
+   #1314 +4 u2 dist=278 hitd=0.96 cov=0.67
+   #1314 +6 u2 dist=278 hitd=0.96 cov=0.67
+blk 2295 N=1024 ne=398 
+   #1050 +6 u2 dist=395 hitd=1.00 cov=0.99
+   #1180 +0 u2 dist=300 hitd=0.92 cov=0.70
+   #1314 +0 u2 dist=278 hitd=0.96 cov=0.67
+   #1314 +2 u2 dist=278 hitd=0.96 cov=0.67
+   #1314 +4 u2 dist=278 hitd=0.96 cov=0.67
+   #1314 +6 u2 dist=278 hitd=0.96 cov=0.67
+blk 2349 N=51 ne=25 
+   #572 +2 u2 dist=21 hitd=0.95 cov=0.80
+   #1189 +10 u2 dist=18 hitd=1.00 cov=0.72
+   #1635 +8 u2 dist=18 hitd=1.00 cov=0.72
+   #44 +28 u2 dist=17 hitd=1.00 cov=0.68
+   #34 +0 u2 dist=15 hitd=1.00 cov=0.60
+   #34 +0 u4 dist=15 hitd=1.00 cov=0.60
+blk 2430 N=51 ne=32 
+   #572 +2 u2 dist=21 hitd=1.00 cov=0.66
+   #1189 +10 u2 dist=18 hitd=1.00 cov=0.56
+   #1635 +8 u2 dist=18 hitd=1.00 cov=0.56
+   #44 +28 u2 dist=17 hitd=1.00 cov=0.53
+blk 2439 N=1024 ne=431 
+   #1307 +0 u2 dist=399 hitd=0.99 cov=0.92
+   #1079 +4 u2 dist=382 hitd=1.00 cov=0.89
+   #1079 +4 u4 dist=382 hitd=1.00 cov=0.89
+   #1479 +0 u2 dist=341 hitd=1.00 cov=0.79
+   #44 +2 u2 dist=315 hitd=0.95 cov=0.69
+   #1180 +0 u2 dist=300 hitd=0.95 cov=0.66
+blk 2493 N=64 ne=34 
+   #1082 +4 u2 dist=33 hitd=0.97 cov=0.94
+   #1082 +4 u4 dist=33 hitd=0.97 cov=0.94
+   #1633 +0 u2 dist=29 hitd=0.97 cov=0.82
+   #1633 +0 u4 dist=29 hitd=0.97 cov=0.82
+   #550 +4 u2 dist=26 hitd=0.96 cov=0.73
+   #572 +2 u2 dist=21 hitd=1.00 cov=0.62
+blk 2511 N=32 ne=21 
+   #572 +2 u2 dist=21 hitd=1.00 cov=1.00
+   #1189 +10 u2 dist=18 hitd=1.00 cov=0.86
+   #1635 +8 u2 dist=18 hitd=1.00 cov=0.86
+   #44 +28 u2 dist=17 hitd=1.00 cov=0.81
+   #34 +0 u2 dist=15 hitd=1.00 cov=0.71
+   #34 +0 u4 dist=15 hitd=1.00 cov=0.71
+blk 2529 N=701 ne=522 
+   #577 +6 u2 dist=479 hitd=0.92 cov=0.84
+   #1635 +20 u2 dist=420 hitd=0.91 cov=0.73
+   #519 +6 u2 dist=406 hitd=0.91 cov=0.71
+   #519 +6 u4 dist=406 hitd=0.91 cov=0.71
+   #1316 +0 u2 dist=404 hitd=0.91 cov=0.70
+   #1316 +2 u2 dist=404 hitd=0.91 cov=0.70
+blk 2538 N=254 ne=71 
+   #1134 +22 u2 dist=46 hitd=0.91 cov=0.59
+blk 2556 N=248 ne=73 
+   #57 +4 u2 dist=65 hitd=0.94 cov=0.84
+   #57 +4 u4 dist=65 hitd=0.94 cov=0.84
+   #14 +18 u2 dist=61 hitd=0.90 cov=0.75
+   #70 +0 u2 dist=46 hitd=0.94 cov=0.59
+blk 2565 N=73 ne=62 
+   #14 +18 u2 dist=61 hitd=0.93 cov=0.92
+   #1168 +0 u2 dist=57 hitd=0.93 cov=0.85
+   #70 +0 u2 dist=46 hitd=0.91 cov=0.68
+blk 2574 N=95 ne=74 
+   #57 +4 u2 dist=65 hitd=0.91 cov=0.80
+   #57 +4 u4 dist=65 hitd=0.91 cov=0.80
+   #14 +18 u2 dist=61 hitd=0.92 cov=0.76
+   #1168 +0 u2 dist=57 hitd=0.91 cov=0.70
+   #70 +0 u2 dist=46 hitd=0.96 cov=0.59
+blk 2592 N=100 ne=58 
+   #1124 +52 u2 dist=38 hitd=1.00 cov=0.66
+   #1124 +52 u4 dist=38 hitd=1.00 cov=0.66
+   #1125 +18 u2 dist=38 hitd=1.00 cov=0.66
+   #1300 +14 u2 dist=38 hitd=1.00 cov=0.66
+   #1082 +4 u2 dist=33 hitd=1.00 cov=0.57
+   #1082 +4 u4 dist=33 hitd=1.00 cov=0.57
+blk 2664 N=47 ne=31 
+   #572 +2 u2 dist=21 hitd=0.95 cov=0.65
+   #1189 +10 u2 dist=18 hitd=0.94 cov=0.55
+   #1635 +8 u2 dist=18 hitd=0.94 cov=0.55
+   #44 +28 u2 dist=17 hitd=0.94 cov=0.52
+blk 2682 N=115 ne=80 
+   #57 +4 u2 dist=65 hitd=0.92 cov=0.75
+   #57 +4 u4 dist=65 hitd=0.92 cov=0.75
+   #14 +18 u2 dist=61 hitd=0.98 cov=0.75
+   #1168 +0 u2 dist=57 hitd=0.98 cov=0.70
+   #70 +0 u2 dist=46 hitd=1.00 cov=0.57
+blk 2754 N=59 ne=39 
+   #572 +2 u2 dist=21 hitd=0.95 cov=0.51
+blk 3456 N=391 ne=371 
+   #44 +2 u2 dist=315 hitd=0.94 cov=0.80
+   #1180 +0 u2 dist=300 hitd=0.95 cov=0.77
+   #1097 +20 u2 dist=282 hitd=0.95 cov=0.72
+   #1314 +0 u2 dist=278 hitd=0.95 cov=0.71
+   #1314 +2 u2 dist=278 hitd=0.95 cov=0.71
+   #1314 +4 u2 dist=278 hitd=0.95 cov=0.71
+blk 3519 N=42 ne=42 
+   #1124 +52 u2 dist=38 hitd=1.00 cov=0.91
+   #1124 +52 u4 dist=38 hitd=1.00 cov=0.91
+   #1125 +18 u2 dist=38 hitd=1.00 cov=0.91
+   #1300 +14 u2 dist=38 hitd=1.00 cov=0.91
+   #1082 +4 u2 dist=33 hitd=1.00 cov=0.79
+   #1082 +4 u4 dist=33 hitd=1.00 cov=0.79
+blk 3528 N=14 ne=14 
+   #1134 +20 u2 dist=13 hitd=1.00 cov=0.93
+   #72 +6 u2 dist=12 hitd=1.00 cov=0.86
+   #1306 +4 u2 dist=11 hitd=1.00 cov=0.79
+   #1306 +4 u4 dist=11 hitd=1.00 cov=0.79
+   #1400 +6 u2 dist=11 hitd=1.00 cov=0.79
+   #1653 +2 u2 dist=11 hitd=1.00 cov=0.79
+blk 3582 N=49 ne=14 
+   #1134 +20 u2 dist=13 hitd=1.00 cov=0.93
+   #1058 +10 u2 dist=13 hitd=0.92 cov=0.86
+   #72 +6 u2 dist=12 hitd=1.00 cov=0.86
+   #1655 +4 u2 dist=12 hitd=0.92 cov=0.79
+   #1655 +4 u4 dist=12 hitd=0.92 cov=0.79
+   #1306 +4 u2 dist=11 hitd=1.00 cov=0.79
+blk 4347 N=30 ne=12 
+   #1134 +20 u2 dist=13 hitd=0.92 cov=1.00
+   #72 +6 u2 dist=12 hitd=0.92 cov=0.92
+   #1306 +4 u2 dist=11 hitd=0.91 cov=0.83
+   #1306 +4 u4 dist=11 hitd=0.91 cov=0.83
+   #1400 +6 u2 dist=11 hitd=0.91 cov=0.83
+   #1653 +2 u2 dist=11 hitd=0.91 cov=0.83
+blk 4365 N=64 ne=54 
+   #1168 +0 u2 dist=57 hitd=0.91 cov=0.96
+   #1124 +52 u2 dist=38 hitd=0.92 cov=0.65
+   #1124 +52 u4 dist=38 hitd=0.92 cov=0.65
+   #1125 +18 u2 dist=38 hitd=0.92 cov=0.65
+   #1300 +14 u2 dist=38 hitd=0.92 cov=0.65
+   #1082 +4 u2 dist=33 hitd=0.91 cov=0.56
+blk 4788 N=101 ne=69 
+   #14 +18 u2 dist=61 hitd=0.90 cov=0.80
+   #1124 +52 u2 dist=38 hitd=0.95 cov=0.52
+   #1124 +52 u4 dist=38 hitd=0.95 cov=0.52
+   #1125 +18 u2 dist=38 hitd=0.95 cov=0.52
+   #1300 +14 u2 dist=38 hitd=0.95 cov=0.52
+blk 4806 N=501 ne=277 
+   #1078 +4 u2 dist=279 hitd=0.99 cov=1.00
+   #1079 +10 u2 dist=277 hitd=1.00 cov=1.00
+blk 4815 N=31 ne=24 
+   #572 +2 u2 dist=21 hitd=1.00 cov=0.88
+   #1189 +10 u2 dist=18 hitd=1.00 cov=0.75
+   #1635 +8 u2 dist=18 hitd=1.00 cov=0.75
+   #44 +28 u2 dist=17 hitd=1.00 cov=0.71
+   #34 +0 u2 dist=15 hitd=1.00 cov=0.62
+   #34 +0 u4 dist=15 hitd=1.00 cov=0.62
+blk 4824 N=101 ne=63 
+   #1124 +52 u2 dist=38 hitd=0.95 cov=0.57
+   #1124 +52 u4 dist=38 hitd=0.95 cov=0.57
+   #1125 +18 u2 dist=38 hitd=0.95 cov=0.57
+   #1300 +14 u2 dist=38 hitd=0.95 cov=0.57
+   #1082 +4 u2 dist=33 hitd=1.00 cov=0.52
+   #1082 +4 u4 dist=33 hitd=1.00 cov=0.52
+blk 4842 N=51 ne=44 
+   #1124 +52 u2 dist=38 hitd=1.00 cov=0.86
+   #1124 +52 u4 dist=38 hitd=1.00 cov=0.86
+   #1125 +18 u2 dist=38 hitd=1.00 cov=0.86
+   #1300 +14 u2 dist=38 hitd=1.00 cov=0.86
+   #1082 +4 u2 dist=33 hitd=1.00 cov=0.75
+   #1082 +4 u4 dist=33 hitd=1.00 cov=0.75
+blk 4851 N=51 ne=44 
+   #1124 +52 u2 dist=38 hitd=1.00 cov=0.86
+   #1124 +52 u4 dist=38 hitd=1.00 cov=0.86
+   #1125 +18 u2 dist=38 hitd=1.00 cov=0.86
+   #1300 +14 u2 dist=38 hitd=1.00 cov=0.86
+   #1082 +4 u2 dist=33 hitd=1.00 cov=0.75
+   #1082 +4 u4 dist=33 hitd=1.00 cov=0.75
+blk 4860 N=51 ne=44 
+   #1124 +52 u2 dist=38 hitd=1.00 cov=0.86
+   #1124 +52 u4 dist=38 hitd=1.00 cov=0.86
+   #1125 +18 u2 dist=38 hitd=1.00 cov=0.86
+   #1300 +14 u2 dist=38 hitd=1.00 cov=0.86
+   #1082 +4 u2 dist=33 hitd=1.00 cov=0.75
+   #1082 +4 u4 dist=33 hitd=1.00 cov=0.75
+blk 4896 N=101 ne=77 
+   #57 +4 u2 dist=65 hitd=0.95 cov=0.81
+   #57 +4 u4 dist=65 hitd=0.95 cov=0.81
+   #14 +18 u2 dist=61 hitd=0.93 cov=0.74
+   #1168 +0 u2 dist=57 hitd=0.95 cov=0.70
+   #70 +0 u2 dist=46 hitd=0.91 cov=0.55
+blk 4923 N=401 ne=265 
+   #1671 +0 u2 dist=260 hitd=0.99 cov=0.97
+   #1314 +0 u2 dist=278 hitd=0.91 cov=0.95
+   #1314 +2 u2 dist=278 hitd=0.91 cov=0.95
+   #1314 +4 u2 dist=278 hitd=0.91 cov=0.95
+   #1314 +6 u2 dist=278 hitd=0.91 cov=0.95
+   #1314 +8 u2 dist=278 hitd=0.91 cov=0.95
+blk 4941 N=51 ne=46 
+   #1124 +52 u2 dist=38 hitd=1.00 cov=0.83
+   #1124 +52 u4 dist=38 hitd=1.00 cov=0.83
+   #1125 +18 u2 dist=38 hitd=1.00 cov=0.83
+   #1300 +14 u2 dist=38 hitd=1.00 cov=0.83
+   #1082 +4 u2 dist=33 hitd=1.00 cov=0.72
+   #1082 +4 u4 dist=33 hitd=1.00 cov=0.72
+blk 4959 N=100 ne=99 REJ
+   #1134 +0 u2 dist=81 hitd=1.00 cov=0.82
+   #1134 +2 u2 dist=69 hitd=1.00 cov=0.70
+   #57 +4 u2 dist=65 hitd=1.00 cov=0.66
+   #57 +4 u4 dist=65 hitd=1.00 cov=0.66
+   #14 +18 u2 dist=61 hitd=1.00 cov=0.62
+   #1168 +0 u2 dist=57 hitd=1.00 cov=0.58
+blk 4968 N=81 ne=43 
+   #1124 +52 u2 dist=38 hitd=1.00 cov=0.88
+   #1124 +52 u4 dist=38 hitd=1.00 cov=0.88
+   #1125 +18 u2 dist=38 hitd=1.00 cov=0.88
+   #1300 +14 u2 dist=38 hitd=1.00 cov=0.88
+   #1082 +4 u2 dist=33 hitd=1.00 cov=0.77
+   #1082 +4 u4 dist=33 hitd=1.00 cov=0.77
+blk 4986 N=128 ne=70 
+   #1134 +2 u2 dist=69 hitd=0.99 cov=0.97
+   #14 +18 u2 dist=61 hitd=0.92 cov=0.80
+   #1168 +0 u2 dist=57 hitd=0.96 cov=0.79
+   #1124 +52 u2 dist=38 hitd=1.00 cov=0.54
+   #1124 +52 u4 dist=38 hitd=1.00 cov=0.54
+   #1125 +18 u2 dist=38 hitd=1.00 cov=0.54
+blk 4995 N=64 ne=20 
+   #572 +2 u2 dist=21 hitd=0.91 cov=0.95
+   #1189 +10 u2 dist=18 hitd=0.94 cov=0.85
+   #1635 +8 u2 dist=18 hitd=0.94 cov=0.85
+   #44 +28 u2 dist=17 hitd=0.94 cov=0.80
+   #34 +0 u2 dist=15 hitd=0.93 cov=0.70
+   #34 +0 u4 dist=15 hitd=0.93 cov=0.70
+blk 5004 N=64 ne=18 
+   #1635 +8 u2 dist=18 hitd=1.00 cov=1.00
+   #1189 +10 u2 dist=18 hitd=0.94 cov=0.94
+   #44 +28 u2 dist=17 hitd=0.94 cov=0.89
+   #34 +0 u2 dist=15 hitd=1.00 cov=0.83
+   #34 +0 u4 dist=15 hitd=1.00 cov=0.83
+   #1493 +6 u2 dist=15 hitd=1.00 cov=0.83
+blk 5022 N=64 ne=13 
+   #1134 +20 u2 dist=13 hitd=1.00 cov=1.00
+   #1058 +10 u2 dist=13 hitd=0.92 cov=0.92
+   #72 +6 u2 dist=12 hitd=1.00 cov=0.92
+   #1655 +4 u2 dist=12 hitd=0.92 cov=0.85
+   #1655 +4 u4 dist=12 hitd=0.92 cov=0.85
+   #1306 +4 u2 dist=11 hitd=1.00 cov=0.85
+blk 5031 N=81 ne=29 
+   #1635 +8 u2 dist=18 hitd=0.94 cov=0.59
+blk 5085 N=256 ne=18 
+   #1189 +10 u2 dist=18 hitd=1.00 cov=1.00
+   #1635 +8 u2 dist=18 hitd=0.94 cov=0.94
+   #44 +28 u2 dist=17 hitd=0.94 cov=0.89
+   #34 +0 u2 dist=15 hitd=0.93 cov=0.78
+   #34 +0 u4 dist=15 hitd=0.93 cov=0.78
+   #1493 +6 u2 dist=15 hitd=0.93 cov=0.78
+blk 5094 N=30 ne=12 REJ
+   #1058 +10 u2 dist=13 hitd=0.92 cov=1.00
+   #1134 +20 u2 dist=13 hitd=0.92 cov=1.00
+   #72 +6 u2 dist=12 hitd=1.00 cov=1.00
+   #1655 +4 u2 dist=12 hitd=0.92 cov=0.92
+   #1655 +4 u4 dist=12 hitd=0.92 cov=0.92
+   #1306 +4 u2 dist=11 hitd=1.00 cov=0.92
+blk 5121 N=21 ne=13 
+   #66 +6 u2 dist=13 hitd=0.92 cov=0.92
+   #1134 +20 u2 dist=13 hitd=0.92 cov=0.92
+   #72 +6 u2 dist=12 hitd=0.92 cov=0.85
+   #592 +4 u2 dist=12 hitd=0.92 cov=0.85
+   #592 +4 u4 dist=12 hitd=0.92 cov=0.85
+   #1655 +4 u2 dist=12 hitd=0.92 cov=0.85
+blk 5148 N=64 ne=38 
+   #1124 +52 u2 dist=38 hitd=1.00 cov=1.00
+   #1124 +52 u4 dist=38 hitd=1.00 cov=1.00
+   #1125 +18 u2 dist=38 hitd=1.00 cov=1.00
+   #1300 +14 u2 dist=38 hitd=1.00 cov=1.00
+   #1082 +4 u2 dist=33 hitd=1.00 cov=0.87
+   #1082 +4 u4 dist=33 hitd=1.00 cov=0.87
+blk 5166 N=1000 ne=397 
+   #1186 +40 u2 dist=397 hitd=1.00 cov=1.00
+   #1635 +20 u2 dist=420 hitd=0.90 cov=0.95
+   #519 +6 u2 dist=406 hitd=0.91 cov=0.93
+   #519 +6 u4 dist=406 hitd=0.91 cov=0.93
+   #1316 +0 u2 dist=404 hitd=0.91 cov=0.92
+   #1316 +2 u2 dist=404 hitd=0.91 cov=0.92
+blk 5184 N=1000 ne=397 REJ
+   #1186 +40 u2 dist=397 hitd=1.00 cov=1.00
+   #1635 +20 u2 dist=420 hitd=0.90 cov=0.95
+   #519 +6 u2 dist=406 hitd=0.91 cov=0.93
+   #519 +6 u4 dist=406 hitd=0.91 cov=0.93
+   #1316 +0 u2 dist=404 hitd=0.91 cov=0.92
+   #1316 +2 u2 dist=404 hitd=0.91 cov=0.92
+blk 5193 N=1000 ne=397 
+   #1186 +40 u2 dist=397 hitd=1.00 cov=1.00
+   #1635 +20 u2 dist=420 hitd=0.90 cov=0.95
+   #519 +6 u2 dist=406 hitd=0.91 cov=0.93
+   #519 +6 u4 dist=406 hitd=0.91 cov=0.93
+   #1316 +0 u2 dist=404 hitd=0.91 cov=0.92
+   #1316 +2 u2 dist=404 hitd=0.91 cov=0.92
+blk 5202 N=1000 ne=397 REJ
+   #1186 +40 u2 dist=397 hitd=1.00 cov=1.00
+   #1635 +20 u2 dist=420 hitd=0.90 cov=0.95
+   #519 +6 u2 dist=406 hitd=0.91 cov=0.93
+   #519 +6 u4 dist=406 hitd=0.91 cov=0.93
+   #1316 +0 u2 dist=404 hitd=0.91 cov=0.92
+   #1316 +2 u2 dist=404 hitd=0.91 cov=0.92
+blk 5211 N=1024 ne=402 
+   #519 +18 u2 dist=442 hitd=0.91 cov=1.00
+   #1050 +6 u2 dist=395 hitd=1.00 cov=0.98
+   #1180 +0 u2 dist=300 hitd=0.92 cov=0.69
+   #1314 +0 u2 dist=278 hitd=0.95 cov=0.66
+   #1314 +2 u2 dist=278 hitd=0.95 cov=0.66
+   #1314 +4 u2 dist=278 hitd=0.95 cov=0.66
+blk 5238 N=32 ne=18 
+   #1635 +8 u2 dist=18 hitd=1.00 cov=1.00
+   #1189 +10 u2 dist=18 hitd=0.94 cov=0.94
+   #44 +28 u2 dist=17 hitd=0.94 cov=0.89
+   #34 +0 u2 dist=15 hitd=1.00 cov=0.83
+   #34 +0 u4 dist=15 hitd=1.00 cov=0.83
+   #1493 +6 u2 dist=15 hitd=1.00 cov=0.83
+blk 5283 N=13 ne=11 
+   #72 +6 u2 dist=12 hitd=0.92 cov=1.00
+   #1306 +4 u2 dist=11 hitd=0.91 cov=0.91
+   #1306 +4 u4 dist=11 hitd=0.91 cov=0.91
+   #1400 +6 u2 dist=11 hitd=0.91 cov=0.91
+   #1653 +2 u2 dist=11 hitd=0.91 cov=0.91
+blk 5319 N=64 ne=29 
+   #1633 +0 u2 dist=29 hitd=0.93 cov=0.93
+   #1633 +0 u4 dist=29 hitd=0.93 cov=0.93
+   #550 +4 u2 dist=26 hitd=0.92 cov=0.83
+   #572 +2 u2 dist=21 hitd=0.95 cov=0.69
+   #1189 +10 u2 dist=18 hitd=0.94 cov=0.59
+   #1635 +8 u2 dist=18 hitd=0.94 cov=0.59
+blk 5328 N=51 ne=38 
+   #1124 +52 u2 dist=38 hitd=1.00 cov=1.00
+   #1124 +52 u4 dist=38 hitd=1.00 cov=1.00
+   #1125 +18 u2 dist=38 hitd=1.00 cov=1.00
+   #1300 +14 u2 dist=38 hitd=1.00 cov=1.00
+   #1082 +4 u2 dist=33 hitd=1.00 cov=0.87
+   #1082 +4 u4 dist=33 hitd=1.00 cov=0.87
+blk 5346 N=1500 ne=398 
+   #538 +28 u2 dist=381 hitd=0.93 cov=0.89
+blk 5373 N=128 ne=20 
+   #572 +2 u2 dist=21 hitd=0.95 cov=1.00
+   #1189 +10 u2 dist=18 hitd=1.00 cov=0.90
+   #1635 +8 u2 dist=18 hitd=1.00 cov=0.90
+   #44 +28 u2 dist=17 hitd=1.00 cov=0.85
+   #34 +0 u2 dist=15 hitd=1.00 cov=0.75
+   #34 +0 u4 dist=15 hitd=1.00 cov=0.75
+blk 5382 N=101 ne=52 
+   #1633 +0 u2 dist=29 hitd=1.00 cov=0.56
+   #1633 +0 u4 dist=29 hitd=1.00 cov=0.56
+   #550 +4 u2 dist=26 hitd=1.00 cov=0.50
+blk 5391 N=101 ne=52 
+   #1633 +0 u2 dist=29 hitd=1.00 cov=0.56
+   #1633 +0 u4 dist=29 hitd=1.00 cov=0.56
+   #550 +4 u2 dist=26 hitd=1.00 cov=0.50
+blk 5400 N=101 ne=52 
+   #1633 +0 u2 dist=29 hitd=1.00 cov=0.56
+   #1633 +0 u4 dist=29 hitd=1.00 cov=0.56
+   #550 +4 u2 dist=26 hitd=1.00 cov=0.50
+blk 5418 N=31 ne=21 
+   #572 +2 u2 dist=21 hitd=0.95 cov=0.95
+   #1189 +10 u2 dist=18 hitd=1.00 cov=0.86
+   #1635 +8 u2 dist=18 hitd=1.00 cov=0.86
+   #44 +28 u2 dist=17 hitd=1.00 cov=0.81
+   #34 +0 u2 dist=15 hitd=1.00 cov=0.71
+   #34 +0 u4 dist=15 hitd=1.00 cov=0.71
+blk 5472 N=251 ne=165 
+   #1353 +88 u2 dist=129 hitd=0.92 cov=0.72
+   #1148 +10 u2 dist=101 hitd=0.90 cov=0.55
+   #1148 +12 u2 dist=97 hitd=0.91 cov=0.53
+   #1072 +0 u2 dist=96 hitd=0.92 cov=0.53
+   #1072 +0 u4 dist=96 hitd=0.92 cov=0.53
+blk 5481 N=251 ne=165 
+   #1353 +88 u2 dist=129 hitd=0.92 cov=0.72
+   #1148 +10 u2 dist=101 hitd=0.90 cov=0.55
+   #1148 +12 u2 dist=97 hitd=0.91 cov=0.53
+   #1072 +0 u2 dist=96 hitd=0.92 cov=0.53
+   #1072 +0 u4 dist=96 hitd=0.92 cov=0.53
+blk 5490 N=251 ne=165 
+   #1353 +88 u2 dist=129 hitd=0.92 cov=0.72
+   #1148 +10 u2 dist=101 hitd=0.90 cov=0.55
+   #1148 +12 u2 dist=97 hitd=0.91 cov=0.53
+   #1072 +0 u2 dist=96 hitd=0.92 cov=0.53
+   #1072 +0 u4 dist=96 hitd=0.92 cov=0.53
+blk 5499 N=51 ne=46 
+   #1124 +52 u2 dist=38 hitd=1.00 cov=0.83
+   #1124 +52 u4 dist=38 hitd=1.00 cov=0.83
+   #1125 +18 u2 dist=38 hitd=1.00 cov=0.83
+   #1300 +14 u2 dist=38 hitd=1.00 cov=0.83
+   #1082 +4 u2 dist=33 hitd=1.00 cov=0.72
+   #1082 +4 u4 dist=33 hitd=1.00 cov=0.72
+sin candidato: 234 de 298
+pares: 689

@@ -303,6 +303,23 @@ def test_censo300_idioma_de_los_bloques_de_9(base_300):
     assert tables.table_name(2075) == "#2075 textos es"
 
 
+def test_censo300_bloques_demostrados_en_registry(base_300):
+    """Los 10 bloques con contenido/referente demostrado de §4.6 del censo."""
+    ver = registry.BLOQUES_TEXTPOOL
+    assert len(ver) == 10
+    assert set(ver) <= set(censo300.BLOQUES_IDIOMA)
+    for inicio, (que, ref, ev) in ver.items():
+        assert que and ev
+        spec = tables.get(inicio)
+        assert spec is not None and spec.kind == "textpool"
+        assert spec.language == "jp"
+        if ref is not None:
+            # el referente es una tabla con el mismo `count` que el bloque
+            ref_spec = tables.get(int(ref[1:]))
+            assert ref_spec is not None and ref_spec.count == spec.count
+    assert {r[1] for r in ver.values() if r[1]} == {"#70", "#1654", "#1187"}
+
+
 def test_censo300_target_locale_resuelve_bloque_de_textpool(base_300):
     """El idioma declarado desbloquea `TargetLocale` sobre un bloque del censo."""
     from pokopia.mod import load as loadmod

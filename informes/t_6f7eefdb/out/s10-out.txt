@@ -1,0 +1,19 @@
+bloques: 298 rechazados de idioma: 15
+Counter({'dialogo': 142, 'etiqueta_corta': 89, 'texto_con_marcas': 46, 'texto_largo': 19, 'dialogo_parcial': 2})
+muestra entrada idx: IndexEntry(offset=0, raw=872, packed=384, flag=1)
+raw sum bloques: 40785904
+   3456 3464 391 371 dialogo 1848952
+   2115 2123 1000 431 dialogo 856216
+   2169 2177 1000 428 dialogo 851832
+   2196 2204 1000 424 dialogo 844480
+   2178 2186 1000 431 dialogo 839144
+   2160 2168 1000 430 dialogo 825872
+   2151 2159 1000 428 dialogo 823576
+   2205 2213 1000 432 dialogo 820072
+   2142 2150 1000 437 dialogo 780536
+   2187 2195 1000 425 dialogo 774400
+dialogo bloques=142 tablas=1278 raw=31565336 bytes_es=3162367
+etiqueta_corta bloques=89 tablas=801 raw=3313768 bytes_es=152062
+texto_con_marcas bloques=46 tablas=414 raw=5207368 bytes_es=483207
+texto_largo bloques=19 tablas=171 raw=507224 bytes_es=34804
+dialogo_parcial bloques=2 tablas=18 raw=192208 bytes_es=19224

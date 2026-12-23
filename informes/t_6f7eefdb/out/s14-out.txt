@@ -1,0 +1,17 @@
+#1097 rows=6000 nameIndex!=0: 4011, distintos: 2554, max=3341
+#4910 (desc ES) filas no vacias: 1746; nameIndex con texto en fila=nameIndex: 1733/2554
+#4919 ids no vacios: 4000; ids que caen: 2554/2554
+#70 filas con id propio (+18!=0): 686 | raices (+12==+18): 1129
+ne #2417 (desc): 614 | J con raices=0.544 J con id propio=0.881
+ne #2426 (titulos): 686 | J con id propio=0.986 J con raices=0.511
+fila 963: titulo no vacio=True desc no vacia=False; 1193: True/True
+md5 titulo[963]=0ce3bd8d8c40
+bloque 5220 ES=5225 fila6 md5=a5f60d00e3a5; bloque 5229 ES=5234 fila6 md5=1fccb1337a7f
+5225 filas no vacias=[1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 13]
+5234 filas no vacias=[1, 2, 3, 4, 5, 6, 12, 13]
+5216 filas con nombre=402; fila 466 no vacia=True; filas 400..411 y 450..503 con nombre=64
+5360 filas con nombre=34; fila 21 no vacia=True md5=0aa2d1b49507
+4811 filas con texto=277 de 501
+5414 filas con texto=290 de 354
+5459 no vacias=220 de 501; 5468=245 de 501
+4910 no vacias=1746 de 4000

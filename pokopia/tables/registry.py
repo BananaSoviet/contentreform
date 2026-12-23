@@ -87,6 +87,34 @@ def _records(index: int, stride: int, count: int, *, version=None,
 
 NAMES_LANGS = ("jp", "en", "fr", "it", "de", "es", "zh-TW", "kr", "zh-CN")
 
+#: Bloques de 9 tablas `textpool` cuyo contenido y referente estan demostrados
+#: (`docs/CENSO-3.0.0.md` §4.6; medicion en `informes/t_6f7eefdb`). Cada
+#: entrada es `inicio -> (que es, tabla que indexa las filas o None, evidencia)`.
+#: `ref` = fila de la tabla con el mismo `count`; None = referente [NP].
+#: Es ficha del censo: no son campos de `TableSpec` ni los lee el kit.
+BLOQUES_TEXTPOOL: dict[int, tuple[str, str | None, str]] = {
+    2412: ("descripciones de peticiones (1201; ES #2417, 614 con texto)", "#70",
+           "fila; 614 = raices de #70 (609/614; J=0,984); informes/t_43d3305e"),
+    2421: ("titulos de peticiones (1201; ES #2426, 686)", "#70",
+           "fila; 686 = filas con id propio (681/686; J=0,986); informes/t_43d3305e"),
+    4806: ("descripciones de habitat (501; ES #4811, 277)", None,
+           "informes/t_43d3305e §1.4; nombres en #4797-#4805 (6 slots)"),
+    5211: ("nombres de especie (1024; ES #5216, 402)", "#1654",
+           "fila = id de especie (fila 466); informes/t_43d3305e §1.3"),
+    5220: ("nombres de movimiento (61; ES #5225, 11)", "#1187",
+           "fila = id de movimiento (fila 6); informes/t_e9df3c44"),
+    5229: ("descripciones de movimiento (61; ES #5234, 8)", "#1187",
+           "fila = id de movimiento; informes/t_e9df3c44"),
+    5355: ("nombres de especialidad (64; ES #5360, 34)", None,
+           "fila = id de especialidad (21 = pintar); informes/t_e9df3c44"),
+    5409: ("mensajes de pintura y Camuflaje (354; ES #5414, 290)", None,
+           "informes/t_e9df3c44 §1"),
+    5454: ("cuerpo de la ayuda (501; ES #5459, 220)", None,
+           "informes/t_43d3305e §1.4"),
+    5463: ("titulos de la ayuda (501; ES #5468, 245)", None,
+           "informes/t_43d3305e §1.4"),
+}
+
 #: Mapa activo de la base en curso. Se muta en sitio (no se reasigna) para que
 #: los `from .registry import TABLES` y los tests sinteticos que lo tocan sigan
 #: viendo el mismo objeto.
