@@ -1,0 +1,16 @@
+#4919 textos es: count 4000, pool en 128070, 23995 slots (terminado=True)
+id 4001 -> slots 23982..23987 del bloque
+  +0  0 B  sha256 e3b0c44298fc
+       texto: 
+  +1  0 B  sha256 e3b0c44298fc
+       texto: 
+  +2  0 B  sha256 e3b0c44298fc
+       texto: 
+  +3  0 B  sha256 e3b0c44298fc
+       texto: 
+  +4  0 B  sha256 e3b0c44298fc
+       texto: 
+  +5  0 B  sha256 e3b0c44298fc
+       texto: 
+  bloque  0 B en 6 slots  sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  ^ este es el valor de 'expect_sha256' (docs/MOD-FORMAT.md §3.1)

@@ -1,0 +1,22 @@
+# Demo t_308c246b — Fila 11 ([[aoc]], índice 2 = 0400A3A01EE4D002)
+# Localización custom mínima declarada por add-on. NO es una isla ensueño:
+# es el objeto de banco para falsar/confirmar la vía add-on (ver INFORME.md).
+# La rejilla mapas/STGDAT06 se genera con preparar_y_validar.py a partir de
+# una copia de zona 3.0.0 del save del banco (sin assets en el repo).
+id = "aoc-indice2-demo"
+version = "0.1.0"
+name = "Add-on índice 2 (demo Fila 11)"
+authors = ["ContentReForm"]
+description = "Declara un add-on de índice 2 con rejilla STGDAT06 propia en su RomFS; sirve al banco de 3.0.0."
+license = "GPL-3.0-or-later"
+game = ["3.0.0"]
+mod_format = 1
+title = "pokopia"
+container_md5 = { "LD_C0_R.BIN" = "13b92e73cb22de116762d9a838a7e4a3", "LI_C0_R.IDX" = "4b20a3165d10e7eb672d527754a5e328" }
+contract = "1"
+
+[[aoc]]
+index = 2
+name = "Localizacion custom demo"
+grid = "mapas/STGDAT06"
+why = "indice 2 = primer hueco no reservado (0400A3A01EE4D002); rejilla STGDAT06 clonada de la zona 02 3.0.0 con una celda propia"

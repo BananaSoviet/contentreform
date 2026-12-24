@@ -1,0 +1,14 @@
+OK  reparto.disjunto                 pack 1 filas [1] ords [0] ni [158] cues ['0xC0FFEE01', '0xC0FFEE02'] rows [0, 2, 4, 6, 8, 10] | pack 2 filas [2] ords [44] ni [252] cues ['0xC0FFEE03'] rows [12, 14, 16]
+OK  comparativa.sueltos              A y B construidos por separado chocan en 7 campos: {"filas_1097": ["1"], "ordinales_537": ["0"], "name_index": ["158"], "apariencias": ["3684"], "cue_id": ["0xC0FFEE01"], "cue_rows": ["0", "2", "4"], "srst_index": ["146"]}
+OK  paquete.manifiesto               data='payload' compiled_payload=True game=['3.0.0'] | 6 entradas: mod.toml, payload/LD_C0_R.BIN, payload/LI_C0_R.IDX, payload/motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata, payload/motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file, payload/motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb
+OK  paquete.sha256                   5 ficheros de payload: size y sha256 = manifiesto
+OK  paquete.construccion             sha256 de srst/fdata/root.rdb en construccion.json = manifiesto
+OK  contenedor.tablas_cambiadas      22 de 12897 entradas difieren, exactamente las 22 tablas de edits/text: [23, 69, 537, 1097, 4905, 4906, 4907, 4908, 4909, 4910, 4911, 4912, 4913, 4914, 4915, 4916, 4917, 4918, 4919, 4920, 4921, 4922] (2.6s)
+OK  contenedor.#1097                 filas cambiadas [1, 2] | nameIndex [158, 252] | ordinal [0, 44]
+OK  contenedor.#537                  filas cambiadas = ordinales de los discos [0, 44]
+OK  contenedor.#23                   filas de cue [0, 2, 4, 6, 8, 10, 12, 14, 16] con sound_id ['0xC0FFEE01', '0xC0FFEE02', '0xC0FFEE03']
+OK  contenedor.#69                   16 filas de entrada del reparto, ninguna de retirada (estaticos intactos)
+OK  contenedor.textos                9 tablas de nombres (#4914..#4922) con '♪Disco Alfa de A♪' y '♪Disco Beta de B♪'; 9 de descripciones (#4905..#4913) con ambas
+OK  srst                             145 vanilla identicas; 148 pistas; nuevas [{'index': 146, 'dur': 1.6}, {'index': 147, 'dur': 2.0}, {'index': 148, 'dur': 1.8}] con sound_id ['0xC0FFEE01', '0xC0FFEE02', '0xC0FFEE03']
+OK  fdata.banco                      0x3A160928: 145 streams vanilla identicos; 148 tras el pack; nuevos externos [{'sound_id': '0xC0FFEE01', 'name': 'GBS_MIX_D01V1_000xxxxx'}, {'sound_id': '0xC0FFEE02', 'name': 'GBS_MIX_D01V2_001xxxxx'}, {'sound_id': '0xC0FFEE03', 'name': 'GBS_MIX_D02V1_002xxxxx'}]
+OK  root.rdb                         65017 entradas; exactamente 2 cambian: banco 0x3A160928 file_size=122672; srst 0x272C6EFB file_size=946870272 size_in_container=946870328

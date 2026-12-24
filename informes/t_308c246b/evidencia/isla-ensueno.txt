@@ -1,0 +1,57 @@
+Isla Ensueño / stage 0xb en main 3.0.0 y mapping modtopia 3.0.0
+
+--- Stage::IsDreamStageType (stage -> stage-table row type == 2), default row main+0x373c344 @0xa92fe0 ---
+  0xa92fe0 pacibsp 
+  0xa92fe4 stp    x29, x30, [sp, #-0x20]!
+  0xa92fe8 str    x19, [sp, #0x10]
+  0xa92fec mov    x29, sp
+  0xa92ff0 and    w19, w0, #0xff
+  0xa92ff4 sub    w8, w19, #1
+  0xa92ff8 cmp    w8, #0x1e
+  0xa92ffc b.hi   #0xa9307c
+  0xa93000 adrp   x8, #0x36e3000
+  0xa93004 add    x8, x8, #0xe38
+  0xa93008 ldr    x8, [x8]
+  0xa9300c ldr    w9, [x8, #0x2e50]
+  0xa93010 cmp    w9, #0x1c4
+  0xa93014 mov    w9, #0xe20
+  0xa93018 csel   x9, x9, xzr, hi
+  0xa9301c add    x8, x8, x9
+  0xa93020 ldr    x0, [x8, #0x10]
+  0xa93024 cbz    x0, #0xa93070
+  0xa93028 ldr    x8, [x0]
+  0xa9302c mov    w1, wzr
+  0xa93030 ldr    x8, [x8, #0x38]
+  0xa93034 blr    x8
+  0xa93038 cbz    x0, #0xa93070
+  0xa9303c ldr    x8, [x0]
+  0xa93040 mov    w1, w19
+  0xa93044 ldr    x8, [x8, #0x30]
+  0xa93048 blr    x8
+  0xa9304c cbz    x0, #0xa93070
+--- Travel::RequestPlainDreamIsland (state, requester, seed) @0xa67e80 ---
+  0xa67e80 pacibsp 
+  0xa67e84 sub    sp, sp, #0x90
+  0xa67e88 stp    x29, x30, [sp, #0x60]
+  0xa67e8c str    x21, [sp, #0x70]
+  0xa67e90 stp    x20, x19, [sp, #0x80]
+  0xa67e94 add    x29, sp, #0x60
+  0xa67e98 mov    x19, x0
+  0xa67e9c cbz    w2, #0xa67f30
+  0xa67ea0 adrp   x8, #0x3671000
+  0xa67ea4 add    x8, x8, #0xfd8
+  0xa67ea8 ldr    x8, [x8]
+  0xa67eac cbz    x8, #0xa67f30
+  0xa67eb0 mov    w9, #0x50b8
+  0xa67eb4 mov    w20, w1
+  0xa67eb8 mov    w1, w2
+  0xa67ebc movk   w9, #0x6c0, lsl #16
+  0xa67ec0 add    x0, x8, x9
+  0xa67ec4 bl     #0x2473dc
+mapping 3.0.0.toml:561| "Session::HandleIslandCommand" = { at = "main+0x5b3e18", word = 0xb9403808 }         # dream-island commands 0..11 on the state at *(main+0x3483bc8)+0x327d40; wrong side returns 1
+mapping 3.0.0.toml:1066| "Stage::IsDreamStageType" = { at = "main+0xa92fe0", word = 0xd503237f }              # (stage) -> stage type == 2 (temporary trip island stage 0xb); a single caller site in the census
+mapping 3.0.0.toml:1186| "Travel::RequestPlainDreamIsland" = { at = "main+0xa67e80", word = 0xd503237f }      # (state, requester, seed) unthemed island request: same island state writes (+0x1dc=0) and local loop; host online off stage 0x11 sends type 8; no visitor branch, no cl...
+mapping 3.0.0.toml:2517| StageTableDefaultRow = "main+0x373c344"          # default row of the stage table (romfs table 1183, 8-byte rows, +2 = stage type: 1 story, 2 Dream, 3 town, 4 other); inline readers load it with adrp 0x35b6000 + 0xc6c
+mapping 3.0.0.toml:2923| # unplaced (votes 6ed4be x3, 75fabc x2): "Save.addon_history_flags" = { offset = 0x74199c, size = 16 }    # u8 per add-on index (1..15): set to 1 by the load step for every owned add-on; probably m_DlcOwnershipHistoryFlag
+mapping 3.0.0.toml:2995| "Save.dream_trip_return_stage" = { offset = 0x75f7c2, size = 1 } # saved stage byte used as the temporary trip island return/home stage (0x11 -> 0xc)
+mapping 3.0.0.toml:1506| "Event::CbIslandTripPollResult" = { at = "main+0x4f2400", word = 0xd503237f }        # event callback slot 101 (cb 88): dream-island trip poll result: online with GM+0x11 bit0 clear the byte runner+0x1f76 picks event 0xfc8 or 0xfb2; offline records (arra...

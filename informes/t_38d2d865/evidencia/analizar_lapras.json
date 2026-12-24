@@ -1,0 +1,546 @@
+{
+ "mod": "shinydex-lapras",
+ "version": "0.1.0",
+ "forma": 28,
+ "pkg": 28,
+ "nombre": "PM00131_RAPURASU_00_00",
+ "model_oid": "0xae2da01c",
+ "g1m": "0xc19f427a",
+ "ktid": "0xbfd39b41",
+ "receta": {
+  "id": "lapras",
+  "ruta": "C:\\Proyectos\\dev\\contentreform-kit\\tools\\modelos\\recetas\\lapras.json",
+  "sha256": "77ed39addfaab66e52d700fbafda1ca24ab6ba1d74c3b639f955291f3c4f90d0",
+  "esquema": 1,
+  "especie": "Lapras",
+  "forma": 28,
+  "objetivo": {
+   "tono": 272.6,
+   "fuente_shiny": "PokeAPI/sprites official-artwork shiny/131.png (https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/131.png), descargado y medido el 2026-12-21: 34.506 px violeta de 69.565 opacos, RGB medio [172.5,126.3,211.6], H=272.6, S=0.42, V=0.83.",
+   "fuente_normal": "Textura del dump (medir --form 28, 2026-12-21): clase dominante azul [93.0,180.9,229.9] H=201.5 S=0.60 V=0.90 (59,3 %) y crema [239.0,233.0,156.0] H=55.6 S=0.35 V=0.94 (31,2 %).",
+   "nota": "Misma plantilla que Gyarados (ronda 4): region principal azul<->crema -> violeta<->crema; boca/lengua originales conservadas por filtro de tono; segundo albedo azul puro -> violeta. Prueba de generalizacion sin firmar (no se construye .pkmod)."
+  },
+  "seleccion": {
+   "formato": "dxt1",
+   "ancho": 1024,
+   "alto": 1024
+  },
+  "piezas": null,
+  "regiones": [
+   {
+    "nombre": "cuerpo",
+    "g1t": [
+     "0xc7319021",
+     "0x40e258b7"
+    ],
+    "reglas": [
+     {
+      "tipo": "proyeccion",
+      "nombre": "albedo_azul_violeta_crema",
+      "extremos": [
+       [
+        93.0,
+        180.9,
+        229.9
+       ],
+       [
+        239.0,
+        233.0,
+        156.0
+       ]
+      ],
+      "destino": [
+       [
+        172.5,
+        126.3,
+        211.6
+       ],
+       [
+        239.0,
+        233.0,
+        156.0
+       ]
+      ],
+      "cuantizar": true,
+      "umbral": 0.5
+     },
+     {
+      "tipo": "conservar",
+      "nombre": "boca_lengua_original",
+      "filtro": {
+       "h_min": 330.0,
+       "h_max": 25.0,
+       "s_min": 0.25
+      },
+      "pisa": true
+     }
+    ]
+   },
+   {
+    "nombre": "azul_puro",
+    "g1t": [
+     "0x84057649"
+    ],
+    "reglas": [
+     {
+      "tipo": "proyeccion",
+      "nombre": "azul_puro_violeta",
+      "extremos": [
+       [
+        8.0,
+        79.2,
+        251.8
+       ],
+       [
+        8.0,
+        93.7,
+        248.5
+       ]
+      ],
+      "destino": [
+       [
+        172.5,
+        126.3,
+        211.6
+       ],
+       [
+        172.5,
+        126.3,
+        211.6
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "iconos": null,
+  "validacion": {
+   "diff_fuera_visible_max": 96,
+   "diff_fuera_medio_max": 1.0,
+   "familia_restante_max": 0,
+   "azules_restantes_max": 0,
+   "palidos_frios_max": 0,
+   "sin_clasificar_max": 0,
+   "alfa_transparentes_pintados_max": 0,
+   "solapes_max": 0,
+   "pixeles_repintados_min": 1
+  }
+ },
+ "seleccion": {
+  "formato": "dxt1",
+  "ancho": 1024,
+  "alto": 1024
+ },
+ "grupos": [
+  {
+   "g1t": 1088575671,
+   "archivo": "0x738d2a35.fdata",
+   "offset": 304762208,
+   "usize": 700468,
+   "slots": [
+    1
+   ],
+   "formato": "dxt1",
+   "ancho": 1024,
+   "alto": 1024,
+   "mips": 9,
+   "region": "cuerpo",
+   "repintados": 1048576,
+   "pixeles": 1048576,
+   "pct": 100.0,
+   "mip0": {
+    "w": 1024,
+    "h": 1024,
+    "pixeles": 1048576,
+    "repintados": 1048576,
+    "transparentes": 0,
+    "semiopacos": 0,
+    "solapes": 0,
+    "pisados": 38362,
+    "reglas": [
+     {
+      "nombre": "albedo_azul_violeta_crema",
+      "tipo": "proyeccion",
+      "piezas": [],
+      "pisa": false,
+      "pixeles": 1048576,
+      "pisados": 0,
+      "mezcla": 0,
+      "familia": 0,
+      "antes_rgb": [
+       140.8,
+       192.3,
+       199.9
+      ],
+      "despues_rgb": [
+       194.0,
+       161.1,
+       193.6
+      ],
+      "h_antes": [
+       14344,
+       326058,
+       2784,
+       1136,
+       294,
+       511,
+       676793,
+       2132,
+       174,
+       160,
+       110,
+       24080
+      ],
+      "h_despues": [
+       0,
+       344454,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       704122,
+       0,
+       0
+      ],
+      "familia_restante": null,
+      "verifica_residuo": false
+     },
+     {
+      "nombre": "boca_lengua_original",
+      "tipo": "conservar",
+      "piezas": [],
+      "pisa": true,
+      "pixeles": 38362,
+      "pisados": 38362,
+      "mezcla": 0,
+      "familia": 0,
+      "antes_rgb": [
+       163.0,
+       76.0,
+       76.8
+      ],
+      "despues_rgb": [
+       163.0,
+       76.0,
+       76.8
+      ],
+      "h_antes": [
+       14344,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       24018
+      ],
+      "h_despues": [
+       14344,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       24018
+      ],
+      "familia_restante": null,
+      "verifica_residuo": false
+     }
+    ],
+    "exige_color": true,
+    "sin_clasificar": 0,
+    "sin_clasificar_piezas": {},
+    "bloques": 65536,
+    "bloques_reescritos": 65536,
+    "diff_medio_en_mascara": 33.67,
+    "diff_medio_fuera": 0.0,
+    "diff_fuera_max": 0.0,
+    "diff_fuera_visible_max": 0.0,
+    "diff_fuera_visible_px_gt8": 0,
+    "diff_fuera_bloques_max": 0,
+    "alfa_fuera_bloques_max": 0,
+    "alfa_pixeles_cambiados": 0,
+    "alfa_diff_max": 0,
+    "alfa_transparentes_pintados": 0,
+    "transparentes_con_rgb_cambiado": 0,
+    "familia_restante": 0,
+    "verifica_residuo": false,
+    "azules_restantes": 0,
+    "palidos_frios_restantes": 0,
+    "offset": 0
+   },
+   "fallos_gate": []
+  },
+  {
+   "g1t": 2214950473,
+   "archivo": "0x738d2a35.fdata",
+   "offset": 306320720,
+   "usize": 700468,
+   "slots": [
+    10
+   ],
+   "formato": "dxt1",
+   "ancho": 1024,
+   "alto": 1024,
+   "mips": 9,
+   "region": "azul_puro",
+   "repintados": 1048576,
+   "pixeles": 1048576,
+   "pct": 100.0,
+   "mip0": {
+    "w": 1024,
+    "h": 1024,
+    "pixeles": 1048576,
+    "repintados": 1048576,
+    "transparentes": 0,
+    "semiopacos": 0,
+    "solapes": 0,
+    "pisados": 0,
+    "reglas": [
+     {
+      "nombre": "azul_puro_violeta",
+      "tipo": "proyeccion",
+      "piezas": [],
+      "pisa": false,
+      "pixeles": 1048576,
+      "pisados": 0,
+      "mezcla": 0,
+      "familia": 0,
+      "antes_rgb": [
+       8.0,
+       81.4,
+       251.3
+      ],
+      "despues_rgb": [
+       172.0,
+       126.0,
+       212.0
+      ],
+      "h_antes": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       1048575,
+       0,
+       0,
+       0,
+       0
+      ],
+      "h_despues": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1048576,
+       0,
+       0
+      ],
+      "familia_restante": null,
+      "verifica_residuo": false
+     }
+    ],
+    "exige_color": true,
+    "sin_clasificar": 0,
+    "sin_clasificar_piezas": {},
+    "bloques": 65536,
+    "bloques_reescritos": 65536,
+    "diff_medio_en_mascara": 81.99,
+    "diff_medio_fuera": 0.0,
+    "diff_fuera_max": 0.0,
+    "diff_fuera_visible_max": 0.0,
+    "diff_fuera_visible_px_gt8": 0,
+    "diff_fuera_bloques_max": 0,
+    "alfa_fuera_bloques_max": 0,
+    "alfa_pixeles_cambiados": 0,
+    "alfa_diff_max": 0,
+    "alfa_transparentes_pintados": 0,
+    "transparentes_con_rgb_cambiado": 0,
+    "familia_restante": 0,
+    "verifica_residuo": false,
+    "azules_restantes": 0,
+    "palidos_frios_restantes": 0,
+    "offset": 0
+   },
+   "fallos_gate": []
+  },
+  {
+   "g1t": 3341914145,
+   "archivo": "0x738d2a35.fdata",
+   "offset": 304700272,
+   "usize": 700468,
+   "slots": [
+    0
+   ],
+   "formato": "dxt1",
+   "ancho": 1024,
+   "alto": 1024,
+   "mips": 9,
+   "region": "cuerpo",
+   "repintados": 1048576,
+   "pixeles": 1048576,
+   "pct": 100.0,
+   "mip0": {
+    "w": 1024,
+    "h": 1024,
+    "pixeles": 1048576,
+    "repintados": 1048576,
+    "transparentes": 0,
+    "semiopacos": 0,
+    "solapes": 0,
+    "pisados": 38318,
+    "reglas": [
+     {
+      "nombre": "albedo_azul_violeta_crema",
+      "tipo": "proyeccion",
+      "piezas": [],
+      "pisa": false,
+      "pixeles": 1048576,
+      "pisados": 0,
+      "mezcla": 0,
+      "familia": 0,
+      "antes_rgb": [
+       140.3,
+       191.1,
+       198.6
+      ],
+      "despues_rgb": [
+       194.0,
+       161.2,
+       193.6
+      ],
+      "h_antes": [
+       14234,
+       326668,
+       2350,
+       1104,
+       448,
+       390,
+       665839,
+       12961,
+       168,
+       134,
+       138,
+       24142
+      ],
+      "h_despues": [
+       0,
+       344834,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       703742,
+       0,
+       0
+      ],
+      "familia_restante": null,
+      "verifica_residuo": false
+     },
+     {
+      "nombre": "boca_lengua_original",
+      "tipo": "conservar",
+      "piezas": [],
+      "pisa": true,
+      "pixeles": 38318,
+      "pisados": 38318,
+      "mezcla": 0,
+      "familia": 0,
+      "antes_rgb": [
+       163.2,
+       76.0,
+       76.8
+      ],
+      "despues_rgb": [
+       163.2,
+       76.0,
+       76.8
+      ],
+      "h_antes": [
+       14234,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       24084
+      ],
+      "h_despues": [
+       14234,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       24084
+      ],
+      "familia_restante": null,
+      "verifica_residuo": false
+     }
+    ],
+    "exige_color": true,
+    "sin_clasificar": 0,
+    "sin_clasificar_piezas": {},
+    "bloques": 65536,
+    "bloques_reescritos": 65536,
+    "diff_medio_en_mascara": 34.17,
+    "diff_medio_fuera": 0.0,
+    "diff_fuera_max": 0.0,
+    "diff_fuera_visible_max": 0.0,
+    "diff_fuera_visible_px_gt8": 0,
+    "diff_fuera_bloques_max": 0,
+    "alfa_fuera_bloques_max": 0,
+    "alfa_pixeles_cambiados": 0,
+    "alfa_diff_max": 0,
+    "alfa_transparentes_pintados": 0,
+    "transparentes_con_rgb_cambiado": 0,
+    "familia_restante": 0,
+    "verifica_residuo": false,
+    "azules_restantes": 0,
+    "palidos_frios_restantes": 0,
+    "offset": 0
+   },
+   "fallos_gate": []
+  }
+ ],
+ "iconos": [],
+ "romfs": "C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs",
+ "moddir": null,
+ "validacion": {
+  "ok": true,
+  "fallos": []
+ }
+}

@@ -28,7 +28,7 @@ import pytest
 from pokopia import nombres, paths, tables
 from pokopia.container import compare_payloads
 from pokopia.mod import apply_mod, load_mod
-from pokopia.mod.overlay import empaquetar
+from pokopia.mod.overlay import Origen, empaquetar
 from pokopia.mod.unpack import desempaquetar
 from pokopia.mod.toml_manifest import dumps
 
@@ -362,6 +362,15 @@ def test_pack_incluye_config_e_i18n_y_es_reproducible(mundo, tmp_path):
     assert info["ficheros"] == len(nombres_zip)
     assert os.path.isfile(os.path.join(extraido, "config.json"))
     assert os.path.isfile(os.path.join(extraido, "i18n", "default.json"))
+    # Regresión: cargar el `.pkmod` sin descomprimir lee config.json e i18n
+    # del ZIP (si no, `{{config}}`/`{{i18n}}` avisan de clave ausente).
+    with Origen(r1["package"]) as origen:
+        mod = origen.leer_manifest()
+    assert mod.report.ok, [i.as_dict() for i in mod.report.issues]
+    assert mod.settings.values == {"modo": "B"}
+    assert mod.settings.translations["default"]["clave"] == "POR-DEFECTO"
+    assert mod.settings.translations["es"]["clave"] == "SOLO-ES"
+    assert {"config.json", "i18n/default.json", "i18n/es.json"} <= set(mod.settings.files)
 
 
 # -------------------------------------------------------------------------

@@ -1,0 +1,700 @@
+{
+ "frente": {
+  "cuerpo": {
+   "px": 75569,
+   "albedo": {
+    "azul": 4355,
+    "gris": 102,
+    "crema": 71081,
+    "otro": 31
+   },
+   "clases_con_luz": {
+    "azul_oscuro": 1920,
+    "azul": 2372,
+    "otro": 29732,
+    "gris": 43,
+    "crema": 41502
+   },
+   "albedo_medio": [
+    217.7,
+    213.0,
+    132.3
+   ]
+  },
+  "aleta_mejilla": {
+   "px": 15243,
+   "albedo": {
+    "gris": 9534,
+    "blanco": 5709
+   },
+   "clases_con_luz": {
+    "otro": 3062,
+    "gris": 12181
+   },
+   "albedo_medio": [
+    199.7,
+    201.0,
+    199.7
+   ]
+  },
+  "corona": {
+   "px": 15091,
+   "albedo": {
+    "azul_oscuro": 15091
+   },
+   "clases_con_luz": {
+    "azul_oscuro": 15091
+   },
+   "albedo_medio": [
+    25.0,
+    97.0,
+    148.0
+   ]
+  },
+  "frillo": {
+   "px": 13632,
+   "albedo": {
+    "azul": 13609,
+    "azul_oscuro": 23
+   },
+   "clases_con_luz": {
+    "azul": 11077,
+    "azul_oscuro": 1921,
+    "otro": 634
+   },
+   "albedo_medio": [
+    52.0,
+    180.5,
+    232.5
+   ]
+  },
+  "boca_fondo": {
+   "px": 13357,
+   "albedo": {
+    "otro": 222,
+    "azul_oscuro": 38,
+    "azul": 2461,
+    "lengua": 10636
+   },
+   "clases_con_luz": {
+    "otro": 633,
+    "azul_oscuro": 290,
+    "azul": 2141,
+    "lengua": 10293
+   },
+   "albedo_medio": [
+    189.1,
+    132.5,
+    138.8
+   ]
+  },
+  "espigas": {
+   "px": 12828,
+   "albedo": {
+    "azul": 12752,
+    "azul_oscuro": 67,
+    "otro": 9
+   },
+   "clases_con_luz": {
+    "azul": 11915,
+    "azul_oscuro": 592,
+    "otro": 321
+   },
+   "albedo_medio": [
+    51.8,
+    180.4,
+    232.2
+   ]
+  },
+  "boca_dientes": {
+   "px": 9754,
+   "albedo": {
+    "crema": 8611,
+    "blanco": 1102,
+    "gris": 41
+   },
+   "clases_con_luz": {
+    "crema": 6256,
+    "otro": 2355,
+    "blanco": 471,
+    "gris": 672
+   },
+   "albedo_medio": [
+    227.4,
+    216.4,
+    138.9
+   ]
+  },
+  "bigotes": {
+   "px": 9754,
+   "albedo": {
+    "azul": 9754
+   },
+   "clases_con_luz": {
+    "azul": 7305,
+    "azul_oscuro": 2098,
+    "otro": 351
+   },
+   "albedo_medio": [
+    52.0,
+    181.0,
+    233.0
+   ]
+  },
+  "cabeza": {
+   "px": 6630,
+   "albedo": {
+    "azul": 6630
+   },
+   "clases_con_luz": {
+    "azul": 3777,
+    "otro": 299,
+    "azul_oscuro": 2554
+   },
+   "albedo_medio": [
+    52.0,
+    181.0,
+    233.0
+   ]
+  },
+  "mandibulas": {
+   "px": 5953,
+   "albedo": {
+    "boca": 5953
+   },
+   "clases_con_luz": {
+    "boca": 5953
+   },
+   "albedo_medio": [
+    129.0,
+    50.0,
+    55.0
+   ]
+  },
+  "aleta_cola": {
+   "px": 2229,
+   "albedo": {
+    "azul": 1115,
+    "blanco": 928,
+    "gris": 186
+   },
+   "clases_con_luz": {
+    "azul": 1011,
+    "gris": 1114,
+    "azul_oscuro": 104
+   },
+   "albedo_medio": [
+    132.1,
+    197.8,
+    222.6
+   ]
+  },
+  "aleta_dorsal": {
+   "px": 1990,
+   "albedo": {
+    "blanco": 1990
+   },
+   "clases_con_luz": {
+    "blanco": 159,
+    "gris": 1831
+   },
+   "albedo_medio": [
+    214.0,
+    217.0,
+    214.0
+   ]
+  },
+  "SM4_root9": {
+   "px": 995,
+   "albedo": {
+    "gris": 54,
+    "blanco": 681,
+    "otro": 104,
+    "boca": 156
+   },
+   "clases_con_luz": {
+    "gris": 591,
+    "blanco": 138,
+    "otro": 109,
+    "boca": 157
+   },
+   "albedo_medio": [
+    203.2,
+    178.7,
+    186.8
+   ]
+  },
+  "SM3_root11": {
+   "px": 994,
+   "albedo": {
+    "gris": 58,
+    "blanco": 672,
+    "otro": 117,
+    "boca": 147
+   },
+   "clases_con_luz": {
+    "gris": 73,
+    "blanco": 657,
+    "otro": 117,
+    "boca": 147
+   },
+   "albedo_medio": [
+    202.0,
+    178.6,
+    186.4
+   ]
+  }
+ },
+ "lado": {
+  "cuerpo": {
+   "px": 69260,
+   "albedo": {
+    "azul": 40549,
+    "otro": 172,
+    "gris": 418,
+    "crema": 28121
+   },
+   "clases_con_luz": {
+    "azul": 28543,
+    "azul_oscuro": 9230,
+    "otro": 15977,
+    "gris": 235,
+    "crema": 15275
+   },
+   "albedo_medio": [
+    124.3,
+    194.9,
+    189.2
+   ]
+  },
+  "aleta_dorsal": {
+   "px": 15021,
+   "albedo": {
+    "blanco": 15021
+   },
+   "clases_con_luz": {
+    "gris": 14876,
+    "blanco": 145
+   },
+   "albedo_medio": [
+    214.0,
+    217.0,
+    214.0
+   ]
+  },
+  "cabeza": {
+   "px": 5280,
+   "albedo": {
+    "azul": 5280
+   },
+   "clases_con_luz": {
+    "azul": 4288,
+    "azul_oscuro": 777,
+    "otro": 215
+   },
+   "albedo_medio": [
+    52.0,
+    181.0,
+    233.0
+   ]
+  },
+  "frillo": {
+   "px": 3819,
+   "albedo": {
+    "azul": 3814,
+    "azul_oscuro": 5
+   },
+   "clases_con_luz": {
+    "azul": 3329,
+    "azul_oscuro": 422,
+    "otro": 68
+   },
+   "albedo_medio": [
+    52.0,
+    180.6,
+    232.6
+   ]
+  },
+  "aleta_mejilla": {
+   "px": 2970,
+   "albedo": {
+    "blanco": 1139,
+    "gris": 1831
+   },
+   "clases_con_luz": {
+    "gris": 2960,
+    "otro": 10
+   },
+   "albedo_medio": [
+    199.8,
+    201.2,
+    199.8
+   ]
+  },
+  "corona": {
+   "px": 2486,
+   "albedo": {
+    "azul_oscuro": 2486
+   },
+   "clases_con_luz": {
+    "azul_oscuro": 2486
+   },
+   "albedo_medio": [
+    25.0,
+    97.0,
+    148.0
+   ]
+  },
+  "espigas": {
+   "px": 2095,
+   "albedo": {
+    "azul": 2094,
+    "azul_oscuro": 1
+   },
+   "clases_con_luz": {
+    "azul": 1731,
+    "azul_oscuro": 245,
+    "otro": 119
+   },
+   "albedo_medio": [
+    52.0,
+    180.9,
+    232.9
+   ]
+  },
+  "aleta_cola": {
+   "px": 1532,
+   "albedo": {
+    "azul": 1532
+   },
+   "clases_con_luz": {
+    "azul": 1284,
+    "azul_oscuro": 248
+   },
+   "albedo_medio": [
+    52.0,
+    181.0,
+    233.0
+   ]
+  },
+  "boca_dientes": {
+   "px": 1095,
+   "albedo": {
+    "crema": 1009,
+    "blanco": 86
+   },
+   "clases_con_luz": {
+    "crema": 548,
+    "otro": 461,
+    "blanco": 54,
+    "gris": 32
+   },
+   "albedo_medio": [
+    227.8,
+    216.1,
+    134.9
+   ]
+  },
+  "bigotes": {
+   "px": 945,
+   "albedo": {
+    "azul": 945
+   },
+   "clases_con_luz": {
+    "azul_oscuro": 243,
+    "azul": 697,
+    "otro": 5
+   },
+   "albedo_medio": [
+    52.0,
+    181.0,
+    233.0
+   ]
+  },
+  "boca_fondo": {
+   "px": 599,
+   "albedo": {
+    "otro": 46,
+    "azul_oscuro": 9,
+    "azul": 540,
+    "lengua": 4
+   },
+   "clases_con_luz": {
+    "otro": 84,
+    "azul": 408,
+    "azul_oscuro": 103,
+    "lengua": 4
+   },
+   "albedo_medio": [
+    50.2,
+    169.7,
+    219.8
+   ]
+  },
+  "SM3_root11": {
+   "px": 257,
+   "albedo": {
+    "gris": 25,
+    "blanco": 178,
+    "otro": 21,
+    "boca": 33
+   },
+   "clases_con_luz": {
+    "gris": 28,
+    "blanco": 175,
+    "otro": 21,
+    "boca": 33
+   },
+   "albedo_medio": [
+    208.7,
+    188.1,
+    195.1
+   ]
+  }
+ },
+ "trescuartos": {
+  "cuerpo": {
+   "px": 80691,
+   "albedo": {
+    "azul": 29455,
+    "crema": 50681,
+    "gris": 384,
+    "otro": 171
+   },
+   "clases_con_luz": {
+    "azul": 27912,
+    "azul_oscuro": 1254,
+    "otro": 19953,
+    "crema": 31235,
+    "gris": 337
+   },
+   "albedo_medio": [
+    163.2,
+    202.5,
+    165.5
+   ]
+  },
+  "aleta_dorsal": {
+   "px": 13096,
+   "albedo": {
+    "blanco": 13096
+   },
+   "clases_con_luz": {
+    "blanco": 1781,
+    "gris": 11315
+   },
+   "albedo_medio": [
+    214.0,
+    217.0,
+    214.0
+   ]
+  },
+  "frillo": {
+   "px": 6585,
+   "albedo": {
+    "azul": 6576,
+    "azul_oscuro": 9
+   },
+   "clases_con_luz": {
+    "azul": 6393,
+    "azul_oscuro": 190,
+    "otro": 2
+   },
+   "albedo_medio": [
+    52.0,
+    180.6,
+    232.5
+   ]
+  },
+  "corona": {
+   "px": 6534,
+   "albedo": {
+    "azul_oscuro": 6534
+   },
+   "clases_con_luz": {
+    "azul_oscuro": 6534
+   },
+   "albedo_medio": [
+    25.0,
+    97.0,
+    148.0
+   ]
+  },
+  "aleta_mejilla": {
+   "px": 6170,
+   "albedo": {
+    "gris": 3891,
+    "blanco": 2279
+   },
+   "clases_con_luz": {
+    "gris": 6170
+   },
+   "albedo_medio": [
+    199.5,
+    200.8,
+    199.5
+   ]
+  },
+  "espigas": {
+   "px": 5280,
+   "albedo": {
+    "azul": 5252,
+    "azul_oscuro": 26,
+    "otro": 2
+   },
+   "clases_con_luz": {
+    "azul": 4622,
+    "azul_oscuro": 599,
+    "otro": 59
+   },
+   "albedo_medio": [
+    51.8,
+    180.5,
+    232.3
+   ]
+  },
+  "cabeza": {
+   "px": 5275,
+   "albedo": {
+    "azul": 5275
+   },
+   "clases_con_luz": {
+    "azul": 5067,
+    "azul_oscuro": 143,
+    "otro": 65
+   },
+   "albedo_medio": [
+    52.0,
+    181.0,
+    233.0
+   ]
+  },
+  "boca_fondo": {
+   "px": 4602,
+   "albedo": {
+    "otro": 76,
+    "azul_oscuro": 7,
+    "azul": 874,
+    "lengua": 3645
+   },
+   "clases_con_luz": {
+    "otro": 214,
+    "azul_oscuro": 108,
+    "azul": 767,
+    "lengua": 3513
+   },
+   "albedo_medio": [
+    188.4,
+    132.9,
+    139.4
+   ]
+  },
+  "boca_dientes": {
+   "px": 4391,
+   "albedo": {
+    "crema": 3934,
+    "blanco": 435,
+    "gris": 22
+   },
+   "clases_con_luz": {
+    "crema": 2502,
+    "otro": 1432,
+    "blanco": 348,
+    "gris": 109
+   },
+   "albedo_medio": [
+    227.4,
+    216.2,
+    137.5
+   ]
+  },
+  "aleta_cola": {
+   "px": 4175,
+   "albedo": {
+    "azul": 2322,
+    "blanco": 1620,
+    "gris": 233
+   },
+   "clases_con_luz": {
+    "azul": 2110,
+    "otro": 98,
+    "gris": 1853,
+    "azul_oscuro": 114
+   },
+   "albedo_medio": [
+    123.1,
+    196.0,
+    223.7
+   ]
+  },
+  "bigotes": {
+   "px": 3633,
+   "albedo": {
+    "azul": 3633
+   },
+   "clases_con_luz": {
+    "azul": 1981,
+    "azul_oscuro": 1471,
+    "otro": 181
+   },
+   "albedo_medio": [
+    52.0,
+    181.0,
+    233.0
+   ]
+  },
+  "mandibulas": {
+   "px": 2914,
+   "albedo": {
+    "boca": 2914
+   },
+   "clases_con_luz": {
+    "boca": 2914
+   },
+   "albedo_medio": [
+    129.0,
+    50.0,
+    55.0
+   ]
+  },
+  "SM3_root11": {
+   "px": 722,
+   "albedo": {
+    "blanco": 483,
+    "gris": 53,
+    "otro": 71,
+    "boca": 115
+   },
+   "clases_con_luz": {
+    "blanco": 471,
+    "gris": 65,
+    "otro": 70,
+    "boca": 116
+   },
+   "albedo_medio": [
+    203.7,
+    178.9,
+    187.2
+   ]
+  },
+  "SM4_root9": {
+   "px": 38,
+   "albedo": {
+    "blanco": 33,
+    "gris": 1,
+    "otro": 3,
+    "boca": 1
+   },
+   "clases_con_luz": {
+    "gris": 34,
+    "otro": 3,
+    "boca": 1
+   },
+   "albedo_medio": [
+    223.7,
+    218.7,
+    221.6
+   ]
+  }
+ }
+}

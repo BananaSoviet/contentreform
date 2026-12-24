@@ -1,0 +1,12 @@
+FAILED tests/test_paridad_k_editarea.py::test_bc6h_con_helper_se_edita_y_relee
+FAILED tests/test_shinificar_regresion.py::test_receta_gyarados_es_valida_y_cubre_la_seleccion
+FAILED tests/test_shinificar_regresion.py::test_proyeccion_cabeza_pinta_azul_a_rojo_y_blanco_a_blanco
+FAILED tests/test_shinificar_regresion.py::test_mezcla_azul_blanco_se_recolorea_por_la_recta_y_no_por_el_tono
+FAILED tests/test_shinificar_regresion.py::test_solido_neutraliza_el_mapa_de_sombra
+FAILED tests/test_shinificar_regresion.py::test_cuerpo_proyecta_mezclas_y_palidos_a_la_familia_roja
+FAILED tests/test_shinificar_regresion.py::test_dos_regiones_que_reclaman_el_mismo_pixel_se_niegan
+FAILED tests/test_shinificar_regresion.py::test_regla_de_icono_gira_solo_la_banda_con_saturacion_minima
+8 failed, 1069 passed, 57 skipped in 257.58s (0:04:17)
+interprete : python 3.11.15 | zlib 1.3.2 (compilado 1.3.2)
+declarado  : requires-python >=3.11,<3.12 | zlib 1.3.2
+cwd        : C:\Proyectos\dev\contentreform-kit

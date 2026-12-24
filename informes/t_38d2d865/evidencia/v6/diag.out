@@ -1,0 +1,41 @@
+== mat0
+  cabeza         texeles  76890
+     dump_azul n= 76890 rgb=[52.0, 181.0, 233.0] -> v5 [239.0, 53.0, 58.0] -> v6 [239.0, 53.0, 58.0]  (v6 azul 0 gris 0 blanco 0 rojo 76890 | v5 blanco 0)
+  frillo         texeles  56375
+     dump_azul n= 56375 rgb=[52.3, 180.1, 232.3] -> v5 [255.0, 254.2, 254.5] -> v6 [239.0, 53.0, 58.0]  (v6 azul 0 gris 0 blanco 0 rojo 56375 | v5 blanco 52528)
+  mandibulas     texeles  42542
+     dump_rojo n= 42542 rgb=[129.0, 50.0, 55.0] -> v5 [132.0, 49.0, 49.0] -> v6 [132.0, 49.0, 49.0]  (v6 azul 0 gris 0 blanco 0 rojo 42542 | v5 blanco 0)
+  boca_fondo     texeles  52235
+     dump_azul n=  9813 rgb=[44.5, 153.1, 201.0] -> v5 [238.8, 52.9, 58.0] -> v6 [239.0, 53.0, 58.0]  (v6 azul 0 gris 0 blanco 0 rojo 9813 | v5 blanco 0)
+     dump_rojo n= 42422 rgb=[225.0, 123.0, 118.0] -> v5 [230.0, 121.6, 115.6] -> v6 [230.0, 121.0, 115.0]  (v6 azul 0 gris 0 blanco 0 rojo 42422 | v5 blanco 0)
+  espigas        texeles  52304
+     dump_azul n= 52304 rgb=[52.0, 180.9, 232.9] -> v5 [255.0, 253.3, 253.9] -> v6 [239.0, 53.0, 58.0]  (v6 azul 0 gris 0 blanco 0 rojo 52304 | v5 blanco 44992)
+  aleta_mejilla  texeles 230271
+     dump_azul n=   156 rgb=[51.1, 112.3, 156.1] -> v5 [255.0, 255.0, 255.0] -> v6 [241.9, 92.0, 95.2]  (v6 azul 0 gris 0 blanco 0 rojo 128 | v5 blanco 156)
+     dump_blanco n=226365 rgb=[211.7, 214.5, 211.7] -> v5 [255.0, 255.0, 255.0] -> v6 [255.0, 255.0, 255.0]  (v6 azul 0 gris 0 blanco 226330 rojo 0 | v5 blanco 226365)
+     dump_gris n=  3750 rgb=[172.9, 173.9, 172.9] -> v5 [255.0, 255.0, 255.0] -> v6 [255.0, 255.0, 255.0]  (v6 azul 0 gris 0 blanco 3750 rojo 0 | v5 blanco 3750)
+  aleta_dorsal   texeles  73868
+     dump_blanco n= 73868 rgb=[214.0, 217.0, 214.0] -> v5 [255.0, 255.0, 255.0] -> v6 [255.0, 255.0, 255.0]  (v6 azul 0 gris 0 blanco 73868 rojo 0 | v5 blanco 73868)
+  aleta_cola     texeles 122613
+     dump_azul n= 56725 rgb=[47.1, 163.2, 214.7] -> v5 [246.3, 235.3, 236.1] -> v6 [239.1, 54.3, 59.2]  (v6 azul 0 gris 0 blanco 59 rojo 56421 | v5 blanco 45629)
+     dump_blanco n= 65414 rgb=[207.9, 210.5, 208.0] -> v5 [255.0, 255.0, 255.0] -> v6 [255.0, 254.8, 254.9]  (v6 azul 0 gris 0 blanco 64225 rojo 0 | v5 blanco 65303)
+     dump_gris n=   350 rgb=[173.5, 178.0, 173.5] -> v5 [255.0, 255.0, 255.0] -> v6 [255.0, 255.0, 255.0]  (v6 azul 0 gris 0 blanco 350 rojo 0 | v5 blanco 350)
+  corona         texeles  29882
+     dump_azul n= 29882 rgb=[25.0, 97.0, 148.0] -> v5 [148.2, 28.8, 32.8] -> v6 [239.0, 53.0, 58.0]  (v6 azul 0 gris 0 blanco 0 rojo 29882 | v5 blanco 0)
+  todo dump: {'azul_oscuro': 76832, 'azul_claro': 447496, 'blanco': 386907, 'gris': 3836, 'rojo': 132495, 'resto': 1010}
+  todo v5  : {'blanco': 553867, 'crema': 2, 'rojo': 470490, 'resto': 24217}
+  todo v6  : {'blanco': 389152, 'rojo': 656642, 'resto': 2782}
+== mat1
+  cuerpo         texeles 608934
+     dump_azul n=365741 rgb=[52.4, 181.1, 232.8] -> v5 [238.7, 53.3, 58.3] -> v6 [238.7, 53.3, 58.0]  (v6 azul 0 gris 0 blanco 0 rojo 365544 | v5 blanco 0)
+     dump_blanco n=     2 rgb=[181.0, 202.0, 181.0] -> v5 [239.0, 206.0, 123.0] -> v6 [255.0, 243.0, 247.0]  (v6 azul 0 gris 0 blanco 0 rojo 0 | v5 blanco 0)
+     dump_crema n=241340 rgb=[227.9, 214.9, 126.2] -> v5 [230.3, 214.7, 123.0] -> v6 [230.3, 214.7, 123.0]  (v6 azul 0 gris 0 blanco 0 rojo 0 | v5 blanco 0)
+  boca_dientes   texeles  24740
+     dump_blanco n=  5089 rgb=[214.2, 218.2, 227.1] -> v5 [251.8, 250.6, 251.2] -> v6 [255.0, 255.0, 255.0]  (v6 azul 0 gris 0 blanco 5089 rojo 0 | v5 blanco 4163)
+     dump_gris n=   433 rgb=[159.4, 162.3, 169.3] -> v5 [236.3, 235.1, 232.1] -> v6 [255.0, 255.0, 255.0]  (v6 azul 0 gris 0 blanco 433 rojo 0 | v5 blanco 317)
+     dump_crema n= 19218 rgb=[228.0, 215.0, 126.0] -> v5 [230.0, 215.0, 123.0] -> v6 [230.0, 215.0, 123.0]  (v6 azul 0 gris 0 blanco 0 rojo 0 | v5 blanco 0)
+  bigotes        texeles  10346
+     dump_azul n= 10346 rgb=[52.0, 181.0, 233.0] -> v5 [239.0, 53.0, 58.0] -> v6 [239.0, 53.0, 58.0]  (v6 azul 0 gris 0 blanco 0 rojo 10346 | v5 blanco 0)
+  todo dump: {'azul_claro': 638502, 'blanco': 39419, 'gris': 433, 'crema': 366671, 'resto': 3551}
+  todo v5  : {'blanco': 4480, 'crema': 405218, 'rojo': 637938, 'resto': 940}
+  todo v6  : {'blanco': 37120, 'crema': 370614, 'rojo': 637986, 'resto': 2856}

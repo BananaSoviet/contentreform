@@ -1,0 +1,28 @@
+### Suite actual (arbol de trabajo compartido, master cc0b8a7 + cambios sin commitear de varias tarjetas)
+fecha: 2026-12-20 17:57:43.415119300 +0100
+orden: PKP_ROMFS=<romfs 3.0.0> pytest -q (basetemp en scratch del worker)
+exit=1
+FAILED tests/test_check_repo.py::test_arbol_por_defecto_solo_audita_lo_publicable
+FAILED tests/test_check_repo.py::test_el_arbol_publicable_no_tiene_avisos - A...
+FAILED tests/test_mixtapes_iconos.py::test_miniaturas_reales_de_las_apariencias[3.0.0]
+FAILED tests/test_mixtapes_iconos.py::test_miniaturas_reales_de_las_apariencias[2.0.1a]
+FAILED tests/test_mixtapes_ui.py::test_ayuda_corta_y_de_usuario - AssertionEr...
+FAILED tests/test_mod_compile_payload.py::test_game_acepta_2_0_1_y_rechaza_2_0_1a
+FAILED tests/test_mod_compile_payload.py::test_mod_declarativo_sigue_sin_poder_traer_el_contenedor
+FAILED tests/test_mod_compile_payload.py::test_paquete_compilado_valida_payload_y_detecta_tamper
+FAILED tests/test_mod_compiled_package.py::test_el_paquete_compilado_lleva_manifiesto_y_payload_real
+FAILED tests/test_mod_compiled_package.py::test_paquete_compilado_es_reproducible
+FAILED tests/test_mod_compiled_package.py::test_paquete_compilado_apply_cambia_solo_las_entradas_declaradas
+FAILED tests/test_mod_try.py::test_try_instala_en_mods_y_es_idempotente - Ass...
+FAILED tests/test_mod_try.py::test_uninstall_recompia_dry_run_no_toca - asser...
+FAILED tests/test_mod_try.py::test_try_paquete_existente_se_instala - FileNot...
+FAILED tests/test_paridad_k_editarea.py::test_bc6h_con_helper_se_edita_y_relee
+FAILED tests/test_shinificar_regresion.py::test_tabla_anatomica_rgb_en_rango_y_solapes_del_mismo_material
+
+### Suite base HEAD cc0b8a7 (worktree detached limpio, vendor/ y fixtures/ copiados)
+fecha: 2026-12-20 18:02:05.545446100 +0100
+orden: PKP_ROMFS=<romfs 3.0.0> pytest -q (basetemp en scratch del worker)
+exit=1
+FAILED tests/test_mod_try.py::test_try_instala_en_mods_y_es_idempotente - Ass...
+FAILED tests/test_mod_try.py::test_uninstall_recompia_dry_run_no_toca - asser...
+FAILED tests/test_mod_try.py::test_try_paquete_existente_se_instala - FileNot...

@@ -1,0 +1,50 @@
+mod: objeto-nuevo-3-0-0@1.0.0
+contenedor: C:\Proyectos\dev\contentreform-kit\build\t_e2e9b03f\copia-obj2   [dry-run]
+md5 antes : BIN 13b92e73cb22de116762d9a838a7e4a3  IDX 4b20a3165d10e7eb672d527754a5e328
+tabla #1097: 336064 -> 336120 B  flag=1 blockSize=0x10000
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #4905: 282728 -> 282795 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 3998  0 B -> 67 B  nuevo='An invented turf for the test bench: it does not exist in the game.'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4906: 184880 -> 184947 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 3998  0 B -> 67 B  nuevo='An invented turf for the test bench: it does not exist in the game.'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4910: 193248 -> 193306 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 3998  0 B -> 58 B  nuevo='Un césped inventado para el banco: no existe en el juego.'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4914: 219848 -> 219916 B  flag=1 blockSize=0x10000
+  slots totales: 23994 -> 23994; cambios:
+    slot 23982  0 B -> 17 B  nuevo='<clon del id fuente>'
+    slot 23984  0 B -> 19 B  nuevo='<clon del id fuente>'
+  reempaquetado: ok  registros de texto: ok
+tabla #4915: 354104 -> 354208 B  flag=1 blockSize=0x10000
+  slots totales: 24000 -> 24000; cambios:
+    slot 23982  0 B -> 17 B  nuevo='<clon del id fuente>'
+    slot 23984  0 B -> 19 B  nuevo='<clon del id fuente>'
+    slot 23985  0 B -> 17 B  nuevo='Césped de Prueba'
+    slot 23987  0 B -> 19 B  nuevo='Céspedes de Prueba'
+  reempaquetado: ok  registros de texto: ok
+tabla #4916: 358336 -> 358368 B  flag=1 blockSize=0x10000
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #4917: 359920 -> 359952 B  flag=1 blockSize=0x10000
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #4918: 456136 -> 456168 B  flag=1 blockSize=0x10000
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #4919: 356232 -> 356336 B  flag=1 blockSize=0x10000
+  slots totales: 23995 -> 23995; cambios:
+    slot 23982  0 B -> 17 B  nuevo='<clon del id fuente>'
+    slot 23984  0 B -> 19 B  nuevo='<clon del id fuente>'
+    slot 23985  0 B -> 17 B  nuevo='Césped de Prueba'
+    slot 23987  0 B -> 19 B  nuevo='Céspedes de Prueba'
+  reempaquetado: ok  registros de texto: ok
+tabla #4920: 308160 -> 308192 B  flag=1 blockSize=0x10000
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #4921: 339296 -> 339328 B  flag=1 blockSize=0x10000
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #4922: 306584 -> 306616 B  flag=1 blockSize=0x10000
+  reempaquetado: ok  prefijo de texto identico: n/a
+  dry-run: no se ha escrito nada
+resultado: OK

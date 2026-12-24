@@ -1,0 +1,27 @@
+== Arranque Recompia 0.25.5 (pkp.exe --headless) con gbsound-demo-biblioteca 0.1.0
+   lanzamiento: past the title a 58.8 s ; seg hasta 'past the title': 62.8 ; pid 23088
+   save: NXRT_FS_SAVE_DIR=C:/Proyectos/dev/contentreform-kit/build/t_4f482591-demo/save-copia (copia; el save real no se toca)
+   tasklist pkp.exe durante: ['pkp.exe                      23088 Console                    1 7.489.720 KB']
+   Recompia.exe (lanzador) sigue vivo tras el cierre: True
+
+-- lineas mods (9):
+   [  3.844579 I t21480 -] mods: mods: using downloaded Modtopia 0.12.4 (versions/v0.12.4/modtopia.dll)
+   [ 29.559131 W t21480 -] mods: [modtopia] fs-retirados: none of its 16 files is one of the game's: its game files go at its top (or in romfs/), so the folder level may be wrong
+   [ 29.559486 I t21480 -] mods: [modtopia] gbsound-demo-biblioteca: 5 files over the game's, 0 new
+   [ 29.559492 W t21480 -] mods: [modtopia] gbsound-demo-biblioteca: LD_C0_R.BIN holds shaders: the ones this mod changes are translated after the game closes, so its first run may miss some graphics
+   [ 29.559504 I t21480 -] mods: mods: on    fs-retirados 0.0.0 [data] [LayeredFS] [gameplay]: none of its files is one of the game's (the wrong folder level?)
+   [ 29.559506 I t21480 -] mods: mods: on    gbsound-demo-biblioteca 0.1.0 [data] [gameplay] [gameplay]: LD_C0_R.BIN holds shaders: the ones this mod changes are translated after the game closes, so its first run may miss some graphics
+   [ 29.559507 I t21480 -] mods: mods: off   community_achievements 0.4.3 [code] [visual]: made for game version 2.0.1, not 3.0.0
+   [ 29.559511 I t21480 -] mods: mods: Link Play: every player in a session needs these gameplay mods: fs-retirados@0.0.0, gbsound-demo-biblioteca@0.1.0
+   [ 29.559522 I t21480 -] mods: mods: 3 found, 2 on, 0 code; hooks built: 0
+-- lineas RomFS (4):
+   [  0.005507 I t21480 -] fs: RomFS image from nup_dump/base/romfs: 45 files, 9 directories, 8209708666 bytes of data, image size 8209712096
+   [ 29.754766 I t21480 main] fs: RomFS image from nup_dump/base/romfs: 61 files, 12 directories, 22737170363 bytes of data, image size 22737174988
+   [ 29.754923 I t21480 main] fs: RomFS: 5 of the 61 files come from the mods' folder C:\games\switch2\Recompia-0.25.5\mods\.modtopia\gbsound-demo-biblioteca-0.1.0-49049b329b27\payload, 5 of them replace a game file
+   [ 29.754926 I t21480 main] fs: RomFS: 16 of the 61 files come from the mods' folder C:\games\switch2\Recompia-0.25.5\mods\_retirados, 0 of them replace a game file
+-- save cargado (1):
+   [ 32.816915 I t8884 guest-139] j.quest: solo quest-table | in: the quest table filled (a save loaded); save root moved=no | out: 1000 quests past state 0: state1=463 state2=0 state3=25 state4=512 other=0 (+f flag set, /C /A /B its list)
+-- past the title (336 lineas; primera):
+   [ 57.210176 I t4372 guest-140] j.travel: solo past the title 0xa88214 | in: x0=0x78d8a8a6b0 x1=0x7100261c40; stage=4 session=0x00 rec: phase=idle(-1) kind=4294967295 stage=0 arg=0xff f0c=0xffffffff b10..15=00 00 ff 00 00 00; from=0x261f20 | args not mapped
+-- errores de mods: 0 ; lineas E (sin watchdog): 0 ; FREEZE: 1
+-- log completo: C:\Users\eduar\AppData\Local\hermes\kanban\boards\pokopia-mods\workspaces\t_4f482591\evidencia/11_arranque_biblioteca.log (1303 lineas)

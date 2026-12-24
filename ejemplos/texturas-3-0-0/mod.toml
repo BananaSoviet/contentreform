@@ -1,0 +1,55 @@
+# texturas-3-0-0 · fila 3 (EditImage) del banco 3.0.0: tres destinos y tres formatos.
+# PNG sinteticos propios; ningun pixel del juego viaja en este mod.
+id = "texturas-3-0-0"
+version = "0.1.0"
+name = "texturas-3-0-0"
+authors = ["worker (t_e2e9b03f)"]
+description = "EditImage en 3.0.0: icono de Pikachu (g1t BC7 en .fdata), albedos de cesped del contenedor (DXT1, #6187) y textura BC6H en .fdata. Parches sinteticos."
+game = ["3.0.0"]
+mod_format = 1
+title = "pokopia"
+container_md5 = { "LD_C0_R.BIN" = "13b92e73cb22de116762d9a838a7e4a3", "LI_C0_R.IDX" = "4b20a3165d10e7eb672d527754a5e328" }
+
+# R1 · icono de especie 0025 (Pikachu): g1t 0x6a2b9701 de 0x00011c54.fdata, BC7 512x256.
+# El icono se dibuja con el recorte UV (0,0)-(0.3047,0.6094) = 156x156 px.
+[[edit_image]]
+fdata = "motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata"
+entry = "0x6a2b9701"
+texture = 0
+from_file = "assets/pikachu-156.png"
+from_area = { x = 0, y = 0, width = 156, height = 156 }
+to_area = { x = 0, y = 0, width = 156, height = 156 }
+patch_mode = "Replace"
+why = "R1: tapa el icono de Pikachu (256x256 BC7, recorte 156x156) con un tablero cian/magenta y disco rojo; se ve en la bolsa/Pokodex donde salga el icono de la especie 0025"
+
+# R2 · entradas GT1G del contenedor: #6187 (bloque del mundo: su 6187..6293 lleva
+# los shaders GridBlock-*/Block-*/FOCEAN de #6207/#6209/#6291/#6292), texturas 43 y
+# 44 = los dos albedos de cesped (DXT1 1024x512, 1 mip) se cambian enteros.
+[[edit_image]]
+target = 6187
+texture = 43
+from_file = "assets/cesped-1024x512.png"
+from_area = { x = 0, y = 0, width = 1024, height = 512 }
+to_area = { x = 0, y = 0, width = 1024, height = 512 }
+patch_mode = "Replace"
+why = "R2a: albedo de cesped (tex 43 de #6187, DXT1 1024x512) entero a tablero cian/magenta con marco amarillo; se ve en el campo, en los bloques de cesped del suelo"
+
+[[edit_image]]
+target = 6187
+texture = 44
+from_file = "assets/cesped-1024x512.png"
+from_area = { x = 0, y = 0, width = 1024, height = 512 }
+to_area = { x = 0, y = 0, width = 1024, height = 512 }
+patch_mode = "Replace"
+why = "R2b: segundo albedo de cesped (tex 44 de #6187, DXT1 1024x512) al mismo tablero; cubre el otro material de hierba por si el suelo de la isla usa este"
+
+# R3 · BC6H: g1t 0x593712c0 de MountPoint_2/0xc884bce7.fdata, 512x512, 8 mips (solo mip 0).
+[[edit_image]]
+fdata = "motor_asset_re/KIDS_PLATFORM_OUNCE/MountPoint_2/0xc884bce7.fdata"
+entry = "0x593712c0"
+texture = 0
+from_file = "assets/bc6h-32.png"
+from_area = { x = 0, y = 0, width = 32, height = 32 }
+to_area = { x = 0, y = 0, width = 32, height = 32 }
+patch_mode = "Replace"
+why = "R3: BC6H 0x65 por el helper vendorizado (vendor/bc6h_enc, MIT): zona (0,0)-(32,32) del mip 0 en dos mitades blanca y magenta"

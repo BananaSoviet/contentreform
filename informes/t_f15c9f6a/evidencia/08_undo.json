@@ -1,0 +1,11 @@
+{
+  "backup": "C:\\Users\\eduar\\AppData\\Local\\hermes\\kanban\\boards\\pokopia-tools\\workspaces\\t_f15c9f6a\\backups\\20261220-165247-G00-CMNDAT.BIN",
+  "target": "C:\\Users\\eduar\\AppData\\Local\\hermes\\kanban\\boards\\pokopia-tools\\workspaces\\t_f15c9f6a\\save-copia\\G00\\CMNDAT.BIN",
+  "md5_backup": "90d86e8bfbeb4f0c8cc5d7069772cc1f",
+  "md5_target_now": "01c46c94e61e3810d9268f1d1102c195",
+  "md5_expected_after_write": "01c46c94e61e3810d9268f1d1102c195",
+  "safe_to_undo": true,
+  "dry_run": false,
+  "restored": true,
+  "md5_target_after_undo": "90d86e8bfbeb4f0c8cc5d7069772cc1f"
+}

@@ -1,0 +1,205 @@
+mod: gbsound-mixtapes-r3@0.1.0
+contenedor: C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0-copia-contenedor   [dry-run]
+md5 antes : BIN 13b92e73cb22de116762d9a838a7e4a3  IDX 4b20a3165d10e7eb672d527754a5e328
+tabla #23: 12080 -> 12080 B  flag=1 blockSize=0x10000
+  diff: 10 tramo(s), 34 byte(s)
+    +64     0x00 -> 0x01
+    +65     0x00 -> 0xee
+    +66     0x00 -> 0xff
+    +67     0x00 -> 0xc0
+    +68     0x00 -> 0xd5
+    +73     0x01 -> 0x0b
+    +88     0x00 -> 0x01
+    +89     0x00 -> 0xee
+    +90     0x00 -> 0xff
+    +91     0x00 -> 0xc0
+    +92     0x00 -> 0xd5
+    +112    0x00 -> 0x01
+    +113    0x00 -> 0xee
+    +114    0x00 -> 0xff
+    +115    0x00 -> 0xc0
+    +116    0x00 -> 0xd5
+    +121    0x01 -> 0x0b
+    +136    0x00 -> 0x02
+    +137    0x00 -> 0xee
+    +138    0x00 -> 0xff
+    +139    0x00 -> 0xc0
+    +140    0x00 -> 0xda
+    +145    0x01 -> 0x0b
+    +160    0x00 -> 0x02
+    +161    0x00 -> 0xee
+    +162    0x00 -> 0xff
+    +163    0x00 -> 0xc0
+    +164    0x00 -> 0xda
+    +184    0x00 -> 0x02
+    +185    0x00 -> 0xee
+    +186    0x00 -> 0xff
+    +187    0x00 -> 0xc0
+    +188    0x00 -> 0xda
+    +193    0x01 -> 0x0b
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #69: 6208 -> 6208 B  flag=1 blockSize=0x10000
+  diff: 26 tramo(s), 33 byte(s)
+    +3412   0x00 -> 0x01
+    +3414   0x00 -> 0x01
+    +3420   0x00 -> 0x0a
+    +3422   0x00 -> 0x09
+    +3423   0x0a -> 0x00
+    +3544   0x00 -> 0x01
+    +3546   0x00 -> 0x01
+    +3552   0x00 -> 0x0a
+    +3555   0x0a -> 0x01
+    +3556   0x00 -> 0x01
+    +3558   0x00 -> 0x01
+    +3564   0x00 -> 0x0a
+    +3567   0x0a -> 0x02
+    +3568   0x00 -> 0x01
+    +3570   0x00 -> 0x01
+    +3576   0x00 -> 0x0a
+    +3579   0x0a -> 0x03
+    +3580   0x00 -> 0x01
+    +3582   0x00 -> 0x01
+    +3588   0x00 -> 0x0a
+    +3591   0x0a -> 0x04
+    +3592   0x00 -> 0x01
+    +3594   0x00 -> 0x01
+    +3600   0x00 -> 0x0a
+    +3603   0x0a -> 0x05
+    +3604   0x00 -> 0x01
+    +3606   0x00 -> 0x01
+    +3612   0x00 -> 0x0a
+    +3615   0x0a -> 0x0c
+    +3616   0x00 -> 0x01
+    +3618   0x00 -> 0x01
+    +3624   0x00 -> 0x0a
+    +3627   0x0a -> 0x11
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #537: 4888 -> 4888 B  flag=1 blockSize=0x10000
+  diff: 6 tramo(s), 7 byte(s)
+    +66     0x00 -> 0x06
+    +70     0x00 -> 0x02
+    +72     0x00 -> 0x08
+    +76     0x00 -> 0x04
+    +78     0x00 -> 0x0a
+    +82     0x00 -> 0x01
+    +83     0x00 -> 0x01
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #1097: 336064 -> 336064 B  flag=1 blockSize=0x10000
+  diff: 9 tramo(s), 16 byte(s)
+    +128    0x00 -> 0xf4
+    +129    0x00 -> 0x01
+    +136    0x0f -> 0x28
+    +137    0x27 -> 0x0a
+    +140    0x00 -> 0x30
+    +146    0x00 -> 0x4a
+    +147    0x00 -> 0x3a
+    +152    0x0f -> 0x63
+    +153    0x27 -> 0x1e
+    +154    0x00 -> 0x9e
+    +158    0x00 -> 0x06
+    +162    0x00 -> 0x01
+    +164    0x00 -> 0x23
+    +165    0x00 -> 0x01
+    +166    0x00 -> 0x08
+    +174    0x00 -> 0x04
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #4905: 282728 -> 282777 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 49 B  nuevo='Disco de prueba del builder r3 con dos canciones.'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4906: 184880 -> 184929 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 49 B  nuevo='Disco de prueba del builder r3 con dos canciones.'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4907: 200392 -> 200441 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 49 B  nuevo='Disco de prueba del builder r3 con dos canciones.'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4908: 190920 -> 190969 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 49 B  nuevo='Disco de prueba del builder r3 con dos canciones.'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4909: 198128 -> 198177 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 49 B  nuevo='Disco de prueba del builder r3 con dos canciones.'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4910: 193248 -> 193297 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 49 B  nuevo='Disco de prueba del builder r3 con dos canciones.'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4911: 168960 -> 169009 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 49 B  nuevo='Disco de prueba del builder r3 con dos canciones.'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4912: 189088 -> 189137 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 49 B  nuevo='Disco de prueba del builder r3 con dos canciones.'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4913: 163536 -> 163585 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 49 B  nuevo='Disco de prueba del builder r3 con dos canciones.'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4914: 219848 -> 219874 B  flag=1 blockSize=0x10000
+  slots totales: 23994 -> 23994; cambios:
+    slot 942  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4915: 354104 -> 354264 B  flag=1 blockSize=0x10000
+  slots totales: 24000 -> 24000; cambios:
+    slot 942  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 944  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 945  0 B -> 53 B  nuevo='copy of <ininameicon>“♪Mixtape del canutito♪”'
+    slot 947  0 B -> 55 B  nuevo='copies of <ininameicon>“♪Mixtape del canutito♪”'
+  reempaquetado: ok  registros de texto: ok
+tabla #4916: 358336 -> 358446 B  flag=1 blockSize=0x10000
+  slots totales: 23999 -> 23999; cambios:
+    slot 942  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 944  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 945  0 B -> 29 B  nuevo='CD ♪Mixtape del canutito♪'
+    slot 947  0 B -> 29 B  nuevo='CD ♪Mixtape del canutito♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4917: 359920 -> 360038 B  flag=1 blockSize=0x10000
+  slots totales: 23995 -> 23995; cambios:
+    slot 942  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 944  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 945  0 B -> 33 B  nuevo='CD con ♪Mixtape del canutito♪'
+    slot 947  0 B -> 33 B  nuevo='CD con ♪Mixtape del canutito♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4918: 456136 -> 456353 B  flag=1 blockSize=0x10000
+  slots totales: 23999 -> 23999; cambios:
+    slot 942  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 943  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 944  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 945  0 B -> 46 B  nuevo='CD mit <ininameicon>♪Mixtape del canutito♪'
+    slot 946  0 B -> 46 B  nuevo='CD mit <ininameicon>♪Mixtape del canutito♪'
+    slot 947  0 B -> 47 B  nuevo='CDs mit <ininameicon>♪Mixtape del canutito♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4919: 356232 -> 356342 B  flag=1 blockSize=0x10000
+  slots totales: 23995 -> 23995; cambios:
+    slot 942  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 944  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 945  0 B -> 29 B  nuevo='CD ♪Mixtape del canutito♪'
+    slot 947  0 B -> 29 B  nuevo='CD ♪Mixtape del canutito♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4920: 308160 -> 308264 B  flag=1 blockSize=0x10000
+  slots totales: 24001 -> 24001; cambios:
+    slot 942  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 944  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 945  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 947  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4921: 339296 -> 339400 B  flag=1 blockSize=0x10000
+  slots totales: 23998 -> 23998; cambios:
+    slot 942  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 944  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 945  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 947  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4922: 306584 -> 306688 B  flag=1 blockSize=0x10000
+  slots totales: 23998 -> 23998; cambios:
+    slot 942  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 944  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 945  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+    slot 947  0 B -> 26 B  nuevo='♪Mixtape del canutito♪'
+  reempaquetado: ok  registros de texto: ok
+  dry-run: no se ha escrito nada
+resultado: OK

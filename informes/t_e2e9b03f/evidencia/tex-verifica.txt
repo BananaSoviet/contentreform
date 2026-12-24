@@ -1,0 +1,15 @@
+R2 contenedor #6187 tex43: 1024 512 dxt1 vs PNG max/mean: (0, 0.0) | media original [74, 132, 56] media copia [139, 139, 232]
+R2 contenedor #6187 tex44: 1024 512 dxt1 vs PNG max/mean: (0, 0.0) | media original [92, 155, 110] media copia [139, 139, 232]
+BIN copia 281417728 B (dump 281570304 B); IDX copia 412704 B (dump 412704 B)
+  #6179: IGUAL  off 15980032==15980032 raw 34480304==34480304
+  #6180: IGUAL  off 26111488==26111488 raw 32393392==32393392
+  #6182: IGUAL  off 40121088==40121088 raw 48768688==48768688
+  #6186: IGUAL  off 62548992==62548992 raw 12535344==12535344
+  #6187: DISTINTO  off 65879808==65879808 raw 26114128==26114128
+  #6190: IGUAL  off 79239168==79391744 raw 32047696==32047696
+  #6203: IGUAL  off 95873536==96026112 raw 460112==460112
+  #6212: IGUAL  off 96852224==97004800 raw 5536428==5536428
+R1 Pikachu 0x6a2b9701: 512 256 bc7 vs PNG max/mean: (215, 0.52)
+  dump original intacto: True media original 16.61 media copia 147.94
+R3 BC6H 0x593712c0: 512 512 bc6h vs PNG max/mean: (1, 0.25)
+copia del fdata R1 R3 en C:/Proyectos/dev/contentreform-kit/build/t_e2e9b03f\copia-tex

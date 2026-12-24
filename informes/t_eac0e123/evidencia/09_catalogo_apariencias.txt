@@ -1,0 +1,44 @@
+RESUMEN {"romfs": "C:\\games\\switch2\\Recompia-0.25.5\\nup_dump\\base\\romfs", "container_md5": {"LD_C0_R.BIN": "13b92e73cb22de116762d9a838a7e4a3", "LI_C0_R.IDX": "4b20a3165d10e7eb672d527754a5e328"}, "discos": 58, "apariencias_usadas": 11, "cd_visual": [3674, 3675, 3676, 3677, 3678, 3679, 3680, 3681, 3682, 3683, 3684, 3685, 3686, 3687, 3688, 3689, 3690, 3691, 3692, 3693, 3694, 3695, 3700], "capacidad": {"filas_libres_1097": 1822, "primeras_filas_1097": [0, 1, 2, 3, 4, 5, 9, 10, 11, 12], "ordinales_libres_537": 141, "primeros_ordinales_537": [0, 44, 45, 46, 47, 48, 49, 52, 53, 54], "filas_libres_23": 558, "primeras_filas_23": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18], "nameindex_libres": 1417, "nameindex_libres_muestra": [158, 252, 284, 285, 286, 287, 291, 292, 293, 294, 295, 296, 297, 333, 334, 357, 375, 378, 380, 381], "cue_ids_usados_23": 372, "max_streams_banco": 25, "dur_max_s": 65535}}
+
+== 11 apariencias usadas por discos vanilla ==
+head 3674 sprite item_3674 n=17 atlas 0xb4b1fe49 idx 374 pag 1 uv [0.9648, 0.668, 1.0, 0.668, 0.9648, 0.7031, 1.0, 0.7031] fdata motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata g1t 0xa0ce9914 2048x2048 bc7
+   usa: ♪El mar♪ [fila 2279 ord 55]; ♪Pantalla del título♪ [fila 3751 ord 1]; ♪Pueblo Paleta♪ [fila 3752 ord 2]; ♪Laboratorio del Profesor Oak♪ [fila 3753 ord 3]; ♪Ruta hacia Ciudad Verde♪ [fila 3754 ord 4]; ♪Ciudad Plateada♪ [fila 3755 ord 5]; ♪Centro Pokémon♪ [fila 3756 ord 6]; ♪Cuevas del Monte Moon♪ [fila 3757 ord 7]; ♪Ruta hacia Ciudad Celeste♪ [fila 3758 ord 8]; ♪Ciudad Fucsia♪ [fila 3759 ord 9]; ♪Gimnasio Pokémon♪ [fila 3760 ord 10]; ♪Camino a casa de Bill♪ [fila 3761 ord 11]; ♪Ciudad Carmín♪ [fila 3762 ord 12]; ♪S. S. Anne♪ [fila 3763 ord 13]; ♪Guarida del Team Rocket♪ [fila 3764 ord 14]; ♪Silph S. A.♪ [fila 3765 ord 15]; ♪Combate vs. Líderes - Kanto♪ [fila 3766 ord 16]
+head 3675 sprite item_3675 n=4 atlas 0xb4b1fe49 idx 374 pag 1 uv [0.0, 0.7051, 0.0352, 0.7051, 0.0, 0.7402, 0.0352, 0.7402] fdata motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata g1t 0xa0ce9914 2048x2048 bc7
+   usa: ♪Ciudad Malva♪ [fila 2280 ord 56]; ♪Cueva Unión♪ [fila 3767 ord 17]; ♪Ciudad Iris♪ [fila 3768 ord 18]; ♪Torre Campana♪ [fila 3769 ord 19]
+head 3676 sprite item_3676 n=5 atlas 0xb4b1fe49 idx 374 pag 1 uv [0.0371, 0.7051, 0.0723, 0.7051, 0.0371, 0.7402, 0.0723, 0.7402] fdata motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata g1t 0xa0ce9914 2048x2048 bc7
+   usa: ♪Buceo♪ [fila 2281 ord 57]; ♪Ciudad Portual♪ [fila 2595 ord 70]; ♪Ciudad Arborada♪ [fila 3770 ord 20]; ♪Arrecípolis♪ [fila 3771 ord 21]; ♪Gran Concurso Pokémon♪ [fila 3781 ord 31]
+head 3677 sprite item_3677 n=6 atlas 0xb4b1fe49 idx 374 pag 1 uv [0.0742, 0.7051, 0.1094, 0.7051, 0.0742, 0.7402, 0.1094, 0.7402] fdata motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata g1t 0xa0ce9914 2048x2048 bc7
+   usa: ♪Ciudad Canal - Noche♪ [fila 2282 ord 58]; ♪Ciudad Corazón - Día♪ [fila 2596 ord 71]; ♪Auditorio♪ [fila 2597 ord 72]; ♪Ruta 209 de Sinnoh - Día♪ [fila 3772 ord 22]; ♪Monte Corona♪ [fila 3773 ord 23]; ♪Sala de Juegos♪ [fila 3774 ord 24]
+head 3678 sprite item_3678 n=5 atlas 0xb4b1fe49 idx 374 pag 1 uv [0.1113, 0.7051, 0.1465, 0.7051, 0.1113, 0.7402, 0.1465, 0.7402] fdata motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata g1t 0xa0ce9914 2048x2048 bc7
+   usa: ♪Pueblo Arenisca - Verano♪ [fila 2283 ord 59]; ♪Rodaje en Pokéwood♪ [fila 2598 ord 73]; ♪Ciudad Fayenza♪ [fila 3775 ord 25]; ♪Ruta 10 de Teselia♪ [fila 3776 ord 26]; ♪Complementos del Musical♪ [fila 3777 ord 27]
+head 3679 sprite item_3679 n=4 atlas 0xb4b1fe49 idx 374 pag 1 uv [0.1484, 0.7051, 0.1836, 0.7051, 0.1484, 0.7402, 0.1836, 0.7402] fdata motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata g1t 0xa0ce9914 2048x2048 bc7
+   usa: ♪Ciudad Luminalia♪ [fila 2284 ord 60]; ♪Ciudad Fractal♪ [fila 3778 ord 28]; ♪Boutique♪ [fila 3779 ord 29]; ♪Superentrenamiento♪ [fila 3780 ord 30]
+head 3680 sprite item_3680 n=4 atlas 0xb4b1fe49 idx 374 pag 1 uv [0.1855, 0.7051, 0.2207, 0.7051, 0.1855, 0.7402, 0.2207, 0.7402] fdata motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata g1t 0xa0ce9914 2048x2048 bc7
+   usa: ♪Pueblo Po♪ [fila 2285 ord 61]; ♪Ciudad Hauoli - Día♪ [fila 3782 ord 32]; ♪Paraíso Æther♪ [fila 3783 ord 33]; ♪Ultraurbe♪ [fila 3784 ord 34]
+head 3681 sprite item_3681 n=5 atlas 0xb4b1fe49 idx 374 pag 1 uv [0.2227, 0.7051, 0.2578, 0.7051, 0.2227, 0.7402, 0.2578, 0.7402] fdata motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata g1t 0xa0ce9914 2048x2048 bc7
+   usa: ♪Pueblo Ladera♪ [fila 2286 ord 62]; ♪Área Silvestre - Norte♪ [fila 3785 ord 35]; ♪Ciudad Puntera♪ [fila 3786 ord 36]; ♪Torre Rose♪ [fila 3787 ord 37]; ♪Combate vs. Líderes - Galar♪ [fila 3788 ord 38]
+head 3682 sprite item_3682 n=5 atlas 0xb4b1fe49 idx 374 pag 1 uv [0.2598, 0.7051, 0.2949, 0.7051, 0.2598, 0.7402, 0.2949, 0.7402] fdata motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata g1t 0xa0ce9914 2048x2048 bc7
+   usa: ♪Ciudad Cántara♪ [fila 2287 ord 63]; ♪Sur de Paldea♪ [fila 3790 ord 40]; ♪La academia♪ [fila 3798 ord 41]; ♪Área Cero♪ [fila 3799 ord 42]; ♪Combate vs. Líderes - Paldea♪ [fila 3800 ord 43]
+head 3683 sprite item_3683 n=1 atlas 0xb4b1fe49 idx 374 pag 1 uv [0.2969, 0.7051, 0.332, 0.7051, 0.2969, 0.7402, 0.332, 0.7402] fdata motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata g1t 0xa0ce9914 2048x2048 bc7
+   usa: ♪Villa Jubileo♪ [fila 3789 ord 39]
+head 3748 sprite item_3748 n=2 atlas 0x51087a18 idx 18 pag 0 uv [0.9395, 0.6504, 0.9746, 0.6504, 0.9395, 0.7207, 0.9746, 0.7207] fdata motor_asset_re/KIDS_PLATFORM_OUNCE/MountPoint_2/0x0017d6e2.fdata g1t 0x26a15463 2048x1024 bc7
+   usa: ♪Hotel Z♪ [fila 2288 ord 64]; ♪Salón Camerino♪ [fila 2599 ord 74]
+
+== cabezas con sprite item_ no usadas por discos ==
+head 3684 sprite item_3684 info=True tabla=0xb4b1fe49 idx=374 pag=1 g1t=0xa0ce9914
+head 3685 sprite item_3685 info=True tabla=0xb4b1fe49 idx=374 pag=1 g1t=0xa0ce9914
+head 3686 sprite item_3686 info=True tabla=0xb4b1fe49 idx=374 pag=1 g1t=0xa0ce9914
+head 3687 sprite item_3687 info=True tabla=0xb4b1fe49 idx=374 pag=1 g1t=0xa0ce9914
+head 3688 sprite item_3688 info=True tabla=0xb4b1fe49 idx=374 pag=1 g1t=0xa0ce9914
+head 3689 sprite item_3689 info=True tabla=0xb4b1fe49 idx=374 pag=1 g1t=0xa0ce9914
+head 3690 sprite item_3690 info=True tabla=0xb4b1fe49 idx=374 pag=1 g1t=0xa0ce9914
+head 3691 sprite item_3691 info=True tabla=0xb4b1fe49 idx=374 pag=1 g1t=0xa0ce9914
+head 3692 sprite item_3692 info=True tabla=0xb4b1fe49 idx=374 pag=1 g1t=0xa0ce9914
+head 3693 sprite item_3693 info=True tabla=0xb4b1fe49 idx=374 pag=1 g1t=0xa0ce9914
+head 3694 sprite item_3694 info=True tabla=0xb4b1fe49 idx=374 pag=1 g1t=0xa0ce9914
+head 3695 sprite None info=False tabla=None idx=None pag=None g1t=None
+head 3700 sprite item_3700 info=True tabla=0xb4b1fe49 idx=374 pag=1 g1t=0xa0ce9914
+
+== sprite propio de fila disco ==
+[]
+['item_3751']

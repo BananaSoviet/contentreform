@@ -10,6 +10,81 @@ Lo que este protocolo **no** hace: buscar el arte shiny por ti, juzgar si el
 color queda bien a ojo, ni lanzar el juego. Eso son los dos puntos de ojo humano
 del final (§6).
 
+## Método en 5 pasos (plantilla de serie; Gyarados es H0)
+
+Regla de serie (Edu, 21-dic-2026): **color del normal → color del shiny, texel a
+texel**. Nada de máscaras anatómicas por Pokémon. Gyarados
+(`recetas/gyarados.json`, v7) es el H0: para el siguiente se copia el JSON y se
+cambian los números medidos, sin tocar código.
+
+**Lección de la ronda 4 (v5 → v6 → v7)**: que un texel sea blanco o gris en el
+normal no significa que haya que dejarlo blanco. Si el blanco está dentro de una
+región que Edu quiere «entera del color del cuerpo» (aletas de la cabeza, dorsales,
+membrana de la cola), en pantalla se lee como *zona sin pintar* y es un fallo. Lo
+que se conserva es el color propio de otra parte (vientre crema, ojos, dientes,
+boca/lengua). Pregunta a Edu o mira su captura antes de decidir; no lo deduzcas de
+un número.
+
+1. **Leer los colores del normal**:
+   `shinificar.py medir --romfs $ROMFS --form <N> --informe build/medir-<N>.json`.
+   Anotar los g1t DXT1 1024×1024 (albedo) y por cada uno: clases dominantes
+   (RGB medio, H, S, V), y qué g1t no se tocan (BC5 normal, BC4 máscara, 1×1
+   parámetros). Gyarados: 5 g1t — `0x68f55f96`/`0x255da9c0` (cabeza) con azul
+   claro `(52,181,233)`, azul oscuro `(25,97,148)` y blanco `(214,217,214)`;
+   `0xfd33cf35`/`0xb99c195f` (cuerpo) con azul, crema `(228,215,126)` y blanco;
+   `0xb25fcecf` (mapa de sombreado, azul uniforme).
+2. **Leer los colores del shiny de referencia**: descargar el artwork oficial
+   (PokeAPI `official-artwork/shiny/<n>.png`) y medir la familia dominante
+   (media RGB de los píxeles saturados) → H, S, V; anotar URL, fecha y medidas
+   en `objetivo.fuente_shiny`. Gyarados: rojo H=357,24 (PokeAPI) / H=356,8
+   (webp de Edu); Lapras (prueba de generalización): violeta H=272,6,
+   S=0,42, V=0,83, RGB `[172.5,126.3,211.6]`.
+3. **Reglas de mapeo** (pares de color, no piezas) en `recetas/<id>.json`:
+   - albedo con dos colores dominantes (cuerpo): `proyeccion` cuantizada
+     `extremos [normal_1, normal_2] → destino [shiny_1, normal_2]`
+     (`umbral 0.5`; el color que no cambia en el shiny va con su mismo RGB).
+   - albedo de cabeza/extremidad con blanco o gris: `proyeccion` cuantizada
+     `[azul, blanco] → [rojo, rojo]` (los dos extremos del destino iguales) cuando
+     el blanco/gris de esa región también es parte de lo que se repinta (aletas de
+     la cabeza y cola de Gyarados): todo el atlas opaco salvo la boca va al MISMO
+     rojo del cuerpo. Si el blanco es de otra parte (dientes), va en otra región
+     (`cuerpo`) para que siga blanco. Así el azul claro, el azul oscuro (cresta,
+     corona), el blanco/gris (aletas) y todas sus mezclas caen en un solo rojo.
+   - reserva de boca/lengua: regla `conservar` con `filtro {h_min 330, h_max 25,
+     s_min 0.25}` y `pisa: true` (si no, se repinta la boca).
+   - blancos fríos sueltos (dientes, labios): `escala` `par [252,252,252]` con
+     `filtro {s_max 0.12}` y `pisa: true` para que no salgan rosas/cremas.
+   - mapa de sombreado: `solido` blanco `(255,255,255)` = identidad (no teñir).
+   - iconos: fuera de la ronda 4 (G3 firmado, `0x00011c54.fdata` no se toca).
+4. **Aplicar sin escribir**: `shinificar.py analizar --romfs $ROMFS --receta
+   recetas/<id>.json --informe build/analizar-<id>.json` → tiene que dar
+   0 fallos (`azules_restantes=0`, `palidos_frios=0`, `familia_restante=0`,
+   `diff_fuera_medio ≤ 1.0`) y 100 % repintado en cada g1t de la selección.
+5. **Comprobar la imagen (manda el PNG, no la máscara)**:
+   - PNG antes/después de cada albedo (`probe.py` o `dump_png_build.py`).
+   - **Render del g1m con mapeo real**: `informes/t_38d2d865/evidencia/render_fiel.py`
+     muestrea la textura **UV por píxel**, con **todos los materiales** del g1m
+     (0 albedo cabeza, 1 albedo cuerpo, 2/3 ojos) y saca la auditoría de píxeles
+     **visibles** por pieza (clase de color del albedo y RGB medio) en JSON. No
+     usar el render plano antiguo (`render_modelo.py`, color medio por triángulo y
+     solo mats 0/1): se dejó de usar porque no era fiable como evidencia.
+   - Leer la auditoría: **cada pieza que se repinta tiene que salir 100 % en el
+     color destino** (una pieza blanca/gris descuadrada se ve en la tabla) y el
+     render tiene que verse a ojo como pide Edu. En la ronda 4 la tabla cazó que
+     `aleta_mejilla` (218.094 px), `aleta_dorsal` (60.616) y `aleta_cola` seguían
+     blancas en la v6 aunque la textura dijera «0 azules, 0 grises».
+   - Mirarlo a ojo (Edu) contra el arte shiny; si el tono no gusta, se cambia
+     `destino` en el JSON y se repite el paso 4.
+   - `construir` + `validar` + `pkp mod validate` + `try --seco` (este mod es
+     overlay puro: `apply --dry-run` sale OK pero sin parches, porque `apply` solo
+     aplica `edits`/`textos` del contenedor) y confirmación en juego.
+
+Prueba de generalización (misma receta, otra especie, **sin firmar**): Lapras
+forma 28 → `tools/modelos/recetas/lapras.json`; azul `(93,181,230)` → violeta
+`(172.5,126.3,211.6)`, crema intacta, boca/lengua conservadas; `analizar` 3/3
+g1t 100 %, 0 fallos. El informe de la ronda 4 (`informes/t_38d2d865/INFORME.md`)
+trae las medidas.
+
 ## 0. Materiales
 
 - Dump 3.0.0 en solo lectura (`C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs`
@@ -93,7 +168,8 @@ Una receta es `tools/modelos/recetas/<id>.json`, esquema `1`. Campos:
 | `objetivo.tono`, `fuente_shiny`, `fuente_normal` | tono destino 0..360 y la cita de dónde sale |
 | `fdata_mundo` | bundle del modelo (por defecto `motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata`) |
 | `seleccion` | `{formato, ancho, alto}` de los g1t que se repintan (Gyarados: `dxt1`, 1024, 1024) |
-| `regiones[]` | `nombre`, `g1t[]` (hashes, cada uno en una sola región) y `reglas[]` |
+| `regiones[]` | `nombre`, `g1t[]` (hashes, cada uno en una sola región), `materiales` (mat→g1t, para la tabla), `mascaras` (piezas que ve esta región), `exenciones` (piezas exentas de los gates de color) y `reglas[]` |
+| `piezas` | mapa anatómico: `g1m` (hash), `definiciones` `{pieza: {submalla, raices}}` (componentes conexas del g1m) y `dilatar` (margen UV en texeles; 3 en Gyarados) |
 | `iconos` | `numeros[]` (`["0130"]`) o `nombres[]` exactos, `buscar_en[]` (4 bundles), `formato` (`bc7`), `reglas[]` |
 | `validacion` | umbrales de los gates de §5 (opcional; hay valores por defecto) |
 | `mod` | `id`, `version`, `nombre`, `descripcion`, `cabecera`/`comentario` (texto del `mod.toml`), `why_mundo`, `why_iconos` |
@@ -127,27 +203,87 @@ Tipos de regla (`reglas[].tipo`):
   residuos. Opcionales:
   - `reservar`: lista de RGB y `radio_reserva` (default 30): píxeles dentro del
     radio quedan intactos (p. ej. boca `(129,50,55)` y lengua `(225,123,118)`).
-  - `palidos`: `{sat_max, tono, sat}`; los píxeles con `S ≤ sat_max` se pintan
-    con ese tono/sat conservando su V (brillos y grises azulados dejan de leerse
-    como sin colorear; cuerpo: S≤0,14 → rosa H=357,24 S=0,36).
+  - `cuantizar` (bool) y `umbral` (0..1, default 0,5): lleva `t` a 0 o 1 → dos
+    tonos, sin antialias. **Obligado si el gradiente no cabe en la ranura del
+    dump** (ver §5: `slot_entry` exige que el payload comprimido quepa en
+    `entry.compressed_size` y el offset no se puede mover). Medido en Gyarados:
+    gradiente continuo 55.576 B contra hueco de 47.673 B en `0x255da9c0`; con
+    `cuantizar` 36.194 B.
+  - `palidos`: `{sat_max, tono, sat}` (color plano conservando V) o
+    `{sat_max, rampa: [RGB, RGB], v_min, v_max}` (rampa por V) para los píxeles
+    con `S ≤ sat_max`: brillos y grises azulados dejan de leerse como sin
+    colorear (cuerpo de Gyarados: S≤0,18 → crema `(228,215,126)`).
   - `zonas`: cajas en píxeles de textura `{caja:[x0,x1,y0,y1], base:[r,g,b],
-    v_ref}` para sub-regiones de UV dentro de la misma textura (cresta de Gyarados
-    `[673,801]×[125,247]` sobre la isla blanca que comparte con la aleta: la
-    aleta no muestra esa caja en la vista del modelo, la cresta sí).
+    v_ref}` para sub-regiones de UV dentro de la misma textura. Sustituido en
+    Gyarados por las piezas anatómicas (más abajo): una caja no distingue piezas
+    que comparten isla UV.
+- `escala` — rampa de dos colores por V: `par: [RGB en v_min, RGB en v_max]`,
+  `v_min`, `v_max`, y `filtro` opcional (`s_min/s_max`, `v_min/v_max`,
+  `h_min/h_max`; si `h_min > h_max` la banda cruza el 0). Para piezas de un solo
+  tono (blanco de aletas, blanco de dientes, pálidos).
+- `conservar` — mete en la máscara (cuenta como repintado) los píxeles que la
+  regla reclama pero **deja su color** (boca, lengua, crema de labios).
 - `solido` — deja todo píxel opaco de un color fijo `destino` (mapa de sombreado
-  a blanco = identidad; conserva alfa).
+  a blanco = identidad; corona, bigotes, aletas; conserva alfa).
 - `giro_banda` — regla de iconos: gira `[hue_min, hue_max)` con
   `sat ≥ min_sat` y `alfa > 0` en `shift` grados (Gyarados: 170..230, sat ≥ 0,20,
   +160°). Se aplica a los g1t `icon_poke_NNNN_*` / `icon_poke_uni_NNNN_*`
   localizados por su tabla `texinfo` (largo 104 B por registro, `g1t`
   inmediatamente anterior; §1 de `t_865c0001`).
 
-Las reglas de una misma textura deben ser **disjuntas**: si dos reclaman un
-píxel, `aplicar_reglas` se para con `regiones solapadas`. Para un patrón más
-complejo que una recta ancla↔vecino, hoy se traduce a más reglas disjuntas o
-queda `[NP]` (no hay segmentación espacial automática; ver §7).
+Cualquier regla puede llevar además:
 
-Ejemplo real completo: `tools/modelos/recetas/gyarados.json` (134 líneas).
+- `piezas: [nombres]` — se aplica solo sobre la unión de las máscaras UV de esas
+  piezas anatómicas (§3.1).
+- `resto: true` — se aplica sobre el complemento de la unión de todas las piezas
+  de la región (fondo y costuras del atlas).
+- `pisa: true` — permite que esta regla sobrescriba texeles que ya reclamó una
+  regla anterior. Sin `pisa`, dos reglas que reclaman el mismo texel paran
+  `aplicar_reglas` con `regiones solapadas` (el orden de `reglas[]` es la
+  prioridad: la última con `pisa` gana).
+
+### 3.1 Mapa anatómico g1t → pieza (`piezas.py`) — **solo diagnóstico**
+
+> **No se usa en recetas de serie.** La ronda 3 (`t_130cbd5b`, v5) intentó pintar
+> por piezas anatómicas y Edu lo rechazó el 21-dic-2026: la v5 validaba contra su
+> propia máscara, no contra la imagen, y en pantalla la cresta/frillo y la cola
+> salían gris y los cuernos marrón oscuro (medido en la ronda 4: el frillo, las
+> espigas y la aleta de cola **son azules** en el normal, la v5 los forzaba a
+> blanco; la corona es azul oscuro, la v5 la forzaba a `(150,28,32)`). `piezas.py`
+> sigue siendo útil para **ver** qué pieza es qué sobre el modelo (render con
+> piezas de colores, `render_piezas.py` en el informe de `t_38d2d865`), pero las
+> reglas de la receta van por color del normal → color del shiny.
+
+El mapa anatómico sale del propio g1m:
+
+```bash
+$PY tools/modelos/piezas.py --romfs $ROMFS --receta <receta que declare 'piezas',
+#    p. ej. informes/t_38d2d865/receta_v5.json> --build build/<id> --json build/piezas-<id>.json
+```
+
+- Separa las **componentes conexas** de cada submalla por índices de triángulo
+  (`raices` = raíz de cada componente), rasteriza su huella UV en la rejilla del
+  atlas y agrupa componentes en piezas declaradas en `receta.piezas.definiciones`.
+- Imprime por pieza: submalla, material, nº de componentes, vértices, triángulos,
+  texeles, caja 3D y **clases de color antes/después** (sobre el g1t del dump y
+  el del `--build`); después, solapes entre piezas del mismo material y texeles
+  fuera de piezas.
+- `piezas.dilatar` (texeles, 3 en Gyarados) engorda cada máscara en 8 vecinos.
+  El atlas del dump **no trae margen UV**: el texel de fondo a 1–2 px de una
+  pieza cae en el mismo bloque BC1 4×4 y lo muestrea el filtrado bilineal/mips.
+  Sin margen se ven motas rojas dentro de las aletas blancas y blancas dentro de
+  la cresta; con `dilatar=3` desaparecen. La misma máscara dilatada la usan el
+  pintor y la tabla.
+- Las medias de color se acumulan en **float64**: numpy 2.4.6 da mal
+  `mean(axis=0)` en float32 a partir de ~1e5 filas (255,7 de media sobre datos
+  uint8 255) y la tabla imprimía RGB > 255. Hay test que lo guarda.
+- Solapes reales del atlas de Gyarados (mismo material, `dilatar=3`):
+  `corona × aleta_cola` 4.604 px (la isla compartida del dump; gana la corona
+  porque va después con `pisa`), `aleta_mejilla × aleta_dorsal` 44.054,
+  `aleta_mejilla × aleta_cola` 24.854 (estos dos son blanco en las tres piezas).
+
+Ejemplo real completo de receta de serie (sin piezas): `tools/modelos/recetas/gyarados.json` (v7, ronda 4). El mapa de piezas de la
+v5 se conserva solo como diagnostico en `informes/t_38d2d865/receta_v5.json`.
 
 ## 4. Comprobar sin escribir nada
 
@@ -169,6 +305,7 @@ sobre cada g1t, mip a mip:
 | píxeles que siguen en la familia de origen (relectura del mip) | 0 | quedan azules sin convertir (`color_a_tono`) |
 | `azules_restantes` (regiones albedo con `exige_color`) | 0 | quedan píxeles con H 150..255, S≥0,12, V≥0,10 |
 | `palidos_frios_restantes` (regiones albedo con `exige_color`) | 0 | quedan claros azulados/grises (S<0,12, B>R+3): texeles «sin colorear» |
+| `sin_clasificar` (regiones con `mascaras`) | 0 | texeles opacos dentro de la unión de máscaras de pieza que ninguna regla reclama; el fallo lista `[pieza=n, …]` |
 | alfa cambiada (se mide e informa) | sin umbral | en BC3/BC7 la recompresión del bloque mueve algo el alfa; Gyarados: 352 px máx 90 y 225 px máx 104 |
 
 Los umbrales se declaran en `validacion` de la receta. El «máx 96» es un
@@ -228,29 +365,34 @@ falla, no se escribe nada (el gate de píxeles va antes de empaquetar).
 
 ## 6. Regresión Gyarados (contrato del método)
 
-`recetas/gyarados.json` lleva los sha256 medidos del piloto v2 (`t_7c2d6e45`) en
-`regresion`. `--comprobar-regresion` exige que el dump sea esa base y que el
-payload construido sea idéntico byte a byte:
+`recetas/gyarados.json` lleva los sha256 medidos de la **ronda 4** (v7, plantilla
+de color) en `regresion`. `--comprobar-regresion` exige que el dump sea esa base y
+que el payload construido sea idéntico byte a byte:
 
-- `0x738d2a35.fdata`: `d7103a51…` (dump) → `5f0a8d08…` (719.767.549 B)
-- `0x00011c54.fdata`: `7f2dc339…` (dump) → `352787a4…` (142.246.378 B)
-- 7 g1t repintados con `sha256_antes` / `sha256_despues` / `repintados`:
-  cabeza 529.146 y 529.031 px, sombra 1.048.576 (100 %), cuerpo 645.416 y
-  645.734, iconos 3.026 y 520.
-- `mod.toml` y `.pkmod` resultantes: `mod.toml` es idéntico al del piloto y el
-  `.pkmod` (`850.472.223` B) tiene sha256 `6442e5af…`.
+- `0x738d2a35.fdata`: `d7103a51…` (dump) → `1ef6f12f0d494353…` (719.767.549 B)
+- 5 g1t albedo DXT1 1024×1024 repintados con `sha256_antes` / `sha256_despues` /
+  `repintados` = 1.048.576 px (100 %): `0x68f55f96`, `0x255da9c0` (cabeza),
+  `0xfd33cf35`, `0xb99c195f` (cuerpo), `0xb25fcecf` (sombra → blanco).
+- `.pkmod` (`build/pkmod/shinydex-gyarados-0.1.0.pkmod`): 711.983.012 B, sha256
+  `d60a210bf2e0afd2…`. Los iconos (`0x00011c54.fdata`, G3 firmado) **no** están en
+  la receta ni en el mod: 2 bundle → 1 bundle.
+- El piloto v5 del mapa anatómico queda archivado en
+  `informes/t_38d2d865/evidencia/receta_v5.json`, y la v6 en
+  `informes/t_38d2d865/evidencia/v6/receta_gyarados_v6.json` (copia
+  `evidencia/receta_v6.json.bak`); ninguno es regresión válida.
 
 Test en la suite (se salta con motivo si no hay `PKP_ROMFS`, backends o zlib
-1.3.2; con dump tarda ~2 min):
+1.3.2; con dump tarda ~40 s):
 
 ```bash
-PKP_ROMFS=$ROMFS .venv/Scripts/python.exe run-tests.py tests/test_shinificar_regresion.py -q
-# 11 passed (incluye 5 tests sinteticos sin dump y la regresion byte a byte)
+PKP_ROMFS=$ROMFS .venv/Scripts/python.exe -m pytest tests/test_shinificar_regresion.py -q
+# 15 passed (11 tests sintéticos sin dump + la base del dump + la regresión byte a byte)
 ```
 
 Si se cambia el motor por una mejora de color, la regresión de Gyarados es el
 primer test que hay que poner al día **a conciencia**: si el sha cambia, el
-piloto aceptado por Edu cambia también.
+piloto aceptado por Edu cambia también. Y antes de dar por bueno un cambio, pasar
+la auditoría del render (`render_fiel.py`): sha correcto no es pantalla correcta.
 
 ## 7. Límites del automatismo y especies raras
 
@@ -266,7 +408,7 @@ Casos raros, cómo se resuelven sin abrir tarjeta nueva cada vez:
 | caso | qué hacer |
 |---|---|
 | shiny oficial ausente (25/383 códigos no tienen artwork PokeAPI) | usar otra fuente pública citada (arte oficial de la generación, captura de Edu, sprite de la comunidad); si no hay ninguna fiable, `objetivo.fuente_shiny` lo dice y se para a pedir foto a Edu |
-| no se cambia el tono sino el patrón (dos colores nuevos, manchas) | una regla `proyeccion` por textura con `zonas`/`palidos`; si las sub-regiones no son cajas de textura, hace falta segmentación por UV/malla y hoy queda `[NP]` (se propone tarjeta) |
+| no se cambia el tono sino el patrón (dos colores nuevos, manchas) | mapa anatómico con `piezas.py` (§3.1) + una regla `proyeccion`/`solido`/`escala` por pieza; si dos piezas comparten isla UV en el dump, la que va después con `pisa` gana (declararlo en la receta) |
 | albedo BC7 o 512×512 | el motor ya compila BC7 (`etcpak`) y `seleccion` admite el tamaño; los iconos ya son BC7 |
 | species con BC6H (8 formas del censo) | no lo toca: no hay codificador BC6H en el kit y suele ser HDR/iluminación, no albedo; si el albedo fuera BC6H → `[NP]` |
 | modelo sin DXT1 (2 formas) o sin g1t (32) | no hay nada que repintar por esta vía → `[NP]` |
@@ -305,8 +447,11 @@ JSON; no se toca código mientras la especie entre en una de las reglas de §3.
 1. `personajes.py ruta --form <N>` y `shinificar.py medir --form <N> --informe …`.
 2. Descargar el artwork shiny oficial y medir el tono de cada zona; anotar URL y fecha.
 3. Copiar `recetas/gyarados.json` a `recetas/<id>.json`; cambiar `id`, `especie`,
-   `forma`, `cadena`, `objetivo`, `seleccion` y los `g1t`/anclas/vecinos/reglas
-   de las regiones medidas; `mod` y `why_*`; quitar `regresion`.
+   `forma`, `cadena`, `objetivo` (tono y fuentes medidos), `seleccion`, los g1t de
+   cada región (con su `materiales` si se usa), los RGB de `extremos`/`destino`
+   de las reglas medidas en los pasos 1-2, `mod` y `why_*`; quitar `regresion`.
+   Nada de `piezas`: las reglas van por color (método en 5 pasos). Si el shiny
+   cambia de patrón (no solo de tono), entonces sí se estudia el caso aparte (§7).
 4. `shinificar.py analizar …` hasta 0 fallos de gate.
 5. `shinificar.py construir --salida build/<id> --paquete-dir build/pkmod …`.
 6. Revisar el informe y el PNG/captura a ojo; confirmar en juego si se puede.

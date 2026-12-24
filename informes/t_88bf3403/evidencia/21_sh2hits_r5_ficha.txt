@@ -1,0 +1,19 @@
+# sh2hits regenerado con el arbol (build/t_88bf3403/sh2hits-r5/sh2hits-0.1.0.pkmod)
+sha256: 7fc7d3c712ebc3117aa4d9f8eed9e1ae1a28ede5d15a86bba37756268a2bcc5f
+bytes: 2050401603
+# pack instalado (sin tocar, 02:33) para comparar
+sha256: b7677e209841907f11e836d36a87ff98a9bb58ac0603166ff187b9985bfd7225
+bytes: 2050401777
+# payload del nuevo
+    23193  1980-01-01 00:00   mod.toml
+281571328  1980-01-01 00:00   payload/LD_C0_R.BIN
+   412704  1980-01-01 00:00   payload/LI_C0_R.IDX
+918225824  1980-01-01 00:00   payload/motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata
+991320648  1980-01-01 00:00   payload/motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file
+  6156592  1980-01-01 00:00   payload/motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb
+---------                     -------
+# celdas (mod.toml del nuevo)
+1097: 1 | fila 1 de #1097 (plantilla vacía) = forma común de fila de disco (clon de la fila 3751, grupo (1, 1, 0)) con campos propios: +16=2600 y +32=7779 (huecos libres), +26=14922 (cabeza 3684), +34=252 (nameIndex), +38=6 (=256*0+6), +39=0
+537: 0 | fila 0 de #537 (ordinal): listas A=[0, 6, 12] B=[2, 8, 14] C=[4, 10, 16] (filas de #23 propias por lista; la B es la de filas de #23, medido) y cola [2, 2, 2, 0
+cue_ids: ['cue_id 0xC0FFEE03', 'cue_id 0xC0FFEE04', 'cue_id 0xC0FFEE05']
+filas #23: [0, 2, 4, 6, 8, 10, 12, 14, 16]

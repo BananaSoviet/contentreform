@@ -1,0 +1,7 @@
+catalogo #1097: base 3.0.0 ids 1454
+STGDAT02.BIN G00 celdas 23330816 ids 106 centinela2047 True presentes_en_catalogo 96 faltan [1232, 1246, 1582, 1602, 2016, 2019, 2026, 2027, 2030, 2033] n_faltan 10
+STGDAT01.BIN G00 celdas 21495808 ids 102 centinela2047 True presentes_en_catalogo 95 faltan [1246, 1424, 1602, 2026, 2027, 2030, 2033] n_faltan 7
+STGDAT03.BIN G00 celdas 20709376 ids 90 centinela2047 True presentes_en_catalogo 87 faltan [1246, 1424, 1602] n_faltan 3
+STGDAT01.BIN B00 celdas 21495808 ids 103 centinela2047 True presentes_en_catalogo 96 faltan [1246, 1424, 1602, 2026, 2027, 2030, 2033] n_faltan 7
+UNION ids 180 en catalogo 169 faltan 11 [1232, 1246, 1424, 1582, 1602, 2016, 2019, 2026, 2027, 2030, 2033]
+catalogo no observado en las 4 zonas: 1285

@@ -1,0 +1,14 @@
+### validate ejemplo
+mod: gbsound-mixtapes-pack@0.1.0  (4 ediciones de bytes, 44 de texto, 3 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)
+### apply dry-run ejemplo
+  reempaquetado: ok  registros de texto: ok
+  dry-run: no se ha escrito nada
+resultado: OK
+### try seco ejemplo
+[seco] compilaria: C:\Proyectos\dev\contentreform-kit\build\pkmod\gbsound-mixtapes-pack-0.1.0.pkmod
+[seco] instalaria: C:\games\switch2\Recompia-0.25.5\mods\gbsound-mixtapes-pack-0.1.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "gbsound-mixtapes-pack"; disabled -= "gbsound-mixtapes-pack"  (no se escribe nada)
+[seco] mira en pantalla: Disco nuevo de ejemplo con las dos versiones del canutito (Pasa el canutito y Turbocanuto)

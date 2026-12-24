@@ -1,0 +1,75 @@
+== discos (fila #1097 con +20==48): 58 ==
++16: 58 valores, únicos=58, rango 1303..2599
++32: 58 valores, únicos=58, rango 7647..7704
+  +16: valores duplicados en la tabla=92 [110, 525, 526, 527, 528]; primer hueco >=2600: [2600, 2601, 2625, 2626, 2627]
+  +32: valores duplicados en la tabla=9 [2131, 2211, 3999, 4000, 9600]; primer hueco >=7705: [7779, 7780, 7781, 7782, 7783]
+
+== relación de +16 y +32 con la fila/ordinal (por grupo) ==
+  grupo (1, 1, 0)  n=43 filas 3751..3800 ord 1..43 | +16-fila [-2455, -2448] +16-ord [1302] | +32 monotono en ordinal: True (0..42)
+  grupo (10, 3, 1) n=10 filas 2279..2288 ord 55..64 | +16-fila [1] +16-ord [2225] | +32 monotono en ordinal: True (43..52)
+  grupo (11, 4, 2) n= 5 filas 2595..2599 ord 70..74 | +16-fila [0] +16-ord [2525] | +32 monotono en ordinal: True (53..57)
+
+== efecto de la colisión del H0 anterior: +16==2284 y +32==7694 ==
+  +16==2284 usado por filas [2283]
+  +32==7694 usado por filas [2283]
+  fila 2283: +16=2284 +32=7694 +39=59 (plantilla=False)
+  fila 2284: +16=2285 +32=7695 +39=60 (plantilla=False)
+  fila 2285: +16=2286 +32=7696 +39=61 (plantilla=False)
+
+== cola de #537: k por nº de versiones y por grupo ==
+  forma rara ord 51: nver=1 cola=(0, 0, 0, 0, 0, 0)
+  nver=1 k=(): 1 filas #537
+  nver=1 k=(1,): 9 filas #537
+  nver=1 k=(2,): 8 filas #537
+  nver=1 k=(3,): 6 filas #537
+  nver=1 k=(4,): 4 filas #537
+  nver=2 k=(1, 1): 8 filas #537
+  nver=2 k=(2, 2): 3 filas #537
+  nver=2 k=(3, 3): 2 filas #537
+  nver=2 k=(4, 4): 3 filas #537
+  nver=3 k=(1, 1, 1): 3 filas #537
+  nver=3 k=(2, 2, 2): 10 filas #537
+  nver=3 k=(3, 3, 3): 3 filas #537
+  grupo (1, 1, 0)  k={(2, 2, 2): 9, (2,): 5, (1, 1, 1): 3, (3, 3, 3): 3, (1, 1): 6, (2, 2): 1, (4, 4): 3, (3,): 4, (1,): 5, (4,): 4}
+  grupo (10, 3, 1) k={(2, 2, 2): 1, (2, 2): 1, (1, 1): 2, (3,): 2, (1,): 3, (2,): 1}
+  grupo (11, 4, 2) k={(2, 2): 1, (3, 3): 2, (2,): 1, (1,): 1}
+
+== grupo (+42/+45/+48) frente a flags de #23 por lista ==
+  lista A: flags {'0xB00': 106, '0x100': 1, '0xA00': 1}
+    SIN-DISCO (ord 50,51) -> {'0x100': 1, '0xA00': 1}
+    grupo (1, 1, 0)  -> {'0xB00': 83}
+    grupo (10, 3, 1) -> {'0xB00': 15}
+    grupo (11, 4, 2) -> {'0xB00': 8}
+  lista B: flags {'0x100': 84, '0xA00': 16, '0xB00': 8}
+    SIN-DISCO (ord 50,51) -> {'0x100': 1, '0xA00': 1}
+    grupo (1, 1, 0)  -> {'0x100': 83}
+    grupo (10, 3, 1) -> {'0xA00': 15}
+    grupo (11, 4, 2) -> {'0xB00': 8}
+  lista C: flags {'0xB00': 106, '0x100': 1, '0xA00': 1}
+    SIN-DISCO (ord 50,51) -> {'0x100': 1, '0xA00': 1}
+    grupo (1, 1, 0)  -> {'0xB00': 83}
+    grupo (10, 3, 1) -> {'0xB00': 15}
+    grupo (11, 4, 2) -> {'0xB00': 8}
+
+== ordinales [50, 51] de #537 (sin fila de disco en #1097) ==
+  ord 50: fila 7e00000000007e00000000007e0000000000020000000000 A=[126, 0, 0] B=[126, 0, 0] C=[126, 0, 0] cola=(2, 0, 0, 0, 0, 0)
+    A fila #23 126: cue_id=0xBAB0F706 dur_s=0 loop_s=0 flags=0x100
+    B fila #23 126: cue_id=0xBAB0F706 dur_s=0 loop_s=0 flags=0x100
+    C fila #23 126: cue_id=0xBAB0F706 dur_s=0 loop_s=0 flags=0x100
+    #1097 filas con +39==50 o +38==256*50+6: []
+    cue_ids['0xbab0f706'] en otras filas de #23: []
+    en srst 0x272c6efb: {'0xbab0f706': True} (de 145 pistas)
+  ord 51: fila 520200000000520200000000520200000000000000000000 A=[594, 0, 0] B=[594, 0, 0] C=[594, 0, 0] cola=(0, 0, 0, 0, 0, 0)
+    A fila #23 594: cue_id=0xEE2E261B dur_s=0 loop_s=0 flags=0xA00
+    B fila #23 594: cue_id=0xEE2E261B dur_s=0 loop_s=0 flags=0xA00
+    C fila #23 594: cue_id=0xEE2E261B dur_s=0 loop_s=0 flags=0xA00
+    #1097 filas con +39==51 o +38==256*51+6: []
+    cue_ids['0xee2e261b'] en otras filas de #23: []
+    en srst 0x272c6efb: {'0xee2e261b': False} (de 145 pistas)
+
+== resumen ==
+  [P] 58 discos, +16 y +32 únicos; huecos >=2600 y >=7705 listados arriba.
+  [P] grupo <-> flags B 1:1; A y C siempre 0xB00.
+  [I] +32 es correlativo del catálogo (orden por ordinal, 7647..7704).
+  [NP] semántica de +16, +32, k, grupo y de los ordinales 50/51: no hay
+       prueba en juego; se eligen valores libres/forma de vanilla.

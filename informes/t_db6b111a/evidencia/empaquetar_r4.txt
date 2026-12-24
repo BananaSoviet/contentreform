@@ -1,0 +1,104 @@
+$ C:\Proyectos\dev\contentreform-kit\build\builder-venv\Scripts\python.exe -m PyInstaller --noconfirm --clean --windowed --name GBSoundMixtapes --distpath C:/Proyectos/dev/contentreform-kit/build/builder-exe-r4 --workpath C:/Proyectos/dev/contentreform-kit/build/builder-exe-trabajo-r4 --specpath C:/Proyectos/dev/contentreform-kit/build/builder-exe-trabajo-r4 --paths C:\Proyectos\dev\contentreform-kit --add-binary C:/Proyectos/dev/contentreform-kit/build/builder-exe-trabajo-r4\ffmpeg.exe;. --hidden-import imagecodecs --hidden-import imagecodecs._bcn --hidden-import imagecodecs._shared --hidden-import imagecodecs._shared_cython --hidden-import imagecodecs._png --hidden-import PIL.ImageTk --hidden-import PIL.ImageGrab --exclude-module pytest --exclude-module matplotlib --exclude-module scipy C:/Proyectos/dev/contentreform-kit/tools/mixtapes/app.py
+137 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.11
+137 INFO: Python: 3.11.15
+144 INFO: Platform: Windows-10-10.0.19045-SP0
+145 INFO: Python environment: C:\Proyectos\dev\contentreform-kit\build\builder-venv
+145 INFO: wrote C:/Proyectos/dev/contentreform-kit/build/builder-exe-trabajo-r4\GBSoundMixtapes.spec
+149 INFO: Removing temporary files and cleaning cache in C:\Users\eduar\AppData\Local\pyinstaller
+156 INFO: Module search paths (PYTHONPATH):
+['C:\\Proyectos\\dev\\contentreform-kit',
+ 'C:\\Users\\eduar\\AppData\\Roaming\\uv\\python\\cpython-3.11-windows-x86_64-none\\python311.zip',
+ 'C:\\Users\\eduar\\AppData\\Roaming\\uv\\python\\cpython-3.11-windows-x86_64-none\\DLLs',
+ 'C:\\Users\\eduar\\AppData\\Roaming\\uv\\python\\cpython-3.11-windows-x86_64-none\\Lib',
+ 'C:\\Users\\eduar\\AppData\\Roaming\\uv\\python\\cpython-3.11-windows-x86_64-none',
+ 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv',
+ 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages',
+ 'C:\\Proyectos\\dev\\contentreform-kit\\tools',
+ 'C:\\Proyectos\\dev\\contentreform-kit']
+536 INFO: Appending 'binaries' from .spec
+536 INFO: checking Analysis
+536 INFO: Building Analysis because Analysis-00.toc is non existent
+536 INFO: Looking for Python shared library...
+536 INFO: Using Python shared library: C:\Users\eduar\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\python311.dll
+536 INFO: Running Analysis Analysis-00.toc
+536 INFO: Target bytecode optimization level: 0
+536 INFO: Initializing module dependency graph...
+538 INFO: Initializing module graph hook caches...
+557 INFO: Analyzing modules for base_library.zip ...
+1502 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+1557 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+2660 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+2737 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+3874 INFO: Caching module dependency graph...
+3901 INFO: Analyzing C:\Proyectos\dev\contentreform-kit\tools\mixtapes\app.py
+3996 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+3997 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+4332 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4522 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4558 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+4794 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+4796 INFO: SetuptoolsInfo: initializing cached setuptools info...
+5403 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5518 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+5653 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6308 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6362 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+6659 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7544 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7623 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+7957 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8131 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+8883 INFO: Analyzing hidden import 'imagecodecs._bcn'
+8884 INFO: Analyzing hidden import 'imagecodecs._shared_cython'
+8884 INFO: Analyzing hidden import 'imagecodecs._png'
+8884 INFO: Processing module hooks (post-graph stage)...
+9069 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+9119 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks'
+9127 INFO: Performing binary vs. data reclassification (926 entries)
+9463 INFO: Looking for ctypes DLLs
+9509 INFO: Analyzing run-time hooks ...
+9511 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+9513 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+9515 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+9516 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+9539 INFO: Creating base_library.zip...
+9554 INFO: Looking for dynamic libraries
+10059 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-venv\\Lib\\site-packages\\numpy.libs']
+10059 INFO: Extra DLL search directories (PATH): []
+10753 INFO: Warnings written to C:\Proyectos\dev\contentreform-kit\build\builder-exe-trabajo-r4\GBSoundMixtapes\warn-GBSoundMixtapes.txt
+10800 INFO: Graph cross-reference written to C:\Proyectos\dev\contentreform-kit\build\builder-exe-trabajo-r4\GBSoundMixtapes\xref-GBSoundMixtapes.html
+10831 INFO: checking PYZ
+10831 INFO: Building PYZ because PYZ-00.toc is non existent
+10831 INFO: Building PYZ (ZlibArchive) C:\Proyectos\dev\contentreform-kit\build\builder-exe-trabajo-r4\GBSoundMixtapes\PYZ-00.pyz
+11312 INFO: Building PYZ (ZlibArchive) C:\Proyectos\dev\contentreform-kit\build\builder-exe-trabajo-r4\GBSoundMixtapes\PYZ-00.pyz completed successfully.
+11321 INFO: checking PKG
+11321 INFO: Building PKG because PKG-00.toc is non existent
+11321 INFO: Building PKG (CArchive) GBSoundMixtapes.pkg
+11382 INFO: Building PKG (CArchive) GBSoundMixtapes.pkg completed successfully.
+11383 INFO: Bootloader C:\Proyectos\dev\contentreform-kit\build\builder-venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+11383 INFO: checking EXE
+11383 INFO: Building EXE because EXE-00.toc is non existent
+11383 INFO: Building EXE from EXE-00.toc
+11383 INFO: Copying bootloader EXE to C:\Proyectos\dev\contentreform-kit\build\builder-exe-trabajo-r4\GBSoundMixtapes\GBSoundMixtapes.exe
+11413 INFO: Copying icon to EXE
+11445 INFO: Copying 0 resources to EXE
+11445 INFO: Embedding manifest in EXE
+11475 INFO: Appending PKG archive to EXE
+11514 INFO: Fixing EXE headers
+11689 INFO: Building EXE from EXE-00.toc completed successfully.
+11694 INFO: checking COLLECT
+11694 INFO: Building COLLECT because COLLECT-00.toc is non existent
+11695 INFO: Building COLLECT COLLECT-00.toc
+12846 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+12860 INFO: Build complete! The results are available in: C:\Proyectos\dev\contentreform-kit\build\builder-exe-r4
+{
+  "exe": "C:/Proyectos/dev/contentreform-kit/build/builder-exe-r4\\GBSoundMixtapes\\GBSoundMixtapes.exe",
+  "carpeta": "C:/Proyectos/dev/contentreform-kit/build/builder-exe-r4\\GBSoundMixtapes",
+  "bytes_carpeta": 180928973,
+  "bytes_exe": 6214931,
+  "sha256_exe": "10735069caf55f090843d3b8b1d0d80a6cbaa004d301908f4749e678d1f20aee",
+  "segundos": 13.5,
+  "zip": "C:/Proyectos/dev/contentreform-kit/build/builder-exe-r4\\GBSoundMixtapes-1.0.0-win64.zip",
+  "bytes_zip": 70460604,
+  "sha256_zip": "552bca1281d7b910d98d40973d035dd77b2de714057148b0eeddc1f41ad469aa"
+}

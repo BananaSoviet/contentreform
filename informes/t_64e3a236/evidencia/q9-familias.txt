@@ -1,0 +1,58 @@
+=== grupo 10: filas=605 con_nombre=575 nombres_distintos=387 con_desc=354
+   regalo de ...                          filas=61   nombres=59 
+   papel ...                              filas=40   nombres=28 
+   kit ...                                filas=10   nombres=10 
+   set ...                                filas=8    nombres=8  
+   poster ...                             filas=24   nombres=12 
+   vinilo ...                             filas=0    nombres=0  
+   batido ...                             filas=9    nombres=8  
+   semillas ...                           filas=6    nombres=2  
+   cancion (♪)                            filas=10   nombres=10 
+   documento (periodicos/diarios/...)     filas=30   nombres=30 
+   ropa/accesorio (+38=7)                 filas=0    nombres=0  
+   -- +38 (categoria, [H]) reparto de filas / nombres:
+      +38=4  filas=19  nombres=19 
+      +38=5  filas=44  nombres=44 
+      +38=6  filas=160 nombres=153
+      +38=8  filas=31  nombres=31 
+      +38=10 filas=42  nombres=25 
+      +38=11 filas=40  nombres=40 
+      +38=12 filas=5   nombres=5  
+      +38=13 filas=14  nombres=14 
+      +38=14 filas=10  nombres=10 
+      +38=15 filas=14  nombres=14 
+      +38=16 filas=4   nombres=4  
+      +38=18 filas=174 nombres=159
+      +38=19 filas=18  nombres=18 
+   -- +8 (u16, [H] precio) reparto: [('0', 49), ('1', 204), ('10', 54), ('20', 46), ('30', 1), ('50', 10), ('100', 116), ('200', 12), ('300', 40), ('400', 16), ('500', 33), ('1000', 24)]
+   -- +45/+46/+47: [('0', 344), ('2', 26), ('3', 209), ('6', 26)] [('1', 31), ('13', 37), ('14', 16), ('15', 166), ('16', 1), ('18', 3), ('19', 5), ('2', 206), ('20', 5), ('21', 9), ('6', 31), ('7', 84), ('8', 11)] [('0', 379), ('2', 61), ('3', 11), ('4', 17), ('5', 40), ('6', 50), ('7', 23), ('8', 24)]
+=== grupo 11: filas=347 con_nombre=334 nombres_distintos=249 con_desc=166
+   regalo de ...                          filas=22   nombres=22 
+   papel ...                              filas=16   nombres=8  
+   kit ...                                filas=2    nombres=2  
+   set ...                                filas=4    nombres=4  
+   poster ...                             filas=0    nombres=0  
+   vinilo ...                             filas=28   nombres=14 
+   batido ...                             filas=0    nombres=0  
+   semillas ...                           filas=5    nombres=1  
+   cancion (♪)                            filas=5    nombres=5  
+   documento (periodicos/diarios/...)     filas=25   nombres=25 
+   ropa/accesorio (+38=7)                 filas=66   nombres=66 
+   -- +38 (categoria, [H]) reparto de filas / nombres:
+      +38=4  filas=12  nombres=12 
+      +38=5  filas=7   nombres=7  
+      +38=6  filas=83  nombres=81 
+      +38=7  filas=66  nombres=66 
+      +38=8  filas=8   nombres=8  
+      +38=10 filas=10  nombres=2  
+      +38=11 filas=42  nombres=42 
+      +38=12 filas=1   nombres=1  
+      +38=13 filas=5   nombres=5  
+      +38=14 filas=2   nombres=2  
+      +38=15 filas=3   nombres=3  
+      +38=16 filas=3   nombres=3  
+      +38=17 filas=2   nombres=2  
+      +38=18 filas=78  nombres=78 
+      +38=19 filas=12  nombres=12 
+   -- +8 (u16, [H] precio) reparto: [('0', 29), ('1', 94), ('10', 9), ('20', 8), ('50', 20), ('100', 62), ('200', 8), ('300', 46), ('400', 33), ('500', 32), ('1000', 6)]
+   -- +45/+46/+47: [('0', 156), ('2', 35), ('4', 153), ('6', 3)] [('1', 8), ('13', 27), ('14', 3), ('15', 74), ('16', 1), ('18', 3), ('19', 5), ('2', 104), ('20', 4), ('21', 4), ('5', 66), ('6', 10), ('7', 32), ('8', 6)] [('0', 171), ('2', 9), ('3', 21), ('4', 31), ('5', 49), ('6', 32), ('7', 28), ('8', 6)]

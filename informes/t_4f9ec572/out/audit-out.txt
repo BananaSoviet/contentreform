@@ -17,4 +17,4 @@ no identificadas no vacias 5341  bytes 549787382
   g1t formatos: {'0x0a': 20, '0x0b': 283, '0x0d': 123, '0x10': 129, '0x12': 15, '0x5f': 5, '0x60': 477, '0x63': 13, '0x66': 180}
   textpool: 0 tablas  suma count 0
   records64 detalle: {}
-elapsed 2.8 s
+elapsed 2.2 s

@@ -1,0 +1,104 @@
+entradas IDX: 12897   BIN: 281570304 B
+RECORDS64 en censo300: 2450  bytes suma 64+count*stride+tail = 5836640
+specs 'records' con fields en registry: 9 [23, 44, 45, 46, 48, 69, 537, 1097, 1227]
+de RECORDS64 con spec: []
+tablas: 2450   bytes: 5836640   geometria exacta: 2450/2450
+flag: {1: 2438, 0: 12}
+tail: {4: 1059, 0: 1391}
+version: {0: 2261, 3: 64, 2: 125}
+count distintos: 194   stride distintos: 38   pares (count,stride): 423
+
+-- grupos por (count,stride,version,tail): 459 --
+  count=31    stride=48  version=0 tail=0 : tablas  437  bytes    678224  payloads unicos  393
+  count=401   stride=16  version=0 tail=0 : tablas   52  bytes    336960  payloads unicos   52
+  count=6400  stride=40  version=0 tail=0 : tablas    1  bytes    256064  payloads unicos    1
+  count=6001  stride=8   version=0 tail=0 : tablas    4  bytes    192288  payloads unicos    4
+  count=161   stride=184 version=0 tail=0 : tablas    5  bytes    148440  payloads unicos    5
+  count=17239 stride=8   version=0 tail=0 : tablas    1  bytes    137976  payloads unicos    1
+  count=201   stride=184 version=3 tail=0 : tablas    3  bytes    111144  payloads unicos    3
+  count=3000  stride=36  version=0 tail=0 : tablas    1  bytes    108064  payloads unicos    1
+  count=1024  stride=104 version=3 tail=0 : tablas    1  bytes    106560  payloads unicos    1
+  count=1000  stride=104 version=0 tail=0 : tablas    1  bytes    104064  payloads unicos    1
+  count=3200  stride=32  version=0 tail=0 : tablas    1  bytes    102464  payloads unicos    1
+  count=4095  stride=24  version=0 tail=0 : tablas    1  bytes     98344  payloads unicos    1
+  count=12001 stride=8   version=0 tail=0 : tablas    1  bytes     96072  payloads unicos    1
+  count=1801  stride=52  version=3 tail=4 : tablas    1  bytes     93720  payloads unicos    1
+  count=2048  stride=40  version=3 tail=0 : tablas    1  bytes     81984  payloads unicos    1
+  count=1000  stride=9   version=2 tail=0 : tablas    9  bytes     81576  payloads unicos    1
+  count=4000  stride=20  version=0 tail=0 : tablas    1  bytes     80064  payloads unicos    1
+  count=1024  stride=72  version=0 tail=0 : tablas    1  bytes     73792  payloads unicos    1
+  count=2048  stride=36  version=0 tail=0 : tablas    1  bytes     73792  payloads unicos    1
+  count=2048  stride=36  version=3 tail=0 : tablas    1  bytes     73792  payloads unicos    1
+  count=1024  stride=68  version=3 tail=0 : tablas    1  bytes     69696  payloads unicos    1
+  count=1201  stride=56  version=3 tail=0 : tablas    1  bytes     67320  payloads unicos    1
+  count=1500  stride=44  version=0 tail=0 : tablas    1  bytes     66064  payloads unicos    1
+  count=2048  stride=16  version=3 tail=0 : tablas    2  bytes     65664  payloads unicos    2
+  count=1024  stride=64  version=3 tail=0 : tablas    1  bytes     65600  payloads unicos    1
+  count=1201  stride=12  version=0 tail=4 : tablas    4  bytes     57920  payloads unicos    4
+  count=2048  stride=28  version=0 tail=0 : tablas    1  bytes     57408  payloads unicos    1
+  count=2048  stride=28  version=3 tail=0 : tablas    1  bytes     57408  payloads unicos    1
+  count=512   stride=20  version=0 tail=0 : tablas    5  bytes     51520  payloads unicos    5
+  count=1024  stride=48  version=3 tail=0 : tablas    1  bytes     49216  payloads unicos    1
+  count=6071  stride=8   version=0 tail=0 : tablas    1  bytes     48632  payloads unicos    1
+  count=1001  stride=48  version=0 tail=0 : tablas    1  bytes     48112  payloads unicos    1
+  count=1024  stride=44  version=0 tail=0 : tablas    1  bytes     45120  payloads unicos    1
+  count=3501  stride=12  version=0 tail=4 : tablas    1  bytes     42080  payloads unicos    1
+  count=1024  stride=20  version=3 tail=0 : tablas    2  bytes     41088  payloads unicos    2
+  count=1100  stride=36  version=0 tail=0 : tablas    1  bytes     39664  payloads unicos    1
+  count=513   stride=76  version=0 tail=4 : tablas    1  bytes     39056  payloads unicos    1
+  count=1024  stride=36  version=0 tail=0 : tablas    1  bytes     36928  payloads unicos    1
+  count=1     stride=4   version=0 tail=4 : tablas  473  bytes     34056  payloads unicos    2
+  count=2801  stride=12  version=0 tail=4 : tablas    1  bytes     33680  payloads unicos    1
+  ... (total 459 grupos)
+
+payloads distintos: 1182 de 2450 tablas
+sha256 repetidos: 57 grupos, 1325 tablas; los 10 mayores por bytes totales:
+  f4b2045b6e1a x9   len=9064   bytes_tot=81576    ids=[2250, 2251, 2252, 2253, 2254, 2255, 2256, 2257, 2258]
+  7096d88e38ff x28  len=1552   bytes_tot=43456    ids=[606, 924, 925, 926, 1018, 1019, 1020, 1021, 1022, 1023, 1025, 1026]
+  da700f134c38 x450 len=72     bytes_tot=32400    ids=[2700, 2701, 2702, 2703, 2704, 2705, 2706, 2707, 2708, 2709, 2710, 2711]
+  814d5f5dfdb6 x10  len=1552   bytes_tot=15520    ids=[650, 746, 809, 881, 895, 918, 927, 968, 969, 986]
+  9c6f521353de x5   len=1552   bytes_tot=7760     ids=[841, 842, 872, 876, 884]
+  113d3a376b09 x81  len=80     bytes_tot=6480     ids=[2817, 2818, 2819, 2820, 2821, 2822, 2823, 2824, 2825, 3366, 3367, 3368]
+  aca1962c12d2 x77  len=80     bytes_tot=6160     ids=[1731, 1734, 1735, 1771, 1773, 1776, 1783, 1787, 1796, 1798, 1803, 1806]
+  bc566174ddaa x62  len=88     bytes_tot=5456     ids=[1730, 1738, 1748, 1750, 1775, 1786, 1791, 1811, 1823, 1834, 1839, 1857]
+  e5ae7eb55ba9 x55  len=88     bytes_tot=4840     ids=[1769, 1805, 1810, 1830, 1840, 1842, 1846, 1848, 1864, 1871, 1887, 1912]
+  c4850ddf209c x3   len=1552   bytes_tot=4656     ids=[633, 806, 808]
+
+-- 20 mayores por bytes --
+  #1307  len=256064  count=6400  stride=40  version=0 tail=0 zeros= 94.4% sha=bd3f0a85ee4d
+  #1688  len=137976  count=17239 stride=8   version=0 tail=0 zeros= 65.2% sha=67267d64531c
+  #538   len=108064  count=3000  stride=36  version=0 tail=0 zeros= 95.6% sha=7ab5a98cbbae
+  #1186  len=106560  count=1024  stride=104 version=3 tail=0 zeros= 71.9% sha=12b588400a2a
+  #1068  len=104064  count=1000  stride=104 version=0 tail=0 zeros= 94.0% sha=0621fd860984
+  #1635  len=102464  count=3200  stride=32  version=0 tail=0 zeros= 74.9% sha=f97a408fe95c
+  #31    len=98344   count=4095  stride=24  version=0 tail=0 zeros= 63.9% sha=af2cb9b5387b
+  #1680  len=96072   count=12001 stride=8   version=0 tail=0 zeros= 71.7% sha=80886f4a43f6
+  #1634  len=93720   count=1801  stride=52  version=3 tail=4 zeros= 78.1% sha=055522284a4c
+  #1079  len=81984   count=2048  stride=40  version=3 tail=0 zeros= 81.1% sha=b4b9a29b2d31
+  #1315  len=80064   count=4000  stride=20  version=0 tail=0 zeros= 46.3% sha=c077b302f18b
+  #29    len=73792   count=2048  stride=36  version=0 tail=0 zeros= 70.2% sha=d1368f440e3a
+  #75    len=73792   count=2048  stride=36  version=3 tail=0 zeros= 48.2% sha=f0e76fbd3b48
+  #1060  len=73792   count=1024  stride=72  version=0 tail=0 zeros= 73.2% sha=27732fced6fc
+  #540   len=69696   count=1024  stride=68  version=3 tail=0 zeros= 96.0% sha=e3dff440f0e5
+  #70    len=67320   count=1201  stride=56  version=3 tail=0 zeros= 53.1% sha=8e9ec58a7660
+  #551   len=66064   count=1500  stride=44  version=0 tail=0 zeros= 81.9% sha=bc18896ce047
+  #1641  len=65600   count=1024  stride=64  version=3 tail=0 zeros=  4.1% sha=1bd72840f98a
+  #576   len=57408   count=2048  stride=28  version=3 tail=0 zeros= 80.9% sha=962793a259ae
+  #577   len=57408   count=2048  stride=28  version=0 tail=0 zeros= 90.6% sha=6b6ebb311d6f
+
+-- reparto por stride (top 15 por bytes) --
+  stride=16  tablas= 241 bytes=  890816
+  stride=48  tablas= 440 bytes=  778544
+  stride=8   tablas= 115 bytes=  745952
+  stride=36  tablas=  11 bytes=  370072
+  stride=40  tablas=  10 bytes=  363880
+  stride=20  tablas=  38 bytes=  285808
+  stride=184 tablas=   8 bytes=  259584
+  stride=12  tablas= 148 bytes=  238960
+  stride=4   tablas=1298 bytes=  213208
+  stride=104 tablas=   2 bytes=  210624
+  stride=24  tablas=  23 bytes=  209120
+  stride=28  tablas=  21 bytes=  171976
+  stride=32  tablas=  21 bytes=  168864
+  stride=44  tablas=   8 bytes=  163464
+  stride=56  tablas=   4 bytes=  113992

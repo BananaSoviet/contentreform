@@ -1,0 +1,24 @@
+gbsound-demo-pack-a copiar 2006341332 order: ['community_achievements', 'fs-retirados', 'gbsound-demo-pack-a']
+gbsound-demo-pack-b copiar 2006252760 order: ['community_achievements', 'fs-retirados', 'gbsound-demo-pack-a', 'gbsound-demo-pack-b']
+== Arranque Recompia 0.25.5 con los DOS packs sueltos (pack-a + pack-b) a la vez
+   lanzamiento: past the title a 82.1 s ; seg: 86.1 ; pid 24848
+   tasklist pkp.exe durante: ['pkp.exe                      24848 Console                    1 7.635.424 KB']
+   Recompia.exe (lanzador) sigue vivo: True
+
+-- mods (12):
+   [  1.100335 I t22456 -] mods: mods: using downloaded Modtopia 0.12.4 (versions/v0.12.4/modtopia.dll)
+   [ 55.662342 W t22456 -] mods: [modtopia] fs-retirados: none of its 17 files is one of the game's: its game files go at its top (or in romfs/), so the folder level may be wrong
+   [ 55.662542 I t22456 -] mods: [modtopia] gbsound-demo-pack-a: 5 files over the game's, 0 new
+   [ 55.662546 W t22456 -] mods: [modtopia] gbsound-demo-pack-a: LD_C0_R.BIN holds shaders: the ones this mod changes are translated after the game closes, so its first run may miss some graphics
+   [ 55.662733 I t22456 -] mods: [modtopia] gbsound-demo-pack-b: 5 files over the game's, 0 new
+   [ 55.662737 W t22456 -] mods: [modtopia] gbsound-demo-pack-b: LD_C0_R.BIN holds shaders: the ones this mod changes are translated after the game closes, so its first run may miss some graphics
+-- RomFS (3):
+   [ 55.870098 I t22456 main] fs: RomFS: 5 of the 62 files come from the mods' folder C:\games\switch2\Recompia-0.25.5\mods\.modtopia\gbsound-demo-pack-b-0.1.0-40bd4980830e\payload, 5 of them replace a game file
+   [ 55.870100 I t22456 main] fs: RomFS: 0 of the 62 files come from the mods' folder C:\games\switch2\Recompia-0.25.5\mods\.modtopia\gbsound-demo-pack-a-0.1.0-f67c0d0a78e1\payload, 0 of them replace a game file
+   [ 55.870116 I t22456 main] fs: RomFS: 17 of the 62 files come from the mods' folder C:\games\switch2\Recompia-0.25.5\mods\_retirados, 0 of them replace a game file
+-- save (1):
+   [ 58.557264 I t21164 guest-141] j.quest: solo quest-table | in: the quest table filled (a save loaded); save root moved=no | out: 1000 quests past state 0: state1=463 state2=0 state3=25 state4=512 other=0 (+f flag set, /C /A /B its list)
+-- titulo (355):
+   [ 80.496533 I t25424 guest-139] j.travel: solo past the title 0xa88214 | in: x0=0x78d8a8a6b0 x1=0x7100261c40; stage=4 session=0x00 rec: phase=idle(-1) kind=4294967295 stage=0 arg=0xff f0c=0xffffffff b10..15=00 00 ff 00 00 00; from=0x261f20 | args not mapped
+-- errores de mods: 0 ; FREEZE: 1
+

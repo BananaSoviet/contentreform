@@ -1,0 +1,14 @@
+$ pkp.py mod validate out-bib/dist/...pkmod --container romfs
+mod: gbsound-demo-biblioteca@0.1.0  (29 ediciones de bytes, 88 de texto, 5 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)
+
+$ pkp.py mod doctor out-bib/dist/...pkmod --dump romfs
+ok    doctor.dump                                    C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+ok    doctor.paquete.gbsound-demo-biblioteca         C:/Proyectos/dev/contentreform-kit/build/t_4f482591-demo/out-bib/dist/gbsound-demo-biblioteca-0.1.0.pkmod
+ok    tabla.#23                                      mod 'gbsound-demo-biblioteca': tabla #23 count 1001, version 2, stride 12 B, payload 12080 B
+ok    tabla.#69                                      mod 'gbsound-demo-biblioteca': tabla #69 count 512, version 0, stride 12 B, payload 6208 B
+ok    tabla.#537                                     mod 'gbsound-demo-biblioteca': tabla #537 count 201, version 0, stride 24 B, payload 4888 B
+ok    tabla.#1097                                    mod 'gbsound-demo-biblioteca': tabla #1097 count 6000, version 3, stride 56 B, payload 336064 B
+resultado: sano (0 fallo(s), 0 aviso(s))

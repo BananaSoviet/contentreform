@@ -1,0 +1,7 @@
+[seco] validado: migrate-ids-3-0-0@0.1.0 base 3.0.0 contra C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+[seco] celdas: sin celdas declaradas
+[seco] compilaria: C:\Proyectos\dev\contentreform-kit\build\pkmod\migrate-ids-3-0-0-0.1.0.pkmod
+[seco] instalaria: C:\games\switch2\Recompia-0.25.5\mods\migrate-ids-3-0-0-0.1.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "migrate-ids-3-0-0"; disabled -= "migrate-ids-3-0-0"  (no se escribe nada)
+[seco] mira en pantalla: Demo de [[migrate_ids]] (MigrateIds, tipo Items): migra el id de un objeto en un hueco de la bolsa de una COPIA del save 3.0.0 (hueco 13, id 2035 -> 2036; cantidad y bits de variante intactos).
+rc=0

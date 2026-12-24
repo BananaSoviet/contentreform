@@ -1,0 +1,8 @@
+mod: objeto-nuevo-3-0-0@1.0.0
+origen: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs (solo lectura)
+ediciones: 9  tablas: #1097, #4905, #4906, #4910, #4914, #4915, #4916, #4917, #4918, #4919, #4920, #4921, #4922
+game: 3.0.0
+   281570560 B  sha256 502c467959d0…  ruta LD_C0_R.BIN
+      412704 B  sha256 818c1937a829…  ruta LI_C0_R.IDX
+paquete: C:\Proyectos\dev\contentreform-kit\build\t_e2e9b03f\pkmod\objeto-nuevo\objeto-nuevo-3-0-0-1.0.0.pkmod
+sha256 : 1e73235e68bb19d0f02bd326089b3be017dd91133640e9d6813cedc21d7d3f5b

@@ -1,0 +1,74 @@
+# escaneado 0x00011c54.fdata formatos: ['0x62', '0x66']
+# escaneado 0x738d2a35.fdata formatos: ['0x60', '0x62', '0x63', '0x64', '0x65', '0x66']
+# escaneado 0xc884bce7.fdata formatos: ['0x60', '0x62', '0x63', '0x64', '0x65', '0x66']
+# escaneado 0x05d525ae.fdata formatos: ['0x0a', '0x0c', '0x10', '0x12', '0x60', '0x62', '0x63', '0x64', '0x65', '0x66']
+formatos con textura real: ['0x0a', '0x0c', '0x10', '0x12', '0x60', '0x62', '0x63', '0x64', '0x65', '0x66']
+code  name     tex        patch       max  media  borde_max borde_media exacto_vs_reencode
+0x01  (sin textura real >=16x16 con hueco de mip 0 <= 256 KiB en la muestra)
+0x0a  bgra8    256x256  ruido         0    0.00     0    0.00  True
+0x0a  bgra8    256x256  plano         0    0.00     0    0.00  True
+0x0a  bgra8    256x256  degradado     0    0.00     0    0.00  True
+0x0a  bgra8    256x256  ruido         0    0.00     0    0.00  True
+0x0a  bgra8    256x256  plano         0    0.00     0    0.00  True
+0x0a  bgra8    256x256  degradado     0    0.00     0    0.00  True
+0x0b  (sin textura real >=16x16 con hueco de mip 0 <= 256 KiB en la muestra)
+0x0c  rg8      256x256  ruido         0    0.00     0    0.00  True
+0x0c  rg8      256x256  plano         0    0.00     0    0.00  True
+0x0c  rg8      256x256  degradado     0    0.00     0    0.00  True
+0x0c  rg8      256x256  ruido         0    0.00     0    0.00  True
+0x0c  rg8      256x256  plano         0    0.00     0    0.00  True
+0x0c  rg8      256x256  degradado     0    0.00     0    0.00  True
+0x0d  (sin textura real >=16x16 con hueco de mip 0 <= 256 KiB en la muestra)
+0x10  dxt1     256x256  ruido       168   37.71    84   10.31  True
+0x10  dxt1     256x256  plano        77    3.86    69    9.67  True
+0x10  dxt1     256x256  degradado    86    3.88    79    9.56  True
+0x10  dxt1     512x256  ruido       168   37.92   167   76.12  True
+0x10  dxt1     512x256  plano        11    3.04     8    2.00  True
+0x10  dxt1     512x256  degradado   167    6.64   167   34.50  True
+0x12  dxt5     512x512  ruido       168   37.55    74   16.89  True
+0x12  dxt5     512x512  plano       105    6.89    86   32.50  True
+0x12  dxt5     512x512  degradado    79    3.83    83   12.86  True
+0x12  dxt5     256x256  ruido       168   37.77    99    7.75  True
+0x12  dxt5     256x256  plano        95    3.42    98    4.55  True
+0x12  dxt5     256x256  degradado    80    2.97    21    3.02  True
+0x3c  (sin textura real >=16x16 con hueco de mip 0 <= 256 KiB en la muestra)
+0x3d  (sin textura real >=16x16 con hueco de mip 0 <= 256 KiB en la muestra)
+0x59  (sin textura real >=16x16 con hueco de mip 0 <= 256 KiB en la muestra)
+0x5b  (sin textura real >=16x16 con hueco de mip 0 <= 256 KiB en la muestra)
+0x5f  (sin textura real >=16x16 con hueco de mip 0 <= 256 KiB en la muestra)
+0x60  dxt1     256x256  ruido       168   37.63    69   15.18  True
+0x60  dxt1     256x256  plano        11    2.85    14    5.50  True
+0x60  dxt1     256x256  degradado    32    3.14    27    8.02  True
+0x60  dxt1     256x256  ruido       168   37.63    69   15.18  True
+0x60  dxt1     256x256  plano        11    2.85    14    5.50  True
+0x60  dxt1     256x256  degradado    32    3.14    27    8.02  True
+0x62  dxt5     512x256  ruido       168   37.80    31    6.90  True
+0x62  dxt5     512x256  plano       146    3.39    31    3.72  True
+0x62  dxt5     512x256  degradado   166    2.94    31    2.51  True
+0x62  dxt5      16x64   ruido       169   37.56   146   27.70  True
+0x62  dxt5      16x64   plano       122   19.36   113   24.04  True
+0x62  dxt5      16x64   degradado   134   12.62   107   14.38  True
+0x63  bc4      512x512  ruido        31    8.69    26    2.06  True
+0x63  bc4      512x512  plano         1    0.00     3    0.94  True
+0x63  bc4      512x512  degradado    13    0.72    13    0.76  True
+0x63  bc4      512x512  ruido        31    8.78     0    0.00  True
+0x63  bc4      512x512  plano         0    0.00     1    1.00  True
+0x63  bc4      512x512  degradado    13    0.74     1    0.27  True
+0x64  bc5      256x256  ruido        31    8.50    17    7.83  True
+0x64  bc5      256x256  plano         0    0.00    15    0.93  True
+0x64  bc5      256x256  degradado    13    0.69    15    0.86  True
+0x64  bc5      512x512  ruido        31    8.50    20    8.14  True
+0x64  bc5      512x512  plano         0    0.00    16    1.64  True
+0x64  bc5      512x512  degradado    13    0.68    18    1.70  True
+0x65  bc6h     512x512  ruido       213   38.94   126   16.52  True
+0x65  bc6h     512x512  plano        26    0.76   198    1.99  True
+0x65  bc6h     512x512  degradado    36    1.85    92    8.10  True
+0x65  bc6h     512x512  ruido       215   39.43   179   19.36  True
+0x65  bc6h     512x512  plano        24    0.80   118    2.65  True
+0x65  bc6h     512x512  degradado    35    1.84   129   17.59  True
+0x66  bc7       64x64   ruido       193   26.66    74    3.24  True
+0x66  bc7       64x64   plano       232    0.40    36    0.78  True
+0x66  bc7       64x64   degradado    92    1.81    36    0.75  True
+0x66  bc7      256x256  ruido       203   26.27    73    1.38  True
+0x66  bc7      256x256  plano         1    0.25     0    0.00  True
+0x66  bc7      256x256  degradado     8    1.06     0    0.00  True

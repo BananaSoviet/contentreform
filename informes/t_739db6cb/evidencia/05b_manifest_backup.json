@@ -1,0 +1,14 @@
+{
+  "zone": "STGDAT02.BIN",
+  "target": "C:\\Users\\eduar\\AppData\\Local\\hermes\\kanban\\boards\\pokopia-tools\\workspaces\\t_739db6cb\\copia-undo\\G00\\STGDAT02.BIN",
+  "backup": "C:/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-tools/workspaces/t_739db6cb/backups\\20261220-162810-STGDAT02.BIN",
+  "md5_before": "6397983107e5b4379576197924f6cd48",
+  "md5_after": "86e007e30028e13d5c012d7180fd203c",
+  "grid_md5_before": "86ad0271e670289b34e213dac830e32f",
+  "grid_md5_after": "42c66812ba8a212f3e0da8f41eee1f6d",
+  "roundtrip_ok": true,
+  "undo": [
+    "pkp save undo C:/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-tools/workspaces/t_739db6cb/backups\\20261220-162810-STGDAT02.BIN --yes"
+  ],
+  "when": "20261220-162810"
+}

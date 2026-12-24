@@ -1,0 +1,28 @@
+{
+  "format": "gbsound-mixtapes-proyecto-1",
+  "romfs": "C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs",
+  "mod": {
+    "id": "mixtape-prueba",
+    "name": "Mis discos favoritos",
+    "version": "0.1.0",
+    "authors": [
+      "Edu"
+    ],
+    "descripcion": "Discos nuevos para mi partida."
+  },
+  "discos": [
+    {
+      "nombre": "♪Mi primer disco♪",
+      "descripcion": "Un disco de prueba con dos canciones.",
+      "apariencia": 3674,
+      "versiones": []
+    },
+    {
+      "nombre": "♪Otro disco♪",
+      "descripcion": "Segundo disco.",
+      "apariencia": 3748,
+      "versiones": []
+    }
+  ],
+  "retirar": []
+}

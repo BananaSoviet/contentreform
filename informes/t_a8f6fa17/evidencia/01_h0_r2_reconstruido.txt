@@ -1,0 +1,9 @@
+H0 r2 reconstruido: edits=4 text=44 text_ops=0 romfs=3 (+ shinydex 2)
+  edit tabla=1097 fila=54 offset=0 type=bytes value=0000000000000000f401000000000000ec080000300000000000443a000000000e1e9e000000064b
+  edit tabla=537 fila=75 offset=0 type=bytes value=6b026c0200006b026c0200006b026c020000020000000000
+  edit tabla=23 fila=619 offset=0 type=bytes value=01eeffc0d500000000010000
+  edit tabla=23 fila=620 offset=0 type=bytes value=02eeffc0da00000000010000
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file <- audio/0x272c6efb.file (None B sha None)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata <- audio/0x05d525ae.fdata (None B sha None)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb <- audio/root.rdb (None B sha None)
+mod.toml -> C:\Users\eduar\AppData\Local\hermes\kanban\boards\pokopia-mods\workspaces\t_a8f6fa17\h0-r2\mod.toml (15910 B sha256 0b467d9cfd0a1bee741049e43ded509f66ceca58623af64c5fb91102317edecd)

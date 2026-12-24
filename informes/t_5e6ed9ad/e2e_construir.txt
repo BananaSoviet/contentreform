@@ -1,0 +1,15 @@
+driver_construir.py — construcción punta a punta en carpeta temporal (20-dic-2026)
+cwd del driver: workspace t_5e6ed9ad ; romfs: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+proyecto: id=mixtape-e2e version=0.1 (se pide 0.1 a propósito) 1 disco / 1 wav de 2 s
+
+salida literal:
+eventos: ['avance', 'avance', 'avance', 'avance', 'avance', 'avance', 'avance', 'avance', 'construido']
+pkmod: ...\e2e\mods\mixtape-e2e-0.1.0.pkmod 2006260846
+contenido de mods: ['mixtape-e2e-0.1.0.pkmod']
+build: ['mixtape-e2e-0.1.0.log']
+proyectos: ['mixtape-e2e.proyecto.json']
+version en el proyecto: 0.1.0
+manifest: {'id': 'mixtape-e2e', 'version': '0.1.0', 'name': 'Mixtape E2E', 'description': 'Disco de prueba de punta a punta.', 'gbsound': True}
+avance: 4 100 Paso 4 de 4 · Empaquetando .pkmod
+packs detectados en mods: [('mixtape-e2e', '0.1.0', True)]
+E2E OK

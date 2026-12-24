@@ -1,0 +1,20 @@
+banco paridad 1.0 -> C:\Proyectos\dev\contentreform-kit\build\banco-paridad-1.0
+id: banco-paridad-1-0@0.1.0  game: ['3.0.0']  contract: 1
+edits: 6 (r3; incluye compuesto)  text: 62 (r3 51 + lote 6 + objeto 6)  high_rows: 2
+text_ops: 4  add: 1  copy: 1  edit_image: 3  romfs: 4  tokens: 2  include: 2  load: 1
+fila 14 Update (runtime) NO entra: 8 textos con when/update quedan fuera
+criterio 5 y H3 NO entran: pisan celdas de disco de r3 (ver informe)
+  config.json <- lote/config.json (35 B, sha 2c1afe120b33…, reutilizado)
+  i18n/default.json <- lote/i18n/default.json (65 B, sha c716cd29b784…, reutilizado)
+  i18n/es.json <- lote/i18n/es.json (58 B, sha c13ac12e8d89…, reutilizado)
+  parches/padre.json <- lote/parches/padre.json (90 B, sha 9c02e018c56f…, reutilizado)
+  parches/hijos/nieto.json <- lote/parches/hijos/nieto.json (317 B, sha 77112a94f7a2…, reutilizado)
+  assets/cesped-1024x512.png <- texturas/assets/cesped-1024x512.png (2966 B, sha 137e47dce28a…, reutilizado)
+  assets/bc6h-32.png <- texturas/assets/bc6h-32.png (124 B, sha 7bbbe1bc7d5e…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file <- audio/0x272c6efb.file (954356408 B, sha 74719646cebf…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata <- audio/0x05d525ae.fdata (918225824 B, sha 60dca3389427…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb <- audio/root.rdb (6156592 B, sha 8431a50a8507…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata <- texturas/0x00011c54.fdata (142246378 B, sha bfff856adf79…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata OMITIDO: repintado de Gyarados v5 roto; ronda 4 (t_38d2d865) no APTO, fuera del banco
+  assets/load_4910_es.bin <- regenerado #4910 (193386 B, +138 B; reutilizado)
+mod.toml: 26367 B sha256 542eb28ecfda3fe114e7c8cfbb89b1bbb0d04d1e6f28331d5a7149c0c4bcf5e6

@@ -24,6 +24,7 @@ Comandos implementados aqui:
     pkp catalog find <texto>
     pkp save read [--all] [--nombres [--idioma es]]
     pkp save write --slot N [--nombres] [--dry-run | --yes]
+    pkp save edit-map --save <copia> --mod <mod> [--dry-run | --yes]
     pkp estado [--write <pagina> | --check]   bloque generado de
         docs/ESTADO-AHORA.md (TSV + git; no lee el tablero)
 
@@ -546,7 +547,9 @@ def cmd_mod_validate(args) -> int:
         args.container, must_exist=False)
     if container is not None and not os.path.isfile(container.idx):
         container = None
-    report = validate(mod, container, check_expect=not args.no_expect)
+    romfs_dir = getattr(args, "romfs", None) or None
+    report = validate(mod, container, check_expect=not args.no_expect,
+                      romfs_dir=romfs_dir)
     if os.path.basename(mod.manifest).lower() == LEGACY_MANIFEST.lower():
         # spec F21 §3: validate acepta el legado y avisa de que el paquete no
         # es el formato adoptado. Solo aqui: cargar y aplicar siguen igual.
@@ -732,7 +735,8 @@ def cmd_mod_apply(args) -> int:
         raise UsageError("--yes y --dry-run son incompatibles", code="usage")
     mod = load_mod(args.mod)
     result = apply_mod(mod, args.container, write=write,
-                      keep_backup=not args.no_backup)
+                      keep_backup=not args.no_backup,
+                      romfs_dir=getattr(args, "romfs", None) or None)
     if args.json:
         json.dump(result, sys.stdout, indent=2, ensure_ascii=False)
         out(sys.stdout)
@@ -786,6 +790,10 @@ def _print_apply(result: dict, write: bool) -> None:
             out(sys.stdout, "  reempaquetado: %s  prefijo de texto identico: %s"
                 % ("ok" if table.get("roundtrip_ok") else "FALLO",
                    table.get("pool_prefix_identical", "n/a")))
+    for item in result.get("fdata", []):
+        out(sys.stdout, "fdata: %s 0x%08x  %d -> %d B  (%s)"
+            % (item["fdata"], int(item["entry"], 16), item["old_size"],
+               item["new_size"], "ok" if item.get("ok") else "FALLO"))
     print_report(_PseudoReport(result["issues"]))
     for note in result["notes"]:
         out(sys.stdout, "  %s" % note)
@@ -800,6 +808,8 @@ def _print_apply(result: dict, write: bool) -> None:
                 out(sys.stdout, "  %s" % cmd)
         else:
             out(sys.stdout, "sin backup (--no-backup): no hay deshacer")
+    if result.get("fdata_written"):
+        out(sys.stdout, "fdata escritos: %s" % ", ".join(result["fdata_written"]))
     out(sys.stdout, "resultado: %s" % ("OK" if result["ok"] else "FALLIDO"))
 
 
@@ -1234,7 +1244,10 @@ def cmd_save_migrate_ids(args) -> int:
     """Lote J: ejecuta `[[migrate_ids]]` sobre una copia del save."""
     if args.yes and args.dry_run:
         raise UsageError("--yes y --dry-run son incompatibles", code="usage")
-    mod = load_mod(args.mod)
+    # Acepta carpeta de mod o `.pkmod`, igual que `save edit-map`: `load_mod` solo
+    # lee carpetas/manifiesto suelto y un ZIP acaba en UnicodeDecodeError.
+    with Origen(args.mod) as origen:
+        mod = origen.leer_manifest()
     if not mod.report.ok:
         raise ModError("mod no valido: %s"
                        % "; ".join(i.message for i in mod.report.errors))
@@ -1263,6 +1276,100 @@ def cmd_save_migrate_ids(args) -> int:
             % (regla.type, regla.old, regla.new, regla.where))
     out(sys.stdout, "huecos    : %d migrado(s)" % migrado.changed_slots)
     _print_write(escrito)
+    return EXIT_OK
+
+
+def cmd_save_edit_map(args) -> int:
+    """Lote P: ejecuta `[[edit_map]]` con Target STGDATnn sobre una copia del save."""
+    from .mod.editmap_save import (GridEditError, apply_grid_patches,
+                                   catalogs_from_container,
+                                   validate_grid_patches)
+    from .mod.errors import Report
+    from .save import mapgrid
+    from .save import zones as savzones
+
+    if args.yes and args.dry_run:
+        raise UsageError("--yes y --dry-run son incompatibles", code="usage")
+    with Origen(args.mod) as origen:
+        mod = origen.leer_manifest()
+    if not mod.report.ok:
+        raise ModError("mod no valido: %s"
+                       % "; ".join(i.message for i in mod.report.errors))
+    if not mod.grid_maps:
+        raise UsageError("el mod no declara ningun [[edit_map]] con Target "
+                         "STGDATnn; no hay rejilla que editar", code="usage")
+    container = paths.resolve_container(args.container)
+    try:
+        blocks, parts = catalogs_from_container(container)
+    except GridEditError as exc:
+        raise ModError(str(exc), code="mod.grid.catalog") from exc
+    rep = Report()
+    validate_grid_patches(mod.grid_maps, container=container, blocks=blocks,
+                          parts=parts, rep=rep)
+    if not rep.ok:
+        raise ModError("mod no valido para la rejilla: %s"
+                       % "; ".join(i.message for i in rep.errors))
+    save_dir = savemod.resolve_save(args.save)
+    page = args.page
+    necesitan = sorted({p.target for p in mod.grid_maps}
+                       | {op.from_zone for p in mod.grid_maps
+                          for op in p.tiles
+                          if op.kind == "copy" and op.from_zone is not None})
+    zonas = {}
+    for idx in necesitan:
+        ruta = savzones.zone_path(save_dir, page, idx)
+        if not os.path.isfile(ruta):
+            raise ModError("no existe STGDAT%02d.BIN en %s"
+                           % (idx, os.path.join(save_dir, page)), code="io")
+        try:
+            zonas[idx] = mapgrid.ZoneGrid.open(ruta, page)
+        except mapgrid.GridError as exc:
+            raise ModError(str(exc), code="mod.grid.zone") from exc
+    grids = []
+    for idx in sorted({p.target for p in mod.grid_maps}):
+        zona = zonas[idx]
+        patches = [p for p in mod.grid_maps if p.target == idx]
+        try:
+            result = apply_grid_patches(zona, patches, blocks=blocks, parts=parts,
+                                        sources=zonas)
+        except (GridEditError, mapgrid.GridError) as exc:
+            raise ModError(str(exc), code="mod.grid.apply") from exc
+        escrito = mapgrid.write_zone(zona, result.payload, zona.path,
+                                     dry_run=not args.yes, level=args.level,
+                                     memlevel=args.memlevel)
+        doc = escrito.as_dict()
+        doc.update({"zone": zona.name, "page": page,
+                    "cells_changed": result.cells_changed,
+                    "properties_changed": result.properties_changed,
+                    "length_unchanged": result.length_unchanged,
+                    "grid_md5_before": result.old_grid_md5,
+                    "grid_md5_after": result.new_grid_md5})
+        grids.append(doc)
+    salida = {"ok": True, "mod": mod.label, "base": bases.current().name,
+              "save": save_dir, "page": page, "dry_run": not args.yes,
+              "grids": grids,
+              "written": [g["target"] for g in grids if g.get("wrote")]}
+    if args.json:
+        json.dump(salida, sys.stdout, indent=2, ensure_ascii=False)
+        out(sys.stdout)
+        return EXIT_OK
+    out(sys.stdout, "mod       : %s   base %s" % (mod.label, salida["base"]))
+    out(sys.stdout, "save      : %s   pagina %s%s"
+        % (save_dir, page, "   [dry-run]" if salida["dry_run"] else ""))
+    for g in grids:
+        out(sys.stdout, "zona      : %s  rejilla %s -> %s"
+            % (g["zone"], g["grid_md5_before"], g["grid_md5_after"]))
+        out(sys.stdout, "edicion   : %d celda(s), %d propiedad(es); longitud %s"
+            % (g["cells_changed"], g["properties_changed"],
+               "igual" if g["length_unchanged"] else "DISTINTA"))
+        out(sys.stdout, "fichero   : %s -> %s  %s"
+            % (g["md5_before"], g["md5_after"] or "(sin escribir)",
+               "escrito" if g.get("wrote") else
+               ("sin cambios" if g.get("unchanged") else "dry-run")))
+        for linea in g.get("undo", []):
+            out(sys.stdout, "deshacer  : %s" % linea)
+        for nota in g.get("notes", []):
+            out(sys.stdout, "nota      : %s" % nota)
     return EXIT_OK
 
 
@@ -2614,6 +2721,9 @@ def build_parser() -> argparse.ArgumentParser:
     common.add_argument("--modificado", action="store_true",
                         default=argparse.SUPPRESS,
                         help="contenedor derivado del dump (igual que la opcion global)")
+    common.add_argument("--romfs", default=argparse.SUPPRESS,
+                        help="romfs de donde leer los .fdata de edit_image (por "
+                             "defecto el del --container)")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     p = sub.add_parser("info", help="que hay en el contenedor y que tablas conocemos",
@@ -2862,6 +2972,20 @@ def build_parser() -> argparse.ArgumentParser:
     g.add_argument("--yes", action="store_true", help="escribe de verdad, con copia")
     p.set_defaults(func=cmd_save_migrate_ids)
 
+    p = ssub.add_parser("edit-map", parents=[common],
+                        help="aplica [[edit_map]] Target STGDATnn sobre una copia del save")
+    add_save_opts(p)
+    p.add_argument("--mod", required=True,
+                   help="carpeta de mod o .pkmod con bloques [[edit_map]] Target STGDATnn")
+    g = p.add_mutually_exclusive_group()
+    g.add_argument("--dry-run", action="store_true", help="no escribe nada (por defecto)")
+    g.add_argument("--yes", action="store_true", help="escribe de verdad, con copia")
+    p.add_argument("--level", type=int, default=1,
+                   help="nivel zlib del cuerpo (0..9; el juego usa 1)")
+    p.add_argument("--memlevel", type=int, default=8,
+                   help="memLevel de zlib (1..9; el juego usa 8)")
+    p.set_defaults(func=cmd_save_edit_map)
+
     p = ssub.add_parser("undo", help="deshacer una escritura desde su copia",
                         parents=[common])
     p.add_argument("backup", help="fichero de build/backups/...")
@@ -2927,9 +3051,11 @@ def build_parser() -> argparse.ArgumentParser:
                    help="fichero con el contenido nuevo (p. ej. el .g1t recodificado)")
     p.add_argument("--out", required=True,
                    help="copia nueva del .fdata (nunca el del romfs, nunca el de partida)")
-    p.add_argument("--route", choices=("raw", "slot"), default="raw",
+    p.add_argument("--route", choices=("raw", "slot", "grow"), default="raw",
                    help="raw: entrada cruda, sin comprimir (por defecto); "
-                        "slot: parche en sitio sin desplazar nada")
+                        "slot: parche en sitio sin desplazar nada; "
+                        "grow: amplia la ranura y desplaza las entradas de detras "
+                        "(sus fdata_offset de root.rdb hay que apuntarlos)")
     p.add_argument("--flags", type=_hex_u32, default=None,
                    help="flags de la entrada nueva (por defecto, los del original)")
     p.set_defaults(func=cmd_fdata_inject)

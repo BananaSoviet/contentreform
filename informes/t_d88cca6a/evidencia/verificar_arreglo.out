@@ -1,0 +1,17 @@
+capacidad 3.0.0 tras arreglo: {'filas_libres_items': 1820, 'primeras_filas_items': [1, 2, 3, 4, 5, 9, 10, 11, 12, 13], 'ordinales_libres': 139, 'primeros_ordinales': [44, 45, 46, 47, 48, 49, 52, 53, 54, 65], 'filas_libres_cues': 555, 'primeras_filas_cues': [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]}
+vanilla #537: filas no vacias 60 min 1 ord 0 vacia: True listas con 0 tras no-cero: 0 pos0=0 con algo despues: 0 entradas 0: 216
+vanilla discos con +39==0: 0 min ordinal disco 1
+vanilla #537 listas referencian fila 23 = 0: 216
+== vanilla ap 3676 fila 1 ordinal 44 name_index 252 cue_rows {'A': 2, 'B': 4, 'C': 6} cue_id 0xc0ffee03
+   1097 u16@26 14914 u16@38 11270 byte39 44 u32@20 48 len 56
+   537 row 44 u16s [2, 0, 0, 4, 0, 0, 6, 0, 0, 1, 0, 0]
+   #23 2 03eeffc003000000000b0000 (3237998083, 3, 0, 2816)
+   #23 4 03eeffc00300000000010000 (3237998083, 3, 0, 256)
+   #23 6 03eeffc003000000000b0000 (3237998083, 3, 0, 2816)
+== propia ap 3684 fila 1 ordinal 44 name_index 252 cue_rows {'A': 2, 'B': 4, 'C': 6} cue_id 0xc0ffee03
+   1097 u16@26 14922 u16@38 11270 byte39 44 u32@20 48 len 56
+   537 row 44 u16s [2, 0, 0, 4, 0, 0, 6, 0, 0, 1, 0, 0]
+   #23 2 03eeffc003000000000b0000 (3237998083, 3, 0, 2816)
+   #23 4 03eeffc00300000000010000 (3237998083, 3, 0, 256)
+   #23 6 03eeffc003000000000b0000 (3237998083, 3, 0, 2816)
+bytes distintos en la fila 1097 entre apariencia vanilla y propia: [26] u16@26: 14914 14922

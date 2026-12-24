@@ -1,0 +1,7 @@
+### recompilar y comparar sha256 (mismo contenedor, misma carpeta fuente)
+5d4034c85f0a27b884ec80f263efafbb07f4faf5da98ab33ddfa52b0519f67fe *build/t_c8258cdd/demo-update-zona-0.1.0.pkmod
+5d4034c85f0a27b884ec80f263efafbb07f4faf5da98ab33ddfa52b0519f67fe *build/t_c8258cdd/repro-update/demo-update-zona-0.1.0.pkmod
+efdebdf031bd0e524b44ab786c6dea26e9e1afde6e1f04fb9ec41e84f569ca8f *build/t_c8258cdd/pkmod/compuesto-merge-3-0-0-0.1.0.pkmod
+efdebdf031bd0e524b44ab786c6dea26e9e1afde6e1f04fb9ec41e84f569ca8f *build/t_c8258cdd/repro-compuesto/compuesto-merge-3-0-0-0.1.0.pkmod
+-rw-r--r-- 1 eduar 197609 150355336 dic. 20 17:56 build/t_c8258cdd/demo-update-zona-0.1.0.pkmod
+-rw-r--r-- 1 eduar 197609 150271457 dic. 20 17:52 build/t_c8258cdd/pkmod/compuesto-merge-3-0-0-0.1.0.pkmod

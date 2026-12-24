@@ -1,0 +1,41 @@
+build_id 24b7f2793553d9d274609fdd0db4b90f032c50db000000000000000000000000
+  text   base=0x0 size=42530304
+  rodata base=0x2890000 size=11550660
+  data   base=0x3394000 size=2852128
+
+== alrededor de la vtable #1227 @ 0x340fd20 ==
+  -0x020: 0x0000000000bdd930  (puntero a text)
+  -0x018: 0x0000000000bdd938  (puntero a text)
+  -0x010: 0x0000000000000000
+  -0x008: 0x0000000000000000
+  +0x000: 0x0000000000b145c0  (puntero a text)
+  +0x008: 0x0000000000b146a0  (puntero a text)
+  +0x010: 0x0000000000b14760  (puntero a text)
+  +0x018: 0x0000000000b147e0  (puntero a text)
+  +0x020: 0x0000000000bab20c  (puntero a text)
+  +0x028: 0x0000000000bdd99c  (puntero a text)
+  +0x030: 0x0000000000bdd9a4  str=' '
+  +0x038: 0x0000000000bdd9ac  (puntero a text)
+  +0x040: 0x0000000000bab21c  (puntero a text)
+  +0x048: 0x0000000000bdd9bc  (puntero a text)
+  +0x050: 0x0000000000bdd9c4  (puntero a text)
+  +0x058: 0x0000000000bdd9c8  (puntero a text)
+  +0x060: 0x0000000000bdd9cc  (puntero a text)
+
+== vtables candidatas: punteros a text cuya funcion empieza con mov w0,#imm ==
+punteros (u64 alineados a 4) a text desde data/rodata: 97597 valores unicos
+valores imm 0..13000 en stubs mov w0,#imm;ret referenciados: 2025
+de los ids conocidos, con stub: [23, 40, 41, 42, 43, 44, 45, 46, 47, 48, 69, 537, 1097, 1227]
+records64 con stub de indice: 1321 de 2450
+primeros 40: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 49, 50, 51]
+ids con stub totales: min 1 max 12993
+  id=1     stub=0x1c3a428 refs=[('data', '0x3396268'), ('data', '0x3396300'), ('data', '0x3396398')]
+  id=2     stub=0x6d659c refs=[('data', '0x33bf118')]
+  id=3     stub=0x6e4c7c refs=[('data', '0x33b3d18')]
+  id=4     stub=0x5acf44 refs=[('data', '0x33c0d30')]
+  id=5     stub=0x6d6800 refs=[('data', '0x33bf838')]
+  id=6     stub=0x24df3c refs=[('data', '0x33989c8')]
+  id=7     stub=0x6d7af8 refs=[('data', '0x33c04d0')]
+  id=8     stub=0x6d6570 refs=[('data', '0x33bf598')]
+  id=9     stub=0x6d6a70 refs=[('data', '0x33bf868')]
+  id=10    stub=0x5b1468 refs=[('data', '0x33c1fd0')]

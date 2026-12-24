@@ -218,7 +218,7 @@ def test_integracion_final_g_h_i_j_k(tmp_path, capsys, geometria_texto):
                         os.path.join(copia, paths.BIN_NAME)))
     doc = g1t.parse(unpack_entry(data, entries[TABLA_IMAGEN], index=TABLA_IMAGEN))
     tex = doc.textures[0]
-    pix = textures.decode_rgba(doc.payload(tex)[:tex.mip0_size],
+    pix = textures.decode_rgba(doc.payload(tex)[:tex.mip0_store_size],
                                tex.width, tex.height, tex.format)
     assert tuple(pix[3, 3]) == (105, 60, 40, 255)     # ToArea(2,2) <- FromArea(1,1)
     mapa = unpack_entry(data, entries[TABLA_MAPA], index=TABLA_MAPA)

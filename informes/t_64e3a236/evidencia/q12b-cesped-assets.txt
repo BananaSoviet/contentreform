@@ -1,0 +1,98 @@
+== q12b nombres de asset/textura: cesped marino y pelo/ropa (3.0.0 vs 2.0.1a) ==
+romfs 3.0.0: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+romfs 2.0.1a: C:/Proyectos/dev/Switch2/Pokopia_v2.0.1a/updates/655360/romfs | existe: True
+
+A) 3.0.0 tablas texinfo: 4751; nombres de sprite distintos: 10033
+   por fichero (top 8): [('0x00011c54.fdata', 7707), ('0x0017d6e2.fdata', 1329), ('0x00184b41.fdata', 1010), ('0x00176283.fdata', 69), ('0x05d525ae.fdata', 7)]
+   bundles g10: {'0x0017d6e2.fdata': 1329, '0x00184b41.fdata': 1010, '0xc884bce7.fdata': 0}
+   termino grass     nombres=0 (en bundles g10: 0) []
+   termino seabed    nombres=0 (en bundles g10: 0) []
+   termino sea_grass nombres=0 (en bundles g10: 0) []
+   termino seagrass  nombres=0 (en bundles g10: 0) []
+   termino seaweed   nombres=0 (en bundles g10: 0) []
+   termino lawn      nombres=0 (en bundles g10: 0) []
+   termino turf      nombres=0 (en bundles g10: 0) []
+   termino cesped    nombres=0 (en bundles g10: 0) []
+   termino césped    nombres=0 (en bundles g10: 0) []
+   termino moss      nombres=0 (en bundles g10: 0) []
+   termino coral     nombres=0 (en bundles g10: 0) []
+   termino algae     nombres=0 (en bundles g10: 0) []
+   termino kelp      nombres=0 (en bundles g10: 0) []
+   termino weed      nombres=0 (en bundles g10: 0) []
+   control icon_poke nombres=853 ['0300_icon_pokemondetail_category_bright', '0300_icon_pokemondetail_category_cool', '0300_icon_pokemondetail_category_dark', '0300_icon_pokemondetail_category_decorate']
+   control sea       nombres=438 ['0200_base_nearby_habitat_search', '0300_stl_habitat_front_002_sea', '0300_stl_habitat_middle_003_seaside', 'seal_0250']
+   control hair      nombres=842 ['0600_prt_characre_haircolor', 'icon_characre_hair_0001', 'icon_characre_hair_0002', 'icon_characre_hair_0003']
+   control characre  nombres=338 ['0600_base_characre_l', '0600_base_characre_l_mask', '0600_base_characre_s', '0600_prt_characre_circle']
+
+D) 2.0.1a tablas texinfo: 4341; nombres: 9062; 3.0.0 solo: 971; 2.0.1a solo: 0
+   nombres nuevos de 3.0.0 por fichero (top 8): [('0x00184b41.fdata', 971)]
+   nuevo hair      nuevos=140 (total 3.0.0: 842) ['icon_characre_hair_0021', 'icon_characre_hair_0022', 'icon_characre_hair_0023', 'icon_characre_hair_0024', 'icon_pc_hair_0021_01', 'icon_pc_hair_0021_02']
+   nuevo characre  nuevos=94 (total 3.0.0: 338) ['icon_characre_bag_0026', 'icon_characre_bag_0028', 'icon_characre_bag_0029', 'icon_characre_bag_0030', 'icon_characre_bag_0031', 'icon_characre_face_0000']
+   nuevo cap       nuevos=1 (total 3.0.0: 9) ['0450_base_caption_pattern']
+   nuevo hat       nuevos=33 (total 3.0.0: 81) ['0400_icon_poke_hatena', 'icon_characre_hat_0028', 'icon_characre_hat_0029', 'icon_characre_hat_0030', 'icon_characre_hat_0031', 'icon_characre_hat_0032']
+   nuevo ribbon    nuevos=0 (total 3.0.0: 4) []
+   nuevo photo     nuevos=41 (total 3.0.0: 182) ['0200_prt_photo_editing_focus', '0200_prt_photo_editing_normal', 'icon_photo_A_shutter_exhibition', 'icon_photo_X_3', 'icon_photo_X_4', 'icon_photo_frame_28']
+   nuevo bag       nuevos=5 (total 3.0.0: 28) ['icon_characre_bag_0026', 'icon_characre_bag_0028', 'icon_characre_bag_0029', 'icon_characre_bag_0030', 'icon_characre_bag_0031']
+   nuevo shoes     nuevos=5 (total 3.0.0: 48) ['icon_characre_shoes_0028', 'icon_characre_shoes_0029', 'icon_characre_shoes_0030', 'icon_characre_shoes_0031', 'icon_characre_shoes_0032']
+   'hair' nuevos: 140 ['icon_characre_hair_0021', 'icon_characre_hair_0022', 'icon_characre_hair_0023', 'icon_characre_hair_0024', 'icon_pc_hair_0021_01', 'icon_pc_hair_0021_02', 'icon_pc_hair_0021_03', 'icon_pc_hair_0021_04', 'icon_pc_hair_0021_05', 'icon_pc_hair_0021_06', 'icon_pc_hair_0021_07', 'icon_pc_hair_0021_08']
+E) 971 nombres nuevos de 3.0.0 por prefijo (dígitos->#), top 30:
+   item_#                             189  item_0049 .. item_4799
+   item_#_m                           189  item_0049_m .. item_4799_m
+   icon_pc_hair_#_#                   136  icon_pc_hair_0021_01 .. icon_pc_hair_0024_99
+   icon_characre_hat_#                 32  icon_characre_hat_0028 .. icon_characre_hat_0059
+   seal_#                              32  seal_0574 .. seal_4799
+   icon_emote_#                        24  icon_emote_048 .. icon_emote_071
+   icon_mask_#_#_#_#                   22  icon_mask_0010_00_00_00 .. icon_mask_0924_00_00_00
+   icon_poke_#_#_#_#                   22  icon_poke_0010_00_00_00 .. icon_poke_0924_00_00_00
+   icon_poke_uni_#_#_#_#               22  icon_poke_uni_0010_00_00_00 .. icon_poke_uni_0924_00_00_00
+   still_tutorial_#                    21  still_tutorial_271 .. still_tutorial_292
+   still_habitat_#                     20  still_habitat_260 .. still_habitat_279
+   still_habitat_fragment_#            20  still_habitat_fragment_260 .. still_habitat_fragment_279
+   still_photosticker_#                20  still_photosticker_01 .. still_photosticker_20
+   icon_characre_neck_#                13  icon_characre_neck_0000 .. icon_characre_neck_0012
+   icon_characre_face_#                12  icon_characre_face_0000 .. icon_characre_face_0011
+   shop_#                              12  shop_0820 .. shop_3969
+   icon_challenge_still_#               9  icon_challenge_still_061 .. icon_challenge_still_069
+   FurniturePattern_Pokemonshirts#      8  FurniturePattern_Pokemonshirts010 .. FurniturePattern_Pokemonshirts388
+   FurniturePattern_Pokemonshirts_s_#   8  FurniturePattern_Pokemonshirts_s_010 .. FurniturePattern_Pokemonshirts_s_388
+   furniture_pattern_#                  8  furniture_pattern_102 .. furniture_pattern_119
+   furniture_pattern_s_#                8  furniture_pattern_s_102 .. furniture_pattern_s_119
+   icon_itemcategory_#                  8  icon_itemcategory_89 .. icon_itemcategory_97
+   icon_itemcategory_#_on               8  icon_itemcategory_89_on .. icon_itemcategory_97_on
+   icon_photo_frame_#                   8  icon_photo_frame_28 .. icon_photo_frame_38
+   still_photoframe_#                   8  still_photoframe_28 .. still_photoframe_38
+   icon_item_accessory_#                7  icon_item_accessory_00 .. icon_item_accessory_06
+   #_btn_square_s_#                     6  0200_btn_square_s_0 .. 0200_btn_square_s_5
+   #_icon_exhibition_submit_#           5  0200_icon_exhibition_submit_00 .. 0200_icon_exhibition_submit_04
+   #_icon_exhibition_trend_#            5  0400_icon_exhibition_trend_00 .. 0400_icon_exhibition_trend_04
+   #_icon_exhibition_trend_s_#          5  0400_icon_exhibition_trend_s_00 .. 0400_icon_exhibition_trend_s_04
+   icon_characre_hair_        2.0.1a=  20 ('icon_characre_hair_0001', 'icon_characre_hair_0020')  |  nuevos=  4 ('icon_characre_hair_0021', 'icon_characre_hair_0024')
+   icon_pc_hair_              2.0.1a= 681 ('icon_pc_hair_0000_00', 'icon_pc_hair_0020_99')  |  nuevos=136 ('icon_pc_hair_0021_01', 'icon_pc_hair_0024_99')
+   icon_characre_hat_         2.0.1a=  35 ('icon_characre_hat_0000', 'icon_characre_hat_0027')  |  nuevos= 32 ('icon_characre_hat_0028', 'icon_characre_hat_0059')
+   icon_characre_bag_         2.0.1a=  23 ('icon_characre_bag_0001_00', 'icon_characre_bag_0025')  |  nuevos=  5 ('icon_characre_bag_0026', 'icon_characre_bag_0031')
+   icon_characre_shoes_       2.0.1a=  43 ('icon_characre_shoes_0001_00', 'icon_characre_shoes_0027')  |  nuevos=  5 ('icon_characre_shoes_0028', 'icon_characre_shoes_0032')
+   icon_characre_upperbody_   2.0.1a=  43 ('icon_characre_upperbody_0001_00', 'icon_characre_upperbody_0027')  |  nuevos=  5 ('icon_characre_upperbody_0028', 'icon_characre_upperbody_0032')
+   icon_characre_lowerbody_   2.0.1a=  43 ('icon_characre_lowerbody_0001_00', 'icon_characre_lowerbody_0027')  |  nuevos=  5 ('icon_characre_lowerbody_0028', 'icon_characre_lowerbody_0032')
+   icon_emote_                2.0.1a=  47 ('icon_emote_001', 'icon_emote_047')  |  nuevos= 24 ('icon_emote_048', 'icon_emote_071')
+   still_tutorial_            2.0.1a= 269 ('still_tutorial_001', 'still_tutorial_270')  |  nuevos= 21 ('still_tutorial_271', 'still_tutorial_292')
+   still_habitat_             2.0.1a= 518 ('still_habitat_001', 'still_habitat_mask')  |  nuevos= 40 ('still_habitat_260', 'still_habitat_fragment_279')
+   icon_photo_frame_          2.0.1a=  31 ('icon_photo_frame_00', 'icon_photo_frame_31')  |  nuevos=  8 ('icon_photo_frame_28', 'icon_photo_frame_38')
+
+B) tabla de paquetes #521: count=1024 ver=3, filas con nombre no vacio=610 (de 1024)
+   termino grass     nombres=0 []
+   termino seabed    nombres=0 []
+   termino sea_grass nombres=0 []
+   termino seagrass  nombres=0 []
+   termino seaweed   nombres=0 []
+   termino lawn      nombres=0 []
+   termino turf      nombres=0 []
+   termino cesped    nombres=0 []
+   termino césped    nombres=0 []
+   termino moss      nombres=0 []
+   termino coral     nombres=0 []
+   termino algae     nombres=0 []
+   termino kelp      nombres=0 []
+   termino weed      nombres=0 []
+
+C) resto de entradas .fdata: solo name_hash u32 (no hay nombre legible); 0 cadenas de asset
+== fin q12b ==

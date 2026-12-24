@@ -1,0 +1,21 @@
+PKMOD build/pkmod/gbsound-mixtapes-pack-0.1.0.pkmod 2013781479 sha256 8925f942d2ab2504c0348cb87f0904caa8252366bc748261471440327a89e76a
+  mod.toml                                                                      16191 ->         2271 comp=8
+  payload/LD_C0_R.BIN                                                       281570816 ->    150223927 comp=8
+  payload/LI_C0_R.IDX                                                          412704 ->        47636 comp=8
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata               918225824 ->    914434497 comp=8
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file           954356408 ->    947982496 comp=8
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb                         6156592 ->      1089736 comp=8
+PKMOD build/gui-e2e/out/gbsound-e2e-gui-0.1.0.pkmod 2006194782 sha256 68a09515d22bb0253e2a89ac5d235febcef1772e3cb8f8372d9234f98d1db01e
+  mod.toml                                                                      28466 ->         2736 comp=8
+  payload/LD_C0_R.BIN                                                       281571072 ->    150227128 comp=8
+  payload/LI_C0_R.IDX                                                          412704 ->        47634 comp=8
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata               918225824 ->    914434515 comp=8
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file           946716040 ->    940392119 comp=8
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb                         6156592 ->      1089734 comp=8
+PKMOD build/pkmod/guion-h0-disco-0.1.0.pkmod 1116771106 sha256 0e23086a7586b8bd5240e8d1de39bd5c4788ecd3d5175e2ca3466cdcdd5d2442
+  mod.toml                                                                      17000 ->         2512 comp=8
+  payload/LD_C0_R.BIN                                                       281570816 ->    150232358 comp=8
+  payload/LI_C0_R.IDX                                                          412704 ->        47876 comp=8
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata               918225824 ->    914568555 comp=8
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x9d464c3c.file            50932904 ->     50832820 comp=8
+  payload/motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb                         6156592 ->      1086069 comp=8

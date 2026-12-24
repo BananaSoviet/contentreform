@@ -1,0 +1,6 @@
+$ sha256sum build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+4b9ef3c4c1c5cc069f6fedf70c811fb8063809e1dd8b81c98597bc322bc01aa8 *build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+$ stat -c '%s %y %n' build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+2864031730 2026-12-20 17:38:47.377421900 +0100 build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+$ stat -c '%s %y %n' build/banco-unico-3.0.0/mod.toml
+21943 2026-12-20 17:35:39.095758000 +0100 build/banco-unico-3.0.0/mod.toml

@@ -1,0 +1,6 @@
+[seco] validado: editmap-rejilla-3-0-0@0.1.0 base 3.0.0 contra C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+[seco] celdas: sin celdas declaradas
+[seco] compilaria: C:\Users\eduar\AppData\Local\hermes\kanban\boards\pokopia-tools\workspaces\t_739db6cb\build\pkmod\editmap-rejilla-3-0-0-0.1.0.pkmod
+[seco] instalaria: C:\games\switch2\Recompia-0.25.5\mods\editmap-rejilla-3-0-0-0.1.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "editmap-rejilla-3-0-0"; disabled -= "editmap-rejilla-3-0-0"  (no se escribe nada)
+[seco] mira en pantalla: Demo del lote P ([[edit_map]] con Target STGDATnn) sobre una COPIA del save 3.0.0: un cuadrado de tierra en la orilla y un tramo de 3 celdas de agua convertidas en tierra en STGDAT02, con identidades de PartCount/ChunkCount. No lleva contenedor ni datos del juego.

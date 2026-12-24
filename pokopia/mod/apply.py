@@ -19,7 +19,7 @@ import shutil
 import struct
 from dataclasses import dataclass, field
 
-from .. import paths, tables, textures
+from .. import fdata, g1t, paths, tables, textures
 from ..container import (
     FormatError,
     IndexEntry,
@@ -61,6 +61,17 @@ class Write:
 
 
 @dataclass
+class FdataChange:
+    """Un g1t de un `.fdata` del romfs que cambia (solo `edit_image`)."""
+
+    rel: str                        # ruta relativa al romfs del .fdata
+    entry: object                   # fdata.Entry del g1t
+    old_payload: bytes
+    new_payload: bytes
+    patch: object                   # ultimo ImagePatch que lo toca
+
+
+@dataclass
 class Plan:
     mod: Mod
     container: paths.Container
@@ -79,6 +90,8 @@ class Plan:
     text_new_slots: dict[int, set[int]] = field(default_factory=dict)
     # Lote M: resolucion de `[[load]]` por entrada, con traza del ganador.
     loads: list = field(default_factory=list)
+    # `edit_image` sobre g1t de `.fdata` del romfs (uno por entrada tocada).
+    fdata_changes: list = field(default_factory=list)
 
 
 # --------------------------------------------------------------------------
@@ -203,10 +216,24 @@ def _apply_high_texts(plan: Plan, buffers: dict[int, bytearray]) -> None:
                     nuevo_valor = valor.encode("utf-8")
                     slots[ordinal] = nuevo_valor
                     escritos.append((ordinal, viejo, nuevo_valor))
+                # Solo se reapuntan las filas originales: las filas que
+                # anadio un `[[add]]`/`[[copy]]` antes que este texto son
+                # clones byte a byte de la ultima y no se reinterpretan (si
+                # se pasaran por `shift_text_records`, `campo + int32` cae 32 B
+                # dentro del pool y puede coincidir con el inicio de otro
+                # chunk: la fila clon acababa apuntando 3 B mas alla).
+                filas_propias = count - plan.growth.get(idx, 0)
                 con_registros = tables.shift_text_records(
-                    actual, bytes(buf), slots_antes, slots, count=count)
-                buffers[idx] = bytearray(bytes(con_registros[:actual.pool_start])
-                                         + tables.build_pool(slots, terminado))
+                    actual, bytes(buf), slots_antes, slots, count=filas_propias)
+                salida = bytearray(bytes(con_registros[:actual.pool_start])
+                                   + tables.build_pool(slots, terminado))
+                # Las filas anadidas por `[[add]]`/`[[copy]]` siguen siendo
+                # clones byte a byte de la ultima original (sus punteros ya
+                # traducidos al pool nuevo).
+                for r in range(filas_propias, count):
+                    a = spec.header + r * spec.stride
+                    salida[a:a + spec.stride] = salida[a - spec.stride:a]
+                buffers[idx] = salida
             else:
                 continue
 
@@ -267,9 +294,11 @@ def resolve_text_ops(ops, view: ContainerView) -> list[TextEdit]:
 
 
 def make_plan(mod: Mod, container: paths.Container,
-              view: ContainerView | None = None) -> Plan:
+              view: ContainerView | None = None,
+              romfs_dir: str | None = None) -> Plan:
     """Resuelve las ediciones sobre los payloads originales (sin escribir nada)."""
     view = view or ContainerView(container)
+    romfs_dir = romfs_dir or container.dir
     plan = Plan(mod=mod, container=container)
 
     for table in sorted({e.table for e in mod.edits}):
@@ -295,7 +324,8 @@ def make_plan(mod: Mod, container: paths.Container,
     images = getattr(mod, "images", [])
     maps = getattr(mod, "maps", [])
     if images or maps:
-        for idx in sorted({p.target for p in images} | {p.target for p in maps}):
+        for idx in sorted({p.target for p in images if p.target is not None}
+                          | {p.target for p in maps}):
             plan.original.setdefault(idx, view.payload(idx))
 
     # Lote M: un `Load` gana la precedencia CP y sustituye la entrada entera.
@@ -498,11 +528,20 @@ def make_plan(mod: Mod, container: paths.Container,
             # ids se lee en offsets viejos (banco H0 ronda 3).
             new_pool = tables.build_pool(work[text.table], terminated)
             pool_start = spec_now.pool_start
+            # Las filas que anadio antes un `[[add]]`/`[[copy]]` son clones de
+            # la ultima original y no se pasan por el reapuntado (ver
+            # `_apply_high_texts`: `campo + int32` caeria 32 B dentro del pool
+            # y puede coincidir con el inicio de otro chunk).
+            g = plan.growth.get(text.table, 0)
+            propias = current_count - g
             con_registros = tables.shift_text_records(
                 spec_now, bytes(buffers[text.table]), slots_antes,
-                work[text.table], count=current_count)
-            buffers[text.table] = bytearray(con_registros[:pool_start]
-                                            + new_pool)
+                work[text.table], count=propias)
+            salida = bytearray(con_registros[:pool_start] + new_pool)
+            for r in range(propias, current_count):
+                a = spec_now.header + r * spec_now.stride
+                salida[a:a + spec_now.stride] = salida[a - spec_now.stride:a]
+            buffers[text.table] = salida
         plan.writes.append(Write("text", text.table, old, new, text, slot=ordinal))
 
     if highs:
@@ -531,6 +570,8 @@ def make_plan(mod: Mod, container: paths.Container,
 
     leer = getattr(mod, "leer", None)
     for patch in images:
+        if patch.target is None:
+            continue
         if leer is None:
             raise ModError("el mod no trae lector para %s" % patch.from_file,
                            code="mod.image", where=patch.where())
@@ -549,6 +590,51 @@ def make_plan(mod: Mod, container: paths.Container,
         buffers[patch.target] = bytearray(nuevo)
         plan.writes.append(Write("image", patch.target,
                                  plan.original[patch.target], nuevo, patch))
+
+    # `edit_image` sobre un g1t dentro de un `.fdata` del romfs: se lee del romfs
+    # (solo lectura), se aplica en memoria y se comprueba que el g1t nuevo cabe
+    # en la ranura descomprimida del `.fdata` (misma condicion que la escritura).
+    fdata_trabajo: dict[tuple[str, int], list] = {}
+    for patch in images:
+        if patch.target is not None:
+            continue
+        if leer is None:
+            raise ModError("el mod no trae lector para %s" % patch.from_file,
+                           code="mod.image", where=patch.where())
+        try:
+            fuente = leer(patch.from_file)
+        except (KeyError, OSError) as exc:
+            raise ModError("no se puede leer %s: %s" % (patch.from_file, exc),
+                           code="mod.image", where=patch.where()) from exc
+        clave = (patch.fdata, patch.entry or 0)
+        if clave not in fdata_trabajo:
+            try:
+                ruta, entry = area_edit.resolver_entrada_fdata(romfs_dir, patch)
+                original = area_edit.leer_g1t_fdata(romfs_dir, patch)
+            except (area_edit.TextureEditError, fdata.FdataError, OSError) as exc:
+                raise ModError(str(exc), code="mod.image", where=patch.where()) from exc
+            fdata_trabajo[clave] = [patch.fdata, entry, original, original, patch]
+        estado = fdata_trabajo[clave]
+        try:
+            nuevo = area_edit.apply_image_patch(
+                estado[3], patch.texture, fuente,
+                patch.from_area, patch.to_area, patch.patch_mode)
+        except (area_edit.TextureEditError, ValueError, KeyError,
+                textures.TextureBackendMissing, textures.TextureFormatError) as exc:
+            raise ModError(str(exc), code="mod.image", where=patch.where()) from exc
+        ruta = area_edit.ruta_fdata(romfs_dir, patch.fdata)
+        try:
+            fdata.slot_entry(ruta, estado[1], nuevo)
+        except fdata.FdataError as exc:
+            raise ModError("no cabe en la ranura de %s %s: %s"
+                           % (patch.fdata, patch.destino(), exc),
+                           code="mod.image", where=patch.where()) from exc
+        estado[3] = nuevo
+        estado[4] = patch
+    plan.fdata_changes = [
+        FdataChange(rel=e[0], entry=e[1], old_payload=e[2], new_payload=e[3],
+                    patch=e[4])
+        for e in fdata_trabajo.values() if e[3] != e[2]]
 
     plan.updated = {t: bytes(b) for t, b in buffers.items()
                     if bytes(b) != plan.original[t]}
@@ -785,6 +871,29 @@ def verify_plan(plan: Plan, view: ContainerView) -> dict:
             res["ok"] = False
             res["errors"].append("#%d: el payload reempaquetado no se relee igual" % table)
         res["tables"][table] = info
+    if plan.fdata_changes:
+        res["fdata"] = []
+        for ch in plan.fdata_changes:
+            info = {"fdata": ch.rel, "entry": "0x%08x" % ch.entry.name_hash,
+                    "old_size": len(ch.old_payload),
+                    "new_size": len(ch.new_payload),
+                    "patch": ch.patch.where(), "ok": True}
+            if len(ch.new_payload) != len(ch.old_payload):
+                info["ok"] = False
+                res["ok"] = False
+                res["errors"].append("%s 0x%08x: el g1t cambia de tamano (%d -> %d B)"
+                                     % (ch.rel, ch.entry.name_hash,
+                                        len(ch.old_payload), len(ch.new_payload)))
+            try:
+                doc = g1t.parse(ch.new_payload)
+                if not doc.textures:
+                    raise ValueError("sin texturas")
+            except Exception as exc:  # noqa: BLE001 - se informa tal cual
+                info["ok"] = False
+                res["ok"] = False
+                res["errors"].append("%s 0x%08x: el g1t nuevo no se relee: %s"
+                                     % (ch.rel, ch.entry.name_hash, exc))
+            res["fdata"].append(info)
     return res
 
 
@@ -817,15 +926,19 @@ def undo_commands(backup: str, container: paths.Container) -> list[str]:
 # --------------------------------------------------------------------------
 
 def apply_mod(mod: Mod, container_dir: str | None = None, *, write: bool = False,
-              keep_backup: bool = True, state: dict | None = None) -> dict:
+              keep_backup: bool = True, state: dict | None = None,
+              romfs_dir: str | None = None) -> dict:
     """Aplica `mod`. Sin `write` no toca disco (dry-run). Devuelve el informe.
 
     La guarda de ruta solo se aplica cuando se va a escribir: un dry-run puede
     leer el dump original (jamás lo abre en escritura). `state` es el estado de
     runtime que consultan los tokens declarados con `source = "save"`; no se
-    lee ni se escribe ningún fichero de save.
+    lee ni se escribe ningún fichero de save. `romfs_dir` es el romfs del que se
+    leen los `.fdata` que toca `edit_image` (por defecto el del contenedor);
+    los `.fdata` nuevos se escriben dentro de `container.dir`.
     """
     container = paths.resolve_container(container_dir)
+    romfs_dir = romfs_dir or container.dir
     protegido = paths.is_protected(container.dir)
     if write:
         try:
@@ -861,6 +974,11 @@ def apply_mod(mod: Mod, container_dir: str | None = None, *, write: bool = False
         return result
     effective = when_mod.effective(mod, veredicto)
     result["when"] = veredicto.as_dict()
+    if getattr(effective, "grid_maps", []):
+        result["notes"].append(
+            "edit_map de save: %d bloque(s) con Target STGDATnn no se aplican al "
+            "contenedor; se ejecutan sobre una copia del save con "
+            "`pkp save edit-map`" % len(effective.grid_maps))
     for check in veredicto.checks:
         result["notes"].append(
             "when: %s -> %s = %s (esperado %s): %s"
@@ -870,7 +988,7 @@ def apply_mod(mod: Mod, container_dir: str | None = None, *, write: bool = False
     for where in veredicto.skipped:
         result["notes"].append("when: %s NO aplica (condicion falsa)" % where)
 
-    rep = validate(effective, container, view=view)
+    rep = validate(effective, container, view=view, romfs_dir=romfs_dir)
     if not rep.ok:
         result["issues"] = [i.as_dict() for i in rep.issues]
         result["notes"].append("mod rechazado: %d error(es)" % len(rep.errors))
@@ -885,7 +1003,7 @@ def apply_mod(mod: Mod, container_dir: str | None = None, *, write: bool = False
         result["notes"].append("ningun parche activo tras evaluar when: no se escribe nada")
         return result
 
-    plan = make_plan(effective, container, view=view)
+    plan = make_plan(effective, container, view=view, romfs_dir=romfs_dir)
     if getattr(effective, "text_ops", []) and not plan.updated:
         result["ok"] = True
         result["notes"].append(
@@ -894,6 +1012,8 @@ def apply_mod(mod: Mod, container_dir: str | None = None, *, write: bool = False
         return result
     check = verify_plan(plan, view)
     result["tables"] = [check["tables"][t] for t in sorted(check["tables"])]
+    if "fdata" in check:
+        result["fdata"] = check["fdata"]
     if not check["ok"]:
         result["issues"] = [{"severity": "error", "code": "mod.verify",
                              "message": m, "where": ""} for m in check["errors"]]
@@ -907,10 +1027,28 @@ def apply_mod(mod: Mod, container_dir: str | None = None, *, write: bool = False
 
     # --- escritura: temporal, relectura, y solo entonces sustitucion ---------
     tmp_dir = os.path.join(container.dir, TMP_TAG + "-%d" % os.getpid())
+    tmp_fdata = os.path.join(container.dir, TMP_TAG + "-fdata-%d" % os.getpid())
     os.makedirs(tmp_dir, exist_ok=True)
     tmp_idx = os.path.join(tmp_dir, paths.IDX_NAME)
     tmp_bin = os.path.join(tmp_dir, paths.BIN_NAME)
     try:
+        # Los `.fdata` tocados se reempaquetan primero en temporal: si una
+        # ranura no cabe no se sustituye nada, ni contenedor ni `.fdata`.
+        if plan.fdata_changes:
+            os.makedirs(tmp_fdata, exist_ok=True)
+            for i, ch in enumerate(plan.fdata_changes):
+                origen = area_edit.ruta_fdata(romfs_dir, ch.rel)
+                try:
+                    fdata.inject(origen, os.path.join(tmp_fdata, "%d.fdata" % i),
+                                 ch.entry.name_hash, ch.new_payload, route="slot")
+                except (fdata.FdataError, OSError) as exc:
+                    result["issues"] = [{
+                        "severity": "error", "code": "mod.fdata",
+                        "message": "no se puede escribir %s 0x%08x: %s"
+                                   % (ch.rel, ch.entry.name_hash, exc),
+                        "where": ch.patch.where()}]
+                    result["notes"].append("no se sustituye el destino")
+                    return result
         write_container(container.idx, container.bin, tmp_idx, tmp_bin,
                         replace=plan.updated)
         problems = verify(tmp_idx, tmp_bin, verbose=False)
@@ -953,10 +1091,28 @@ def apply_mod(mod: Mod, container_dir: str | None = None, *, write: bool = False
             backup = make_backup(container, mod)
             result["backup"] = backup
             result["undo"] = undo_commands(backup, container)
+        for ch in plan.fdata_changes:
+            origen = area_edit.ruta_fdata(romfs_dir, ch.rel)
+            destino = area_edit.ruta_fdata(container.dir, ch.rel)
+            if os.path.abspath(origen) != os.path.abspath(destino):
+                result["undo"].append("cp %s %s" % (origen, destino))
+            else:
+                result["notes"].append(
+                    "%s se sustituye en sitio: para deshacer, copia ese .fdata del "
+                    "dump original" % ch.rel)
         os.replace(tmp_bin, container.bin)
         os.replace(tmp_idx, container.idx)
+        escrito = []
+        for i, ch in enumerate(plan.fdata_changes):
+            destino = area_edit.ruta_fdata(container.dir, ch.rel)
+            os.makedirs(os.path.dirname(destino), exist_ok=True)
+            os.replace(os.path.join(tmp_fdata, "%d.fdata" % i), destino)
+            escrito.append(ch.rel)
+        if escrito:
+            result["fdata_written"] = escrito
     finally:
         shutil.rmtree(tmp_dir, ignore_errors=True)
+        shutil.rmtree(tmp_fdata, ignore_errors=True)
 
     result["written"] = True
     result["md5_after"] = paths.container_md5(container)

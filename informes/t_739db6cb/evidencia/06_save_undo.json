@@ -1,0 +1,11 @@
+{
+  "backup": "C:\\Users\\eduar\\AppData\\Local\\hermes\\kanban\\boards\\pokopia-tools\\workspaces\\t_739db6cb\\backups\\20261220-162810-STGDAT02.BIN",
+  "target": "C:\\Users\\eduar\\AppData\\Local\\hermes\\kanban\\boards\\pokopia-tools\\workspaces\\t_739db6cb\\copia-undo\\G00\\STGDAT02.BIN",
+  "md5_backup": "6397983107e5b4379576197924f6cd48",
+  "md5_target_now": "86e007e30028e13d5c012d7180fd203c",
+  "md5_expected_after_write": "86e007e30028e13d5c012d7180fd203c",
+  "safe_to_undo": true,
+  "dry_run": false,
+  "restored": true,
+  "md5_target_after_undo": "6397983107e5b4379576197924f6cd48"
+}

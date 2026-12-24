@@ -1,0 +1,19 @@
+{
+  "md5": "90d86e8bfbeb4f0c8cc5d7069772cc1f",
+  "version": "0x02000258",
+  "game": "3.0.0",
+  "occupied": 112,
+  "slot": 13,
+  "id": 2035,
+  "count": 52,
+  "variant": 0,
+  "esperado_id": 2035,
+  "esperado_count": 52,
+  "ok": true,
+  "text_ids": {
+    "tabla_items": 1097,
+    "tabla_nombres": 4919,
+    "2035": 979,
+    "2036": 606
+  }
+}

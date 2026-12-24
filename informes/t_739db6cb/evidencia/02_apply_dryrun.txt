@@ -1,0 +1,7 @@
+mod: editmap-rejilla-3-0-0@0.1.0
+contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs   [dry-run]
+md5 antes : BIN 13b92e73cb22de116762d9a838a7e4a3  IDX 4b20a3165d10e7eb672d527754a5e328
+  contenedor de solo lectura (dump): ensayo, no se escribe nunca aqui
+  edit_map de save: 1 bloque(s) con Target STGDATnn no se aplican al contenedor; se ejecutan sobre una copia del save con `pkp save edit-map`
+  ningun parche activo tras evaluar when: no se escribe nada
+resultado: OK

@@ -1,0 +1,11 @@
+# pkp save read --save <copia> --all  (hueco 102 tras escribir id 1 cant 1)
+save      : C:\Users\eduar\AppData\Local\hermes\kanban\boards\pokopia-mods\workspaces\t_88bf3403\save-id1\G00\CMNDAT.BIN
+pagina    : G00   juego 3.0.0   version 0x02000258
+fichero   : 80896 B   md5 a6d1b9d1e359cdf918681c67ebbbbc18   declarado 80856 B
+cuerpo    : 4700837 B crudos
+regiones  : inventory@0x479AA2 x130(5B,measured)
+inventario: 113 / 130 huecos   109 ids distintos
+  hueco   0  id    63  cant   9
+108:  hueco 101  id   161  cant   3
+109:  hueco 102  id     1  cant   1
+110:  hueco 103  id     0  cant   0

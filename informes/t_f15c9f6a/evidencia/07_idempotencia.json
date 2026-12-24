@@ -1,0 +1,35 @@
+{
+  "page": "G00",
+  "target": "C:\\Users\\eduar\\AppData\\Local\\hermes\\kanban\\boards\\pokopia-tools\\workspaces\\t_f15c9f6a\\save-copia\\G00\\CMNDAT.BIN",
+  "dry_run": true,
+  "wrote": false,
+  "backup": null,
+  "manifest": null,
+  "md5_before": "01c46c94e61e3810d9268f1d1102c195",
+  "md5_after": "01c46c94e61e3810d9268f1d1102c195",
+  "payload_diff": 0,
+  "payload_offsets": [],
+  "file_diff": 0,
+  "roundtrip_ok": true,
+  "unchanged": true,
+  "stream_identical": true,
+  "undo": [],
+  "notes": [
+    "sin cambios en el payload: el fichero no se toca y el md5 sigue siendo el mismo",
+    "flujo del juego reproducible con zlib nivel 1 memLevel 8: si"
+  ],
+  "mod": "migrate-ids-3-0-0@0.1.0",
+  "types": [
+    "Items"
+  ],
+  "rules": [
+    {
+      "type": "Items",
+      "old": 2035,
+      "new": 2036,
+      "where": "migrate_ids[0].pairs[0]"
+    }
+  ],
+  "changes": [],
+  "changed_slots": 0
+}

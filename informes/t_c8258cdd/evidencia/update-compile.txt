@@ -1,0 +1,8 @@
+mod: demo-update-zona@0.1.0
+origen: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs (solo lectura)
+ediciones: 9  tablas: #1097, #4919
+game: 3.0.0
+   281570304 B  sha256 3b06ca5a36f7…  ruta LD_C0_R.BIN
+      412704 B  sha256 09f59375f284…  ruta LI_C0_R.IDX
+paquete: C:\Proyectos\dev\contentreform-kit\build\t_c8258cdd\demo-update-zona-0.1.0.pkmod
+sha256 : 5d4034c85f0a27b884ec80f263efafbb07f4faf5da98ab33ddfa52b0519f67fe

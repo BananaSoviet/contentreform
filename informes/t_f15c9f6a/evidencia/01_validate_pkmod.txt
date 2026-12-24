@@ -1,0 +1,4 @@
+mod: migrate-ids-3-0-0@0.1.0  (0 ediciones de bytes, 0 de texto, 0 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+resultado: OK (0 errores, 0 avisos)
+rc=0

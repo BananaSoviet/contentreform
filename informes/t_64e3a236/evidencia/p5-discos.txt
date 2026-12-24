@@ -1,0 +1,621 @@
+srst 0x0b5db05b.file: 83 pistas
+srst 0x20672b3b.file: 3 pistas
+srst 0x25768c1b.file: 220 pistas
+srst 0x272c6efb.file: 145 pistas
+srst 0x9d464c3c.file: 16 pistas
+srst 0xf71746ba.file: 22 pistas
+discos: 58 por grupo +42: {1: 43, 10: 10, 11: 5}
+
+=== GRUPO 10: 10 discos ===
+fila 2279 ni 2969 ord 55 +45=3 +46= 8 +47=0 +38=14086 +26= 14912  ES='♪El mar♪' EN='♪ The Sea'
+    #537 r55 trip=(481, 482, 483, 383, 384, 385, 579, 580, 581) cola=(514, 2, 0)
+    #23 r383  cue 0xA579692A(2776197418) dur  31 loop 7 flags 0x0A00 srst=0x9d464c3c.file#1
+    #23 r384  cue 0x2BFF23C9(738141129) dur  37 loop 8 flags 0x0A00 srst=0x9d464c3c.file#2
+    #23 r385  cue 0xB284DE68(2995052136) dur  60 loop 8 flags 0x0A00 srst=0x9d464c3c.file#3
+    #23 r481  cue 0x070678CA(117864650) dur  31 loop 7 flags 0x0B00 srst=0x25768c1b.file#92
+    #23 r482  cue 0x8D8C3369(2374775657) dur  37 loop 8 flags 0x0B00 srst=0x25768c1b.file#93
+    #23 r483  cue 0x1411EE08(336719368) dur  60 loop 8 flags 0x0B00 srst=0x25768c1b.file#94
+    #23 r579  cue 0x60E1E30B(1625416459) dur  31 loop 7 flags 0x0B00 srst=0x25768c1b.file#198
+    #23 r580  cue 0xE7679DAA(3882327466) dur  37 loop 8 flags 0x0B00 srst=0x25768c1b.file#199
+    #23 r581  cue 0x6DED5849(1844271177) dur  60 loop 8 flags 0x0B00 srst=0x25768c1b.file#200
+    #69 celdas: [(259, '0x0500', 1, 65535, 65535, 10, 0), (269, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(2513, 2, 10000, 0), (4004, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 100. Con un reproductor, podrás<br>escuchar un tema muy relajante.'
+fila 2280 ni 2970 ord 56 +45=3 +46= 8 +47=0 +38=14342 +26= 14913  ES='♪Ciudad Malva♪' EN='♪ Violet City'
+    #537 r56 trip=(484, 485, 0, 386, 387, 0, 582, 583, 0) cola=(514, 0, 0)
+    #23 r386  cue 0x7323CAEB(1931725547) dur  44 loop 11 flags 0x0A00 srst=0x9d464c3c.file#4
+    #23 r387  cue 0xF9A9858A(4188636554) dur  64 loop 2 flags 0x0A00 srst=0x9d464c3c.file#5
+    #23 r484  cue 0xD4B0DA8B(3568360075) dur  44 loop 11 flags 0x0B00 srst=0x25768c1b.file#95
+    #23 r485  cue 0x5B36952A(1530303786) dur  64 loop 2 flags 0x0B00 srst=0x25768c1b.file#96
+    #23 r582  cue 0x2E8C44CC(780944588) dur  44 loop 11 flags 0x0B00 srst=0x25768c1b.file#201
+    #23 r583  cue 0xB511FF6B(3037855595) dur  64 loop 2 flags 0x0B00 srst=0x25768c1b.file#202
+    #69 celdas: [(260, '0x0500', 1, 65535, 65535, 10, 0), (270, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4005, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 101. Con un reproductor, podrás<br>escuchar el tema de una ciudad clásica.'
+fila 2281 ni 2971 ord 57 +45=3 +46= 8 +47=0 +38=14598 +26= 14914  ES='♪Buceo♪' EN='♪ Dive'
+    #537 r57 trip=(486, 487, 0, 388, 389, 0, 584, 585, 0) cola=(257, 0, 0)
+    #23 r388  cue 0x40CE2CAC(1087253676) dur  89 loop 27 flags 0x0A00 srst=0x9d464c3c.file#6
+    #23 r389  cue 0xC753E74B(3344164683) dur  93 loop 24 flags 0x0A00 srst=0x9d464c3c.file#7
+    #23 r486  cue 0xA25B3C4C(2723888204) dur  89 loop 27 flags 0x0B00 srst=0x25768c1b.file#97
+    #23 r487  cue 0x28E0F6EB(685831915) dur  93 loop 24 flags 0x0B00 srst=0x25768c1b.file#98
+    #23 r584  cue 0xFC36A68D(4231440013) dur  89 loop 27 flags 0x0B00 srst=0x25768c1b.file#203
+    #23 r585  cue 0x82BC612C(2193383724) dur  93 loop 24 flags 0x0B00 srst=0x25768c1b.file#204
+    #69 celdas: [(261, '0x0500', 1, 65535, 65535, 10, 0), (271, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4006, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 102. Con un reproductor, podrás<br>escuchar un tema la mar de misterioso.'
+fila 2282 ni 2972 ord 58 +45=3 +46= 8 +47=0 +38=14854 +26= 14915  ES='♪Ciudad Canal - Noche♪' EN='♪ Canalave City (Night)'
+    #537 r58 trip=(488, 489, 0, 390, 391, 0, 586, 587, 0) cola=(257, 0, 0)
+    #23 r390  cue 0x0E788E6D(242781805) dur  82 loop 2 flags 0x0A00 srst=0x9d464c3c.file#8
+    #23 r391  cue 0x94FE490C(2499692812) dur  87 loop 7 flags 0x0A00 srst=0x9d464c3c.file#9
+    #23 r488  cue 0x70059E0D(1879416333) dur  82 loop 2 flags 0x0B00 srst=0x25768c1b.file#99
+    #23 r489  cue 0xF68B58AC(4136327340) dur  87 loop 7 flags 0x0B00 srst=0x25768c1b.file#100
+    #23 r586  cue 0xC9E1084E(3386968142) dur  82 loop 2 flags 0x0B00 srst=0x25768c1b.file#205
+    #23 r587  cue 0x5066C2ED(1348911853) dur  87 loop 7 flags 0x0B00 srst=0x25768c1b.file#206
+    #69 celdas: [(262, '0x0500', 1, 65535, 65535, 10, 0), (272, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4007, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 103. Con un reproductor, podrás<br>escuchar un tema de lo más melancólico.'
+fila 2283 ni 2973 ord 59 +45=3 +46= 8 +47=0 +38=15110 +26= 14916  ES='♪Pueblo Arenisca - Verano♪' EN='♪ Undella Town (Summer)'
+    #537 r59 trip=(490, 0, 0, 392, 0, 0, 588, 0, 0) cola=(3, 0, 0)
+    #23 r392  cue 0xDC22F02E(3693277230) dur  42 loop 1 flags 0x0A00 srst=0x9d464c3c.file#10
+    #23 r490  cue 0x3DAFFFCE(1034944462) dur  42 loop 1 flags 0x0B00 srst=0x25768c1b.file#101
+    #23 r588  cue 0x978B6A0F(2542496271) dur  42 loop 1 flags 0x0B00 srst=0x25768c1b.file#207
+    #69 celdas: [(263, '0x0500', 1, 65535, 65535, 10, 0), (273, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4008, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 104. Con un reproductor, podrás<br>escuchar un tema que recuerda al vaivén de las olas.'
+fila 2284 ni 2974 ord 60 +45=3 +46= 8 +47=0 +38=15366 +26= 14917  ES='♪Ciudad Luminalia♪' EN='♪ Lumiose City'
+    #537 r60 trip=(491, 0, 0, 393, 0, 0, 589, 0, 0) cola=(3, 0, 0)
+    #23 r393  cue 0xA9CD51EF(2848805359) dur  51 loop 2 flags 0x0A00 srst=0x9d464c3c.file#11
+    #23 r491  cue 0x0B5A618F(190472591) dur  51 loop 2 flags 0x0B00 srst=0x25768c1b.file#102
+    #23 r589  cue 0x6535CBD0(1698024400) dur  51 loop 2 flags 0x0B00 srst=0x25768c1b.file#208
+    #69 celdas: [(264, '0x0500', 1, 65535, 65535, 10, 0), (274, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4009, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 105. Con un reproductor, podrás<br>escuchar un tema frenético.'
+fila 2285 ni 2975 ord 61 +45=3 +46= 8 +47=0 +38=15622 +26= 14918  ES='♪Pueblo Po♪' EN='♪ Po Town'
+    #537 r61 trip=(492, 0, 0, 394, 0, 0, 590, 0, 0) cola=(1, 0, 0)
+    #23 r394  cue 0x3361C445(862045253) dur  84 loop 13 flags 0x0A00 srst=0x9d464c3c.file#12
+    #23 r492  cue 0x94EED3E5(2498679781) dur  84 loop 13 flags 0x0B00 srst=0x25768c1b.file#103
+    #23 r590  cue 0xEECA3E26(4006231590) dur  84 loop 13 flags 0x0B00 srst=0x25768c1b.file#209
+    #69 celdas: [(265, '0x0500', 1, 65535, 65535, 10, 0), (275, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4010, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 106. Con un reproductor, podrás<br>escuchar un tema bastante lúgubre.'
+fila 2286 ni 2976 ord 62 +45=3 +46= 8 +47=0 +38=15878 +26= 14919  ES='♪Pueblo Ladera♪' EN='♪ Stow-on-Side'
+    #537 r62 trip=(493, 0, 0, 395, 0, 0, 591, 0, 0) cola=(1, 0, 0)
+    #23 r395  cue 0x010C2606(17573382) dur  84 loop 14 flags 0x0A00 srst=0x9d464c3c.file#13
+    #23 r493  cue 0x629935A6(1654207910) dur  84 loop 14 flags 0x0B00 srst=0x25768c1b.file#104
+    #23 r591  cue 0xBC749FE7(3161759719) dur  84 loop 14 flags 0x0B00 srst=0x25768c1b.file#210
+    #69 celdas: [(266, '0x0500', 1, 65535, 65535, 10, 0), (276, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4011, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 107. Con un reproductor, podrás<br>escuchar un tema con aire arcaico.'
+fila 2287 ni 2977 ord 63 +45=3 +46= 8 +47=0 +38=16134 +26= 14920  ES='♪Ciudad Cántara♪' EN='♪ Cascarrafa'
+    #537 r63 trip=(494, 0, 0, 396, 0, 0, 592, 0, 0) cola=(2, 0, 0)
+    #23 r396  cue 0xCEB687C7(3468068807) dur  95 loop 17 flags 0x0A00 srst=0x9d464c3c.file#14
+    #23 r494  cue 0x30439767(809736039) dur  95 loop 17 flags 0x0B00 srst=0x25768c1b.file#105
+    #23 r592  cue 0x8A1F01A8(2317287848) dur  95 loop 17 flags 0x0B00 srst=0x25768c1b.file#211
+    #69 celdas: [(267, '0x0500', 1, 65535, 65535, 10, 0), (277, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4012, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 108. Con un reproductor, podrás<br>escuchar el tema de una ciudad bulliciosa.'
+fila 2288 ni 2978 ord 64 +45=3 +46= 8 +47=0 +38=16390 +26= 14986  ES='♪Hotel Z♪' EN='♪ Hotel Z'
+    #537 r64 trip=(495, 0, 0, 397, 0, 0, 593, 0, 0) cola=(1, 0, 0)
+    #23 r397  cue 0x9C60E988(2623596936) dur  83 loop 2 flags 0x0A00 srst=0x9d464c3c.file#15
+    #23 r495  cue 0xFDEDF928(4260231464) dur  83 loop 2 flags 0x0B00 srst=0x25768c1b.file#106
+    #23 r593  cue 0x57C96369(1472815977) dur  83 loop 2 flags 0x0B00 srst=0x25768c1b.file#212
+    #69 celdas: [(268, '0x0500', 1, 65535, 65535, 10, 0), (278, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4013, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 109. Con un reproductor, podrás<br>escuchar un tema de lo más relajado.'
+
+=== GRUPO 11: 5 discos ===
+fila 2595 ni 2610 ord 70 +45=4 +46= 8 +47=0 +38=17926 +26= 14914  ES='♪Ciudad Portual♪' EN='♪ Slateport City'
+    #537 r70 trip=(603, 604, 0, 595, 596, 0, 611, 612, 0) cola=(514, 0, 0)
+    #23 r595  cue 0x71BCF0A8(1908207784) dur  83 loop 2 flags 0x0B00 srst=0x25768c1b.file#1
+    #23 r596  cue 0xF842AB47(4165118791) dur  85 loop 3 flags 0x0B00 srst=0x25768c1b.file#2
+    #23 r603  cue 0xCB985AE9(3415759593) dur  83 loop 2 flags 0x0B00 srst=0x25768c1b.file#107
+    #23 r604  cue 0x521E1588(1377703304) dur  85 loop 3 flags 0x0B00 srst=0x25768c1b.file#108
+    #23 r611  cue 0x2573C52A(628344106) dur  83 loop 2 flags 0x0B00 srst=0x25768c1b.file#213
+    #23 r612  cue 0xABF97FC9(2885255113) dur  85 loop 3 flags 0x0B00 srst=0x25768c1b.file#214
+    #69 celdas: [(280, '0x0009', 1, 65535, 65535, 10, 0), (285, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4014, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 110. Con un reproductor, podrás<br>escuchar el tema de una ciudad de lo más animada.'
+fila 2596 ni 2611 ord 71 +45=4 +46= 8 +47=0 +38=18182 +26= 14915  ES='♪Ciudad Corazón - Día♪' EN='♪ Hearthome City (Day)'
+    #537 r71 trip=(605, 606, 0, 597, 598, 0, 613, 614, 0) cola=(771, 0, 0)
+    #23 r597  cue 0x3F675269(1063735913) dur  29 loop 1 flags 0x0B00 srst=0x25768c1b.file#3
+    #23 r598  cue 0xC5ED0D08(3320646920) dur  30 loop 2 flags 0x0B00 srst=0x25768c1b.file#4
+    #23 r605  cue 0x9942BCAA(2571287722) dur  29 loop 1 flags 0x0B00 srst=0x25768c1b.file#109
+    #23 r606  cue 0x1FC87749(533231433) dur  30 loop 2 flags 0x0B00 srst=0x25768c1b.file#110
+    #23 r613  cue 0xF31E26EB(4078839531) dur  29 loop 1 flags 0x0B00 srst=0x25768c1b.file#215
+    #23 r614  cue 0x79A3E18A(2040783242) dur  30 loop 2 flags 0x0B00 srst=0x25768c1b.file#216
+    #69 celdas: [(281, '0x0009', 1, 65535, 65535, 10, 0), (286, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4015, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 111. Con un reproductor, podrás<br>escuchar un tema que te hará bailar de la emoción.'
+fila 2597 ni 2612 ord 72 +45=4 +46= 8 +47=0 +38=18438 +26= 14915  ES='♪Auditorio♪' EN='♪ Contest Hall'
+    #537 r72 trip=(607, 608, 0, 599, 600, 0, 615, 616, 0) cola=(771, 0, 0)
+    #23 r599  cue 0x0D11B42A(219264042) dur  62 loop 7 flags 0x0B00 srst=0x25768c1b.file#5
+    #23 r600  cue 0x93976EC9(2476175049) dur  61 loop 7 flags 0x0B00 srst=0x25768c1b.file#6
+    #23 r607  cue 0x66ED1E6B(1726815851) dur  62 loop 7 flags 0x0B00 srst=0x25768c1b.file#111
+    #23 r608  cue 0xED72D90A(3983726858) dur  61 loop 7 flags 0x0B00 srst=0x25768c1b.file#112
+    #23 r615  cue 0xC0C888AC(3234367660) dur  62 loop 7 flags 0x0B00 srst=0x25768c1b.file#217
+    #23 r616  cue 0x474E434B(1196311371) dur  61 loop 7 flags 0x0B00 srst=0x25768c1b.file#218
+    #69 celdas: [(282, '0x0009', 1, 65535, 65535, 10, 0), (287, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4016, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 112. Con un reproductor, podrás<br>escuchar un tema cargado de estilo.'
+fila 2598 ni 2613 ord 73 +45=4 +46= 8 +47=0 +38=18694 +26= 14916  ES='♪Rodaje en Pokéwood♪' EN='♪ Filming Underway at Pokéstar Studios!'
+    #537 r73 trip=(609, 0, 0, 601, 0, 0, 617, 0, 0) cola=(2, 0, 0)
+    #23 r601  cue 0xDABC15EB(3669759467) dur 107 loop 7 flags 0x0B00 srst=0x25768c1b.file#7
+    #23 r609  cue 0x3497802C(882343980) dur 107 loop 7 flags 0x0B00 srst=0x25768c1b.file#113
+    #23 r617  cue 0x8E72EA6D(2389895789) dur 107 loop 7 flags 0x0B00 srst=0x25768c1b.file#219
+    #69 celdas: [(283, '0x0009', 1, 65535, 65535, 10, 0), (288, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4017, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 113. Con un reproductor, podrás<br>escuchar un tema con un ritmo bastante pegadizo.'
+fila 2599 ni 2614 ord 74 +45=4 +46= 8 +47=0 +38=18950 +26= 14986  ES='♪Salón Camerino♪' EN='♪ Coiffure Clips'
+    #537 r74 trip=(610, 0, 0, 602, 0, 0, 618, 0, 0) cola=(1, 0, 0)
+    #23 r602  cue 0xA86677AC(2825287596) dur  35 loop 3 flags 0x0B00 srst=0x25768c1b.file#8
+    #23 r610  cue 0x0241E1ED(37872109) dur  35 loop 3 flags 0x0B00 srst=0x25768c1b.file#114
+    #23 r618  cue 0x5C1D4C2E(1545423918) dur  35 loop 3 flags 0x0B00 srst=0x25768c1b.file#220
+    #69 celdas: [(284, '0x0009', 1, 65535, 65535, 10, 0), (289, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(4018, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 114. Con un reproductor, podrás<br>escuchar un tema rebosante de glamur.'
+
+=== GRUPO 1: 43 discos ===
+fila 3751 ni 2850 ord  1 +45=1 +46= 8 +47=0 +38=  262 +26= 14912  ES='♪Pantalla del título♪' EN='♪ Title Screen'
+    #537 r1 trip=(398, 399, 400, 300, 301, 302, 496, 497, 498) cola=(514, 2, 0)
+    #23 r300  cue 0x18DE82CB(417235659) dur  60 loop 16 flags 0x0100 srst=0x0b5db05b.file#1
+    #23 r301  cue 0xFABC4C6A(4206644330) dur  52 loop 11 flags 0x0100 srst=0x0b5db05b.file#2
+    #23 r302  cue 0xDC9A1609(3701085705) dur  48 loop 5 flags 0x0100 srst=0x0b5db05b.file#3
+    #23 r398  cue 0x8BBFCB0B(2344602379) dur  60 loop 16 flags 0x0B00 srst=0x25768c1b.file#9
+    #23 r399  cue 0x124585AA(306546090) dur  52 loop 11 flags 0x0B00 srst=0x25768c1b.file#10
+    #23 r400  cue 0x98CB4049(2563457097) dur  48 loop 5 flags 0x0B00 srst=0x25768c1b.file#11
+    #23 r496  cue 0xE59B354C(3852154188) dur  60 loop 16 flags 0x0B00 srst=0x25768c1b.file#115
+    #23 r497  cue 0x6C20EFEB(1814097899) dur  52 loop 11 flags 0x0B00 srst=0x25768c1b.file#116
+    #23 r498  cue 0xF2A6AA8A(4071008906) dur  48 loop 5 flags 0x0B00 srst=0x25768c1b.file#117
+    #69 celdas: [(1, '0x0100', 1, 65535, 65535, 10, 0), (44, '0x0200', 1, 65535, 65535, 10, 0), (87, '0x0300', 1, 65535, 65535, 10, 0), (130, '0x0400', 1, 65535, 65535, 10, 0), (173, '0x0C00', 1, 65535, 65535, 10, 0), (216, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(2171, 2, 10000, 0), (5356, 2, 10000, 0)]  estatico=True
+    Detalle: 'CD de música n.º 1. Con un reproductor, podrás<br>escuchar un tema muy emocionante.'
+fila 3752 ni 2851 ord  2 +45=1 +46= 8 +47=0 +38=  518 +26= 14912  ES='♪Pueblo Paleta♪' EN='♪ Pallet Town Theme'
+    #537 r2 trip=(401, 402, 403, 303, 304, 305, 499, 500, 501) cola=(514, 2, 0)
+    #23 r303  cue 0xADC3358C(2915251596) dur  32 loop 0 flags 0x0100 srst=0x0b5db05b.file#4
+    #23 r304  cue 0x8FA0FF2B(2409692971) dur  43 loop 0 flags 0x0100 srst=0x0b5db05b.file#5
+    #23 r305  cue 0x717EC8CA(1904134346) dur  40 loop 1 flags 0x0100 srst=0x0b5db05b.file#6
+    #23 r401  cue 0x596A2CCC(1500130508) dur  32 loop 0 flags 0x0B00 srst=0x25768c1b.file#12
+    #23 r402  cue 0xDFEFE76B(3757041515) dur  43 loop 0 flags 0x0B00 srst=0x25768c1b.file#13
+    #23 r403  cue 0x6675A20A(1718985226) dur  40 loop 1 flags 0x0B00 srst=0x25768c1b.file#14
+    #23 r499  cue 0xB345970D(3007682317) dur  32 loop 0 flags 0x0B00 srst=0x25768c1b.file#118
+    #23 r500  cue 0x39CB51AC(969626028) dur  43 loop 0 flags 0x0B00 srst=0x25768c1b.file#119
+    #23 r501  cue 0xC0510C4B(3226537035) dur  40 loop 1 flags 0x0B00 srst=0x25768c1b.file#120
+    #69 celdas: [(2, '0x0100', 1, 65535, 65535, 10, 0), (45, '0x0200', 1, 65535, 65535, 10, 0), (88, '0x0300', 1, 65535, 65535, 10, 0), (131, '0x0400', 1, 65535, 65535, 10, 0), (174, '0x0C00', 1, 65535, 65535, 10, 0), (217, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5357, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 2. Con un reproductor, podrás<br>escuchar el tema de un pueblo tranquilo.'
+fila 3753 ni 2852 ord  3 +45=1 +46= 8 +47=0 +38=  774 +26= 14912  ES='♪Laboratorio del Profesor Oak♪' EN='♪ Professor Oak’s Laboratory'
+    #537 r3 trip=(404, 405, 406, 306, 307, 308, 502, 503, 504) cola=(514, 2, 0)
+    #23 r306  cue 0x42A7E84D(1118300237) dur  30 loop 1 flags 0x0100 srst=0x0b5db05b.file#7
+    #23 r307  cue 0x2485B1EC(612741612) dur  33 loop 1 flags 0x0100 srst=0x0b5db05b.file#8
+    #23 r308  cue 0x06637B8B(107182987) dur  31 loop 1 flags 0x0100 srst=0x0b5db05b.file#9
+    #23 r404  cue 0x27148E8D(655658637) dur  30 loop 1 flags 0x0B00 srst=0x25768c1b.file#15
+    #23 r405  cue 0xAD9A492C(2912569644) dur  33 loop 1 flags 0x0B00 srst=0x25768c1b.file#16
+    #23 r406  cue 0x342003CB(874513355) dur  31 loop 1 flags 0x0B00 srst=0x25768c1b.file#17
+    #23 r502  cue 0x80EFF8CE(2163210446) dur  30 loop 1 flags 0x0B00 srst=0x25768c1b.file#121
+    #23 r503  cue 0x0775B36D(125154157) dur  33 loop 1 flags 0x0B00 srst=0x25768c1b.file#122
+    #23 r504  cue 0x8DFB6E0C(2382065164) dur  31 loop 1 flags 0x0B00 srst=0x25768c1b.file#123
+    #69 celdas: [(3, '0x0100', 1, 65535, 65535, 10, 0), (46, '0x0200', 1, 65535, 65535, 10, 0), (89, '0x0300', 1, 65535, 65535, 10, 0), (132, '0x0400', 1, 65535, 65535, 10, 0), (175, '0x0C00', 1, 65535, 65535, 10, 0), (218, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5361, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 3. Con un reproductor, podrás<br>escuchar un tema muy académico.'
+fila 3754 ni 2853 ord  4 +45=1 +46= 8 +47=0 +38= 1030 +26= 14912  ES='♪Ruta hacia Ciudad Verde♪' EN='♪ Road to Viridian City'
+    #537 r4 trip=(407, 408, 409, 309, 310, 311, 505, 506, 507) cola=(514, 2, 0)
+    #23 r309  cue 0xD78C9B0E(3616316174) dur  23 loop 0 flags 0x0100 srst=0x0b5db05b.file#10
+    #23 r310  cue 0xB96A64AD(3110757549) dur  25 loop 0 flags 0x0100 srst=0x0b5db05b.file#11
+    #23 r311  cue 0x9B482E4C(2605198924) dur  46 loop 23 flags 0x0100 srst=0x0b5db05b.file#12
+    #23 r407  cue 0xF4BEF04E(4106154062) dur  23 loop 0 flags 0x0B00 srst=0x25768c1b.file#18
+    #23 r408  cue 0x7B44AAED(2068097773) dur  25 loop 0 flags 0x0B00 srst=0x25768c1b.file#19
+    #23 r409  cue 0x01CA658C(30041484) dur  46 loop 23 flags 0x0B00 srst=0x25768c1b.file#20
+    #23 r505  cue 0x4E9A5A8F(1318738575) dur  23 loop 0 flags 0x0B00 srst=0x25768c1b.file#124
+    #23 r506  cue 0xD520152E(3575649582) dur  25 loop 0 flags 0x0B00 srst=0x25768c1b.file#125
+    #23 r507  cue 0x5BA5CFCD(1537593293) dur  46 loop 23 flags 0x0B00 srst=0x25768c1b.file#126
+    #69 celdas: [(4, '0x0100', 1, 65535, 65535, 10, 0), (47, '0x0200', 1, 65535, 65535, 10, 0), (90, '0x0300', 1, 65535, 65535, 10, 0), (133, '0x0400', 1, 65535, 65535, 10, 0), (176, '0x0C00', 1, 65535, 65535, 10, 0), (219, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5360, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 4. Con un reproductor, podrás<br>escuchar un tema muy alegre.'
+fila 3755 ni 2854 ord  5 +45=1 +46= 8 +47=0 +38= 1286 +26= 14912  ES='♪Ciudad Plateada♪' EN='♪ Pewter City Theme'
+    #537 r5 trip=(410, 411, 412, 312, 313, 314, 508, 509, 510) cola=(514, 2, 0)
+    #23 r312  cue 0x6C714DCF(1819364815) dur  58 loop 1 flags 0x0100 srst=0x0b5db05b.file#13
+    #23 r313  cue 0x4E4F176E(1313806190) dur  62 loop 1 flags 0x0100 srst=0x0b5db05b.file#14
+    #23 r314  cue 0x302CE10D(808247565) dur  60 loop 1 flags 0x0100 srst=0x0b5db05b.file#15
+    #23 r410  cue 0xC269520F(3261682191) dur  58 loop 1 flags 0x0B00 srst=0x25768c1b.file#21
+    #23 r411  cue 0x48EF0CAE(1223625902) dur  62 loop 1 flags 0x0B00 srst=0x25768c1b.file#22
+    #23 r412  cue 0xCF74C74D(3480536909) dur  60 loop 1 flags 0x0B00 srst=0x25768c1b.file#23
+    #23 r508  cue 0x1C44BC50(474266704) dur  58 loop 1 flags 0x0B00 srst=0x25768c1b.file#127
+    #23 r509  cue 0xA2CA76EF(2731177711) dur  62 loop 1 flags 0x0B00 srst=0x25768c1b.file#128
+    #23 r510  cue 0x2950318E(693121422) dur  60 loop 1 flags 0x0B00 srst=0x25768c1b.file#129
+    #69 celdas: [(5, '0x0100', 1, 65535, 65535, 10, 0), (48, '0x0200', 1, 65535, 65535, 10, 0), (91, '0x0300', 1, 65535, 65535, 10, 0), (134, '0x0400', 1, 65535, 65535, 10, 0), (177, '0x0C00', 1, 65535, 65535, 10, 0), (220, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(2375, 2, 10000, 0), (5366, 2, 10000, 0)]  estatico=True
+    Detalle: 'CD de música n.º 5. Con un reproductor, podrás<br>escuchar el tema de una ciudad con mucha vida.'
+fila 3756 ni 2855 ord  6 +45=1 +46= 8 +47=0 +38= 1542 +26= 14912  ES='♪Centro Pokémon♪' EN='♪ Pokémon Center'
+    #537 r6 trip=(413, 0, 0, 315, 0, 0, 511, 0, 0) cola=(2, 0, 0)
+    #23 r315  cue 0x01560090(22413456) dur  29 loop 0 flags 0x0100 srst=0x0b5db05b.file#16
+    #23 r413  cue 0x9013B3D0(2417210320) dur  29 loop 0 flags 0x0B00 srst=0x25768c1b.file#24
+    #23 r511  cue 0xE9EF1E11(3924762129) dur  29 loop 0 flags 0x0B00 srst=0x25768c1b.file#130
+    #69 celdas: [(6, '0x0100', 1, 65535, 65535, 10, 0), (49, '0x0200', 1, 65535, 65535, 10, 0), (92, '0x0300', 1, 65535, 65535, 10, 0), (135, '0x0400', 1, 65535, 65535, 10, 0), (178, '0x0C00', 1, 65535, 65535, 10, 0), (221, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(2172, 2, 10000, 0), (5364, 2, 10000, 0)]  estatico=True
+    Detalle: 'CD de música n.º 6. Con un reproductor, podrás<br>escuchar un tema que cura el alma.'
+fila 3757 ni 2856 ord  7 +45=1 +46= 8 +47=0 +38= 1798 +26= 14912  ES='♪Cuevas del Monte Moon♪' EN='♪ Caves of Mt. Moon'
+    #537 r7 trip=(414, 415, 416, 316, 317, 318, 512, 513, 514) cola=(257, 1, 0)
+    #23 r316  cue 0x963AB351(2520429393) dur  84 loop 1 flags 0x0100 srst=0x0b5db05b.file#17
+    #23 r317  cue 0x78187CF0(2014870768) dur  93 loop 1 flags 0x0100 srst=0x0b5db05b.file#18
+    #23 r318  cue 0x59F6468F(1509312143) dur  85 loop 1 flags 0x0100 srst=0x0b5db05b.file#19
+    #23 r414  cue 0x5DBE1591(1572738449) dur  84 loop 1 flags 0x0B00 srst=0x25768c1b.file#25
+    #23 r415  cue 0xE443D030(3829649456) dur  93 loop 1 flags 0x0B00 srst=0x25768c1b.file#26
+    #23 r416  cue 0x6AC98ACF(1791593167) dur  85 loop 1 flags 0x0B00 srst=0x25768c1b.file#27
+    #23 r512  cue 0xB7997FD2(3080290258) dur  84 loop 1 flags 0x0B00 srst=0x25768c1b.file#131
+    #23 r513  cue 0x3E1F3A71(1042233969) dur  93 loop 1 flags 0x0B00 srst=0x25768c1b.file#132
+    #23 r514  cue 0xC4A4F510(3299144976) dur  85 loop 1 flags 0x0B00 srst=0x25768c1b.file#133
+    #69 celdas: [(7, '0x0100', 1, 65535, 65535, 10, 0), (50, '0x0200', 1, 65535, 65535, 10, 0), (93, '0x0300', 1, 65535, 65535, 10, 0), (136, '0x0400', 1, 65535, 65535, 10, 0), (179, '0x0C00', 1, 65535, 65535, 10, 0), (222, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(2376, 2, 10000, 0), (5362, 2, 10000, 0)]  estatico=True
+    Detalle: 'CD de música n.º 7. Con un reproductor, podrás<br>escuchar un tema de lo más misterioso.'
+fila 3758 ni 2857 ord  8 +45=1 +46= 8 +47=0 +38= 2054 +26= 14912  ES='♪Ruta hacia Ciudad Celeste♪' EN='♪ Road to Cerulean City'
+    #537 r8 trip=(417, 418, 419, 319, 320, 321, 515, 516, 517) cola=(514, 2, 0)
+    #23 r319  cue 0x2B1F6612(723478034) dur  27 loop 5 flags 0x0100 srst=0x0b5db05b.file#20
+    #23 r320  cue 0x0CFD2FB1(217919409) dur  36 loop 6 flags 0x0100 srst=0x0b5db05b.file#21
+    #23 r321  cue 0xEEDAF950(4007328080) dur  50 loop 6 flags 0x0100 srst=0x0b5db05b.file#22
+    #23 r417  cue 0x2B687752(728266578) dur  27 loop 5 flags 0x0B00 srst=0x25768c1b.file#28
+    #23 r418  cue 0xB1EE31F1(2985177585) dur  36 loop 6 flags 0x0B00 srst=0x25768c1b.file#29
+    #23 r419  cue 0x3873EC90(947121296) dur  50 loop 6 flags 0x0B00 srst=0x25768c1b.file#30
+    #23 r515  cue 0x8543E193(2235818387) dur  27 loop 5 flags 0x0B00 srst=0x25768c1b.file#134
+    #23 r516  cue 0x0BC99C32(197762098) dur  36 loop 6 flags 0x0B00 srst=0x25768c1b.file#135
+    #23 r517  cue 0x924F56D1(2454673105) dur  50 loop 6 flags 0x0B00 srst=0x25768c1b.file#136
+    #69 celdas: [(8, '0x0100', 1, 65535, 65535, 10, 0), (51, '0x0200', 1, 65535, 65535, 10, 0), (94, '0x0300', 1, 65535, 65535, 10, 0), (137, '0x0400', 1, 65535, 65535, 10, 0), (180, '0x0C00', 1, 65535, 65535, 10, 0), (223, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5363, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 8. Con un reproductor, podrás<br>escuchar un tema muy vivaz.'
+fila 3759 ni 2858 ord  9 +45=1 +46= 8 +47=0 +38= 2310 +26= 14912  ES='♪Ciudad Fucsia♪' EN='♪ Fuchsia City Theme'
+    #537 r9 trip=(420, 421, 422, 322, 323, 324, 518, 519, 520) cola=(514, 2, 0)
+    #23 r322  cue 0xC00418D3(3221493971) dur  32 loop 3 flags 0x0100 srst=0x0b5db05b.file#23
+    #23 r323  cue 0xA1E1E272(2715935346) dur  34 loop 2 flags 0x0100 srst=0x0b5db05b.file#24
+    #23 r324  cue 0x83BFAC11(2210376721) dur  32 loop 3 flags 0x0100 srst=0x0b5db05b.file#25
+    #23 r420  cue 0xF912D913(4178762003) dur  32 loop 3 flags 0x0B00 srst=0x25768c1b.file#31
+    #23 r421  cue 0x7F9893B2(2140705714) dur  34 loop 2 flags 0x0B00 srst=0x25768c1b.file#32
+    #23 r422  cue 0x061E4E51(102649425) dur  32 loop 3 flags 0x0B00 srst=0x25768c1b.file#33
+    #23 r518  cue 0x52EE4354(1391346516) dur  32 loop 3 flags 0x0B00 srst=0x25768c1b.file#137
+    #23 r519  cue 0xD973FDF3(3648257523) dur  34 loop 2 flags 0x0B00 srst=0x25768c1b.file#138
+    #23 r520  cue 0x5FF9B892(1610201234) dur  32 loop 3 flags 0x0B00 srst=0x25768c1b.file#139
+    #69 celdas: [(9, '0x0100', 1, 65535, 65535, 10, 0), (52, '0x0200', 1, 65535, 65535, 10, 0), (95, '0x0300', 1, 65535, 65535, 10, 0), (138, '0x0400', 1, 65535, 65535, 10, 0), (181, '0x0C00', 1, 65535, 65535, 10, 0), (224, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5354, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 9. Con un reproductor, podrás<br>escuchar el tema de una ciudad muy agradable.'
+fila 3760 ni 2859 ord 10 +45=1 +46= 8 +47=0 +38= 2566 +26= 14912  ES='♪Gimnasio Pokémon♪' EN='♪ Pokémon Gym'
+    #537 r10 trip=(423, 424, 425, 325, 326, 327, 521, 522, 523) cola=(771, 3, 0)
+    #23 r325  cue 0x78434129(2017673513) dur  32 loop 4 flags 0x0100 srst=0x0b5db05b.file#26
+    #23 r326  cue 0x5A210AC8(1512114888) dur  34 loop 0 flags 0x0100 srst=0x0b5db05b.file#27
+    #23 r327  cue 0x3BFED467(1006556263) dur  63 loop 34 flags 0x0100 srst=0x0b5db05b.file#28
+    #23 r423  cue 0x82A74B69(2192001897) dur  32 loop 4 flags 0x0B00 srst=0x25768c1b.file#34
+    #23 r424  cue 0x092D0608(153945608) dur  34 loop 0 flags 0x0B00 srst=0x25768c1b.file#35
+    #23 r425  cue 0x8FB2C0A7(2410856615) dur  63 loop 34 flags 0x0B00 srst=0x25768c1b.file#36
+    #23 r521  cue 0xDC82B5AA(3699553706) dur  32 loop 4 flags 0x0B00 srst=0x25768c1b.file#140
+    #23 r522  cue 0x63087049(1661497417) dur  34 loop 0 flags 0x0B00 srst=0x25768c1b.file#141
+    #23 r523  cue 0xE98E2AE8(3918408424) dur  63 loop 34 flags 0x0B00 srst=0x25768c1b.file#142
+    #69 celdas: [(10, '0x0100', 1, 65535, 65535, 10, 0), (53, '0x0200', 1, 65535, 65535, 10, 0), (96, '0x0300', 1, 65535, 65535, 10, 0), (139, '0x0400', 1, 65535, 65535, 10, 0), (182, '0x0C00', 1, 65535, 65535, 10, 0), (225, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(2457, 2, 10000, 0), (5365, 2, 10000, 0)]  estatico=True
+    Detalle: 'CD de música n.º 10. Con un reproductor, podrás<br>escuchar un tema que te llenará de energía.'
+fila 3761 ni 2860 ord 11 +45=1 +46= 8 +47=0 +38= 2822 +26= 14912  ES='♪Camino a casa de Bill♪' EN='♪ Road to Bill'
+    #537 r11 trip=(426, 427, 428, 328, 329, 330, 524, 525, 526) cola=(514, 2, 0)
+    #23 r328  cue 0x0D27F3EA(220722154) dur  20 loop 1 flags 0x0100 srst=0x0b5db05b.file#29
+    #23 r329  cue 0xEF05BD89(4010130825) dur  21 loop 0 flags 0x0100 srst=0x0b5db05b.file#30
+    #23 r330  cue 0xD0E38728(3504572200) dur  39 loop 1 flags 0x0100 srst=0x0b5db05b.file#31
+    #23 r426  cue 0x5051AD2A(1347530026) dur  20 loop 1 flags 0x0B00 srst=0x25768c1b.file#37
+    #23 r427  cue 0xD6D767C9(3604441033) dur  21 loop 0 flags 0x0B00 srst=0x25768c1b.file#38
+    #23 r428  cue 0x5D5D2268(1566384744) dur  39 loop 1 flags 0x0B00 srst=0x25768c1b.file#39
+    #23 r524  cue 0xAA2D176B(2855081835) dur  20 loop 1 flags 0x0B00 srst=0x25768c1b.file#143
+    #23 r525  cue 0x30B2D20A(817025546) dur  21 loop 0 flags 0x0B00 srst=0x25768c1b.file#144
+    #23 r526  cue 0xB7388CA9(3073936553) dur  39 loop 1 flags 0x0B00 srst=0x25768c1b.file#145
+    #69 celdas: [(11, '0x0100', 1, 65535, 65535, 10, 0), (54, '0x0200', 1, 65535, 65535, 10, 0), (97, '0x0300', 1, 65535, 65535, 10, 0), (140, '0x0400', 1, 65535, 65535, 10, 0), (183, '0x0C00', 1, 65535, 65535, 10, 0), (226, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5355, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 11. Con un reproductor, podrás<br>escuchar un tema que inspira valor.'
+fila 3762 ni 2861 ord 12 +45=1 +46= 8 +47=0 +38= 3078 +26= 14912  ES='♪Ciudad Carmín♪' EN='♪ Vermilion City Theme'
+    #537 r12 trip=(429, 430, 431, 331, 332, 333, 527, 528, 529) cola=(514, 2, 0)
+    #23 r331  cue 0xA20CA6AB(2718738091) dur  24 loop 1 flags 0x0100 srst=0x0b5db05b.file#32
+    #23 r332  cue 0x83EA704A(2213179466) dur  37 loop 0 flags 0x0100 srst=0x0b5db05b.file#33
+    #23 r333  cue 0x65C839E9(1707620841) dur  47 loop 24 flags 0x0100 srst=0x0b5db05b.file#34
+    #23 r429  cue 0x1DFC0EEB(503058155) dur  24 loop 1 flags 0x0B00 srst=0x25768c1b.file#40
+    #23 r430  cue 0xA481C98A(2759969162) dur  37 loop 0 flags 0x0B00 srst=0x25768c1b.file#41
+    #23 r431  cue 0x2B078429(721912873) dur  47 loop 24 flags 0x0B00 srst=0x25768c1b.file#42
+    #23 r527  cue 0x77D7792C(2010609964) dur  24 loop 1 flags 0x0B00 srst=0x25768c1b.file#146
+    #23 r528  cue 0xFE5D33CB(4267520971) dur  37 loop 0 flags 0x0B00 srst=0x25768c1b.file#147
+    #23 r529  cue 0x84E2EE6A(2229464682) dur  47 loop 24 flags 0x0B00 srst=0x25768c1b.file#148
+    #69 celdas: [(12, '0x0100', 1, 65535, 65535, 10, 0), (55, '0x0200', 1, 65535, 65535, 10, 0), (98, '0x0300', 1, 65535, 65535, 10, 0), (141, '0x0400', 1, 65535, 65535, 10, 0), (184, '0x0C00', 1, 65535, 65535, 10, 0), (227, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(2291, 2, 10000, 0), (5358, 2, 10000, 0)]  estatico=True
+    Detalle: 'CD de música n.º 12. Con un reproductor, podrás<br>escuchar el tema de una ciudad cargada de vida.'
+fila 3763 ni 2862 ord 13 +45=1 +46= 8 +47=0 +38= 3334 +26= 14912  ES='♪S. S. Anne♪' EN='♪ The S.S. Anne'
+    #537 r13 trip=(432, 433, 434, 334, 335, 336, 530, 531, 532) cola=(257, 1, 0)
+    #23 r334  cue 0x36F1596C(921786732) dur  33 loop 1 flags 0x0100 srst=0x0b5db05b.file#35
+    #23 r335  cue 0x18CF230B(416228107) dur  71 loop 8 flags 0x0100 srst=0x0b5db05b.file#36
+    #23 r336  cue 0xFAACECAA(4205636778) dur  36 loop 2 flags 0x0100 srst=0x0b5db05b.file#37
+    #23 r432  cue 0xEBA670AC(3953553580) dur  33 loop 1 flags 0x0B00 srst=0x25768c1b.file#43
+    #23 r433  cue 0x722C2B4B(1915497291) dur  71 loop 8 flags 0x0B00 srst=0x25768c1b.file#44
+    #23 r434  cue 0xF8B1E5EA(4172408298) dur  36 loop 2 flags 0x0B00 srst=0x25768c1b.file#45
+    #23 r530  cue 0x4581DAED(1166138093) dur  33 loop 1 flags 0x0B00 srst=0x25768c1b.file#149
+    #23 r531  cue 0xCC07958C(3423049100) dur  71 loop 8 flags 0x0B00 srst=0x25768c1b.file#150
+    #23 r532  cue 0x528D502B(1384992811) dur  36 loop 2 flags 0x0B00 srst=0x25768c1b.file#151
+    #69 celdas: [(13, '0x0100', 1, 65535, 65535, 10, 0), (56, '0x0200', 1, 65535, 65535, 10, 0), (99, '0x0300', 1, 65535, 65535, 10, 0), (142, '0x0400', 1, 65535, 65535, 10, 0), (185, '0x0C00', 1, 65535, 65535, 10, 0), (228, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(2292, 2, 10000, 0), (5359, 2, 10000, 0)]  estatico=True
+    Detalle: 'CD de música n.º 13. Con un reproductor, podrás<br>escuchar un tema muy lujoso.'
+fila 3764 ni 2863 ord 14 +45=1 +46= 8 +47=0 +38= 3590 +26= 14912  ES='♪Guarida del Team Rocket♪' EN='♪ Rocket Hideout'
+    #537 r14 trip=(438, 439, 440, 340, 341, 342, 536, 537, 538) cola=(771, 3, 0)
+    #23 r340  cue 0x60BABEEE(1622851310) dur  69 loop 2 flags 0x0100 srst=0x0b5db05b.file#41
+    #23 r341  cue 0x4298888D(1117292685) dur  74 loop 2 flags 0x0100 srst=0x0b5db05b.file#42
+    #23 r342  cue 0x2476522C(611734060) dur  69 loop 3 flags 0x0100 srst=0x0b5db05b.file#43
+    #23 r438  cue 0x86FB342E(2264609838) dur  69 loop 2 flags 0x0B00 srst=0x25768c1b.file#49
+    #23 r439  cue 0x0D80EECD(226553549) dur  74 loop 2 flags 0x0B00 srst=0x25768c1b.file#50
+    #23 r440  cue 0x9406A96C(2483464556) dur  69 loop 3 flags 0x0B00 srst=0x25768c1b.file#51
+    #23 r536  cue 0xE0D69E6F(3772161647) dur  69 loop 2 flags 0x0B00 srst=0x25768c1b.file#155
+    #23 r537  cue 0x675C590E(1734105358) dur  74 loop 2 flags 0x0B00 srst=0x25768c1b.file#156
+    #23 r538  cue 0xEDE213AD(3991016365) dur  69 loop 3 flags 0x0B00 srst=0x25768c1b.file#157
+    #69 celdas: [(14, '0x0100', 12, 3764, 65535, 10, 0), (57, '0x0200', 12, 3764, 65535, 10, 0), (100, '0x0300', 12, 3764, 65535, 10, 0), (143, '0x0400', 12, 3764, 65535, 10, 0), (186, '0x0C00', 12, 3764, 65535, 10, 0), (229, '0x1100', 12, 3764, 65535, 10, 0)]
+    #1227 sets: [(2173, 2, 10000, 0), (5490, 2, 10000, 0)]  estatico=True
+    Detalle: 'CD de música n.º 14. Con un reproductor, podrás<br>escuchar un tema infame.'
+fila 3765 ni 2864 ord 15 +45=1 +46= 8 +47=0 +38= 3846 +26= 14912  ES='♪Silph S. A.♪' EN='♪ Silph Co.'
+    #537 r15 trip=(441, 442, 443, 343, 344, 345, 539, 540, 541) cola=(257, 1, 0)
+    #23 r343  cue 0xF59F71AF(4120867247) dur  61 loop 2 flags 0x0100 srst=0x0b5db05b.file#44
+    #23 r344  cue 0xD77D3B4E(3615308622) dur  59 loop 4 flags 0x0100 srst=0x0b5db05b.file#45
+    #23 r345  cue 0xB95B04ED(3109749997) dur  62 loop 3 flags 0x0100 srst=0x0b5db05b.file#46
+    #23 r441  cue 0x54A595EF(1420137967) dur  61 loop 2 flags 0x0B00 srst=0x25768c1b.file#52
+    #23 r442  cue 0xDB2B508E(3677048974) dur  59 loop 4 flags 0x0B00 srst=0x25768c1b.file#53
+    #23 r443  cue 0x61B10B2D(1638992685) dur  62 loop 3 flags 0x0B00 srst=0x25768c1b.file#54
+    #23 r539  cue 0xAE810030(2927689776) dur  61 loop 2 flags 0x0B00 srst=0x25768c1b.file#158
+    #23 r540  cue 0x3506BACF(889633487) dur  59 loop 4 flags 0x0B00 srst=0x25768c1b.file#159
+    #23 r541  cue 0xBB8C756E(3146544494) dur  62 loop 3 flags 0x0B00 srst=0x25768c1b.file#160
+    #69 celdas: [(15, '0x0100', 1, 65535, 65535, 10, 0), (58, '0x0200', 1, 65535, 65535, 10, 0), (101, '0x0300', 1, 65535, 65535, 10, 0), (144, '0x0400', 1, 65535, 65535, 10, 0), (187, '0x0C00', 1, 65535, 65535, 10, 0), (230, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(2458, 2, 10000, 0), (5368, 2, 10000, 0)]  estatico=True
+    Detalle: 'CD de música n.º 15. Con un reproductor, podrás<br>escuchar un tema que levantará sospechas.'
+fila 3766 ni 2865 ord 16 +45=1 +46= 8 +47=0 +38= 4102 +26= 14912  ES='♪Combate vs. Líderes - Kanto♪' EN='♪ Battle! (Gym Leader Battle)'
+    #537 r16 trip=(435, 436, 437, 337, 338, 339, 533, 534, 535) cola=(771, 3, 0)
+    #23 r337  cue 0xCBD60C2D(3419802669) dur  57 loop 13 flags 0x0100 srst=0x0b5db05b.file#38
+    #23 r338  cue 0xADB3D5CC(2914244044) dur  57 loop 3 flags 0x0100 srst=0x0b5db05b.file#39
+    #23 r339  cue 0x8F919F6B(2408685419) dur  60 loop 15 flags 0x0100 srst=0x0b5db05b.file#40
+    #23 r435  cue 0xB950D26D(3109081709) dur  57 loop 13 flags 0x0B00 srst=0x25768c1b.file#46
+    #23 r436  cue 0x3FD68D0C(1071025420) dur  57 loop 3 flags 0x0B00 srst=0x25768c1b.file#47
+    #23 r437  cue 0xC65C47AB(3327936427) dur  60 loop 15 flags 0x0B00 srst=0x25768c1b.file#48
+    #23 r533  cue 0x132C3CAE(321666222) dur  57 loop 13 flags 0x0B00 srst=0x25768c1b.file#152
+    #23 r534  cue 0x99B1F74D(2578577229) dur  57 loop 3 flags 0x0B00 srst=0x25768c1b.file#153
+    #23 r535  cue 0x2037B1EC(540520940) dur  60 loop 15 flags 0x0B00 srst=0x25768c1b.file#154
+    #69 celdas: [(16, '0x0100', 1, 65535, 65535, 10, 0), (59, '0x0200', 1, 65535, 65535, 10, 0), (102, '0x0300', 1, 65535, 65535, 10, 0), (145, '0x0400', 1, 65535, 65535, 10, 0), (188, '0x0C00', 1, 65535, 65535, 10, 0), (231, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5367, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 16. Con un reproductor, podrás<br>escuchar un tema muy trepidante.'
+fila 3767 ni 2866 ord 17 +45=1 +46= 8 +47=0 +38= 4358 +26= 14913  ES='♪Cueva Unión♪' EN='♪ Union Cave'
+    #537 r17 trip=(444, 445, 0, 347, 346, 0, 542, 543, 0) cola=(257, 0, 0)
+    #23 r346  cue 0x6C61EE0F(1818357263) dur  57 loop 0 flags 0x0100 srst=0x0b5db05b.file#48
+    #23 r347  cue 0x8A842470(2323915888) dur  64 loop 0 flags 0x0100 srst=0x0b5db05b.file#47
+    #23 r444  cue 0x224FF7B0(575666096) dur  57 loop 0 flags 0x0B00 srst=0x25768c1b.file#55
+    #23 r445  cue 0xA8D5B24F(2832577103) dur  64 loop 0 flags 0x0B00 srst=0x25768c1b.file#56
+    #23 r542  cue 0x7C2B61F1(2083217905) dur  57 loop 0 flags 0x0B00 srst=0x25768c1b.file#161
+    #23 r543  cue 0x02B11C90(45161616) dur  64 loop 0 flags 0x0B00 srst=0x25768c1b.file#162
+    #69 celdas: [(17, '0x0100', 1, 65535, 65535, 10, 0), (60, '0x0200', 1, 65535, 65535, 10, 0), (103, '0x0300', 1, 65535, 65535, 10, 0), (146, '0x0400', 1, 65535, 65535, 10, 0), (189, '0x0C00', 1, 65535, 65535, 10, 0), (232, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5465, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 17. Con un reproductor, podrás<br>escuchar un tema muy extraño.'
+fila 3768 ni 2867 ord 18 +45=1 +46= 8 +47=0 +38= 4614 +26= 14913  ES='♪Ciudad Iris♪' EN='♪ Ecruteak City'
+    #537 r18 trip=(446, 447, 0, 348, 349, 0, 544, 545, 0) cola=(257, 0, 0)
+    #23 r348  cue 0x1F68D731(526964529) dur  67 loop 0 flags 0x0100 srst=0x0b5db05b.file#49
+    #23 r349  cue 0x0146A0D0(21405904) dur  80 loop 1 flags 0x0100 srst=0x0b5db05b.file#50
+    #23 r446  cue 0xEFFA5971(4026161521) dur  67 loop 0 flags 0x0B00 srst=0x25768c1b.file#57
+    #23 r447  cue 0x76801410(1988105232) dur  80 loop 1 flags 0x0B00 srst=0x25768c1b.file#58
+    #23 r544  cue 0x49D5C3B2(1238746034) dur  67 loop 0 flags 0x0B00 srst=0x25768c1b.file#163
+    #23 r545  cue 0xD05B7E51(3495657041) dur  80 loop 1 flags 0x0B00 srst=0x25768c1b.file#164
+    #69 celdas: [(18, '0x0100', 1, 65535, 65535, 10, 0), (61, '0x0200', 1, 65535, 65535, 10, 0), (104, '0x0300', 1, 65535, 65535, 10, 0), (147, '0x0400', 1, 65535, 65535, 10, 0), (190, '0x0C00', 1, 65535, 65535, 10, 0), (233, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5466, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 18. Con un reproductor, podrás<br>escuchar un tema muy elegante.'
+fila 3769 ni 2868 ord 19 +45=1 +46= 8 +47=0 +38= 4870 +26= 14913  ES='♪Torre Campana♪' EN='♪ Bell Tower'
+    #537 r19 trip=(448, 449, 0, 350, 351, 0, 546, 547, 0) cola=(257, 0, 0)
+    #23 r350  cue 0xB44D89F2(3024980466) dur  42 loop 0 flags 0x0100 srst=0x0b5db05b.file#51
+    #23 r351  cue 0x962B5391(2519421841) dur  43 loop 1 flags 0x0100 srst=0x0b5db05b.file#52
+    #23 r448  cue 0xBDA4BB32(3181689650) dur  42 loop 0 flags 0x0B00 srst=0x25768c1b.file#59
+    #23 r449  cue 0x442A75D1(1143633361) dur  43 loop 1 flags 0x0B00 srst=0x25768c1b.file#60
+    #23 r546  cue 0x17802573(394274163) dur  42 loop 0 flags 0x0B00 srst=0x25768c1b.file#165
+    #23 r547  cue 0x9E05E012(2651185170) dur  43 loop 1 flags 0x0B00 srst=0x25768c1b.file#166
+    #69 celdas: [(19, '0x0100', 1, 65535, 65535, 10, 0), (62, '0x0200', 1, 65535, 65535, 10, 0), (105, '0x0300', 1, 65535, 65535, 10, 0), (148, '0x0400', 1, 65535, 65535, 10, 0), (191, '0x0C00', 1, 65535, 65535, 10, 0), (234, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5467, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 19. Con un reproductor, podrás<br>escuchar un tema de lo más distinguido.'
+fila 3770 ni 2869 ord 20 +45=1 +46= 8 +47=0 +38= 5126 +26= 14914  ES='♪Ciudad Arborada♪' EN='♪ Fortree City'
+    #537 r20 trip=(450, 451, 0, 352, 353, 0, 548, 549, 0) cola=(257, 0, 0)
+    #23 r352  cue 0x6C8CB248(1821160008) dur  34 loop 4 flags 0x0100 srst=0x0b5db05b.file#53
+    #23 r353  cue 0x4E6A7BE7(1315601383) dur  42 loop 5 flags 0x0100 srst=0x0b5db05b.file#54
+    #23 r450  cue 0x47392D88(1194929544) dur  34 loop 4 flags 0x0B00 srst=0x25768c1b.file#61
+    #23 r451  cue 0xCDBEE827(3451840551) dur  42 loop 5 flags 0x0B00 srst=0x25768c1b.file#62
+    #23 r548  cue 0xA11497C9(2702481353) dur  34 loop 4 flags 0x0B00 srst=0x25768c1b.file#167
+    #23 r549  cue 0x279A5268(664425064) dur  42 loop 5 flags 0x0B00 srst=0x25768c1b.file#168
+    #69 celdas: [(20, '0x0100', 1, 65535, 65535, 10, 0), (63, '0x0200', 1, 65535, 65535, 10, 0), (106, '0x0300', 1, 65535, 65535, 10, 0), (149, '0x0400', 1, 65535, 65535, 10, 0), (192, '0x0C00', 1, 65535, 65535, 10, 0), (235, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5468, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 20. Con un reproductor, podrás<br>escuchar un tema de lo más relajado.'
+fila 3771 ni 2870 ord 21 +45=1 +46= 8 +47=0 +38= 5382 +26= 14914  ES='♪Arrecípolis♪' EN='♪ Sootopolis City'
+    #537 r21 trip=(452, 453, 0, 354, 355, 0, 550, 551, 0) cola=(514, 0, 0)
+    #23 r354  cue 0x01716509(24208649) dur  55 loop 1 flags 0x0100 srst=0x0b5db05b.file#55
+    #23 r355  cue 0xE34F2EA8(3813617320) dur  55 loop 1 flags 0x0100 srst=0x0b5db05b.file#56
+    #23 r452  cue 0x14E38F49(350457673) dur  55 loop 1 flags 0x0B00 srst=0x25768c1b.file#63
+    #23 r453  cue 0x9B6949E8(2607368680) dur  55 loop 1 flags 0x0B00 srst=0x25768c1b.file#64
+    #23 r550  cue 0x6EBEF98A(1858009482) dur  55 loop 1 flags 0x0B00 srst=0x25768c1b.file#169
+    #23 r551  cue 0xF544B429(4114920489) dur  55 loop 1 flags 0x0B00 srst=0x25768c1b.file#170
+    #69 celdas: [(21, '0x0100', 1, 65535, 65535, 10, 0), (64, '0x0200', 1, 65535, 65535, 10, 0), (107, '0x0300', 1, 65535, 65535, 10, 0), (150, '0x0400', 1, 65535, 65535, 10, 0), (193, '0x0C00', 1, 65535, 65535, 10, 0), (236, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5469, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 21. Con un reproductor, podrás<br>escuchar un tema la mar de fantasioso.'
+fila 3772 ni 2871 ord 22 +45=1 +46= 8 +47=0 +38= 5638 +26= 14915  ES='♪Ruta 209 de Sinnoh - Día♪' EN='♪ Route 209 (Day)'
+    #537 r22 trip=(454, 455, 0, 356, 357, 0, 552, 553, 0) cola=(257, 0, 0)
+    #23 r356  cue 0x965617CA(2522224586) dur  75 loop 3 flags 0x0100 srst=0x0b5db05b.file#57
+    #23 r357  cue 0x7833E169(2016665961) dur  76 loop 4 flags 0x0100 srst=0x0b5db05b.file#58
+    #23 r454  cue 0xE28DF10A(3800953098) dur  75 loop 3 flags 0x0B00 srst=0x25768c1b.file#65
+    #23 r455  cue 0x6913ABA9(1762896809) dur  76 loop 4 flags 0x0B00 srst=0x25768c1b.file#66
+    #23 r552  cue 0x3C695B4B(1013537611) dur  75 loop 3 flags 0x0B00 srst=0x25768c1b.file#171
+    #23 r553  cue 0xC2EF15EA(3270448618) dur  76 loop 4 flags 0x0B00 srst=0x25768c1b.file#172
+    #69 celdas: [(22, '0x0100', 1, 65535, 65535, 10, 0), (65, '0x0200', 1, 65535, 65535, 10, 0), (108, '0x0300', 1, 65535, 65535, 10, 0), (151, '0x0400', 1, 65535, 65535, 10, 0), (194, '0x0C00', 1, 65535, 65535, 10, 0), (237, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5470, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 22. Con un reproductor, podrás<br>escuchar un tema muy nostálgico.'
+fila 3773 ni 2872 ord 23 +45=1 +46= 8 +47=0 +38= 5894 +26= 14915  ES='♪Monte Corona♪' EN='♪ Mt. Coronet'
+    #537 r23 trip=(456, 457, 0, 358, 359, 0, 554, 555, 0) cola=(257, 0, 0)
+    #23 r358  cue 0x2B3ACA8B(725273227) dur  85 loop 2 flags 0x0100 srst=0x0b5db05b.file#59
+    #23 r359  cue 0x0D18942A(219714602) dur  88 loop 6 flags 0x0100 srst=0x0b5db05b.file#60
+    #23 r456  cue 0xB03852CB(2956481227) dur  85 loop 2 flags 0x0B00 srst=0x25768c1b.file#67
+    #23 r457  cue 0x36BE0D6A(918424938) dur  88 loop 6 flags 0x0B00 srst=0x25768c1b.file#68
+    #23 r554  cue 0x0A13BD0C(169065740) dur  85 loop 2 flags 0x0B00 srst=0x25768c1b.file#173
+    #23 r555  cue 0x909977AB(2425976747) dur  88 loop 6 flags 0x0B00 srst=0x25768c1b.file#174
+    #69 celdas: [(23, '0x0100', 1, 65535, 65535, 10, 0), (66, '0x0200', 1, 65535, 65535, 10, 0), (109, '0x0300', 1, 65535, 65535, 10, 0), (152, '0x0400', 1, 65535, 65535, 10, 0), (195, '0x0C00', 1, 65535, 65535, 10, 0), (238, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5471, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 23. Con un reproductor, podrás<br>escuchar un tema con aires de divinidad.'
+fila 3774 ni 2873 ord 24 +45=1 +46= 8 +47=0 +38= 6150 +26= 14915  ES='♪Sala de Juegos♪' EN='♪ Game Corner'
+    #537 r24 trip=(458, 459, 0, 360, 361, 0, 556, 557, 0) cola=(1028, 0, 0)
+    #23 r360  cue 0xC01F7D4C(3223289164) dur 100 loop 19 flags 0x0100 srst=0x0b5db05b.file#61
+    #23 r361  cue 0xA1FD46EB(2717730539) dur 100 loop 19 flags 0x0100 srst=0x0b5db05b.file#62
+    #23 r458  cue 0x7DE2B48C(2112009356) dur 100 loop 19 flags 0x0B00 srst=0x25768c1b.file#69
+    #23 r459  cue 0x04686F2B(73953067) dur 100 loop 19 flags 0x0B00 srst=0x25768c1b.file#70
+    #23 r556  cue 0xD7BE1ECD(3619561165) dur 100 loop 19 flags 0x0B00 srst=0x25768c1b.file#175
+    #23 r557  cue 0x5E43D96C(1581504876) dur 100 loop 19 flags 0x0B00 srst=0x25768c1b.file#176
+    #69 celdas: [(24, '0x0100', 1, 65535, 65535, 10, 0), (67, '0x0200', 1, 65535, 65535, 10, 0), (110, '0x0300', 1, 65535, 65535, 10, 0), (153, '0x0400', 1, 65535, 65535, 10, 0), (196, '0x0C00', 1, 65535, 65535, 10, 0), (239, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(2374, 2, 10000, 0), (4003, 2, 10000, 0), (5485, 2, 10000, 0)]  estatico=True
+    Detalle: 'CD de música n.º 24. Con un reproductor, podrás<br>escuchar un tema de lo más marchoso.'
+fila 3775 ni 2874 ord 25 +45=1 +46= 8 +47=0 +38= 6406 +26= 14916  ES='♪Ciudad Fayenza♪' EN='♪ Driftveil City'
+    #537 r25 trip=(460, 0, 0, 362, 0, 0, 558, 0, 0) cola=(3, 0, 0)
+    #23 r362  cue 0x5504300D(1426337805) dur  43 loop 4 flags 0x0100 srst=0x0b5db05b.file#63
+    #23 r460  cue 0x4B8D164D(1267537485) dur  43 loop 4 flags 0x0B00 srst=0x25768c1b.file#71
+    #23 r558  cue 0xA568808E(2775089294) dur  43 loop 4 flags 0x0B00 srst=0x25768c1b.file#177
+    #69 celdas: [(25, '0x0100', 1, 65535, 65535, 10, 0), (68, '0x0200', 1, 65535, 65535, 10, 0), (111, '0x0300', 1, 65535, 65535, 10, 0), (154, '0x0400', 1, 65535, 65535, 10, 0), (197, '0x0C00', 1, 65535, 65535, 10, 0), (240, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5472, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 25. Con un reproductor, podrás<br>escuchar un tema con influencia oriental.'
+fila 3776 ni 2875 ord 26 +45=1 +46= 8 +47=0 +38= 6662 +26= 14916  ES='♪Ruta 10 de Teselia♪' EN='♪ Route 10 (Unova)'
+    #537 r26 trip=(461, 0, 0, 363, 0, 0, 559, 0, 0) cola=(1, 0, 0)
+    #23 r363  cue 0xE9E8E2CE(3924353742) dur  69 loop 7 flags 0x0100 srst=0x0b5db05b.file#64
+    #23 r461  cue 0x1937780E(423065614) dur  69 loop 7 flags 0x0B00 srst=0x25768c1b.file#72
+    #23 r559  cue 0x7312E24F(1930617423) dur  69 loop 7 flags 0x0B00 srst=0x25768c1b.file#178
+    #69 celdas: [(26, '0x0100', 1, 65535, 65535, 10, 0), (69, '0x0200', 1, 65535, 65535, 10, 0), (112, '0x0300', 1, 65535, 65535, 10, 0), (155, '0x0400', 1, 65535, 65535, 10, 0), (198, '0x0C00', 1, 65535, 65535, 10, 0), (241, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5473, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 26. Con un reproductor, podrás<br>escuchar un tema que transmite tensión.'
+fila 3777 ni 2876 ord 27 +45=1 +46= 8 +47=0 +38= 6918 +26= 14916  ES='♪Complementos del Musical♪' EN='♪ Dress Up with Props'
+    #537 r27 trip=(462, 0, 0, 364, 0, 0, 560, 0, 0) cola=(4, 0, 0)
+    #23 r364  cue 0x7ECD958F(2127402383) dur  19 loop 0 flags 0x0100 srst=0x0b5db05b.file#65
+    #23 r462  cue 0xE6E1D9CF(3873561039) dur  19 loop 0 flags 0x0B00 srst=0x25768c1b.file#73
+    #23 r560  cue 0x40BD4410(1086145552) dur  19 loop 0 flags 0x0B00 srst=0x25768c1b.file#179
+    #69 celdas: [(27, '0x0100', 1, 65535, 65535, 10, 0), (70, '0x0200', 1, 65535, 65535, 10, 0), (113, '0x0300', 1, 65535, 65535, 10, 0), (156, '0x0400', 1, 65535, 65535, 10, 0), (199, '0x0C00', 1, 65535, 65535, 10, 0), (242, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5487, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 27. Con un reproductor, podrás<br>escuchar un tema pop de lo más cuco.'
+fila 3778 ni 2877 ord 28 +45=1 +46= 8 +47=0 +38= 7174 +26= 14917  ES='♪Ciudad Fractal♪' EN='♪ Snowbelle City'
+    #537 r28 trip=(463, 0, 0, 365, 0, 0, 561, 0, 0) cola=(2, 0, 0)
+    #23 r365  cue 0x13B24850(330451024) dur  56 loop 3 flags 0x0100 srst=0x0b5db05b.file#66
+    #23 r463  cue 0xB48C3B90(3029089168) dur  56 loop 3 flags 0x0B00 srst=0x25768c1b.file#74
+    #23 r561  cue 0x0E67A5D1(241673681) dur  56 loop 3 flags 0x0B00 srst=0x25768c1b.file#180
+    #69 celdas: [(28, '0x0100', 1, 65535, 65535, 10, 0), (71, '0x0200', 1, 65535, 65535, 10, 0), (114, '0x0300', 1, 65535, 65535, 10, 0), (157, '0x0400', 1, 65535, 65535, 10, 0), (200, '0x0C00', 1, 65535, 65535, 10, 0), (243, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5474, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 28. Con un reproductor, podrás<br>escuchar un tema muy melancólico.'
+fila 3779 ni 2878 ord 29 +45=1 +46= 8 +47=0 +38= 7430 +26= 14917  ES='♪Boutique♪' EN='♪ Boutique'
+    #537 r29 trip=(464, 0, 0, 366, 0, 0, 562, 0, 0) cola=(4, 0, 0)
+    #23 r366  cue 0xA896FB11(2828466961) dur  31 loop 10 flags 0x0100 srst=0x0b5db05b.file#67
+    #23 r464  cue 0x82369D51(2184617297) dur  31 loop 10 flags 0x0B00 srst=0x25768c1b.file#75
+    #23 r562  cue 0xDC120792(3692169106) dur  31 loop 10 flags 0x0B00 srst=0x25768c1b.file#181
+    #69 celdas: [(29, '0x0100', 1, 65535, 65535, 10, 0), (72, '0x0200', 1, 65535, 65535, 10, 0), (115, '0x0300', 1, 65535, 65535, 10, 0), (158, '0x0400', 1, 65535, 65535, 10, 0), (201, '0x0C00', 1, 65535, 65535, 10, 0), (244, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5486, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 29. Con un reproductor, podrás<br>escuchar un tema chic y a la última.'
+fila 3780 ni 2879 ord 30 +45=1 +46= 8 +47=0 +38= 7686 +26= 14917  ES='♪Superentrenamiento♪' EN='♪ Super Training!'
+    #537 r30 trip=(465, 0, 0, 367, 0, 0, 563, 0, 0) cola=(4, 0, 0)
+    #23 r367  cue 0x60D62367(1624646503) dur  63 loop 6 flags 0x0100 srst=0x0b5db05b.file#68
+    #23 r465  cue 0x0BCB0FA7(197857191) dur  63 loop 6 flags 0x0B00 srst=0x25768c1b.file#76
+    #23 r563  cue 0x65A679E8(1705409000) dur  63 loop 6 flags 0x0B00 srst=0x25768c1b.file#182
+    #69 celdas: [(30, '0x0100', 1, 65535, 65535, 10, 0), (73, '0x0200', 1, 65535, 65535, 10, 0), (116, '0x0300', 1, 65535, 65535, 10, 0), (159, '0x0400', 1, 65535, 65535, 10, 0), (202, '0x0C00', 1, 65535, 65535, 10, 0), (245, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5488, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 30. Con un reproductor, podrás<br>escuchar un tema muy energizante.'
+fila 3781 ni 2880 ord 31 +45=1 +46= 8 +47=0 +38= 7942 +26= 14914  ES='♪Gran Concurso Pokémon♪' EN='♪ Contest Spectacular!'
+    #537 r31 trip=(466, 0, 0, 368, 0, 0, 564, 0, 0) cola=(4, 0, 0)
+    #23 r368  cue 0xF5BAD628(4122662440) dur  42 loop 4 flags 0x0100 srst=0x0b5db05b.file#69
+    #23 r466  cue 0xD9757168(3648352616) dur  42 loop 4 flags 0x0B00 srst=0x25768c1b.file#77
+    #23 r564  cue 0x3350DBA9(860937129) dur  42 loop 4 flags 0x0B00 srst=0x25768c1b.file#183
+    #69 celdas: [(31, '0x0100', 1, 65535, 65535, 10, 0), (74, '0x0200', 1, 65535, 65535, 10, 0), (117, '0x0300', 1, 65535, 65535, 10, 0), (160, '0x0400', 1, 65535, 65535, 10, 0), (203, '0x0C00', 1, 65535, 65535, 10, 0), (246, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5489, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 31. Con un reproductor, podrás<br>escuchar un tema la mar de divertido.'
+fila 3782 ni 2881 ord 32 +45=1 +46= 8 +47=0 +38= 8198 +26= 14918  ES='♪Ciudad Hauoli - Día♪' EN='♪ Hau’oli City (Day)'
+    #537 r32 trip=(467, 0, 0, 369, 0, 0, 565, 0, 0) cola=(2, 0, 0)
+    #23 r369  cue 0x8A9F88E9(2325711081) dur  48 loop 4 flags 0x0100 srst=0x0b5db05b.file#70
+    #23 r467  cue 0xA71FD329(2803880745) dur  48 loop 4 flags 0x0B00 srst=0x25768c1b.file#78
+    #23 r565  cue 0x00FB3D6A(16465258) dur  48 loop 4 flags 0x0B00 srst=0x25768c1b.file#184
+    #69 celdas: [(32, '0x0100', 1, 65535, 65535, 10, 0), (75, '0x0200', 1, 65535, 65535, 10, 0), (118, '0x0300', 1, 65535, 65535, 10, 0), (161, '0x0400', 1, 65535, 65535, 10, 0), (204, '0x0C00', 1, 65535, 65535, 10, 0), (247, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5475, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 32. Con un reproductor, podrás<br>escuchar un tema muy tropical.'
+fila 3783 ni 2882 ord 33 +45=1 +46= 8 +47=0 +38= 8454 +26= 14918  ES='♪Paraíso Æther♪' EN='♪ Aether Paradise'
+    #537 r33 trip=(468, 0, 0, 370, 0, 0, 566, 0, 0) cola=(2, 0, 0)
+    #23 r370  cue 0x1F843BAA(528759722) dur  65 loop 5 flags 0x0100 srst=0x0b5db05b.file#71
+    #23 r468  cue 0x74CA34EA(1959408874) dur  65 loop 5 flags 0x0B00 srst=0x25768c1b.file#79
+    #23 r566  cue 0xCEA59F2B(3466960683) dur  65 loop 5 flags 0x0B00 srst=0x25768c1b.file#185
+    #69 celdas: [(33, '0x0100', 1, 65535, 65535, 10, 0), (76, '0x0200', 1, 65535, 65535, 10, 0), (119, '0x0300', 1, 65535, 65535, 10, 0), (162, '0x0400', 1, 65535, 65535, 10, 0), (205, '0x0C00', 1, 65535, 65535, 10, 0), (248, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5476, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 33. Con un reproductor, podrás<br>escuchar un tema con cierto aire de misterio.'
+fila 3784 ni 2883 ord 34 +45=1 +46= 8 +47=0 +38= 8710 +26= 14918  ES='♪Ultraurbe♪' EN='♪ Ultra Ruin'
+    #537 r34 trip=(469, 0, 0, 371, 0, 0, 567, 0, 0) cola=(1, 0, 0)
+    #23 r371  cue 0xB468EE6B(3026775659) dur  64 loop 2 flags 0x0100 srst=0x0b5db05b.file#72
+    #23 r469  cue 0x427496AB(1114937003) dur  64 loop 2 flags 0x0B00 srst=0x25768c1b.file#80
+    #23 r567  cue 0x9C5000EC(2622488812) dur  64 loop 2 flags 0x0B00 srst=0x25768c1b.file#186
+    #69 celdas: [(34, '0x0100', 1, 65535, 65535, 10, 0), (77, '0x0200', 1, 65535, 65535, 10, 0), (120, '0x0300', 1, 65535, 65535, 10, 0), (163, '0x0400', 1, 65535, 65535, 10, 0), (206, '0x0C00', 1, 65535, 65535, 10, 0), (249, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5477, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 34. Con un reproductor, podrás<br>escuchar un tema distorsionado con ruido blanco.'
+fila 3785 ni 2884 ord 35 +45=1 +46= 8 +47=0 +38= 8966 +26= 14919  ES='♪Área Silvestre - Norte♪' EN='♪ Wild Area (North)'
+    #537 r35 trip=(472, 0, 0, 374, 0, 0, 570, 0, 0) cola=(1, 0, 0)
+    #23 r374  cue 0xDE3253ED(3727840237) dur 219 loop 61 flags 0x0100 srst=0x0b5db05b.file#75
+    #23 r472  cue 0xDDC95A2D(3720960557) dur 219 loop 61 flags 0x0B00 srst=0x25768c1b.file#83
+    #23 r570  cue 0x37A4C46E(933545070) dur 219 loop 61 flags 0x0B00 srst=0x25768c1b.file#189
+    #69 celdas: [(35, '0x0100', 1, 65535, 65535, 10, 0), (78, '0x0200', 1, 65535, 65535, 10, 0), (121, '0x0300', 1, 65535, 65535, 10, 0), (164, '0x0400', 1, 65535, 65535, 10, 0), (207, '0x0C00', 1, 65535, 65535, 10, 0), (250, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5491, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 35. Con un reproductor, podrás<br>escuchar un tema muy dinámico.'
+fila 3786 ni 2885 ord 36 +45=1 +46= 8 +47=0 +38= 9222 +26= 14919  ES='♪Ciudad Puntera♪' EN='♪ Wyndon'
+    #537 r36 trip=(473, 0, 0, 375, 0, 0, 571, 0, 0) cola=(3, 0, 0)
+    #23 r375  cue 0x731706AE(1930888878) dur 150 loop 50 flags 0x0100 srst=0x0b5db05b.file#76
+    #23 r473  cue 0xAB73BBEE(2876488686) dur 150 loop 50 flags 0x0B00 srst=0x25768c1b.file#84
+    #23 r571  cue 0x054F262F(89073199) dur 150 loop 50 flags 0x0B00 srst=0x25768c1b.file#190
+    #69 celdas: [(36, '0x0100', 1, 65535, 65535, 10, 0), (79, '0x0200', 1, 65535, 65535, 10, 0), (122, '0x0300', 1, 65535, 65535, 10, 0), (165, '0x0400', 1, 65535, 65535, 10, 0), (208, '0x0C00', 1, 65535, 65535, 10, 0), (251, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5478, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 36. Con un reproductor, podrás<br>escuchar un tema muy estimulante.'
+fila 3787 ni 2886 ord 37 +45=1 +46= 8 +47=0 +38= 9478 +26= 14919  ES='♪Torre Rose♪' EN='♪ Rose Tower'
+    #537 r37 trip=(474, 0, 0, 376, 0, 0, 572, 0, 0) cola=(3, 0, 0)
+    #23 r376  cue 0x07FBB96F(133937519) dur  69 loop 2 flags 0x0100 srst=0x0b5db05b.file#77
+    #23 r474  cue 0x791E1DAF(2032016815) dur  69 loop 2 flags 0x0B00 srst=0x25768c1b.file#85
+    #23 r572  cue 0xD2F987F0(3539568624) dur  69 loop 2 flags 0x0B00 srst=0x25768c1b.file#191
+    #69 celdas: [(37, '0x0100', 1, 65535, 65535, 10, 0), (80, '0x0200', 1, 65535, 65535, 10, 0), (123, '0x0300', 1, 65535, 65535, 10, 0), (166, '0x0400', 1, 65535, 65535, 10, 0), (209, '0x0C00', 1, 65535, 65535, 10, 0), (252, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5479, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 37. Con un reproductor, podrás<br>escuchar un tema con mucho ritmo.'
+fila 3788 ni 2887 ord 38 +45=1 +46= 8 +47=0 +38= 9734 +26= 14919  ES='♪Combate vs. Líderes - Galar♪' EN='♪ Battle! (Gym Leader) 1'
+    #537 r38 trip=(470, 471, 0, 372, 373, 0, 568, 569, 0) cola=(1028, 0, 0)
+    #23 r372  cue 0x494DA12C(1229824300) dur  63 loop 36 flags 0x0100 srst=0x0b5db05b.file#73
+    #23 r373  cue 0x2B2B6ACB(724265675) dur 118 loop 22 flags 0x0100 srst=0x0b5db05b.file#74
+    #23 r470  cue 0x101EF86C(270465132) dur  63 loop 36 flags 0x0B00 srst=0x25768c1b.file#81
+    #23 r471  cue 0x96A4B30B(2527376139) dur 118 loop 22 flags 0x0B00 srst=0x25768c1b.file#82
+    #23 r568  cue 0x69FA62AD(1778016941) dur  63 loop 36 flags 0x0B00 srst=0x25768c1b.file#187
+    #23 r569  cue 0xF0801D4C(4034927948) dur 118 loop 22 flags 0x0B00 srst=0x25768c1b.file#188
+    #69 celdas: [(38, '0x0100', 1, 65535, 65535, 10, 0), (81, '0x0200', 1, 65535, 65535, 10, 0), (124, '0x0300', 1, 65535, 65535, 10, 0), (167, '0x0400', 1, 65535, 65535, 10, 0), (210, '0x0C00', 1, 65535, 65535, 10, 0), (253, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5480, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 38. Con un reproductor, podrás<br>escuchar un tema que te llenará de fuerza.'
+fila 3789 ni 2888 ord 39 +45=1 +46= 8 +47=0 +38= 9990 +26= 14921  ES='♪Villa Jubileo♪' EN='♪ Jubilife Village'
+    #537 r39 trip=(475, 0, 0, 377, 0, 0, 573, 0, 0) cola=(1, 0, 0)
+    #23 r377  cue 0x9CE06C30(2631953456) dur 274 loop 14 flags 0x0100 srst=0x0b5db05b.file#78
+    #23 r475  cue 0x46C87F70(1187544944) dur 274 loop 14 flags 0x0B00 srst=0x25768c1b.file#86
+    #23 r573  cue 0xA0A3E9B1(2695096753) dur 274 loop 14 flags 0x0B00 srst=0x25768c1b.file#192
+    #69 celdas: [(39, '0x0100', 1, 65535, 65535, 10, 0), (82, '0x0200', 1, 65535, 65535, 10, 0), (125, '0x0300', 1, 65535, 65535, 10, 0), (168, '0x0400', 1, 65535, 65535, 10, 0), (211, '0x0C00', 1, 65535, 65535, 10, 0), (254, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5481, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 39. Con un reproductor, podrás<br>escuchar un tema que te traerá bonitos recuerdos.'
+fila 3790 ni 2889 ord 40 +45=1 +46= 8 +47=0 +38=10246 +26= 14920  ES='♪Sur de Paldea♪' EN='♪ South Province'
+    #537 r40 trip=(476, 0, 0, 378, 0, 0, 574, 0, 0) cola=(2, 0, 0)
+    #23 r378  cue 0x551F9486(1428132998) dur 100 loop 21 flags 0x0100 srst=0x0b5db05b.file#79
+    #23 r476  cue 0xD05CF1C6(3495752134) dur 100 loop 21 flags 0x0B00 srst=0x25768c1b.file#87
+    #23 r574  cue 0x2A385C07(708336647) dur 100 loop 21 flags 0x0B00 srst=0x25768c1b.file#193
+    #69 celdas: [(40, '0x0100', 1, 65535, 65535, 10, 0), (83, '0x0200', 1, 65535, 65535, 10, 0), (126, '0x0300', 1, 65535, 65535, 10, 0), (169, '0x0400', 1, 65535, 65535, 10, 0), (212, '0x0C00', 1, 65535, 65535, 10, 0), (255, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5482, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 40. Con un reproductor, podrás<br>escuchar un tema épico.'
+fila 3798 ni 2902 ord 41 +45=1 +46= 8 +47=0 +38=10502 +26= 14920  ES='♪La academia♪' EN='♪ The Academy'
+    #537 r41 trip=(477, 0, 0, 379, 0, 0, 575, 0, 0) cola=(3, 0, 0)
+    #23 r379  cue 0xEA044747(3926148935) dur  71 loop 9 flags 0x0100 srst=0x0b5db05b.file#80
+    #23 r477  cue 0x9E075387(2651280263) dur  71 loop 9 flags 0x0B00 srst=0x25768c1b.file#88
+    #23 r575  cue 0xF7E2BDC8(4158832072) dur  71 loop 9 flags 0x0B00 srst=0x25768c1b.file#194
+    #69 celdas: [(41, '0x0100', 1, 65535, 65535, 10, 0), (84, '0x0200', 1, 65535, 65535, 10, 0), (127, '0x0300', 1, 65535, 65535, 10, 0), (170, '0x0400', 1, 65535, 65535, 10, 0), (213, '0x0C00', 1, 65535, 65535, 10, 0), (256, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5483, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 41. Con un reproductor, podrás<br>escuchar un tema grandioso.'
+fila 3799 ni 2903 ord 42 +45=1 +46= 8 +47=0 +38=10758 +26= 14920  ES='♪Área Cero♪' EN='♪ Area Zero'
+    #537 r42 trip=(480, 0, 0, 382, 0, 0, 578, 0, 0) cola=(1, 0, 0)
+    #23 r382  cue 0x13CDACC9(332246217) dur 141 loop 14 flags 0x0100 srst=0x0b5db05b.file#83
+    #23 r480  cue 0x395C1709(962336521) dur 141 loop 14 flags 0x0B00 srst=0x25768c1b.file#91
+    #23 r578  cue 0x9337814A(2469888330) dur 141 loop 14 flags 0x0B00 srst=0x25768c1b.file#197
+    #69 celdas: [(42, '0x0100', 1, 65535, 65535, 10, 0), (85, '0x0200', 1, 65535, 65535, 10, 0), (128, '0x0300', 1, 65535, 65535, 10, 0), (171, '0x0400', 1, 65535, 65535, 10, 0), (214, '0x0C00', 1, 65535, 65535, 10, 0), (257, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5492, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 42. Con un reproductor, podrás<br>escuchar un tema con una atmósfera única.'
+fila 3800 ni 2904 ord 43 +45=1 +46= 8 +47=0 +38=11014 +26= 14920  ES='♪Combate vs. Líderes - Paldea♪' EN='♪ Battle! (Gym Leader) 2'
+    #537 r43 trip=(478, 479, 0, 380, 381, 0, 576, 577, 0) cola=(1028, 0, 0)
+    #23 r380  cue 0x7EE8FA08(2129197576) dur 128 loop 8 flags 0x0100 srst=0x0b5db05b.file#81
+    #23 r381  cue 0x60C6C3A7(1623638951) dur  60 loop 18 flags 0x0100 srst=0x0b5db05b.file#82
+    #23 r478  cue 0x6BB1B548(1806808392) dur 128 loop 8 flags 0x0B00 srst=0x25768c1b.file#89
+    #23 r479  cue 0xF2376FE7(4063719399) dur  60 loop 18 flags 0x0B00 srst=0x25768c1b.file#90
+    #23 r576  cue 0xC58D1F89(3314360201) dur 128 loop 8 flags 0x0B00 srst=0x25768c1b.file#195
+    #23 r577  cue 0x4C12DA28(1276303912) dur  60 loop 18 flags 0x0B00 srst=0x25768c1b.file#196
+    #69 celdas: [(43, '0x0100', 1, 65535, 65535, 10, 0), (86, '0x0200', 1, 65535, 65535, 10, 0), (129, '0x0300', 1, 65535, 65535, 10, 0), (172, '0x0400', 1, 65535, 65535, 10, 0), (215, '0x0C00', 1, 65535, 65535, 10, 0), (258, '0x1100', 1, 65535, 65535, 10, 0)]
+    #1227 sets: [(5484, 2, 10000, 0)]  estatico=False
+    Detalle: 'CD de música n.º 43. Con un reproductor, podrás<br>escuchar un tema que infunde valor.'

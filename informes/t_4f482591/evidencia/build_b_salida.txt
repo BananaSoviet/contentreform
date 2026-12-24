@@ -1,0 +1,16 @@
+romfs: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+salida: C:\Proyectos\dev\contentreform-kit\build\t_4f482591-demo\out-b\pack
+contenedor: LD 13b92e73cb22de116762d9a838a7e4a3  LI 4b20a3165d10e7eb672d527754a5e328  (58 discos vanilla)
+— preparando 1 pista(s) de audio
+  disco 1 (♪Disco Beta de B♪) v1: b1.wav -> 0:00:02  1.800 s (2 s en #23) 345644 B 48000 Hz 2 ch
+  disco 1: icono propio por defecto = cabeza 3684 (item_3684)
+— plan: 1 disco(s), 1 pista(s) (filas de #23: 3 = 3 por pista)
+  pista 1/1 (disco 1 ♪Disco Beta de B♪ v1) codificada en 1.9 s
+srst 0x272c6efb.file: 145 -> 146 pistas, 946694728 B
+banco 0x3A160928: 121520 B -> 121904 B, streams 145 -> 146, chunks 312 -> 314
+fdata 0x05d525ae.fdata: 918225824 B, banco 0x3A160928 121520 -> 121904 B (streams 145 -> 146, chunks 312 -> 314), route slot
+root.rdb: 6156592 B (3 campos al día)
+reparto #69: 1 disco(s) nuevo(s) × 8 grupo(s) = 8 fila(s) de entrada; 0 fila(s) de retirada; estáticos intactos: 10
+mod.toml: 18753 B ; construccion.json escrito ; total 10.8 s
+pkmod: C:\Proyectos\dev\contentreform-kit\build\t_4f482591-demo\out-b\dist\gbsound-demo-pack-b-0.1.0.pkmod
+BUILD b OK: C:/Proyectos/dev/contentreform-kit/build/t_4f482591-demo/out-b/dist/gbsound-demo-pack-b-0.1.0.pkmod (2006252760 B) construir 10.8s compilar 116.7s

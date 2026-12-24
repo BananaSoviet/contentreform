@@ -1,0 +1,5 @@
+........................................ss.............................. [ 92%]
+......                                                                   [100%]
+=========================== short test summary info ===========================
+SKIPPED [2] tests\test_mixtapes_iconos.py:65: sin numpy/imagecodecs en este Python (el programa empaquetado los lleva dentro)
+76 passed, 2 skipped in 5.78s

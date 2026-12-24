@@ -1,0 +1,243 @@
+{
+ "esquema": 1,
+ "id": "gyarados",
+ "especie": "Gyarados",
+ "forma": 121,
+ "cadena": {
+  "paquete": "PM00130_GYARADOSU_00_00",
+  "modelo_oid": "0x96e42e0b",
+  "g1m": "0x709613eb",
+  "ktid": "0xefb6f7f0"
+ },
+ "objetivo": {
+  "tono": 357.24,
+  "regla_de_serie": "color del Pokemon normal -> color del shiny, texel a texel: todo lo azul del normal (H 150..255, S>=0.12) pasa al rojo del cuerpo (233,52,58; medido en textura 238.7,53.3,58.3); lo blanco/crema se queda blanco/crema; boca y lengua originales se conservan; el mapa de sombreado queda neutro.",
+  "fuente_shiny": "Artwork oficial del shiny (Pokemon Gyarados): PokeAPI/sprites, sprites/pokemon/other/official-artwork/shiny/130.png (https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/130.png), descargado y medido el 2026-12-20: 20.276 px rojos de 60.163 opacos, RGB medio [164,70,69], H=0.8, S=0.59. Copia de referencia que dio Edu el 19-dic-2026 (Shiny_Gyarados_661f67.webp, 896x1082, native-inputs): 144.548 px rojos de 369.447 opacos, RGB medio [204,83,90], H=356.8, S=0.59, V=0.80.",
+  "fuente_normal": "Captura en juego del Gyarados normal que dio Edu (gyarados_normal_751290.jpg, 1262x714, 19-dic-2026): azul dominante RGB medio [99,129,202], H=227.8, S=0.49. Sirve de control del azul de partida; en la textura el ancla azul medida es (52,181,233) H=197.2.",
+  "nota": "H del destino = H del ancla azul (197.24) + 160 = 357.24. Ronda 4 (t_38d2d865): se elimina el mapa anatomico de la v5; la receta es la plantilla de serie (pares de color del normal -> shiny) y se copia tal cual cambiando los RGB medidos y la cadena."
+ },
+ "fdata_mundo": "motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata",
+ "seleccion": {
+  "formato": "dxt1",
+  "ancho": 1024,
+  "alto": 1024
+ },
+ "regiones": [
+  {
+   "nombre": "cabeza",
+   "g1t": [
+    "0x68f55f96",
+    "0x255da9c0"
+   ],
+   "materiales": {
+    "0": [
+     "0x68f55f96",
+     "0x255da9c0"
+    ],
+    "1": [
+     "0xfd33cf35",
+     "0xb99c195f"
+    ]
+   },
+   "reglas": [
+    {
+     "tipo": "proyeccion",
+     "nombre": "albedo_azul_rojo_blanco",
+     "extremos": [
+      [
+       52.0,
+       181.0,
+       233.0
+      ],
+      [
+       214.0,
+       217.0,
+       214.0
+      ]
+     ],
+     "destino": [
+      [
+       233.0,
+       52.0,
+       58.0
+      ],
+      [
+       252.0,
+       252.0,
+       252.0
+      ]
+     ],
+     "cuantizar": true,
+     "umbral": 0.5
+    },
+    {
+     "tipo": "conservar",
+     "nombre": "boca_lengua_original",
+     "filtro": {
+      "h_min": 330.0,
+      "h_max": 25.0,
+      "s_min": 0.25
+     },
+     "pisa": true
+    }
+   ]
+  },
+  {
+   "nombre": "cuerpo",
+   "g1t": [
+    "0xfd33cf35",
+    "0xb99c195f"
+   ],
+   "materiales": {
+    "1": [
+     "0xfd33cf35",
+     "0xb99c195f"
+    ]
+   },
+   "reglas": [
+    {
+     "tipo": "proyeccion",
+     "nombre": "albedo_azul_rojo_crema",
+     "extremos": [
+      [
+       52.0,
+       181.0,
+       233.0
+      ],
+      [
+       228.0,
+       215.0,
+       126.0
+      ]
+     ],
+     "destino": [
+      [
+       233.0,
+       52.0,
+       58.0
+      ],
+      [
+       228.0,
+       215.0,
+       126.0
+      ]
+     ],
+     "cuantizar": true,
+     "umbral": 0.5
+    },
+    {
+     "tipo": "escala",
+     "nombre": "blancos_neutros",
+     "par": [
+      [
+       252.0,
+       252.0,
+       252.0
+      ],
+      [
+       252.0,
+       252.0,
+       252.0
+      ]
+     ],
+     "v_min": 0.5,
+     "v_max": 0.95,
+     "filtro": {
+      "s_max": 0.12
+     },
+     "pisa": true
+    }
+   ]
+  },
+  {
+   "nombre": "sombra",
+   "g1t": [
+    "0xb25fcecf"
+   ],
+   "reglas": [
+    {
+     "tipo": "solido",
+     "nombre": "sombra_neutra",
+     "destino": [
+      255.0,
+      255.0,
+      255.0
+     ]
+    }
+   ]
+  }
+ ],
+ "validacion": {
+  "diff_fuera_visible_max": 96,
+  "diff_fuera_medio_max": 1.0,
+  "familia_restante_max": 0,
+  "azules_restantes_max": 0,
+  "palidos_frios_max": 0,
+  "alfa_transparentes_pintados_max": 0,
+  "solapes_max": 0,
+  "pixeles_repintados_min": 1,
+  "sin_clasificar_max": 0
+ },
+ "regresion": {
+  "fdata_original_sha256": {
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata": "d7103a512d173309ffd9af157741398b3ecffb284c498f38caca851e9d452cba"
+  },
+  "fdata_sha256": {
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata": "d45000ae4f709f79c00a254d4295f09f862a1ae33bc61afc6a83134789ee6699"
+  },
+  "g1t": {
+   "0x255da9c0": {
+    "sha256_antes": "7065a905e9551506691ce62c1c89d9c81991b9aee38a03a1e12ffe0749f883e7",
+    "sha256_despues": "d8a27a50a2a414afaf6e5abf809c2dff74107dba696b26d6bf22d76bb2079559",
+    "repintados": 1048576
+   },
+   "0x68f55f96": {
+    "sha256_antes": "82b94fad169d0dca93efe0096b716308f83ae0f133024048e333887d583bbd56",
+    "sha256_despues": "6a52779ec81ea22de3ecb9899c45a2d3af01e1c5002406f556bdfb0d5e569618",
+    "repintados": 1048576
+   },
+   "0xb25fcecf": {
+    "sha256_antes": "26bd7feb00502f4a3d8b135e7a1e157e9d0351e0cff13601cea0bb1d412f815b",
+    "sha256_despues": "d590b4a73b18e3ba1df3743d22ac1bf291a5706bd0a93d52ef7b460d1048c16f",
+    "repintados": 1048576
+   },
+   "0xb99c195f": {
+    "sha256_antes": "ea638a4ed09b75b00ab5415da4068a703330db53638f8351b5b4d2fbde303e35",
+    "sha256_despues": "ba428f81d7b12dc2f87bada9e00564da2b987c42fad83449a33464684ef07927",
+    "repintados": 1048576
+   },
+   "0xfd33cf35": {
+    "sha256_antes": "d0ec3b41f9873a4de64093a9915a96ae20c7d9d97870165dc67e45bd716ddae6",
+    "sha256_despues": "253f37252cd4368346093400f66b1cfa289aa12e020bb099c7f7a9dba9da7835",
+    "repintados": 1048576
+   }
+  }
+ },
+ "mod": {
+  "id": "shinydex-gyarados",
+  "version": "0.1.0",
+  "nombre": "Shinydex piloto: Gyarados",
+  "cabecera": [
+   "# Shinydex piloto 3.0.0 - Gyarados (forma 121, modelo g1m 0x709613eb).",
+   "# Generado por `tools/modelos/shinificar.py construir`; no contiene texto ni",
+   "# assets del juego (solo hashes, tamanos y esta receta)."
+  ],
+  "etiqueta_iconos": "regla anterior (G3 firmado, no se toca en ronda 4)",
+  "descripcion": "Piloto Shinydex 3.0.0 (ronda 4): repinta Gyarados por COLOR del normal -> shiny, sin mapa anatomico: todo lo azul del normal (cabeza, cresta/frillo, espigas, cola, bigotes) pasa al rojo del cuerpo (233,52,58); blanco de aletas/dientes y crema del vientre quedan blanco/crema; boca y lengua originales se conservan; mapa de sombreado neutro (identidad). Solo 0x738d2a35.fdata; los iconos (0x00011c54.fdata, G3) no se tocan.",
+  "comentario": [
+   "Receta v6 (ronda 4, t_38d2d865): plantilla de serie por color, sin piezas.",
+   "  cabeza (0x68f55f96/0x255da9c0): proyeccion cuantizada azul(52,181,233)<->blanco",
+   "    (214,217,214) -> rojo(233,52,58)<->blanco(252,252,252), umbral 0.5 (azul claro y",
+   "    azul oscuro -> rojo; blanco y gris -> blanco); boca/lengua originales conservadas",
+   "    por filtro de tono rojo (h 330..25, s>=0.25), que pisa al final.",
+   "  cuerpo (0xfd33cf35/0xb99c195f): proyeccion cuantizada azul<->crema(228,215,126) ->",
+   "    rojo<->crema; palidos S<=0.12 (dientes/labios blancos) -> blanco neutro 252.",
+   "  sombra (0xb25fcecf): mapa de sombreado a blanco = identidad (no tiñe).",
+   "  causa v5: el mapa anatomico pintaba blanco el frillo, las espigas y la aleta de cola",
+   "    (que en el normal son AZULES) y rojo oscuro la corona; en pantalla salian gris y",
+   "    marron. Aqui manda el color original: azul -> rojo, sin piezas.",
+   "  gates: azules_restantes=0, palidos_frios=0, familia_restante=0, diff_fuera<=1.0"
+  ],
+  "why_mundo": "bundle de personajes 3.0.0 con los 5 g1t DXT1 1024x1024 de Gyarados repintados por color del normal -> shiny (cabeza, cresta/frillo, espigas, cola y bigotes al rojo del cuerpo 233,52,58; blanco de aletas y dientes y crema del vientre intactos; boca/lengua conservadas; mapa de sombreado blanco neutro); resto de entradas byte a byte del dump. Iconos fuera de esta ronda (G3 firmado)."
+ }
+}

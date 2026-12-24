@@ -1,0 +1,7 @@
+# md5 del dump (solo lectura) antes y después
+13b92e73cb22de116762d9a838a7e4a3 *C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs/LD_C0_R.BIN
+4b20a3165d10e7eb672d527754a5e328 *C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs/LI_C0_R.IDX
+# md5 del save real de Edu (cuenta 020000.. G00) despues
+0cf4d07f8597f96969ed5b9974d948a7 *C:/Games/switch2/Recompia-0.25.5/save/account/020000000000000070636552484e4341/G00/CMNDAT.BIN
+# md5 copia de partida (save-copia)
+0cf4d07f8597f96969ed5b9974d948a7 *<workspace>/save-copia/G00/CMNDAT.BIN

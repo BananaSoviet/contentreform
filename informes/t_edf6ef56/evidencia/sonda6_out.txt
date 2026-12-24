@@ -1,0 +1,24 @@
+== slots por id (=nameIndex+3) de los 58 discos: no vacios y longitudes ==
+  es: patrones(no vacio) {(1, 0, 1, 1, 0, 1): 58}
+     longitudes por slot: {0: (7, 30), 2: (7, 30), 3: (10, 33), 5: (10, 33)}
+  en: patrones(no vacio) {(1, 0, 1, 1, 0, 1): 58}
+     longitudes por slot: {0: (6, 39), 2: (6, 39), 3: (29, 62), 5: (31, 64)}
+  jp: patrones(no vacio) {(1, 0, 0, 0, 0, 0): 58}
+     longitudes por slot: {0: (5, 24)}
+  de: patrones(no vacio) {(1, 1, 1, 1, 1, 1): 58}
+     longitudes por slot: {0: (8, 25), 1: (8, 25), 2: (8, 25), 3: (28, 45), 4: (28, 45), 5: (29, 46)}
+
+== formas del nombre: prefijos de cada slot (ES) ==
+  slot 0: {'♪…': 58}
+  slot 1: {}
+  slot 2: {'♪…': 58}
+  slot 3: {'CD …': 58}
+  slot 4: {}
+  slot 5: {'CD …': 58}
+  ejemplo fila 2279 ni 2969: [(0, 12, '♪<cadena>♪'), (1, 0, 'vacio'), (2, 12, '♪<cadena>♪'), (3, 15, 'CD ♪<cadena>♪'), (4, 0, 'vacio'), (5, 15, 'CD ♪<cadena>♪')]
+
+== ids libres: bloques de 6 slots vacios en los 9 idiomas ==
+  nameIndex libres (9 idiomas + desc): 1475 primeros: [158, 252, 284, 285, 286, 287, 291, 292, 293, 294, 295, 296] 158 libre: True
+  id de texto 161 (ni 158) en el dump: es slot0=b''
+  desc es[158]=b''
+  pool nombres es: 228162  desc es pool: 161184

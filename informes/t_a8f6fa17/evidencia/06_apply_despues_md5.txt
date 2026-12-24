@@ -1,0 +1,3 @@
+$ md5sum copia pristina despues
+13b92e73cb22de116762d9a838a7e4a3 *build/banco-unico-3.0.0-copia-contenedor/LD_C0_R.BIN
+4b20a3165d10e7eb672d527754a5e328 *build/banco-unico-3.0.0-copia-contenedor/LI_C0_R.IDX

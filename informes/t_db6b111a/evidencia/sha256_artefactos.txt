@@ -1,0 +1,9 @@
+== t_db6b111a artefactos ==
+10735069caf55f090843d3b8b1d0d80a6cbaa004d301908f4749e678d1f20aee *build/builder-exe-r4/GBSoundMixtapes/GBSoundMixtapes.exe
+552bca1281d7b910d98d40973d035dd77b2de714057148b0eeddc1f41ad469aa *build/builder-exe-r4/GBSoundMixtapes-1.0.0-win64.zip
+7a112e02738864023cc2db6ed5e0a0e3c47eeff7b141d62a1551478754434d3b *informes/t_db6b111a/antes_catalogo_fuente.png
+ed161b5c8638b4f8a9c095fc2293c684d834003df079ca669cf1bc81951b0e1f *informes/t_db6b111a/despues_catalogo_exe.png
+
+== dump real (solo lectura) ==
+13b92e73cb22de116762d9a838a7e4a3 *C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs/LD_C0_R.BIN
+4b20a3165d10e7eb672d527754a5e328 *C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs/LI_C0_R.IDX

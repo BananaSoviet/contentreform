@@ -1,0 +1,15 @@
+== base 3.0.0 tabla #1097 stride 56 count 6000
+   grupos +42 (todas): {0: 1822, 1: 3107, 9: 119, 10: 605, 11: 347}
+   grupos +42 (con nombre ES): {1: 2891, 9: 119, 10: 575, 11: 334}
+   grupos +42 (con desc ES): {1: 2445, 9: 114, 10: 354, 11: 166}
+   grupo  1: filas 3107+3107  con nombre 2891  primer/ultima fila 6..4499  nameIndex min/max 1/2968
+   grupo  9: filas  119+119  con nombre  119  primer/ultima fila 422..4599  nameIndex min/max 343/1489
+   grupo 10: filas  605+605  con nombre  575  primer/ultima fila 434..3750  nameIndex min/max 344/2997
+   grupo 11: filas  347+347  con nombre  334  primer/ultima fila 49..4799  nameIndex min/max 128/3341
+== base 2.0.1a tabla #983 stride 68 count 4600
+   grupos +42 (todas): {0: 769, 1: 3107, 9: 119, 10: 605}
+   grupos +42 (con nombre ES): {1: 2891, 9: 119, 10: 575}
+   grupos +42 (con desc ES): {1: 2445, 9: 114, 10: 354}
+   grupo  1: filas 3107+3107  con nombre 2891  primer/ultima fila 6..4499  nameIndex min/max 1/2968
+   grupo  9: filas  119+119  con nombre  119  primer/ultima fila 422..4599  nameIndex min/max 343/1489
+   grupo 10: filas  605+605  con nombre  575  primer/ultima fila 434..3750  nameIndex min/max 344/2997

@@ -1,0 +1,7 @@
+ok    doctor.dump                                    C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+ok    doctor.paquete.banco-paridad-1-0               build/pkmod/banco-paridad-1-0-0.1.0.pkmod
+ok    tabla.#23                                      mod 'banco-paridad-1-0': tabla #23 count 1001, version 2, stride 12 B, payload 12080 B
+ok    tabla.#537                                     mod 'banco-paridad-1-0': tabla #537 count 201, version 0, stride 24 B, payload 4888 B
+ok    tabla.#1097                                    mod 'banco-paridad-1-0': tabla #1097 count 6000, version 3, stride 56 B, payload 336064 B
+aviso mod.banco-paridad-1-0.texto.2281               mod 'banco-paridad-1-0': el texto id 2281 deja idiomas sin rellenar: jp, en, fr, it, de, zh-TW, kr, zh-CN
+resultado: sano con avisos (0 fallo(s), 1 aviso(s))

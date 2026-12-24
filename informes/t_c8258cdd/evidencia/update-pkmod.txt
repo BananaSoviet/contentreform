@@ -1,0 +1,36 @@
+### ziplist update pkmod
+File Name                                             Modified             Size
+mod.toml                                       1980-01-01 00:00:00         4551
+payload/LD_C0_R.BIN                            1980-01-01 00:00:00    281570304
+payload/LI_C0_R.IDX                            1980-01-01 00:00:00       412704
+update_plan.txt                                1980-01-01 00:00:00          693
+bin/windows-x64/mod.dll                        1980-01-01 00:00:00       155136
+
+### sha256 update pkmod
+5d4034c85f0a27b884ec80f263efafbb07f4faf5da98ab33ddfa52b0519f67fe *build/t_c8258cdd/demo-update-zona-0.1.0.pkmod
+
+### sha256 dll
+664e8ce111d3946e57e67ccf9fc46823b1e0dbb8f537af267a5e43cdd2a1c4af *build/runtime/update_runtime.dll
+
+### validate pkmod update
+mod: demo-update-zona@0.1.0  (1 ediciones de bytes, 8 de texto, 2 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)
+rc=0
+
+### doctor pkmod update
+ok    doctor.dump                                    C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+ok    doctor.paquete.demo-update-zona                build/t_c8258cdd/demo-update-zona-0.1.0.pkmod
+ok    tabla.#1097                                    mod 'demo-update-zona': tabla #1097 count 6000, version 3, stride 56 B, payload 336064 B
+resultado: sano (0 fallo(s), 0 aviso(s))
+rc=0
+
+### try --seco pkmod update
+[seco] validado: demo-update-zona@0.1.0 base 3.0.0 contra C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+[seco] celdas: #1097 fila 63 +34 u16 2281 -> 2963; #4919 id 2966 slots 0,0,2,2,3,3,5,5 -> "Baya de noche" / "Baya de prueba" / "Bayas de noche" / "Bayas de prueba"
+[seco] usaria el paquete: C:\Proyectos\dev\contentreform-kit\build\t_c8258cdd\demo-update-zona-0.1.0.pkmod
+[seco] instalaria: C:\games\switch2\Recompia-0.25.5\mods\demo-update-zona-0.1.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "demo-update-zona"; disabled -= "demo-update-zona"  (no se escribe nada)
+[seco] mira en pantalla: Fila 14 (Update) en partida: el objeto del hueco 0 de la bolsa se llama «Baya de prueba» en la zona 4 y «Baya de noche» en la zona 12; el runtime reevalua la condicion al cambiar de zona.
+rc=0

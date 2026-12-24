@@ -151,6 +151,27 @@ def test_target_locale_sobre_familias_medidas():
     assert rep6.ok and expansiones_locale(carga[0]) == ((ITEM, ""),)
 
 
+def test_target_locale_sobre_descripciones_textpool():
+    """Regresión: las descripciones (#4905..#4913 en 3.0.0) son familia medida."""
+    ES_DESC = _B.text_desc_start + 5
+    assert tables.get(ES_DESC).kind == "textpool"
+    assert tables.get(ES_DESC).language == "es"
+    uno, rep = _parse(_doc(Target=f"#{ES_DESC}", TargetLocale="es"))
+    assert rep.ok, [i.as_dict() for i in rep.issues]
+    assert expansiones_locale(uno[0]) == ((ES_DESC, "es"),)
+    todos, rep = _parse(_doc(Target=f"#{ES_DESC}"))
+    assert rep.ok, [i.as_dict() for i in rep.issues]
+    exp = expansiones_locale(todos[0])
+    assert len(exp) == 9 and exp[5] == (ES_DESC, "es")
+    assert {code for _, code in exp} == set(tables.NAMES_LANGS)
+    _, rep2 = _parse(_doc(Target=f"#{ES_DESC}", TargetLocale="fr-FR"))
+    assert any(i.code == "load.locale" for i in rep2.errors)
+    _, rep3 = _parse(_doc(Target=f"#{ES_DESC}", TargetLocale=""))
+    assert any(i.code == "load.locale.base" for i in rep3.errors)
+    _, rep4 = _parse(_doc(Target=f"#{ES_DESC}", TargetLocale="jp"))
+    assert any(i.code == "load.locale.match" for i in rep4.errors)
+
+
 def _mundo(tmp_path):
     cont = helpers.make_container(
         os.path.join(str(tmp_path), "original"),

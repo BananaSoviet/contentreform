@@ -1,0 +1,81 @@
+== base 3.0.0: 58 discos; por grupo +42 {1: 43, 10: 10, 11: 5}
+   banco 0xB02FE669: 16 streams (16 externos)
+   banco 0x1E474A88: 83 streams (83 externos)
+   banco 0x3A160928: 145 streams (145 externos)
+   banco 0x38602648: 220 streams (220 externos)
+   banco 0x0A00E0E7: 22 streams (22 externos)
+ grupo  1: 43 discos | con fila #537=43 | cues=249 (flags {'0x0100': 83, '0x0b00': 166}) | cues en srst=249 {'0x0b5db05b.file': 83, '0x25768c1b.file': 166} | ords=[1, 2, 3, '...']
+           celdas #69=258 en 43 discos | sets #1227=43/43 discos | estaticos=10 | apariencia=43/43 | bancos={('1e474a88',): 83, ('38602648',): 166}
+      fila 3751 ord  1 ni 2850 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(2171, 0, 10000), (5356, 0, 10000)] estatico True cues 9 ES='♪Pantalla del título♪' EN='♪ Title Screen'
+      fila 3752 ord  2 ni 2851 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5357, 0, 10000)] estatico False cues 9 ES='♪Pueblo Paleta♪' EN='♪ Pallet Town Theme'
+      fila 3753 ord  3 ni 2852 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5361, 0, 10000)] estatico False cues 9 ES='♪Laboratorio del Profesor Oak♪' EN='♪ Professor Oak’s Laboratory'
+      fila 3754 ord  4 ni 2853 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5360, 0, 10000)] estatico False cues 9 ES='♪Ruta hacia Ciudad Verde♪' EN='♪ Road to Viridian City'
+      fila 3755 ord  5 ni 2854 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(2375, 0, 10000), (5366, 0, 10000)] estatico True cues 9 ES='♪Ciudad Plateada♪' EN='♪ Pewter City Theme'
+      fila 3756 ord  6 ni 2855 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(2172, 0, 10000), (5364, 0, 10000)] estatico True cues 3 ES='♪Centro Pokémon♪' EN='♪ Pokémon Center'
+      fila 3757 ord  7 ni 2856 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(2376, 0, 10000), (5362, 0, 10000)] estatico True cues 9 ES='♪Cuevas del Monte Moon♪' EN='♪ Caves of Mt. Moon'
+      fila 3758 ord  8 ni 2857 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5363, 0, 10000)] estatico False cues 9 ES='♪Ruta hacia Ciudad Celeste♪' EN='♪ Road to Cerulean City'
+      fila 3759 ord  9 ni 2858 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5354, 0, 10000)] estatico False cues 9 ES='♪Ciudad Fucsia♪' EN='♪ Fuchsia City Theme'
+      fila 3760 ord 10 ni 2859 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(2457, 0, 10000), (5365, 0, 10000)] estatico True cues 9 ES='♪Gimnasio Pokémon♪' EN='♪ Pokémon Gym'
+      fila 3761 ord 11 ni 2860 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5355, 0, 10000)] estatico False cues 9 ES='♪Camino a casa de Bill♪' EN='♪ Road to Bill'
+      fila 3762 ord 12 ni 2861 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(2291, 0, 10000), (5358, 0, 10000)] estatico True cues 9 ES='♪Ciudad Carmín♪' EN='♪ Vermilion City Theme'
+      fila 3763 ord 13 ni 2862 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(2292, 0, 10000), (5359, 0, 10000)] estatico True cues 9 ES='♪S. S. Anne♪' EN='♪ The S.S. Anne'
+      fila 3764 ord 14 ni 2863 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(2173, 0, 10000), (5490, 0, 10000)] estatico True cues 9 ES='♪Guarida del Team Rocket♪' EN='♪ Rocket Hideout'
+      fila 3765 ord 15 ni 2864 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(2458, 0, 10000), (5368, 0, 10000)] estatico True cues 9 ES='♪Silph S. A.♪' EN='♪ Silph Co.'
+      fila 3766 ord 16 ni 2865 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5367, 0, 10000)] estatico False cues 9 ES='♪Combate vs. Líderes - Kanto♪' EN='♪ Battle! (Gym Leader Battle)'
+      fila 3767 ord 17 ni 2866 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5465, 0, 10000)] estatico False cues 6 ES='♪Cueva Unión♪' EN='♪ Union Cave'
+      fila 3768 ord 18 ni 2867 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5466, 0, 10000)] estatico False cues 6 ES='♪Ciudad Iris♪' EN='♪ Ecruteak City'
+      fila 3769 ord 19 ni 2868 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5467, 0, 10000)] estatico False cues 6 ES='♪Torre Campana♪' EN='♪ Bell Tower'
+      fila 3770 ord 20 ni 2869 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5468, 0, 10000)] estatico False cues 6 ES='♪Ciudad Arborada♪' EN='♪ Fortree City'
+      fila 3771 ord 21 ni 2870 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5469, 0, 10000)] estatico False cues 6 ES='♪Arrecípolis♪' EN='♪ Sootopolis City'
+      fila 3772 ord 22 ni 2871 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5470, 0, 10000)] estatico False cues 6 ES='♪Ruta 209 de Sinnoh - Día♪' EN='♪ Route 209 (Day)'
+      fila 3773 ord 23 ni 2872 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5471, 0, 10000)] estatico False cues 6 ES='♪Monte Corona♪' EN='♪ Mt. Coronet'
+      fila 3774 ord 24 ni 2873 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(2374, 0, 10000), (4003, 0, 10000), (5485, 0, 10000)] estatico True cues 6 ES='♪Sala de Juegos♪' EN='♪ Game Corner'
+      fila 3775 ord 25 ni 2874 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5472, 0, 10000)] estatico False cues 3 ES='♪Ciudad Fayenza♪' EN='♪ Driftveil City'
+      fila 3776 ord 26 ni 2875 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5473, 0, 10000)] estatico False cues 3 ES='♪Ruta 10 de Teselia♪' EN='♪ Route 10 (Unova)'
+      fila 3777 ord 27 ni 2876 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5487, 0, 10000)] estatico False cues 3 ES='♪Complementos del Musical♪' EN='♪ Dress Up with Props'
+      fila 3778 ord 28 ni 2877 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5474, 0, 10000)] estatico False cues 3 ES='♪Ciudad Fractal♪' EN='♪ Snowbelle City'
+      fila 3779 ord 29 ni 2878 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5486, 0, 10000)] estatico False cues 3 ES='♪Boutique♪' EN='♪ Boutique'
+      fila 3780 ord 30 ni 2879 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5488, 0, 10000)] estatico False cues 3 ES='♪Superentrenamiento♪' EN='♪ Super Training!'
+      fila 3781 ord 31 ni 2880 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5489, 0, 10000)] estatico False cues 3 ES='♪Gran Concurso Pokémon♪' EN='♪ Contest Spectacular!'
+      fila 3782 ord 32 ni 2881 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5475, 0, 10000)] estatico False cues 3 ES='♪Ciudad Hauoli - Día♪' EN='♪ Hau’oli City (Day)'
+      fila 3783 ord 33 ni 2882 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5476, 0, 10000)] estatico False cues 3 ES='♪Paraíso Æther♪' EN='♪ Aether Paradise'
+      fila 3784 ord 34 ni 2883 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5477, 0, 10000)] estatico False cues 3 ES='♪Ultraurbe♪' EN='♪ Ultra Ruin'
+      fila 3785 ord 35 ni 2884 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5491, 0, 10000)] estatico False cues 3 ES='♪Área Silvestre - Norte♪' EN='♪ Wild Area (North)'
+      fila 3786 ord 36 ni 2885 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5478, 0, 10000)] estatico False cues 3 ES='♪Ciudad Puntera♪' EN='♪ Wyndon'
+      fila 3787 ord 37 ni 2886 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5479, 0, 10000)] estatico False cues 3 ES='♪Torre Rose♪' EN='♪ Rose Tower'
+      fila 3788 ord 38 ni 2887 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5480, 0, 10000)] estatico False cues 6 ES='♪Combate vs. Líderes - Galar♪' EN='♪ Battle! (Gym Leader) 1'
+      fila 3789 ord 39 ni 2888 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5481, 0, 10000)] estatico False cues 3 ES='♪Villa Jubileo♪' EN='♪ Jubilife Village'
+      fila 3790 ord 40 ni 2889 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5482, 0, 10000)] estatico False cues 3 ES='♪Sur de Paldea♪' EN='♪ South Province'
+      fila 3798 ord 41 ni 2902 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5483, 0, 10000)] estatico False cues 3 ES='♪La academia♪' EN='♪ The Academy'
+      fila 3799 ord 42 ni 2903 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5492, 0, 10000)] estatico False cues 3 ES='♪Área Cero♪' EN='♪ Area Zero'
+      fila 3800 ord 43 ni 2904 celdas#69 [256, 512, 768, 1024, 3072, 4352] sets#1227 [(5484, 0, 10000)] estatico False cues 6 ES='♪Combate vs. Líderes - Paldea♪' EN='♪ Battle! (Gym Leader) 2'
+ grupo 10: 10 discos | con fila #537=10 | cues=45 (flags {'0x0a00': 15, '0x0b00': 30}) | cues en srst=45 {'0x25768c1b.file': 30, '0x9d464c3c.file': 15} | ords=[55, 56, 57, '...']
+           celdas #69=20 en 10 discos | sets #1227=10/10 discos | estaticos=0 | apariencia=10/10 | bancos={('b02fe669',): 15, ('38602648',): 30}
+      fila 2279 ord 55 ni 2969 celdas#69 [1280, 4352] sets#1227 [(2513, 0, 10000), (4004, 0, 10000)] estatico False cues 9 ES='♪El mar♪' EN='♪ The Sea'
+      fila 2280 ord 56 ni 2970 celdas#69 [1280, 4352] sets#1227 [(4005, 0, 10000)] estatico False cues 6 ES='♪Ciudad Malva♪' EN='♪ Violet City'
+      fila 2281 ord 57 ni 2971 celdas#69 [1280, 4352] sets#1227 [(4006, 0, 10000)] estatico False cues 6 ES='♪Buceo♪' EN='♪ Dive'
+      fila 2282 ord 58 ni 2972 celdas#69 [1280, 4352] sets#1227 [(4007, 0, 10000)] estatico False cues 6 ES='♪Ciudad Canal - Noche♪' EN='♪ Canalave City (Night)'
+      fila 2283 ord 59 ni 2973 celdas#69 [1280, 4352] sets#1227 [(4008, 0, 10000)] estatico False cues 3 ES='♪Pueblo Arenisca - Verano♪' EN='♪ Undella Town (Summer)'
+      fila 2284 ord 60 ni 2974 celdas#69 [1280, 4352] sets#1227 [(4009, 0, 10000)] estatico False cues 3 ES='♪Ciudad Luminalia♪' EN='♪ Lumiose City'
+      fila 2285 ord 61 ni 2975 celdas#69 [1280, 4352] sets#1227 [(4010, 0, 10000)] estatico False cues 3 ES='♪Pueblo Po♪' EN='♪ Po Town'
+      fila 2286 ord 62 ni 2976 celdas#69 [1280, 4352] sets#1227 [(4011, 0, 10000)] estatico False cues 3 ES='♪Pueblo Ladera♪' EN='♪ Stow-on-Side'
+      fila 2287 ord 63 ni 2977 celdas#69 [1280, 4352] sets#1227 [(4012, 0, 10000)] estatico False cues 3 ES='♪Ciudad Cántara♪' EN='♪ Cascarrafa'
+      fila 2288 ord 64 ni 2978 celdas#69 [1280, 4352] sets#1227 [(4013, 0, 10000)] estatico False cues 3 ES='♪Hotel Z♪' EN='♪ Hotel Z'
+ grupo 11: 5 discos | con fila #537=5 | cues=24 (flags {'0x0b00': 24}) | cues en srst=24 {'0x25768c1b.file': 24} | ords=[70, 71, 72, '...']
+           celdas #69=10 en 5 discos | sets #1227=5/5 discos | estaticos=0 | apariencia=5/5 | bancos={('38602648',): 24}
+      fila 2595 ord 70 ni 2610 celdas#69 [9, 4352] sets#1227 [(4014, 0, 10000)] estatico False cues 6 ES='♪Ciudad Portual♪' EN='♪ Slateport City'
+      fila 2596 ord 71 ni 2611 celdas#69 [9, 4352] sets#1227 [(4015, 0, 10000)] estatico False cues 6 ES='♪Ciudad Corazón - Día♪' EN='♪ Hearthome City (Day)'
+      fila 2597 ord 72 ni 2612 celdas#69 [9, 4352] sets#1227 [(4016, 0, 10000)] estatico False cues 6 ES='♪Auditorio♪' EN='♪ Contest Hall'
+      fila 2598 ord 73 ni 2613 celdas#69 [9, 4352] sets#1227 [(4017, 0, 10000)] estatico False cues 3 ES='♪Rodaje en Pokéwood♪' EN='♪ Filming Underway at Pokéstar Studios!'
+      fila 2599 ord 74 ni 2614 celdas#69 [9, 4352] sets#1227 [(4018, 0, 10000)] estatico False cues 3 ES='♪Salón Camerino♪' EN='♪ Coiffure Clips'
+   srst del dump: [('0x0b5db05b.file', 83), ('0x20672b3b.file', 3), ('0x25768c1b.file', 220), ('0x272c6efb.file', 145), ('0x9d464c3c.file', 16), ('0xf71746ba.file', 22)]
+== base 2.0.1a: 53 discos; por grupo +42 {1: 43, 10: 10}
+ grupo  1: 43 discos | con fila #486=43 | cues=83 (flags {'0x0100': 83}) | cues en srst=83 {'0x0b5db05b.file': 83} | ords=[1, 2, 3, '...']
+      fila 3751 ord  1 ni 2850 cues 3 ES='♪Pantalla del título♪'
+      fila 3752 ord  2 ni 2851 cues 3 ES='♪Pueblo Paleta♪'
+      fila 3753 ord  3 ni 2852 cues 3 ES='♪Laboratorio del Profesor Oak♪'
+ grupo 10: 10 discos | con fila #486=10 | cues=15 (flags {'0x0a00': 15}) | cues en srst=15 {'0x9d464c3c.file': 15} | ords=[55, 56, 57, '...']
+      fila 2279 ord 55 ni 2969 cues 3 ES='♪El mar♪'
+      fila 2280 ord 56 ni 2970 cues 2 ES='♪Ciudad Malva♪'
+      fila 2281 ord 57 ni 2971 cues 2 ES='♪Buceo♪'
+   srst del dump: [('0x0b5db05b.file', 83), ('0x272c6efb.file', 145), ('0x9d464c3c.file', 16), ('0xf71746ba.file', 22)]

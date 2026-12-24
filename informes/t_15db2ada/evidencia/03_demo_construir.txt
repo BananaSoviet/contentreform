@@ -1,0 +1,77 @@
+romfs: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+salida: C:\Proyectos\dev\contentreform-kit\build\t_15db2ada-demo\gbsound-grow-demo-0.1.0.pack
+contenedor: LD 13b92e73cb22de116762d9a838a7e4a3  LI 4b20a3165d10e7eb672d527754a5e328  (58 discos vanilla)
+pistas nuevas: 30 (> 25, lo que cabia en la ranura del banco 0x3A160928 sin ampliarla). El banco se amplia con fdata.inject(route="grow"): su ranura crece y las entradas que tiene detras en el .fdata se desplazan con sus fdata_offset de root.rdb al dia.
+— preparando 30 pista(s) de audio
+  disco 1 (♪Disco 01 sin tope♪) v1: tono_000_330Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 1 (♪Disco 01 sin tope♪) v2: tono_001_350Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 1 (♪Disco 01 sin tope♪) v3: tono_002_370Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 2 (♪Disco 02 sin tope♪) v1: tono_003_390Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 2 (♪Disco 02 sin tope♪) v2: tono_004_410Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 2 (♪Disco 02 sin tope♪) v3: tono_005_430Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 3 (♪Disco 03 sin tope♪) v1: tono_006_450Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 3 (♪Disco 03 sin tope♪) v2: tono_007_470Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 3 (♪Disco 03 sin tope♪) v3: tono_008_490Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 4 (♪Disco 04 sin tope♪) v1: tono_009_510Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 4 (♪Disco 04 sin tope♪) v2: tono_010_530Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 4 (♪Disco 04 sin tope♪) v3: tono_011_550Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 5 (♪Disco 05 sin tope♪) v1: tono_012_570Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 5 (♪Disco 05 sin tope♪) v2: tono_013_590Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 5 (♪Disco 05 sin tope♪) v3: tono_014_610Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 6 (♪Disco 06 sin tope♪) v1: tono_015_630Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 6 (♪Disco 06 sin tope♪) v2: tono_016_650Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 6 (♪Disco 06 sin tope♪) v3: tono_017_670Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 7 (♪Disco 07 sin tope♪) v1: tono_018_690Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 7 (♪Disco 07 sin tope♪) v2: tono_019_710Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 7 (♪Disco 07 sin tope♪) v3: tono_020_730Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 8 (♪Disco 08 sin tope♪) v1: tono_021_750Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 8 (♪Disco 08 sin tope♪) v2: tono_022_770Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 8 (♪Disco 08 sin tope♪) v3: tono_023_790Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 9 (♪Disco 09 sin tope♪) v1: tono_024_810Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 9 (♪Disco 09 sin tope♪) v2: tono_025_830Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 9 (♪Disco 09 sin tope♪) v3: tono_026_850Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 10 (♪Disco 10 sin tope♪) v1: tono_027_870Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 10 (♪Disco 10 sin tope♪) v2: tono_028_890Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 10 (♪Disco 10 sin tope♪) v3: tono_029_910Hz.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+— plan: 10 disco(s), 30 pista(s)
+  pista 1/30 (disco 1 ♪Disco 01 sin tope♪ v1) codificada en 1.9 s
+  pista 2/30 (disco 1 ♪Disco 01 sin tope♪ v2) codificada en 2.1 s
+  pista 3/30 (disco 1 ♪Disco 01 sin tope♪ v3) codificada en 2.0 s
+  pista 4/30 (disco 2 ♪Disco 02 sin tope♪ v1) codificada en 2.0 s
+  pista 5/30 (disco 2 ♪Disco 02 sin tope♪ v2) codificada en 2.0 s
+  pista 6/30 (disco 2 ♪Disco 02 sin tope♪ v3) codificada en 1.9 s
+  pista 7/30 (disco 3 ♪Disco 03 sin tope♪ v1) codificada en 2.1 s
+  pista 8/30 (disco 3 ♪Disco 03 sin tope♪ v2) codificada en 1.9 s
+  pista 9/30 (disco 3 ♪Disco 03 sin tope♪ v3) codificada en 1.8 s
+  pista 10/30 (disco 4 ♪Disco 04 sin tope♪ v1) codificada en 1.7 s
+  pista 11/30 (disco 4 ♪Disco 04 sin tope♪ v2) codificada en 1.9 s
+  pista 12/30 (disco 4 ♪Disco 04 sin tope♪ v3) codificada en 1.9 s
+  pista 13/30 (disco 5 ♪Disco 05 sin tope♪ v1) codificada en 1.7 s
+  pista 14/30 (disco 5 ♪Disco 05 sin tope♪ v2) codificada en 1.7 s
+  pista 15/30 (disco 5 ♪Disco 05 sin tope♪ v3) codificada en 1.9 s
+  pista 16/30 (disco 6 ♪Disco 06 sin tope♪ v1) codificada en 1.9 s
+  pista 17/30 (disco 6 ♪Disco 06 sin tope♪ v2) codificada en 2.0 s
+  pista 18/30 (disco 6 ♪Disco 06 sin tope♪ v3) codificada en 2.1 s
+  pista 19/30 (disco 7 ♪Disco 07 sin tope♪ v1) codificada en 2.1 s
+  pista 20/30 (disco 7 ♪Disco 07 sin tope♪ v2) codificada en 2.5 s
+  pista 21/30 (disco 7 ♪Disco 07 sin tope♪ v3) codificada en 2.1 s
+  pista 22/30 (disco 8 ♪Disco 08 sin tope♪ v1) codificada en 1.9 s
+  pista 23/30 (disco 8 ♪Disco 08 sin tope♪ v2) codificada en 1.9 s
+  pista 24/30 (disco 8 ♪Disco 08 sin tope♪ v3) codificada en 2.1 s
+  pista 25/30 (disco 9 ♪Disco 09 sin tope♪ v1) codificada en 2.0 s
+  pista 26/30 (disco 9 ♪Disco 09 sin tope♪ v2) codificada en 1.8 s
+  pista 27/30 (disco 9 ♪Disco 09 sin tope♪ v3) codificada en 1.8 s
+  pista 28/30 (disco 10 ♪Disco 10 sin tope♪ v1) codificada en 2.0 s
+  pista 29/30 (disco 10 ♪Disco 10 sin tope♪ v2) codificada en 1.9 s
+  pista 30/30 (disco 10 ♪Disco 10 sin tope♪ v3) codificada en 2.2 s
+srst 0x272c6efb.file: 145 -> 175 pistas, 947697976 B
+banco 0x3A160928: 121520 B -> 133040 B, streams 145 -> 175, chunks 312 -> 372
+fdata 0x05d525ae.fdata: 918226288 B, banco 0x3A160928 121520 -> 133040 B (streams 145 -> 175, chunks 312 -> 372), route grow
+banco 0x3A160928: ranura +473 B, 29 entradas del .fdata desplazadas +464 B
+root.rdb: 6156592 B (33 campos al día)
+mod.toml: 133761 B ; construccion.json escrito ; total 70.9 s
+pack listo en 70.9 s: C:/Proyectos/dev/contentreform-kit\build\t_15db2ada-demo\gbsound-grow-demo-0.1.0.pack
+fdata inyeccion: {"route": "grow", "entry_size": 19709, "compressed_size": 19653, "desplazamiento": 464, "entradas_desplazadas": 29}
+root_rdb cambios: 33
+discos: 10 pistas: 30
+OK demo construir

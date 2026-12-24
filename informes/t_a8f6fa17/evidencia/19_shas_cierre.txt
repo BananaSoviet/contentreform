@@ -1,0 +1,11 @@
+# 19_shas_cierre (ronda 3, arranque anotado 2026-12-21 00:45, rev 2)
+29435541238fd35eae018912e27dec414d52ca93e0a1231205dfd1488281a76c *docs/GUION-BANCO-UNICO-3.0.0.md
+75b2082ae267dca62aee8a840f570abacf9a4484aa4313012a0317a972aa77bb *informes/t_a8f6fa17/INFORME.md
+9921e615b68fc699e45000ac595ee9d06a70a312b1655db65bda8cea3c8f713f *informes/t_a8f6fa17/evidencia/18_arranque_r3.txt
+90bcaa1458782007937bb28a9f533ca44d5de8e62170023bf1efae38e35f32b5 *informes/t_a8f6fa17/actualizar_docs_r3.py
+02821b42c0972990139db11cc46da354ec79cf97a1d142045a400c4a6a6d7a21 *build/banco-unico-3.0.0/mod.toml
+4b9ef3c4c1c5cc069f6fedf70c811fb8063809e1dd8b81c98597bc322bc01aa8 *build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+4b9ef3c4c1c5cc069f6fedf70c811fb8063809e1dd8b81c98597bc322bc01aa8 *C:/games/switch2/Recompia-0.25.5/mods/banco-unico-3-0-0-0.1.0.pkmod
+30981 2026-12-21 00:46:27.595869700 +0100 docs/GUION-BANCO-UNICO-3.0.0.md
+8518 2026-12-21 00:45:56.184404100 +0100 informes/t_a8f6fa17/INFORME.md
+2864031730 2026-12-20 17:38:47.377421900 +0100 build/pkmod/banco-unico-3-0-0-0.1.0.pkmod

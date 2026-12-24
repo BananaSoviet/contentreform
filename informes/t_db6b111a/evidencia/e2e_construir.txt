@@ -1,0 +1,20 @@
+catalogo: usadas=[3674, 3675, 3676, 3677, 3678, 3679, 3680, 3681, 3682, 3683, 3748]
+catalogo: propias=[3684, 3685, 3686, 3687, 3688, 3689, 3690, 3691, 3692, 3693]
+romfs: C:\Games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+salida: C:\Proyectos\dev\contentreform-kit\build\t_db6b111a\e2e-frio\pack
+contenedor: LD 13b92e73cb22de116762d9a838a7e4a3  LI 4b20a3165d10e7eb672d527754a5e328  (58 discos vanilla)
+— preparando 1 pista(s) de audio
+  disco 1 (♪Disco frío t_db6b111a♪) v1: tono2s.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+— plan: 1 disco(s), 1 pista(s) (filas de #23: 3 = 3 por pista)
+  pista 1/1 (disco 1 ♪Disco frío t_db6b111a♪ v1) codificada en 1.8 s
+srst 0x272c6efb.file: 145 -> 146 pistas, 946704536 B
+banco 0x3A160928: 121520 B -> 121904 B, streams 145 -> 146, chunks 312 -> 314
+fdata 0x05d525ae.fdata: 918225824 B, banco 0x3A160928 121520 -> 121904 B (streams 145 -> 146, chunks 312 -> 314), route slot
+root.rdb: 6156592 B (3 campos al día)
+reparto #69: 1 disco(s) nuevo(s) × 8 grupo(s) = 8 fila(s) de entrada; 0 fila(s) de retirada; estáticos intactos: 10
+mod.toml: 19125 B ; construccion.json escrito ; total 10.1 s
+construir s=10.1
+mod_toml={'bytes': 19125, 'sha256': '05e449f56be6bb1c631df8fecd31850478134a9e3b7d6d1613c72cec63711b1b'}
+plan apariencia=3684 icono_propio=True
+dump intacto: True {'LD_C0_R.BIN': '13b92e73cb22de116762d9a838a7e4a3', 'LI_C0_R.IDX': '4b20a3165d10e7eb672d527754a5e328'}
+E2E FRÍO CONSTRUIR OK

@@ -1,0 +1,25 @@
+$ python3.11 tools/banco_unico/componer.py --h0 C:/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-mods/workspaces/t_a8f6fa17/h0-r2
+banco unico -> C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0
+id: banco-unico-3-0-0@0.1.0  game: ['3.0.0']  contract: 1
+edits: 6 (lote 2 + H0 4)  celdas disjuntas: si
+text: 54 (lote 10 + H0 44)  celdas disjuntas: si
+text_ops: 4 (lote); no pisa ningun text: si
+romfs: 5
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file <- audio/0x272c6efb.file (954356408 B, sha 74719646cebf…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata <- audio/0x05d525ae.fdata (918225824 B, sha 60dca3389427…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb <- audio/root.rdb (6156592 B, sha 8431a50a8507…, reutilizado)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata <- gyarados/0x738d2a35.fdata (719767549 B, sha 4b7d80b8466d…, original d7103a512d17…)
+  romfs motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata <- gyarados/0x00011c54.fdata (142246378 B, sha 352787a43c34…, original 7f2dc33958b0…)
+mod.toml: 21943 B sha256 02821b42c0972990139db11cc46da354ec79cf97a1d142045a400c4a6a6d7a21
+EXIT=0
+--- /c/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-mods/workspaces/t_a8f6fa17/mod.toml.r2.bak	2026-12-20 17:34:32.399758000 +0100
++++ build/banco-unico-3.0.0/mod.toml	2026-12-20 17:39:42.967397500 +0100
+@@ -577,7 +577,7 @@
+ [[romfs]]
+ path = "motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata"
+ file = "gyarados/0x738d2a35.fdata"
+-why = "bundle de personajes 3.0.0 con los 5 g1t DXT1 1024x1024 de Gyarados repintados por region/color (familia azul -> H=357.24 conservando S,V; mezclas azul<->blanco/crema -> blanco/crema<->rojo; mapa de sombreado girado +135.74); resto de entradas byte a byte del dump"
++why = "bundle de personajes 3.0.0 con los 5 g1t DXT1 1024x1024 de Gyarados repintados por pieza anatomica (mascaras UV de las componentes conexas del g1m, dilatadas 3 texeles): cuerpo y cabeza rojo vivo, crema intacta, corona rojo oscuro, aletas/espigas/membrana de cola blanco, dientes blancos, bigotes rojos; mapa de sombreado uniforme blanco; resto de entradas byte a byte del dump"
+ original_sha256 = "d7103a512d173309ffd9af157741398b3ecffb284c498f38caca851e9d452cba"
+ 
+ [[romfs]]

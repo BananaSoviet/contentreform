@@ -1,0 +1,48 @@
+{
+  "cuando": "2026-12-20 18:02:54",
+  "mods_dir": "C:/games/switch2/Recompia-0.25.5\\mods",
+  "ficheros": [
+    {
+      "nombre": ".modtopia",
+      "dir": true
+    },
+    {
+      "nombre": "README.txt",
+      "bytes": 370
+    },
+    {
+      "nombre": "_retirados",
+      "dir": true
+    },
+    {
+      "nombre": "community_achievements-0.4.3.pkmod",
+      "bytes": 271839,
+      "sha256": "ade35a58ae21cef59e2e90b87dd06db6b0ebcd586706af6131cb88b10d795fea",
+      "mod_id": "community_achievements"
+    },
+    {
+      "nombre": "gbsound-demo-pack-a-0.1.0.pkmod",
+      "bytes": 2006341332,
+      "sha256": "f67c0d0a78e1925ee92c9dd3a3d905b3a2952b364ab04deeccdf12b530461a30",
+      "mod_id": "gbsound-demo-pack-a"
+    },
+    {
+      "nombre": "gbsound-demo-pack-b-0.1.0.pkmod",
+      "bytes": 2006252760,
+      "sha256": "40bd4980830eb640800863a09e7734f1ddb4abbaaef57c27b5347003e75a4189",
+      "mod_id": "gbsound-demo-pack-b"
+    },
+    {
+      "nombre": "modtopia.toml",
+      "bytes": 111
+    }
+  ],
+  "modtopia_toml": "order = [\"community_achievements\", \"fs-retirados\", \"gbsound-demo-pack-a\", \"gbsound-demo-pack-b\"]\ndisabled = []\n",
+  "order": [
+    "community_achievements",
+    "fs-retirados",
+    "gbsound-demo-pack-a",
+    "gbsound-demo-pack-b"
+  ],
+  "disabled": []
+}

@@ -1,0 +1,37 @@
+== familias 400..900 filas ==
+== hits de nombres de zona ==
+  Cuenca Coralina -> [(5369, 5, 32)]
+  Isla Ensueño -> [(5369, 11, 32)]
+  Pradera Paleta -> [(5369, 12, 32), (5369, 13, 32)]
+  Estepa Estéril -> [(5369, 1, 32)]
+  Bahía Borrasca -> [(5369, 2, 32)]
+  Riscos Rocosos -> [(5369, 3, 32)]
+  Islas Aisladas -> [(5369, 4, 32)]
+  Isla Nube -> [(5369, 17, 32)]
+== muestra (len, sha, texto con --mostrar) ==
+ #4077 count=400 first= r0 len=166 sha=dc723698a154 
+ #4081 count=400 first= r0 len=127 sha=c0c52a3451b3 
+ #4085 count=400 first= r0 len=136 sha=7ff7790ec0f2 
+ #4104 count=400 first= r0 len=362 sha=f68de1c4c0ff 
+ #4108 count=400 first= r0 len=301 sha=15861de6049e 
+ #4112 count=400 first= r0 len=254 sha=4f30e277a65f 
+ #4005 count=401 first= r0 len=117 sha=0292d08d2b73 
+ #4009 count=401 first= r0 len=100 sha=58b3229dd07e 
+ #4013 count=401 first= r0 len=78 sha=32a8aa11d99c 
+ #4050 count=401 first= r0 len=129 sha=8b3b69fc8191 
+ #4054 count=401 first= r0 len=112 sha=c4e81e4a0161 
+ #4058 count=401 first= r0 len=87 sha=ec19725ff745 
+ #4806 count=501 first= r1 len=145 sha=6efb454f4ba8 
+ #4810 count=501 first= r1 len=98 sha=62be2b1c3949 
+ #4814 count=501 first= r1 len=88 sha=935b24940b5f 
+ #5454 count=501 first= r1 len=53 sha=1e7c44777f9d 
+ #5458 count=501 first= r1 len=70 sha=450a90bced11 
+ #5462 count=501 first= r1 len=46 sha=f3f86fdfa360 
+Traceback (most recent call last):
+  File "C:\Proyectos\dev\contentreform-kit\informes\t_43d3305e\sondas\s2_localiza.py", line 69, in <module>
+    main()
+    ~~~~^^
+  File "C:\Proyectos\dev\contentreform-kit\informes\t_43d3305e\sondas\s2_localiza.py", line 61, in main
+    if i in muestras and (i in (ids[0], ids[4], ids[8], ids[9], ids[13], ids[17])):
+                                                        ~~~^^^
+IndexError: list index out of range

@@ -1,0 +1,5 @@
+filas de desc ES con 'peluche': 2
+  desc r=1220 text_id=1224 len=108  filas#1097=[1805, 3604] 
+  desc r=2261 text_id=2265 len=104  filas#1097=[]       
+nombres singulares no vacios (#4919 slot 0 de cada fila): 2515
+descs ES no vacias: 1746 de 4000

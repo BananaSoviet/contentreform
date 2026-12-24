@@ -1,0 +1,11 @@
+{
+  "frozen": true,
+  "python": "3.11.15",
+  "executable": "C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-exe-r6\\GBSoundMixtapes\\GBSoundMixtapes.exe",
+  "numpy": "2.4.6",
+  "imagecodecs": "2026.3.6",
+  "PIL": "13.0.0",
+  "ffmpeg": "C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-exe-r6\\GBSoundMixtapes\\_internal\\ffmpeg.exe",
+  "ffmpeg_version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "bcn_decode": 4
+}

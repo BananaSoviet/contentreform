@@ -1,0 +1,14 @@
+### guarda de seccion: mod con text_ops (sin contract) + pieza-nombre
+[ERROR] prueba-textops@0.1.0 declara `text_ops`: merge no compone esa seccion y no la descarta en silencio (componerla es M8)
+merge CONFLICTO: 1 errores, 0 avisos
+rc_merge_textops=1
+
+### guarda de seccion: pieza-nombre + demo update (contract/token_context)
+[ERROR] demo-update-zona@0.1.0 declara celdas (F19): componerlas entre mods es M8, por ahora merge no puede escribirlas sin dejar unas fuera
+merge CONFLICTO: 1 errores, 0 avisos
+rc_merge_update=1
+
+### guarda C3: pieza-nombre + objeto-nuevo (add/copy)
+[ERROR] uno de los mods declara `add`/`copy`: la composicion de filas nuevas no esta definida en F19-C3 (hito M8); no se descartan silenciosamente
+merge CONFLICTO: 1 errores, 0 avisos
+rc_merge_addcopy=1

@@ -43,7 +43,9 @@ from . import fields
 from . import types as mt
 from .addcopy import Add, Copy, parse_adds, parse_copies, validate_adds, validate_copies
 from .aoc import AocMap, parse_aoc
+from . import area_edit
 from .area_edit import ImagePatch, MapPatch, parse_image_patches, parse_map_patches
+from .editmap_save import GridPatch, parse_grid_patches, validate_grid_patches
 from .config_i18n import PackSettings, check_tokens, load_settings, parse_schema
 from .errors import ModError, Report
 from .include import Include, expand_includes, validar_when
@@ -278,6 +280,8 @@ class Mod:
     aliases: dict[str, str] = field(default_factory=dict)  # Lote I: AliasTokenNames
     images: list[ImagePatch] = field(default_factory=list)  # Lote K: EditImage
     maps: list[MapPatch] = field(default_factory=list)      # Lote K: EditMap
+    #: Lote P: `[[edit_map]]` con `Target = "STGDATnn"` (rejilla del save).
+    grid_maps: list[GridPatch] = field(default_factory=list)
     loads: list[Load] = field(default_factory=list)         # Lote M: [[load]]
     #: Lector del mod (carpeta o .pkmod) para los PNG de `[[edit_image]]`.
     leer: object = field(default=None, repr=False, compare=False)
@@ -371,7 +375,8 @@ def load_mod(path: str) -> Mod:
     return parse_mod(doc, manifest)
 
 
-def parse_mod(doc: dict, manifest: str, *, leer=None) -> Mod:
+def parse_mod(doc: dict, manifest: str, *, leer=None,
+              settings_path: str | None = None) -> Mod:
     """Documento en crudo (TOML o JSON ya leido) -> `Mod` con `report`.
 
     `leer` es el lector de esquemas `tables/<id>.toml` para los `[[set]]` por
@@ -475,6 +480,7 @@ def parse_mod(doc: dict, manifest: str, *, leer=None) -> Mod:
     _parse_sets(mod, ampliado, rep, leer=mod.leer)
     mod.images = parse_image_patches(ampliado, rep)
     mod.maps = parse_map_patches(ampliado, rep)
+    mod.grid_maps = parse_grid_patches(ampliado, rep)
     _parse_texts(mod, ampliado, rep, nombres_tokens)
     _parse_textops(mod, ampliado, rep)
     _parse_files(mod, ampliado, rep)
@@ -497,13 +503,14 @@ def parse_mod(doc: dict, manifest: str, *, leer=None) -> Mod:
         rep.error("config.schema", "declara ConfigSchema y config a la vez: usa uno")
     mod.config_schema = parse_schema(
         doc.get("ConfigSchema") if "ConfigSchema" in doc else doc.get("config"), rep)
-    mod.settings = load_settings(mod.path, rep, mod.config_schema)
+    mod.settings = load_settings(settings_path or mod.path, rep, mod.config_schema)
     check_tokens(mod, rep)
 
     if not mod.edits and not mod.texts and not mod.text_ops \
             and not mod.high_texts and not mod.adds and not mod.copies \
             and not mod.romfs and not mod.aoc and not mod.migrate_ids \
-            and not mod.images and not mod.maps and not mod.loads:
+            and not mod.images and not mod.maps and not mod.loads \
+            and not getattr(mod, "grid_maps", []):
         rep.warning("mod.empty", "el mod no declara ninguna edicion: no hace nada")
     return mod
 
@@ -795,6 +802,7 @@ def _parse_texts(mod: Mod, doc: dict, rep: Report,
         rep.error("schema.text", "'text' debe ser una lista")
         return
     seen: dict[tuple[int, int, int], int] = {}
+    seen_when: dict[tuple[int, int, int], bool] = {}
     for i, raw in enumerate(texts):
         where = "text[%d]" % i
         if not isinstance(raw, dict):
@@ -835,19 +843,27 @@ def _parse_texts(mod: Mod, doc: dict, rep: Report,
             rep.error("schema.range", str(exc), where)
             continue
         key = (table, text_id, slot)
-        if key in seen:
+        when_hoy = parse_when(raw.get("when"), rep, where, nombres_tokens or set())
+        # Fila 14 (`Update`): el mismo slot admite variantes por estado si
+        # TODAS llevan `when` (dos valores para el mismo hueco segun la
+        # condicion, como Content Patcher). Sin `when` en las dos, la segunda
+        # es una escritura duplicada y no hay orden que la defina. Si al
+        # evaluar un estado quedan dos activas, `apply` para con
+        # `mod.text.duplicate` (apply.py).
+        if key in seen and not (seen_when.get(key) and when_hoy):
             rep.error("mod.text.duplicate",
                       "dos ediciones del mismo slot de texto (text[%d] y %s): declara "
-                      "una sola; para el mismo bloque usa slots distintos"
+                      "una sola, o las dos con `when` si son variantes por estado; "
+                      "para el mismo bloque usa slots distintos"
                       % (seen[key], where), where)
             continue
-        seen[key] = i
+        seen.setdefault(key, i)
+        seen_when[key] = bool(when_hoy)
         mod.texts.append(TextEdit(table=table, id=text_id, value=value, expect=expect,
                                   expect_sha256=expect_sha256 or "", why=why,
                                   slot=slot, confidence=confidence,
                                   note=note, index=i,
-                                  when=parse_when(raw.get("when"), rep, where,
-                                                  nombres_tokens or set()),
+                                  when=when_hoy,
                                   update=parse_update(raw.get("update"), rep,
                                                       where)))
 
@@ -1105,7 +1121,8 @@ def check_container_identity(mod: Mod, container: paths.Container, rep: Report) 
 
 
 def validate(mod: Mod, container: paths.Container | None = None,
-             check_expect: bool = True, view: "ContainerView | None" = None) -> Report:
+             check_expect: bool = True, view: "ContainerView | None" = None,
+             romfs_dir: str | None = None) -> Report:
     """Informe completo: esquema (ya hecho al cargar) + contenedor."""
     rep = mod.report
     if container is None:
@@ -1120,6 +1137,7 @@ def validate(mod: Mod, container: paths.Container | None = None,
     if not check_expect:
         return rep
     view = view or ContainerView(container)
+    romfs_dir = romfs_dir or container.dir
 
     by_table: dict[int, list[Edit]] = {}
     for edit in mod.edits:
@@ -1156,11 +1174,20 @@ def validate(mod: Mod, container: paths.Container | None = None,
         validate_adds(adds, view, rep)
         validate_copies(copies, adds, view, rep, nombres.TEXT_TABLES)
     for patch in getattr(mod, "images", []):
-        try:
-            view.payload(patch.target)
-        except ModError as exc:
-            rep.error("mod.table", str(exc), patch.where())
-            continue
+        if patch.target is not None:
+            try:
+                view.payload(patch.target)
+            except ModError as exc:
+                rep.error("mod.table", str(exc), patch.where())
+                continue
+        else:
+            # destino en un `.fdata` del romfs: el fichero, la entrada g1t y el
+            # formato de la textura tienen que existir y ser editables aqui.
+            try:
+                area_edit.leer_g1t_fdata(romfs_dir, patch)
+            except (area_edit.TextureEditError, OSError) as exc:
+                rep.error("mod.image", str(exc), patch.where())
+                continue
         leer = getattr(mod, "leer", None)
         if leer is None:
             continue
@@ -1174,6 +1201,12 @@ def validate(mod: Mod, container: paths.Container | None = None,
             view.payload(patch.target)
         except ModError as exc:
             rep.error("mod.table", str(exc), patch.where())
+    # Lote P: bloques y variaciones de `[[edit_map]]` Target STGDATnn contra
+    # las tablas de la base del contenedor. Lo que depende del contenido del
+    # save (ExpectGridMd5, Expect por celda, chunks) se comprueba al abrir la
+    # zona con `pkp save edit-map`.
+    if getattr(mod, "grid_maps", []):
+        validate_grid_patches(mod.grid_maps, container=container, view=view, rep=rep)
     # Lote M: `Target` debe caer en el indice medido del contenedor; la familia
     # localizada y la precedencia se comprueban con la misma resolucion que
     # luego usa `apply`, para que validate y apply no discrepen.

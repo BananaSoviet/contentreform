@@ -1,0 +1,60 @@
+# mod.toml del kit ContentReForm (pkp). Manifiesto adoptado en D-025/D-028.
+# Modtopia lee id, version, name, authors, description, game y [[dependencies]]
+# e ignora el resto: mt_manifest_parse solo pide las claves que conoce.
+id = "editmap-rejilla-3-0-0"
+version = "0.1.0"
+name = "EditMap de rejilla 3.0.0 (demo de banco)"
+authors = ["ContentReForm"]
+description = "Demo del lote P ([[edit_map]] con Target STGDATnn) sobre una COPIA del save 3.0.0: un cuadrado de tierra en la orilla y un tramo de 3 celdas de agua convertidas en tierra en STGDAT02, con identidades de PartCount/ChunkCount. No lleva contenedor ni datos del juego."
+license = "GPL-3.0-or-later"
+game = ["3.0.0"]
+mod_format = 1
+title = "pokopia"
+container_md5 = { "LD_C0_R.BIN" = "13b92e73cb22de116762d9a838a7e4a3", "LI_C0_R.IDX" = "4b20a3165d10e7eb672d527754a5e328" }
+
+[[edit_map]]
+target = "STGDAT02"
+expectgridmd5 = "86ad0271e670289b34e213dac830e32f"
+why = "STGDAT02 de la copia del save 3.0.0 (Recompia 0.25.5): rejilla md5 86ad0271e670289b34e213dac830e32f, 178 chunks, 7004 partes; se aplica con `pkp save edit-map` sobre una copia"
+
+[[edit_map.mapproperties]]
+name = "PartCount"
+expect = 7004
+value = 7004
+why = "identidad: recuento de partes medido; no se cambia (su efecto en juego no esta medido)"
+
+[[edit_map.mapproperties]]
+name = "ChunkCount"
+expect = 178
+value = 178
+why = "solo lectura: 178 chunks asignados en el mapa de chunks"
+
+[[edit_map.maptiles]]
+fromarea = { x = 924, y = 31, z = 854, width = 4, height = 1, depth = 4 }
+toarea = { x = 916, y = 31, z = 858, width = 4, height = 1, depth = 4 }
+patchmode = "Replace"
+why = "copia 4x4 de tierra (bloque 146, flags 0) sobre agua (bloque 349, flags 18) en y=31: 16 celdas cambian"
+
+[[edit_map.maptiles]]
+x = 934
+y = 31
+z = 856
+block = 146
+expect = 349
+why = "celda de agua (349) pegada a la orilla -> tierra (146)"
+
+[[edit_map.maptiles]]
+x = 935
+y = 31
+z = 856
+block = 146
+expect = 349
+why = "celda de agua (349) pegada a la orilla -> tierra (146)"
+
+[[edit_map.maptiles]]
+x = 936
+y = 31
+z = 856
+block = 146
+expect = 349
+why = "celda de agua (349) pegada a la orilla -> tierra (146)"

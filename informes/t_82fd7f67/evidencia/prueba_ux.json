@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "prefs": "C:\\Proyectos\\dev\\contentreform-kit\\build\\t82-ux\\prefs.json",
+  "log": [
+    "A botón='Elegir carpeta de Recompia…' · título diálogo='Elige la carpeta donde instalaste Recompia' · aviso oculto al inicio",
+    "E1 sin dump -> aviso visible: En C:/Proyectos/dev/contentreform-kit/build/t82-ux/carpeta-sin-dump no hay dump de Pokopia; ¿es la carpeta de instalación de Recompia? Busca una que contenga nup_dump/base/romfs",
+    "E2 botón Reintentar visible, estado=normal",
+    "B Reintentar con C:/Games/switch2/Recompia-0.25.5 -> romfs=C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs",
+    "B etiqueta='3.0.0 OK · 58 discos · LD 13b92e73…' · 23 apariencias · proyecto.romfs es el romfs resuelto",
+    "B log: ['16:57:44 ERROR: En C:/Proyectos/dev/contentreform-kit/build/t82-ux/carpeta-sin-dump no hay dump de Pokopia; ¿es la carpeta de instalación de Recompia? Busca una que contenga nup_dump/base/romfs', '16:57:46 dump 3.0.0: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs']",
+    "B prefs.json: ultimo_romfs=C:\\Games\\switch2\\Recompia-0.25.5\\nup_dump\\base\\romfs · ultima_carpeta=C:/Games/switch2/Recompia-0.25.5",
+    "G captura C:\\Proyectos\\dev\\contentreform-kit\\informes\\t_82fd7f67\\captura-recompia.png (1180, 820)",
+    "C padre C:/Games/switch2 -> elige C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs",
+    "C log: 16:57:49 3.0.0 es la base activa del builder (vive en nup_dump/base/romfs); 2.0.1a no se usa en la 1.0",
+    "C log: 16:57:49 otras bases encontradas (4):",
+    "C log: 16:57:49   · 2.0.1a en C:/Games/switch2/pokopia/recomp/0.21/nup_dump-201/romfs — no la usa el builder 1.0 (necesita 3.0.0)",
+    "C log: 16:57:49   · 2.0.1a en C:/Games/switch2/pokopia/recomp/0.25.3-split/nup_dump-201/romfs — no la usa el builder 1.0 (necesita 3.0.0)",
+    "C log: 16:57:49   · 3.0.0 en C:/Games/switch2/pokopia/recomp/0.21/nup_dump/base/romfs — base activa del builder",
+    "C log: 16:57:49   · 3.0.0 en C:/Games/switch2/pokopia/recomp/0.25.3-split/nup_dump/base/romfs — base activa del builder",
+    "C log: 16:57:49 se usa la 3.0.0 de C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs",
+    "D nup_dump -> C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs",
+    "D nup_dump/base -> C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs",
+    "D romfs -> C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs",
+    "F ventana nueva: entrada=C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs · proyecto restaurado id='gbsound-ux-demo' · dump=3.0.0 OK · 58 discos · LD 13b92e73…",
+    "F sin proyecto: restaura solo la ruta C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs -> 3.0.0 OK · 58 discos · LD 13b92e73…"
+  ]
+}

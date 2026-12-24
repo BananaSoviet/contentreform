@@ -1,0 +1,142 @@
+== q12 cesped/terreno marino g10: descripciones ES y uso en STGDAT (solo lectura) ==
+romfs: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs  item_table #1097 count=6000 stride=56
+
+-- A) fichas ES de las filas candidatas (grupo 10)
+fila  499 grp 10 +8=10   +12=500  +26=11737 +38=10 ni=880  'hierba alta marina'
+      desc ES: 'Hierba que crece sin problemas bajo el agua.<br>Perfecta para que se esconda algún Pokémon.'
+fila  500 grp 10 +8=10   +12=500  +26=11738 +38=8  ni=346  'estrato de algas'
+      desc ES: 'Algas de tonalidad azulada esparcidas sobre la arena.<br>Si usas Follaje, crecerá una mata de hierba alta.'
+fila  505 grp 10 +8=10   +12=503  +26=11743 +38=10 ni=358  'algas frondosas'
+      desc ES: 'Algas que crecen con rapidez en el lecho<br>marino. Córtalas para poder comerlas.'
+fila  506 grp 10 +8=10   +12=504  +26=11744 +38=10 ni=359  'hiedra acuática'
+      desc ES: 'Planta enredadera subacuática cuyos tallos<br>se entrelazan a medida que crece verticalmente.'
+fila  545 grp 10 +8=10   +12=527  +26=11783 +38=10 ni=558  'hierbajos marinos'
+      desc ES: ''
+fila  547 grp 10 +8=10   +12=529  +26=11785 +38=10 ni=561  'musgo marino'
+      desc ES: 'Musgo de color rosa que crece en el fondo del mar.<br>Parece que es una especie distinta al musgo común.'
+fila  698 grp 10 +8=10   +12=514  +26=11936 +38=8  ni=623  'tierra musgosa marina'
+      desc ES: 'Tierra recubierta de denso musgo marino.<br>Es más dura al tacto de lo que parece.'
+fila  440 grp 10 +8=10   +12=200  +26=11678 +38=10 ni=882  'coral pequeño'
+      desc ES: 'Pequeño coral con un precioso degradado de color.<br>Por su forma plana, puede hacer las veces de mesa.'
+fila  441 grp 10 +8=10   +12=201  +26=11679 +38=10 ni=883  'corales coloridos'
+      desc ES: 'Varios corales agrupados que embellecen<br>cualquier lugar con su mera presencia.'
+fila  442 grp 10 +8=10   +12=202  +26=11680 +38=10 ni=884  'coral vertical'
+      desc ES: 'Coral que se ramifica verticalmente<br>y con un tacto bastante duro.'
+fila  834 grp 10 +8=20   +12=430  +26=12072 +38=8  ni=678  'bloque arrecife de coral'
+      desc ES: 'Un diseño elegante con una bonita<br>aglomeración de corales rosas y azules.'
+fila  835 grp 10 +8=20   +12=431  +26=12073 +38=8  ni=679  'bloque corales coloridos'
+      desc ES: 'Todos estos corales juntos recuerdan a los grandes<br>arrecifes que se extienden por el fondo del mar.'
+
+-- A2) control base (grupo 1): filas cuyo nombre contiene 'cesped'
+fila  993 grp  1 +12=14   +38=8  'césped de costa seco' | desc ES: 'Riega esta mata de césped seco con Pistola Agua<br>para devolverle su verdor original.'
+fila  994 grp  1 +12=15   +38=8  'césped de montaña seco' | desc ES: 'Riega esta mata de césped seco con Pistola Agua<br>para devolverle su verdor original.'
+fila  995 grp  1 +12=16   +38=8  'césped celestial seco' | desc ES: 'Riega esta mata de césped seco con Pistola Agua<br>para devolverle su verdor original.'
+fila 1002 grp  1 +12=3    +38=8  'césped de prado' | desc ES: 'Una tierra blandita con algo de césped.<br>Te vendrá genial si quieres plantar flores o árboles.'
+fila 1037 grp  1 +12=163  +38=8  'césped de montaña' | desc ES: 'Este terreno de un verdor intenso se<br>encuentra frecuentemente en los valles.'
+fila 1039 grp  1 +12=165  +38=8  'césped celestial' | desc ES: 'Terreno blanquecino cubierto de abundante césped.'
+fila 1080 grp  1 +12=81   +38=8  'césped de prado seco' | desc ES: 'Riega esta mata de césped seco con Pistola Agua<br>para devolverle su verdor original.'
+fila 1089 grp  1 +12=161  +38=8  'césped de costa' | desc ES: 'Tierra del litoral cubierta de una fina capa de hierba.<br>Usa Follaje para que brote hierba alta amarilla.'
+fila 1185 grp  1 +12=407  +38=8  'suelo de césped' | desc ES: 'Aunque parece césped de verdad,<br>en realidad está hecho de cojines.'
+fila 2720 grp  1 +12=0    +38=6  'papel "suelo de césped"' | desc ES: 'Un papel con el que decorar las paredes, el suelo<br>o el techo de casas a partir de cierto tamaño.'
+fila 3002 grp  1 +12=312  +38=18 'suelo de césped' | desc ES: 'Aunque parece césped de verdad,<br>en realidad está hecho de cojines.'
+fila 4377 grp  1 +12=738  +38=18 'papel "suelo de césped"' | desc ES: 'Un papel con el que decorar las paredes, el suelo<br>o el techo de casas a partir de cierto tamaño.'
+
+-- A3) bloques con id marino en el catalogo +12 (todas las filas que los llevan)
+bid  200 coral pequeno                      filas: 440(g10,coral pequeño), 3356(g1,cama de hojas secas), 4693(g11,Test de personalidad infalible)
+bid  201 corales coloridos                  filas: 441(g10,corales coloridos), 3357(g1,asiento de hojas secas), 4694(g11,Programación 01/10)
+bid  202 coral vertical                     filas: 442(g10,coral vertical), 3358(g1,mesa de hojas secas), 4695(g11,Esencia Dual (edición especial))
+bid  430 bloque arrecife de coral           filas: 834(g10,bloque arrecife de coral), 3121(g1,parte inferior de vidriera)
+bid  431 bloque corales coloridos           filas: 835(g10,bloque corales coloridos), 3122(g1,foco plano)
+bid  500 hierba alta marina / estrato de algas filas: 499(g10,hierba alta marina), 500(g10,estrato de algas), 3601(g1,cables enredados)
+bid  503 algas frondosas                    filas: 503(g10,baldosas lisas rotas), 505(g10,algas frondosas), 3604(g1,alfombra peludita)
+bid  504 hiedra acuatica                    filas: 506(g10,hiedra acuática), 687(g10,baldosas lisas coloridas), 3605(g1,alfombra de encaje)
+bid  514 tierra musgosa marina              filas: 516(g10,kit "submarino Sharpedo"), 698(g10,tierra musgosa marina), 3615(g1,aparador)
+bid  527 hierbajos marinos                  filas: 545(g10,hierbajos marinos), 3628(g1,alero curvado)
+bid  529 musgo marino                       filas: 547(g10,musgo marino), 3630(g1,cascabel oleaje)
+
+-- B) STGDAT de los dos saves 3.0.0: celdas por id de bloque marino (solo ver 0x0300018b)
+### save 020000000000000070636552484e4341
+  G00/STGDAT01.BIN ver 0x0300025d NO leible con la geometria medida (no medido)
+  G00/STGDAT02.BIN ver 0x0300018b chunks 178 celdas 23330816 no_cero  5987744
+      celdas por id marino: 3=0 81=0 161=56948 163=0 165=0 200=0 201=0 202=35 407=0 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (40): [(160, 2175, 366635, 'Boletín Guardería Sonrisitas'), (1, 520, 152638, 'sandía'), (146, 2161, 148919, '¡Apertura del Café Relax!'), (161, 2176, 56948, 'Boletín Ciudad Corazón'), (297, 595, 17915, 'cartel de tienda de regalos'), (94, 749, 6928, 'pista de hábitat 1'), (96, 751, 1947, 'pista de hábitat 1'), (88, 1071, 1229, ''), (335, 844, 1128, 'tabique pequeño'), (86, 720, 946, ''), (98, 794, 909, 'pista de hábitat 1'), (235, 457, 850, 'alero de escamas')]
+  G00/STGDAT03.BIN ver 0x0300018b chunks 158 celdas 20709376 no_cero  8488003
+      celdas por id marino: 3=113 81=0 161=0 163=9867 165=0 200=0 201=0 202=0 407=0 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (32): [(299, 596, 1557802, 'cartel de restaurante'), (162, 2177, 317501, 'Pokémoda vol. 76'), (1, 520, 140629, 'sandía'), (297, 595, 34354, 'cartel de tienda de regalos'), (293, 682, 13415, 'cartel de tienda de bicis'), (163, 2178, 9867, 'Curiosidades del zahorí'), (45, 823, 3600, 'batido al rojo vivo'), (45, 1494, 3600, 'set "columnas en espiral"'), (60, 521, 1296, 'rodaja de sandía'), (92, 1075, 1218, ''), (261, 534, 536, 'tarta de manzana'), (93, 748, 431, 'pista de hábitat 1')]
+  G00/STGDAT04.BIN ver 0x0300025d NO leible con la geometria medida (no medido)
+  G00/STGDAT05.BIN ver 0x0300018b chunks 168 celdas 22020096 no_cero  7996292
+      celdas por id marino: 3=0 81=0 161=627 163=0 165=0 200=0 201=0 202=32 407=57 430=20 431=16 500=37265 503=321 504=359 514=1179 527=0 529=0
+      bloques de filas g10 usados (76): [(146, 2161, 885677, '¡Apertura del Café Relax!'), (501, 501, 157874, 'roca clástica estrellada'), (501, 504, 157874, 'fumarolas submarinas'), (1, 520, 146453, 'sandía'), (522, 541, 58406, 'cojín bivalvo'), (522, 705, 58406, 'roca azul'), (500, 499, 37265, 'hierba alta marina'), (500, 500, 37265, 'estrato de algas'), (297, 595, 20777, 'cartel de tienda de regalos'), (523, 706, 2791, 'roca de cueva azul'), (96, 751, 2308, 'pista de hábitat 1'), (502, 502, 2156, 'baldosas lisas')]
+  G00/STGDAT12.BIN ver 0x0300025d NO leible con la geometria medida (no medido)
+  B00/STGDAT01.BIN ver 0x0300018b chunks 164 celdas 21495808 no_cero  5314415
+      celdas por id marino: 3=18444 81=38972 161=53 163=697 165=765 200=0 201=0 202=0 407=60 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (41): [(290, 478, 587034, 'coral pequeño'), (1, 520, 135979, 'sandía'), (146, 2161, 123821, '¡Apertura del Café Relax!'), (297, 595, 16659, 'cartel de tienda de regalos'), (299, 596, 3275, 'cartel de restaurante'), (91, 1074, 3051, ''), (164, 2179, 3037, 'Pokénoticias vol. 46'), (92, 1075, 1248, ''), (235, 457, 1207, 'alero de escamas'), (84, 718, 992, ''), (165, 2180, 765, '¡Nuevos artículos a la venta!'), (163, 2178, 697, 'Curiosidades del zahorí')]
+  B00/STGDAT02.BIN ver 0x0300018b chunks 178 celdas 23330816 no_cero  5988025
+      celdas por id marino: 3=0 81=0 161=56711 163=0 165=0 200=0 201=0 202=35 407=0 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (40): [(160, 2175, 366578, 'Boletín Guardería Sonrisitas'), (1, 520, 152638, 'sandía'), (146, 2161, 148930, '¡Apertura del Café Relax!'), (161, 2176, 56711, 'Boletín Ciudad Corazón'), (297, 595, 17915, 'cartel de tienda de regalos'), (94, 749, 6928, 'pista de hábitat 1'), (96, 751, 1947, 'pista de hábitat 1'), (88, 1071, 1229, ''), (335, 844, 1128, 'tabique pequeño'), (86, 720, 946, ''), (98, 794, 909, 'pista de hábitat 1'), (235, 457, 850, 'alero de escamas')]
+  B00/STGDAT03.BIN ver 0x0300018b chunks 158 celdas 20709376 no_cero  8477616
+      celdas por id marino: 3=113 81=0 161=0 163=9957 165=0 200=0 201=0 202=0 407=0 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (31): [(299, 596, 1557802, 'cartel de restaurante'), (162, 2177, 317540, 'Pokémoda vol. 76'), (1, 520, 140629, 'sandía'), (297, 595, 34354, 'cartel de tienda de regalos'), (293, 682, 13440, 'cartel de tienda de bicis'), (163, 2178, 9957, 'Curiosidades del zahorí'), (45, 823, 3600, 'batido al rojo vivo'), (45, 1494, 3600, 'set "columnas en espiral"'), (60, 521, 1296, 'rodaja de sandía'), (92, 1075, 1218, ''), (261, 534, 536, 'tarta de manzana'), (93, 748, 431, 'pista de hábitat 1')]
+  B00/STGDAT04.BIN ver 0x0300018b chunks 177 celdas 23199744 no_cero  1103763
+      celdas por id marino: 3=0 81=0 161=1731 163=2489 165=18497 200=0 201=0 202=0 407=74 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (42): [(1, 520, 161746, 'sandía'), (164, 2179, 66163, 'Pokénoticias vol. 46'), (165, 2180, 18497, '¡Nuevos artículos a la venta!'), (162, 2177, 9907, 'Pokémoda vol. 76'), (299, 596, 5677, 'cartel de restaurante'), (91, 1074, 5576, ''), (307, 597, 5534, 'cartel de cafetería'), (160, 2175, 5073, 'Boletín Guardería Sonrisitas'), (92, 1075, 2959, ''), (163, 2178, 2489, 'Curiosidades del zahorí'), (84, 718, 2475, ''), (87, 1068, 2402, '')]
+  B00/STGDAT12.BIN ver 0x0300018b chunks 180 celdas 23592960 no_cero  4877657
+      celdas por id marino: 3=20533 81=11575 161=0 163=0 165=0 200=0 201=0 202=0 407=0 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (14): [(146, 2161, 263906, '¡Apertura del Café Relax!'), (1, 520, 156025, 'sandía'), (94, 749, 64410, 'pista de hábitat 1'), (297, 595, 45838, 'cartel de tienda de regalos'), (290, 478, 24886, 'coral pequeño'), (20, 2472, 10369, ''), (91, 1074, 1680, ''), (87, 1068, 467, ''), (158, 2173, 209, 'Vida y confort (vol. 30)'), (92, 1075, 122, ''), (335, 844, 59, 'tabique pequeño'), (235, 457, 55, 'alero de escamas')]
+### save 7e1dc468cceac8f4cddfc8811ec5020e
+  G00/STGDAT01.BIN ver 0x0300018b chunks 164 celdas 21495808 no_cero  5299926
+      celdas por id marino: 3=19167 81=38198 161=53 163=697 165=765 200=0 201=0 202=28 407=0 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (43): [(290, 478, 587034, 'coral pequeño'), (1, 520, 135979, 'sandía'), (146, 2161, 123931, '¡Apertura del Café Relax!'), (297, 595, 16657, 'cartel de tienda de regalos'), (299, 596, 3275, 'cartel de restaurante'), (91, 1074, 3051, ''), (164, 2179, 3037, 'Pokénoticias vol. 46'), (92, 1075, 1267, ''), (235, 457, 1213, 'alero de escamas'), (84, 718, 999, ''), (165, 2180, 765, '¡Nuevos artículos a la venta!'), (163, 2178, 697, 'Curiosidades del zahorí')]
+  G00/STGDAT02.BIN ver 0x0300018b chunks 178 celdas 23330816 no_cero  5979164
+      celdas por id marino: 3=0 81=0 161=57001 163=0 165=0 200=0 201=0 202=32 407=0 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (40): [(160, 2175, 366604, 'Boletín Guardería Sonrisitas'), (1, 520, 152638, 'sandía'), (146, 2161, 148139, '¡Apertura del Café Relax!'), (161, 2176, 57001, 'Boletín Ciudad Corazón'), (297, 595, 17915, 'cartel de tienda de regalos'), (94, 749, 6932, 'pista de hábitat 1'), (96, 751, 1946, 'pista de hábitat 1'), (88, 1071, 1229, ''), (335, 844, 1113, 'tabique pequeño'), (86, 720, 954, ''), (98, 794, 909, 'pista de hábitat 1'), (235, 457, 824, 'alero de escamas')]
+  G00/STGDAT03.BIN ver 0x0300018b chunks 158 celdas 20709376 no_cero  8465063
+      celdas por id marino: 3=1 81=0 161=0 163=9988 165=0 200=0 201=0 202=0 407=0 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (32): [(299, 596, 1557802, 'cartel de restaurante'), (162, 2177, 317856, 'Pokémoda vol. 76'), (1, 520, 140629, 'sandía'), (297, 595, 34367, 'cartel de tienda de regalos'), (293, 682, 13554, 'cartel de tienda de bicis'), (163, 2178, 9988, 'Curiosidades del zahorí'), (45, 823, 3534, 'batido al rojo vivo'), (45, 1494, 3534, 'set "columnas en espiral"'), (92, 1075, 1255, ''), (60, 521, 1219, 'rodaja de sandía'), (261, 534, 535, 'tarta de manzana'), (290, 478, 384, 'coral pequeño')]
+  G00/STGDAT04.BIN ver 0x0300018b chunks 177 celdas 23199744 no_cero  1090330
+      celdas por id marino: 3=40 81=0 161=1739 163=2483 165=18439 200=0 201=0 202=0 407=74 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (42): [(1, 520, 161746, 'sandía'), (164, 2179, 66034, 'Pokénoticias vol. 46'), (165, 2180, 18439, '¡Nuevos artículos a la venta!'), (162, 2177, 9918, 'Pokémoda vol. 76'), (299, 596, 5677, 'cartel de restaurante'), (91, 1074, 5600, ''), (307, 597, 5533, 'cartel de cafetería'), (160, 2175, 5076, 'Boletín Guardería Sonrisitas'), (92, 1075, 2953, ''), (84, 718, 2512, ''), (163, 2178, 2483, 'Curiosidades del zahorí'), (87, 1068, 2402, '')]
+  G00/STGDAT05.BIN ver 0x0300018b chunks 168 celdas 22020096 no_cero  8010837
+      celdas por id marino: 3=0 81=0 161=1317 163=0 165=0 200=0 201=0 202=32 407=57 430=20 431=16 500=36820 503=306 504=369 514=1092 527=0 529=0
+      bloques de filas g10 usados (85): [(146, 2161, 885716, '¡Apertura del Café Relax!'), (501, 501, 157093, 'roca clástica estrellada'), (501, 504, 157093, 'fumarolas submarinas'), (1, 520, 146453, 'sandía'), (522, 541, 58114, 'cojín bivalvo'), (522, 705, 58114, 'roca azul'), (500, 499, 36820, 'hierba alta marina'), (500, 500, 36820, 'estrato de algas'), (297, 595, 20777, 'cartel de tienda de regalos'), (523, 706, 2783, 'roca de cueva azul'), (96, 751, 2256, 'pista de hábitat 1'), (502, 502, 2145, 'baldosas lisas')]
+  G00/STGDAT12.BIN ver 0x0300018b chunks 236 celdas 30932992 no_cero  6618161
+      celdas por id marino: 3=30765 81=103 161=0 163=0 165=8843 200=0 201=0 202=0 407=30 430=0 431=0 500=0 503=0 504=62 514=0 527=0 529=0
+      bloques de filas g10 usados (53): [(146, 2161, 263204, '¡Apertura del Café Relax!'), (1, 520, 204436, 'sandía'), (158, 2173, 193878, 'Vida y confort (vol. 30)'), (94, 749, 64210, 'pista de hábitat 1'), (297, 595, 56395, 'cartel de tienda de regalos'), (164, 2179, 24983, 'Pokénoticias vol. 46'), (290, 478, 24775, 'coral pequeño'), (20, 2472, 10095, ''), (165, 2180, 8843, '¡Nuevos artículos a la venta!'), (91, 1074, 5100, ''), (92, 1075, 1913, ''), (16, 2468, 1658, '')]
+  B00/STGDAT01.BIN ver 0x0300018b chunks 164 celdas 21495808 no_cero  5300003
+      celdas por id marino: 3=18840 81=38527 161=53 163=697 165=765 200=0 201=0 202=28 407=0 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (42): [(290, 478, 587034, 'coral pequeño'), (1, 520, 135979, 'sandía'), (146, 2161, 123931, '¡Apertura del Café Relax!'), (297, 595, 16657, 'cartel de tienda de regalos'), (299, 596, 3275, 'cartel de restaurante'), (91, 1074, 3051, ''), (164, 2179, 3037, 'Pokénoticias vol. 46'), (92, 1075, 1267, ''), (235, 457, 1213, 'alero de escamas'), (84, 718, 999, ''), (165, 2180, 765, '¡Nuevos artículos a la venta!'), (163, 2178, 697, 'Curiosidades del zahorí')]
+  B00/STGDAT02.BIN ver 0x0300018b chunks 178 celdas 23330816 no_cero  5979181
+      celdas por id marino: 3=0 81=0 161=57001 163=0 165=0 200=0 201=0 202=32 407=0 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (40): [(160, 2175, 366604, 'Boletín Guardería Sonrisitas'), (1, 520, 152638, 'sandía'), (146, 2161, 148073, '¡Apertura del Café Relax!'), (161, 2176, 57001, 'Boletín Ciudad Corazón'), (297, 595, 17915, 'cartel de tienda de regalos'), (94, 749, 6933, 'pista de hábitat 1'), (96, 751, 1946, 'pista de hábitat 1'), (88, 1071, 1229, ''), (335, 844, 1113, 'tabique pequeño'), (86, 720, 954, ''), (98, 794, 909, 'pista de hábitat 1'), (235, 457, 823, 'alero de escamas')]
+  B00/STGDAT03.BIN ver 0x0300018b chunks 158 celdas 20709376 no_cero  8465071
+      celdas por id marino: 3=1 81=0 161=0 163=9991 165=0 200=0 201=0 202=0 407=0 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (32): [(299, 596, 1557802, 'cartel de restaurante'), (162, 2177, 317857, 'Pokémoda vol. 76'), (1, 520, 140629, 'sandía'), (297, 595, 34367, 'cartel de tienda de regalos'), (293, 682, 13554, 'cartel de tienda de bicis'), (163, 2178, 9991, 'Curiosidades del zahorí'), (45, 823, 3534, 'batido al rojo vivo'), (45, 1494, 3534, 'set "columnas en espiral"'), (92, 1075, 1255, ''), (60, 521, 1219, 'rodaja de sandía'), (261, 534, 535, 'tarta de manzana'), (290, 478, 384, 'coral pequeño')]
+  B00/STGDAT04.BIN ver 0x0300018b chunks 177 celdas 23199744 no_cero  1090717
+      celdas por id marino: 3=0 81=0 161=1743 163=2483 165=18440 200=0 201=0 202=0 407=74 430=0 431=0 500=0 503=0 504=0 514=0 527=0 529=0
+      bloques de filas g10 usados (43): [(1, 520, 161746, 'sandía'), (164, 2179, 66034, 'Pokénoticias vol. 46'), (165, 2180, 18440, '¡Nuevos artículos a la venta!'), (162, 2177, 9919, 'Pokémoda vol. 76'), (299, 596, 5677, 'cartel de restaurante'), (91, 1074, 5600, ''), (307, 597, 5533, 'cartel de cafetería'), (160, 2175, 5079, 'Boletín Guardería Sonrisitas'), (92, 1075, 2954, ''), (84, 718, 2512, ''), (163, 2178, 2483, 'Curiosidades del zahorí'), (87, 1068, 2402, '')]
+  B00/STGDAT05.BIN ver 0x0300018b chunks 168 celdas 22020096 no_cero  8010829
+      celdas por id marino: 3=0 81=0 161=1317 163=0 165=0 200=0 201=0 202=32 407=57 430=20 431=16 500=36820 503=306 504=369 514=1122 527=0 529=0
+      bloques de filas g10 usados (83): [(146, 2161, 885750, '¡Apertura del Café Relax!'), (501, 501, 157108, 'roca clástica estrellada'), (501, 504, 157108, 'fumarolas submarinas'), (1, 520, 146453, 'sandía'), (522, 541, 58359, 'cojín bivalvo'), (522, 705, 58359, 'roca azul'), (500, 499, 36820, 'hierba alta marina'), (500, 500, 36820, 'estrato de algas'), (297, 595, 20777, 'cartel de tienda de regalos'), (523, 706, 2791, 'roca de cueva azul'), (96, 751, 2256, 'pista de hábitat 1'), (502, 502, 2145, 'baldosas lisas')]
+  B00/STGDAT12.BIN ver 0x0300018b chunks 236 celdas 30932992 no_cero  6617754
+      celdas por id marino: 3=30736 81=129 161=0 163=0 165=8843 200=0 201=0 202=0 407=30 430=0 431=0 500=0 503=0 504=62 514=2 527=0 529=0
+      bloques de filas g10 usados (54): [(146, 2161, 263205, '¡Apertura del Café Relax!'), (1, 520, 204436, 'sandía'), (158, 2173, 193878, 'Vida y confort (vol. 30)'), (94, 749, 64209, 'pista de hábitat 1'), (297, 595, 56395, 'cartel de tienda de regalos'), (164, 2179, 24983, 'Pokénoticias vol. 46'), (290, 478, 24775, 'coral pequeño'), (20, 2472, 10095, ''), (165, 2180, 8843, '¡Nuevos artículos a la venta!'), (91, 1074, 5100, ''), (92, 1075, 1913, ''), (16, 2468, 1658, '')]
+
+-- B2) suma de celdas con id marino / cesped base en TODOS los STGDAT de los dos saves
+bid    3 cesped de prado                    celdas=138753
+bid   81 cesped de prado seco               celdas=127504
+bid  161 cesped de costa                    celdas=236294
+bid  163 cesped de montana                  celdas=49349
+bid  165 cesped celestial                   celdas=75357
+bid  200 coral pequeno                      celdas=0
+bid  201 corales coloridos                  celdas=0
+bid  202 coral vertical                     celdas=286
+bid  407 suelo de cesped                    celdas=513
+bid  430 bloque arrecife de coral           celdas=60
+bid  431 bloque corales coloridos           celdas=48
+bid  500 hierba alta marina / estrato de algas celdas=110905
+bid  503 algas frondosas                    celdas=933
+bid  504 hiedra acuatica                    celdas=1221
+bid  514 tierra musgosa marina              celdas=3395
+bid  527 hierbajos marinos                  celdas=0
+bid  529 musgo marino                       celdas=0
+== fin q12 ==

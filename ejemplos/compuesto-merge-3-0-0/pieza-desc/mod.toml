@@ -1,0 +1,26 @@
+# pieza-desc-hueco1 — pieza 2 de la demo de composicion (fila 14).
+#
+# Escribe la descripcion del objeto del hueco 1 (fila 2962 del textpool #4910,
+# la fila del textpool es el nameIndex, no nameIndex+3). No toca ninguna
+# celda de `pieza-nombre-hueco1`: la edit y el texto caen en tablas distintas
+# y `pkp mod merge` las compone sin conflicto. Ver LEEME.md de esta carpeta.
+# Los valores son propios; ningun texto del juego va aqui (D-020).
+id = "pieza-desc-hueco1"
+version = "0.1.0"
+name = "pieza-desc-hueco1"
+authors = ["ContentReForm"]
+description = "Pieza 2 de la demo de merge: descripcion del objeto del hueco 1 (fila 2962 de #4910) en »Descripcion de prueba 2«."
+license = "GPL-3.0-or-later"
+game = ["3.0.0"]
+mod_format = 1
+title = "pokopia"
+container_md5 = { "LD_C0_R.BIN" = "13b92e73cb22de116762d9a838a7e4a3", "LI_C0_R.IDX" = "4b20a3165d10e7eb672d527754a5e328" }
+
+[[text]]
+table = 4910
+id = 2962
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Descripción de prueba 2"
+why = "fila 2962 del textpool #4910 (descripciones es, 3.0.0): descripcion del objeto del hueco 1 tras apuntar su nameIndex a 2962; fila vacia en esta base"
+confidence = "verified"

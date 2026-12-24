@@ -1,0 +1,13 @@
+{
+  "loader": "0.12.3",
+  "game": "3.0.0",
+  "hash": "",
+  "points": 0,
+  "mods": [
+    {"id": "gbsound-demo-pack-a", "name": "Pack A — Polvo de Luna", "version": "0.1.0", "authors": "Edu", "source": "gbsound-demo-pack-a-0.1.0.pkmod", "state": "ok", "enabled": true, "order": 0, "kind_guessed": false, "scope": "all", "tags": ["gameplay"], "conflicts": [], "blocked_by": null, "code": false, "data": true, "layeredfs": false, "gameplay": true, "host_only": false, "local": false, "new_code": false, "held": false, "hook_points": 0, "sha256": "f67c0d0a78e1925ee92c9dd3a3d905b3a2952b364ab04deeccdf12b530461a30", "message": ""},
+    {"id": "gbsound-demo-pack-b", "name": "Pack B — Botas de Agua", "version": "0.1.0", "authors": "Edu", "source": "gbsound-demo-pack-b-0.1.0.pkmod", "state": "ok", "enabled": true, "order": 1, "kind_guessed": false, "scope": "all", "tags": ["gameplay"], "conflicts": [], "blocked_by": null, "code": false, "data": true, "layeredfs": false, "gameplay": true, "host_only": false, "local": false, "new_code": false, "held": false, "hook_points": 0, "sha256": "40bd4980830eb640800863a09e7734f1ddb4abbaaef57c27b5347003e75a4189", "message": ""}
+  ],
+  "overlay": ["C:\\Proyectos\\dev\\contentreform-kit\\build\\t_4f482591-demo\\mt-ab\\mods\\.modtopia\\gbsound-demo-pack-b-0.1.0-40bd4980830e\\payload", "C:\\Proyectos\\dev\\contentreform-kit\\build\\t_4f482591-demo\\mt-ab\\mods\\.modtopia\\gbsound-demo-pack-a-0.1.0-f67c0d0a78e1\\payload"],
+  "gameplay": ["gbsound-demo-pack-a@0.1.0", "gbsound-demo-pack-b@0.1.0"],
+  "host_only": []
+}

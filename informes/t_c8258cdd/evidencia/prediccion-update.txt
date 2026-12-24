@@ -1,0 +1,41 @@
+plan : update_plan.txt (sha256 del plan en el paquete: d42a361148e5f425bd197748beeac8653159e0a75c1b69209a9dcb1abe5eafea)
+reglas: 8  huecos: 4  fuentes: zona=area
+coincide C (update_runtime_sim.exe) con Python (update_runtime.simular): OK
+
+paso 1  zona=4 hora=09:00 dia=1
+  reglas activas : 2966.0@zona=4, 2966.2@zona=4, 2966.3@zona=4, 2966.5@zona=4
+  evaluaciones   : 2966.0@zona=12=1, 2966.0@zona=4=1, 2966.2@zona=12=1, 2966.2@zona=4=1, 2966.3@zona=12=1, 2966.3@zona=4=1, 2966.5@zona=12=1, 2966.5@zona=4=1
+  nombre 2963.0 : «Baya de prueba»
+  nombre 2963.2 : «Bayas de prueba»
+  nombre 2963.3 : «Baya de prueba»
+  nombre 2963.5 : «Bayas de prueba»
+paso 2  zona=12 hora=09:00 dia=1
+  reglas activas : 2966.0@zona=12, 2966.2@zona=12, 2966.3@zona=12, 2966.5@zona=12
+  evaluaciones   : 2966.0@zona=12=2, 2966.0@zona=4=2, 2966.2@zona=12=2, 2966.2@zona=4=2, 2966.3@zona=12=2, 2966.3@zona=4=2, 2966.5@zona=12=2, 2966.5@zona=4=2
+  nombre 2963.0 : «Baya de noche»
+  nombre 2963.2 : «Bayas de noche»
+  nombre 2963.3 : «Baya de noche»
+  nombre 2963.5 : «Bayas de noche»
+paso 3  zona=12 hora=09:00 dia=1
+  reglas activas : 2966.0@zona=12, 2966.2@zona=12, 2966.3@zona=12, 2966.5@zona=12
+  evaluaciones   : 2966.0@zona=12=2, 2966.0@zona=4=2, 2966.2@zona=12=2, 2966.2@zona=4=2, 2966.3@zona=12=2, 2966.3@zona=4=2, 2966.5@zona=12=2, 2966.5@zona=4=2
+  nombre 2963.0 : «Baya de noche»
+  nombre 2963.2 : «Bayas de noche»
+  nombre 2963.3 : «Baya de noche»
+  nombre 2963.5 : «Bayas de noche»
+paso 4  zona=4 hora=09:00 dia=1
+  reglas activas : 2966.0@zona=4, 2966.2@zona=4, 2966.3@zona=4, 2966.5@zona=4
+  evaluaciones   : 2966.0@zona=12=3, 2966.0@zona=4=3, 2966.2@zona=12=3, 2966.2@zona=4=3, 2966.3@zona=12=3, 2966.3@zona=4=3, 2966.5@zona=12=3, 2966.5@zona=4=3
+  nombre 2963.0 : «Baya de prueba»
+  nombre 2963.2 : «Bayas de prueba»
+  nombre 2963.3 : «Baya de prueba»
+  nombre 2963.5 : «Bayas de prueba»
+
+PREDICCION:
+  paso 1: al cargar, zona 4 -> la regla de zona=4 casa para los 4 slots;
+          el hueco dice «Baya de prueba» / «Bayas de prueba» (el payload ya los trae).
+  paso 2: al entrar en la zona 12 -> OnLocationChange cambia la clave: se reevalua
+          (evaluaciones 1->2), la regla de zona=12 pasa a activa y el runtime
+          reescribe los 4 huecos a «Baya de noche» / «Bayas de noche».
+  paso 3: sin cambio de zona no hay reevaluacion (mismas evaluaciones).
+  paso 4: al volver a la zona 4 -> reevalua (2->3) y vuelve a «Baya de prueba» / «Bayas de prueba».

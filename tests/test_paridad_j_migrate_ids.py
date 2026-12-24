@@ -166,3 +166,54 @@ def test_cli_bloquea_escribir_en_el_save_vivo(tmp_path, capsys, monkeypatch):
     assert cli_main(["save", "migrate-ids", "--mod", mod_dir, "--yes"]) == 2
     assert S.page.md5_file(ruta) == md5
     assert "ERROR" in capsys.readouterr().err
+
+
+# ---------------------------------------------------------------------------
+# 3 · `.pkmod` y base 3.0.0: la misma orden lee un ZIP (antes lo trataba como texto)
+# ---------------------------------------------------------------------------
+
+def test_cli_migra_desde_pkmod_en_save_3_0_0(tmp_path, capsys, monkeypatch):
+    import zipfile
+    monkeypatch.setenv("PKP_BACKUP_DIR", str(tmp_path / "backups"))
+    save_dir = tmp_path / "save-3-0-0"
+    lay = L.get(L.VERSION_3_0_0)
+    payload = bytearray(fx.make_payload(items={0: (2035, 52), 3: (7, 1)}, lay=lay))
+    # hueco 5 con variante: los bits altos tienen que quedar intactos
+    fx.write_record(payload, lay, "inventory", 5,
+                    struct.pack("<I", 0x1A2000 | 2035) + bytes([9]))
+    ruta = fx.make_save(str(save_dir), payload=bytes(payload),
+                        version=L.VERSION_3_0_0)
+    md5_antes = S.page.md5_file(ruta)
+
+    mod_dir = tmp_path / "mod-3-0-0"
+    mod_dir.mkdir()
+    (mod_dir / "mod.toml").write_text(
+        'id = "migrate-pkmod-3-0-0"\nversion = "0.1.0"\nmod_format = 1\n'
+        'authors = []\ngame = ["3.0.0"]\n'
+        'container_md5 = { "LD_C0_R.BIN" = "00000000000000000000000000000000",'
+        ' "LI_C0_R.IDX" = "00000000000000000000000000000000" }\n'
+        '[[migrate_ids]]\ntype = "Items"\npairs = [[2035, 2036]]\n',
+        encoding="utf-8")
+    paquete = tmp_path / "migrate-3-0-0.pkmod"
+    with zipfile.ZipFile(paquete, "w", zipfile.ZIP_DEFLATED) as zf:
+        zf.write(mod_dir / "mod.toml", "mod.toml")
+
+    base = ["--json", "save", "migrate-ids", "--mod", str(paquete),
+            "--save", str(save_dir)]
+    assert cli_main(base) == 0
+    simulado = json.loads(capsys.readouterr().out)
+    assert simulado["wrote"] is False
+    assert simulado["changed_slots"] == 2
+    assert [c["slot"] for c in simulado["changes"]] == [0, 5]
+    assert S.page.md5_file(ruta) == md5_antes
+
+    assert cli_main(base + ["--yes"]) == 0
+    escrito = json.loads(capsys.readouterr().out)
+    assert escrito["wrote"] is True
+    page = S.open_page(str(save_dir))
+    items = S.read_items(page)
+    assert items[0].item_id == 2036 and items[0].count == 52
+    assert items[5].item_id == 2036 and items[5].variant == 0x1A2000
+    assert items[3].item_id == 7
+    assert S.undo(escrito["backup"], dry_run=False)["restored"]
+    assert S.page.md5_file(ruta) == md5_antes

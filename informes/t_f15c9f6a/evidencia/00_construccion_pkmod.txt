@@ -1,0 +1,4 @@
+fuente : C:\Proyectos\dev\contentreform-kit\ejemplos\migrate-ids-3-0-0\mod.toml
+paquete: C:\Proyectos\dev\contentreform-kit\build\t_f15c9f6a\migrate-ids-3-0-0-0.1.0.pkmod
+bytes  : 721
+sha256 : 7e9f2168920af08db4671aaf28cdf418632974f5c5867e920ddad8b1637e9c00

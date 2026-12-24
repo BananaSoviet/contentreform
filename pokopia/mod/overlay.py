@@ -245,7 +245,8 @@ class Origen:
                     doc = json.loads(datos.decode("utf-8"))
                 from . import fields
                 return parse_mod(doc, donde,
-                                 leer=fields.desde_zip(self._paquete()))
+                                 leer=fields.desde_zip(self._paquete()),
+                                 settings_path=self.ruta)
             raise ModError("%s no lleva %s ni %s en la raiz"
                            % (self.ruta, MANIFEST, LEGACY_MANIFEST),
                            code="io", where=self.ruta)
@@ -523,13 +524,16 @@ def _zip_determinista(destino: str, ficheros: list[tuple[str, str]]) -> None:
                 zf.writestr(info, fh.read(), compresslevel=9)
 
 
-def empaquetar(origen: str, salida: str | None = None, img: str | RomFSImage | None = None
+def empaquetar(origen: str, salida: str | None = None, img: str | RomFSImage | None = None,
+               extras: list[str] | None = None
                ) -> dict:
     """`pkp mod pack`: convierte una carpeta de trabajo en un `.pkmod` instalable.
 
     Rellena `size`, `sha256` y `original_sha256` de cada entrada `romfs[]`
-    (el ultimo leyendolo del `RomFS.img`): sin ese hash no se puede demostrar que
-    al desinstalar vuelve el original.
+    (el ultimo leyendolo del `RomFS.img`): sin ese hash no se puede demostrar
+    que al desinstalar vuelve el original. `extras` son rutas relativas de la
+    carpeta del mod que viajan tal cual en el ZIP fuera del arbol de datos
+    (el componente de Update: `update_plan.txt`, `bin/windows-x64/mod.dll`).
     """
     if isinstance(img, RomFSImage):
         imagen, cerrar = img, False
@@ -699,6 +703,14 @@ def empaquetar(origen: str, salida: str | None = None, img: str | RomFSImage | N
         entradas_zip = [(MANIFEST, manifiesto_tmp)] + esquemas + incluidos + adjuntos \
             + [(e.file, os.path.join(mod.path, e.file.replace("/", os.sep)))
                for e in entradas]
+        extras_zip: list[str] = []
+        for rel in (extras or []):
+            ruta_extra = os.path.join(mod.path, rel.replace("/", os.sep))
+            if not os.path.isfile(ruta_extra):
+                raise ModError("falta el adjunto %r del mod (%s)"
+                               % (rel, ruta_extra), code="io", where=origen)
+            entradas_zip.append((rel, ruta_extra))
+            extras_zip.append(rel)
         for n, fichero_aoc in enumerate(archivos_aoc):
             if fichero_aoc.data is None:
                 entradas_zip.append((fichero_aoc.path,
@@ -725,6 +737,7 @@ def empaquetar(origen: str, salida: str | None = None, img: str | RomFSImage | N
                 "settings_files": [rel for rel, _ in adjuntos],
                 "include_files": [rel for rel, _ in incluidos],
                 "image_sources": fuentes, "load_sources": cargas,
+                "extras": extras_zip,
                 "aoc": [{"index": m.index, "id": m.aoc_id, "aoc_id": m.aoc_id,
                          "name": m.name, "grid": m.grid,
                          "files": [f.as_dict() for f in archivos_aoc

@@ -1,0 +1,7 @@
+game=C:/Games/switch2/Recompia-0.25.5  exefs=C:/Games/switch2/Recompia-0.25.5/nup_dump/base/exefs
+build_id 24b7f2793553d9d274609fdd0db4b90f032c50db000000000000000000000000  base 0x7100000000
+extra_entries main: n=131  0x163de0 en extra=False
+starts: 151585  tiempo 7.9s
+main+0x163de0 in compute_starts(): True
+extent: 0x163de0..0x164104 (longitud 0x324 B)
+vecinos: ['0x163c80', '0x163de0']

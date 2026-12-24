@@ -706,6 +706,29 @@ def chunked_size(payload: bytes, *, level: int = CHUNK_ZLIB_LEVEL,
     return total
 
 
+def blob_minimo(payload: bytes, *, levels: tuple[int, ...] = (CHUNK_ZLIB_LEVEL, 9),
+                strategies: tuple[int, ...] = (zlib.Z_DEFAULT_STRATEGY,)
+                ) -> tuple[int, bytes, int]:
+    """El blob comprimido mas pequeno de `payload`: (nivel, blob, estrategia).
+
+    Es lo que decide si `payload` cabe en la ranura de una entrada
+    (`len(blob) <= entry.compressed_size`) o si hay que ampliarla con
+    `inject(route="grow")`. Usa la misma rejilla que `slot_blob` y `grow_slot`:
+    los niveles y estrategias en orden, y se queda el de menor tamano.
+    """
+    payload = bytes(payload)
+    if not payload:
+        raise FdataWriteError("payload vacio: una entrada sin datos no es valida")
+    mejor: tuple[int, bytes, int] | None = None
+    for strategy in strategies:
+        for level in levels:
+            blob = chunked_compress(payload, level=level, strategy=strategy)
+            if mejor is None or len(blob) < len(mejor[1]):
+                mejor = (level, blob, strategy)
+    assert mejor is not None
+    return mejor
+
+
 @dataclass(frozen=True)
 class SlotFit:
     """Como queda un payload comprimido dentro del hueco de una entrada."""
@@ -931,7 +954,8 @@ def repack(origen: str, destino: str,
 
 def inject(origen: str, destino: str, name_hash: int, payload: bytes, *,
            route: str = "raw", flags: int | None = None,
-           strategies: tuple[int, ...] = (zlib.Z_DEFAULT_STRATEGY,)) -> InjectResult:
+           strategies: tuple[int, ...] = (zlib.Z_DEFAULT_STRATEGY,)
+           ) -> "InjectResult | GrowResult":
     """Mete `payload` en la entrada `name_hash` y escribe `destino`.
 
     `route="slot"` (la que conserva el layout): la entrada se reescribe **en su
@@ -950,11 +974,24 @@ def inject(origen: str, destino: str, name_hash: int, payload: bytes, *,
     entradas crudas llevan 0x400000, los mismos que las comprimidas; se puede
     forzar otro valor con `flags=`). **Desplaza las entradas que van detras** si
     el tamano cambia: vale para un `.fdata` que no indexe `root.rdb`.
+
+    `route="grow"` (ver `grow_slot`): como `slot` cuando no cabe; amplia la
+    ranura de la entrada y **desplaza** las entradas que van detras (mismo
+    `offset` para la entrada, `entry_size`/`compressed_size` mayores, alineacion
+    a 16 B). Devuelve un `GrowResult` con la lista de entradas movidas: cada
+    una hay que apuntarla en su `fdata_offset` de `root.rdb`
+    (`pokopia.rdb.derivar_root_rdb(..., desplazamientos=...)`).
     """
-    if route not in ("raw", "slot"):
-        raise FdataWriteError("ruta desconocida: %r (raw|slot)" % (route,))
+    if route not in ("raw", "slot", "grow"):
+        raise FdataWriteError("ruta desconocida: %r (raw|slot|grow)" % (route,))
     payload = bytes(payload)
     entry = find_entry(origen, name_hash)
+    if route == "grow":
+        if flags is not None and flags != entry.flags:
+            raise FdataWriteError(
+                "route grow conserva los flags de la entrada (0x%08x): no se "
+                "pueden forzar a 0x%08x" % (entry.flags, flags))
+        return grow_slot(origen, destino, name_hash, payload, strategies=strategies)
     if route == "slot":
         if flags is not None and flags != entry.flags:
             raise FdataWriteError(
@@ -988,6 +1025,231 @@ def inject(origen: str, destino: str, name_hash: int, payload: bytes, *,
         repack=resultado)
 
 
+@dataclass(frozen=True)
+class GrowResult:
+    """Resultado de `inject(route="grow")`: ranura ampliada y entradas movidas."""
+
+    origen: str
+    destino: str
+    route: str
+    before: Entry
+    entry_size: int
+    compressed_size: int
+    uncompressed_size: int
+    metadata_size: int
+    flags: int
+    level: int
+    desplazamiento: int
+    desplazadas: tuple[tuple[int, int, int], ...]
+    repack: RepackResult
+
+    def as_dict(self) -> dict:
+        return {
+            "route": self.route,
+            "source": os.path.abspath(self.origen),
+            "out": os.path.abspath(self.destino),
+            "name_hash": "0x%08x" % self.before.name_hash,
+            "type": self.before.type_name,
+            "before": self.before.as_dict(),
+            "after": {
+                "offset": self.before.offset,
+                "entry_size": self.entry_size,
+                "compressed_size": self.compressed_size,
+                "uncompressed_size": self.uncompressed_size,
+                "metadata_size": self.metadata_size,
+                "flags": self.flags,
+                "level": self.level,
+            },
+            "grown": self.compressed_size - self.before.compressed_size,
+            "desplazamiento": self.desplazamiento,
+            "desplazadas": [
+                {"name_hash": "0x%08x" % h, "offset_antes": a, "offset_despues": b}
+                for h, a, b in self.desplazadas
+            ],
+            "size_before": os.path.getsize(self.origen),
+            "size_after": self.repack.size,
+            "sha256": self.repack.sha256,
+        }
+
+
+def grow_slot(origen: str, destino: str, name_hash: int, payload: bytes, *,
+              levels: tuple[int, ...] = (CHUNK_ZLIB_LEVEL, 9),
+              strategies: tuple[int, ...] = (zlib.Z_DEFAULT_STRATEGY,)) -> GrowResult:
+    """Amplia la ranura de la entrada `name_hash` hasta que quepa `payload`.
+
+    La entrada **no se mueve** (mismo `offset`); su `entry_size` crece lo justo
+    (blob comprimido mas pequeno de `blob_minimo`, relleno a cero hasta
+    `compressed_size`), y las entradas que van **detras** se copian tal cual
+    desplazadas: `(offset_nuevo - offset_viejo)` es `desplazamiento`, multiplo
+    de 16 (las dos posiciones lo son). El fichero crece lo mismo.
+
+    Lo que NO puede quedar implicito: cada entrada desplazada tiene su
+    `fdata_offset` en `root.rdb`; hay que parchearlos todos
+    (`pokopia.rdb.derivar_root_rdb(desplazamientos=...)`) porque el juego lee
+    por el indice. `desplazadas` los devuelve todos.
+
+    Mismas precondiciones que `slot`: la entrada es comprimida, no FETH, y el
+    primer u32 de sus metadatos (si es el crc32 de los datos viejos) se pone al
+    dia. El origen nunca se toca; se escribe `.tmp` y se renombra al final.
+    """
+    from . import paths as pkp_paths  # local: evita ciclo al importar el paquete
+
+    payload = bytes(payload)
+    if not payload:
+        raise FdataWriteError("payload vacio: una entrada sin datos no es valida")
+    if pkp_paths.norm(origen) == pkp_paths.norm(destino):
+        raise FdataWriteError(
+            "origen y destino son el mismo fichero: %s\n"
+            "  escribe una copia nueva con --out" % origen)
+    pkp_paths.guard_writable(destino)
+
+    total = os.path.getsize(origen)
+    entradas = list(iter_entries(origen))
+    if not entradas:
+        raise FdataWriteError("%s no tiene ninguna entrada" % origen)
+    idx = [i for i, e in enumerate(entradas) if e.name_hash == name_hash]
+    if not idx:
+        raise FdataWriteError(
+            "0x%08x no esta en %s (%d entradas)" % (name_hash, origen, len(entradas)))
+    if len(idx) > 1:
+        raise FdataWriteError(
+            "0x%08x aparece %d veces en %s: no se puede elegir por hash"
+            % (name_hash, len(idx), origen))
+    idx = idx[0]
+    entry = entradas[idx]
+    if not entry.is_compressed:
+        raise FdataWriteError(
+            "la entrada 0x%08x es cruda: no tiene ranura comprimida donde meterse"
+            % entry.name_hash)
+    if entry.flags & FETH_FLAG:
+        raise FdataWriteError(
+            "0x%08x: `flags & 0x100000` (modo FETH, cabecera de trozo de 4 B) no "
+            "esta implementado; solo el modo normal (10 B)" % entry.name_hash)
+
+    with open(origen, "rb") as fh:
+        cabecera = fh.read(FDATA_HEADER_SIZE)
+        header_size = struct.unpack_from("<I", cabecera, 8)[0]
+        extra = b""
+        if header_size > FDATA_HEADER_SIZE:
+            fh.seek(FDATA_HEADER_SIZE)
+            extra = fh.read(header_size - FDATA_HEADER_SIZE)
+            if len(extra) != header_size - FDATA_HEADER_SIZE:
+                raise FdataTruncatedError(
+                    "%s: la cabecera declara %d B y no llega" % (origen, header_size))
+        fh.seek(entry.data_offset)
+        viejo = fh.read(entry.compressed_size)
+    if len(viejo) != entry.compressed_size:
+        raise FdataTruncatedError(
+            "entrada 0x%08x en 0x%x: se esperaban %d B de datos y hay %d"
+            % (entry.name_hash, entry.offset, entry.compressed_size, len(viejo)))
+
+    level, blob, _strategy = blob_minimo(payload, levels=levels, strategies=strategies)
+    nueva_csize = max(entry.compressed_size, len(blob))
+    stored = blob + b"\x00" * (nueva_csize - len(blob))
+    if len(stored) == len(payload):
+        raise FdataWriteError(
+            "el blob comprimido mide lo mismo que el payload (%d B): el lector lo "
+            "tomaria por una entrada cruda; usa route=\"raw\"" % len(stored))
+    if len(stored) > len(payload):
+        # el formato declara comprimido < crudo: si el blob supera al payload no
+        # es una entrada comprimida valida
+        raise FdataWriteError(
+            "el blob comprimido (%d B) supera al payload (%d B): no es una entrada "
+            "comprimida valida" % (len(stored), len(payload)))
+    meta = entry_metadata(origen, entry)
+    if len(meta) >= 4 and struct.unpack_from("<I", meta, 0)[0] == zlib.crc32(viejo):
+        meta = struct.pack("<I", zlib.crc32(stored)) + meta[4:]
+    nuevo_blob = write_entry(payload, metadata=meta, entry_type=entry.entry_type,
+                             name_hash=entry.name_hash, type_ktid=entry.type_ktid,
+                             flags=entry.flags, stored=stored)
+
+    fin_declarado = entradas[-1].offset + entradas[-1].entry_size
+    if fin_declarado > total:
+        raise FdataTruncatedError(
+            "%s: la ultima entrada acaba en %d y el fichero mide %d"
+            % (origen, fin_declarado, total))
+    nuevo_fin = align_up(entry.offset + len(nuevo_blob))
+    desplazamiento = nuevo_fin - entry.end_offset
+    if desplazamiento < 0 or desplazamiento % ENTRY_ALIGN:
+        raise FdataWriteError(
+            "desplazamiento inesperado de %d B (la entrada nueva acaba en %d y la "
+            "vieja en %d)" % (desplazamiento, nuevo_fin, entry.end_offset))
+    desplazadas = tuple((e.name_hash, e.offset, e.offset + desplazamiento)
+                        for e in entradas[idx + 1:])
+
+    tmp = destino + ".tmp"
+    escrito = 0
+    digest = hashlib.sha256()
+    try:
+        with open(origen, "rb", buffering=0) as src, open(tmp, "wb") as dst:
+
+            def emitir(bloque: bytes) -> None:
+                nonlocal escrito
+                dst.write(bloque)
+                digest.update(bloque)
+                escrito += len(bloque)
+
+            emitir(PDRK_MAGIC + struct.pack("<2I", header_size, 0) + extra)
+            for i, e in enumerate(entradas):
+                es_ultima = i == len(entradas) - 1
+                if i == idx:
+                    emitir(nuevo_blob)
+                    if not es_ultima and len(nuevo_blob) % ENTRY_ALIGN:
+                        emitir(b"\x00" * (ENTRY_ALIGN - len(nuevo_blob) % ENTRY_ALIGN))
+                    continue
+                fin = fin_declarado if es_ultima else e.end_offset
+                src.seek(e.offset)
+                bloque = src.read(fin - e.offset)
+                if len(bloque) != fin - e.offset:
+                    raise FdataTruncatedError(
+                        "%s: entrada 0x%08x en 0x%x cortada (%d de %d B)"
+                        % (origen, e.name_hash, e.offset, len(bloque), fin - e.offset))
+                emitir(bloque)
+            cola = total - fin_declarado
+            if cola > 0:
+                src.seek(fin_declarado)
+                emitir(src.read(cola))
+        os.replace(tmp, destino)
+    except BaseException:
+        if os.path.exists(tmp):
+            os.remove(tmp)
+        raise
+
+    res = RepackResult(origen, destino, len(entradas), escrito,
+                       digest.hexdigest(), (name_hash,))
+    resultado = GrowResult(origen, destino, "grow", entry,
+                           entry_size=len(nuevo_blob), compressed_size=nueva_csize,
+                           uncompressed_size=len(payload), metadata_size=len(meta),
+                           flags=entry.flags, level=level, desplazamiento=desplazamiento,
+                           desplazadas=desplazadas, repack=res)
+
+    # comprobacion de lo que ha quedado en disco: nada se da por bueno sin leerlo
+    salida = list(iter_entries(destino))
+    if len(salida) != len(entradas):
+        raise FdataWriteError("el fdata derivado tiene %d entradas y el origen %d"
+                              % (len(salida), len(entradas)))
+    if [x.offset for x in salida[:idx]] != [x.offset for x in entradas[:idx]]:
+        raise FdataWriteError("las entradas anteriores a 0x%08x se han movido" % name_hash)
+    nueva = salida[idx]
+    if (nueva.offset != entry.offset or nueva.entry_size != len(nuevo_blob)
+            or nueva.compressed_size != nueva_csize
+            or nueva.uncompressed_size != len(payload)):
+        raise FdataWriteError(
+            "la entrada 0x%08x del derivado no cuadra: %r" % (name_hash, nueva))
+    if [x.offset for x in salida[idx + 1:]] != [b for _, _, b in desplazadas]:
+        raise FdataWriteError("las entradas de detras no estan donde toca")
+    if read_entry_from(destino, nueva) != payload:
+        raise FdataWriteError("el payload leido del derivado no coincide con el metido")
+    for a, b in zip(entradas[idx + 1:], salida[idx + 1:]):
+        if a.name_hash != b.name_hash or a.entry_size != b.entry_size:
+            raise FdataWriteError(
+                "la entrada 0x%08x del derivado cambio de forma" % a.name_hash)
+        if read_entry_from(destino, b) != read_entry_from(origen, a):
+            raise FdataWriteError(
+                "el payload de la entrada desplazada 0x%08x no es el mismo" % a.name_hash)
+    return resultado
+
+
 __all__ = [
     "CHUNK_SIZE",
     "CHUNK_ZLIB_LEVEL",
@@ -1006,6 +1268,7 @@ __all__ = [
     "FdataTruncatedError",
     "FdataWriteError",
     "FileCount",
+    "GrowResult",
     "InjectResult",
     "RepackResult",
     "ScanResult",
@@ -1013,12 +1276,14 @@ __all__ = [
     "ZCHUNK_SEEDS",
     "SlotFit",
     "align_up",
+    "blob_minimo",
     "chunked_compress",
     "chunked_size",
     "entry_metadata",
     "extract",
     "find_entry",
     "find_fdata",
+    "grow_slot",
     "inject",
     "iter_entries",
     "parse_type",

@@ -1,0 +1,12 @@
+# Fuentes de los tokens que este mod quiere reevaluar en partida.
+#
+# Lo lee `pkp mod compile` (pokopia/mod/update_runtime.py): con este fichero
+# el paquete lleva el componente `bin/windows-x64/mod.dll` + `update_plan.txt`,
+# y cada `[[text]]` de #4919 con `when` + `update` se vuelve una regla.
+#
+# Fuentes medidas en Recompia 0.25.5 / Modtopia 0.12.3 (mappings/3.0.0.toml):
+#   area  <- evento AreaEntered (MtAreaData.area); [core] area = GameMgr.stage
+#   clock <- Save.time_of_day en *(SaveRoot) + 0x1400b04 (float, s desde medianoche)
+#   day   <- contador del runtime (1 al cargar; +1 si el reloj retrocede >600 s)
+[source]
+zona = "area"

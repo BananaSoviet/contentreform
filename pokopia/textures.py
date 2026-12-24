@@ -114,9 +114,16 @@ def encodable(code: int) -> bool:
 
 def _untile_np(payload: bytes, width: int, height: int, fmt: Format) -> bytes:
     np = _np()
-    idx = np.asarray(tile_map(width, height, fmt), dtype=np.int64)
+    idx = np.asarray(tile_map(width, height, fmt, almacen=len(payload)),
+                     dtype=np.int64)
     b = fmt.block
-    a = np.frombuffer(payload, np.uint8)[: idx.size * b].reshape(-1, b)
+    arr = np.frombuffer(payload, np.uint8)
+    n = int(idx.max()) + 1 if idx.size else 0
+    if arr.size < n * b:
+        # payload mas corto que el hueco que direcciona el orden GOB: se
+        # completa con ceros (textura truncada) en vez de reventar el indice.
+        arr = np.concatenate([arr, np.zeros(n * b - arr.size, np.uint8)])
+    a = arr[: n * b].reshape(n, b)
     return a[idx].reshape(-1).tobytes()
 
 
@@ -218,7 +225,13 @@ def encode_rgba(img, width: int, height: int, fmt: Format) -> bytes:
         raise TextureFormatError(
             "el compilador de %s devolvio %d B y se esperaban %d"
             % (fmt.name, len(crudo), esperado))
-    return retile(crudo, width, height, fmt) if fmt.swizzled else crudo
+    if not fmt.swizzled:
+        return crudo
+    # El fichero guarda el nivel con el relleno GOB (`store_size`): el retile
+    # escribe en ese hueco con el orden GOB y los huecos a cero.
+    from .g1t import store_size
+    return retile(crudo, width, height, fmt,
+                  almacen=store_size(width, height, fmt))
 
 
 def png_encode(img) -> bytes:

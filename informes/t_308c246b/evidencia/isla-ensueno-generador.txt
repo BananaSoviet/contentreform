@@ -1,0 +1,98 @@
+== Isla Ensueno (stage 0xb) en 3.0.0 — medicion ejecutada ==
+main 3.0.0: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/exefs/main
+  md5 daa7f2edaf33ff5a064f20d9cf151dd4; segmentos en build/t_308c246b/nso300/
+  herramientas: informes/t_308c246b/herramientas/{extraer_nso,d,xref,win}.py
+  comando: python3 informes/t_308c246b/herramientas/medir_isla_ensueno.py
+
+-- 1. Stage::IsDreamStageType (0xa92fe0): tipo 2 en el registro de stage
+  [ok]    stage record: ldrb tipo en +2                        0xa93064  ldrb w8, [x8, #2]
+  [ok]    stage record: cmp tipo, #2                           0xa93068  cmp w8, #2
+  [ok]    stage record: cset w0, eq                            0xa9306c  cset w0, eq
+  [ok]    fila default: ldr x9, [x0, #8]                       0xa93058  ldr x9, [x0, #8]
+  fila por defecto: main+0x373c344; lectores ADRP+ADD en text: 12 (funcs: 0x10852c, 0x1dcefc, 0x1f6bc0, 0x53c54c, 0x8a2270, 0x98bf80, 0xa57250, 0xa5aa60, 0xa60d94, 0xa63c08, 0xa92cb0, 0xa92fe0)
+  data: base 0x3394000 + size 0x2b8520 = fin 0x364c520 ; bss(size en header 0x3c) 0x853ae0 -> fin imagen 0x3ea0000
+  -> main+0x373c344 esta 982564 B por encima de data: cae en BSS (tabla inicializada en runtime)
+
+-- 2. peticion: Travel::RequestPlainDreamIsland (0xa67e80) y su gemela tematica
+  [ok]    0xa67e80: si seed==0 salta                           0xa67e9c  cbz w2, #0xa67f30
+  [ok]    0xa67e80: llama al setter de seed 0x2473dc           0xa67ec4  bl #0x2473dc
+  [ok]    0xa67e80: estado +4 = 1 (fase)                       0xa67ed4  str w8, [x19, #4]
+  [ok]    0xa67e80: estado +0x1dc = 0 (sin tema)               0xa67ed8  strb wzr, [x19, #0x1dc]
+  [ok]    0xa67e80: si seed==0 -> estado +4 = 0x11             0xa67f30  mov w8, #0x11   # bloque 0xa67f30
+  [ok]    0xa67e80: anuncia a jugadores 0x44f258(p,8)          0xa67f28  bl #0x44f258
+  llamantes BL/B de 0xa67e80: [('0xbc070', '0xbbf88'), ('0xa6fcd4', '0xa6fc4c')]
+  [ok]    0xa6fc4c: w3==0 -> tail a 0xa67e80                   0xa6fcd4  b #0xa67e80
+  [ok]    0xa6fc4c: con tema -> 0xa67740                       0xa6fd28  b #0xa67740
+  llamantes directos de 0xa67740 (IslandRequestMachine): 2
+  setter de seed: 0x2473dc escribe w1 en [[0x36e30c50]+0xb8]+0xa1ec:
+  [ok]    0x2473dc: offset 0xa1ec                              0x247360  mov w9, #0xa1ec
+  [ok]    0x2473dc: str w1, [x8, x9]                           0x2473f4  str w1, [x8, x9]
+  [ok]    0xa68254: tema -> bloque +0xa1f0                     0xa68284  mov w8, #0xa1f0
+  llamantes BL/B de 0x2473dc (solo dos: los dos requests de isla): [('0xa677a8', '0xa67740'), ('0xa67ec4', '0xa67e80')]
+
+-- 3. seed cuando no viene dado: 0x162924 (hash del reloj) -> +0xa1ec
+  [ok]    0x162924: chrono 0x126ee7c                           0x162948  bl #0x126ee7c
+  [ok]    0x162924: reloj 0x2e325c                             0x162980  bl #0x2e325c
+  [ok]    0x162924: offset 0xa1ec                              0x1629e8  mov w9, #0xa1ec
+  [ok]    0x162924: str w8, [x19, x9]                          0x1629ec  str w8, [x19, x9]
+  llamantes BL/B de 0x162924: [('0xa64bc8', '0xa64b00'), ('0xa66510', '0xa65958')]
+
+-- 4. generador de la rejilla (sin STGDAT): 0x163de0 -> 0x164120 -> 0x168440 -> 0x16ff20
+  [ok]    0x163de0: lee tema de bloque+0xa1ec+4                0x163e20  ldrh w8, [x27, #4]
+  [ok]    0x163de0: llama al generador 0x164120                0x163fd0  bl #0x164120
+  [ok]    0x163de0: reintento tope 0x62                        0x163f88  cmp w28, #0x62
+  [ok]    0x164120: rango de entrada 0x20..0x100               0x164148  sub w8, w1, #0x20
+  [ok]    0x164120: tabla hash 0x100 B (+0xa010)               0x164224  strb w27, [x9, x8]
+  [ok]    0x164120: comparacion con 0x100                      0x16422c  cmp x8, #0x100
+  [ok]    0x164120: llama a 0x168440                           0x16553c  bl #0x168440
+  llamantes BL/B de 0x164120: [('0x163fd0', '0x163de0')]
+  [ok]    0x168440: llama a 0x16ff20                           0x168530  bl #0x16ff20
+  [ok]    0x168440: puntero a seed (+0xa1ec)                   0x168508  mov w8, #0xa1ec
+  [ok]    0x16ff20: escribe celda strh [x8]                    0x17014c  strh w15, [x8]
+  [ok]    0x16ff20: escribe celda strh [x8, #2]                0x170150  strh w12, [x8, #2]
+  [ok]    0x16ff20: marca ocupada strb [x5, x12]               0x170158  strb w8, [x5, x12]
+  llamantes BL/B de 0x163de0: [('0x246580', '0x2464a0'), ('0x2465d4', '0x2464a0')]
+  llamantes BL/B de 0x168440: [('0x16553c', '0x164120')]
+  llamantes BL/B de 0x16ff20: [('0x168530', '0x168440')]
+
+-- 5. FSM del viaje (0xa65958): FileStageMove (0xc7ae0) y stage de vuelta
+  BL FileStageMove desde 0x50fbfc (func 0x50fa78)
+  BL FileStageMove desde 0xa666b4 (func 0xa65958)
+  BL FileStageMove desde 0xa66930 (func 0xa65958)
+  BL FileStageMove desde 0xa67214 (func 0xa66a9c)
+  [ok]    0xa65958: seed del dia 0x162924                      0xa66510  bl #0x162924
+  [ok]    0xa65958: guarda stage actual en R+0x75f7c2          0xa66680  strb w20, [x8, x9]
+  0xa6668c.. (go offline): 0xa6668c ldr x8, [x24] | 0xa66690 mov w1, #0xc | 0xa66694 mov w2, wzr | 0xa66698 mov w3, wzr | 0xa6669c mov w4, #1 | 0xa666a0 mov w5, wzr | 0xa666a4 mov w6, wzr | 0xa666a8 mov w7, wzr
+  0xa66908.. (vuelta con stage de estado +0x1f0): 0xa66908 ldr x8, [x24] | 0xa6690c mov w2, wzr | 0xa66910 mov w3, wzr | 0xa66914 ldrb w1, [x19, #0x1f0] | 0xa66918 mov w4, wzr | 0xa6691c mov w5, #1 | 0xa66920 mov w6, wzr | 0xa66924 mov w7, wzr
+  0xa671d0.. (vuelta: R+0x75f7c2, 0x11 -> 0xc): 0xa671d0 adrp x9, #0x35fa000 | 0xa671d4 mov w10, #0xf7c2 | 0xa671d8 ldr x9, [x9, #0x568] | 0xa671dc movk w10, #0x75, lsl #16 | 0xa671e0 ldr x9, [x9] | 0xa671e4 ldrb w1, [x9, x10] | 0xa671e8 cmp w1, #0x11 | 0xa671ec b.ne #0xa671f4 | 0xa671f0 mov w1, #0xc | 0xa671f4 add x8, x8, #0x43c, lsl #12 | 0xa671f8 mov w2, wzr | 0xa671fc mov w3, wzr | 0xa67200 add x0, x8, #0x3e0 | 0xa67204 mov w4, #1 | 0xa67208 mov w5, wzr | 0xa6720c mov w6, wzr
+  [ok]    0xa6a720: escribe stage de vuelta en estado+0x1f0    0xa6a97c  strb w8, [x19, #0x1f0]
+
+-- 6. tabla de stages en el contenedor 3.0.0 (revision de la nota del mapping)
+  contenedor: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs/LD_C0_R.BIN  entradas=12897
+  entrada #1183: offset=1087488 raw=128 packed=256 flag=1  payload=128 B
+    0000  10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+    0010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+    0020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+    0030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+    0040  00 00 00 00 64 64 0a 04 64 64 0a 04 64 64 0a 04
+    0050  03 06 00 00 03 06 00 00 00 00 00 00 00 00 00 00
+    0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+    0070  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  (el mapping 3.0.0 dice 'romfs table 1183, filas de 8 B, +2 = tipo'; el payload de #1183 no
+   tiene fila de stage 0xb con tipo 2: filas 0x0b/0x0c a cero en cualquier lectura 8B)
+  barrido de las 12897 entradas (payload 96..4096 B, stride 4/8/16/24/32:
+   filas 1..5 con tipo 1 y 0xb con tipo 2 o 0xc con tipo 3): 0 candidatas []
+  -> en 3.0.0 la tabla de stages NO es una entrada indexada del contenedor (o no tiene ese
+     layout): la nota 'romfs table 1183' no se sostiene sobre este contenedor (12897 entradas)
+
+-- 7. saves: STGDAT por zona (solo lectura) bajo Recompia-0.25.5/save
+  zonas ['01'] en 3 carpetas
+  zonas ['01', '02', '03'] en 3 carpetas
+  zonas ['01', '02', '03', '04', '05', '12'] en 3 carpetas
+  zonas ['01', '02', '03', '04', '12'] en 6 carpetas
+  zonas ['01', '02', '03', '12'] en 3 carpetas
+  STGDAT distintos vistos en total: ['01', '02', '03', '04', '05', '12']
+  STGDAT11 (stage 0xb, isla ensueno): AUSENTE en todas
+  STGDAT12 (stage 0xc, town): presente
+
+== resultado: TODO OK (34 checks) ==

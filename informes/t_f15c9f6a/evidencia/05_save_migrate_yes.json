@@ -1,0 +1,45 @@
+{
+  "page": "G00",
+  "target": "C:\\Users\\eduar\\AppData\\Local\\hermes\\kanban\\boards\\pokopia-tools\\workspaces\\t_f15c9f6a\\save-copia\\G00\\CMNDAT.BIN",
+  "dry_run": false,
+  "wrote": true,
+  "backup": "C:/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-tools/workspaces/t_f15c9f6a/backups\\20261220-165247-G00-CMNDAT.BIN",
+  "manifest": "C:/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-tools/workspaces/t_f15c9f6a/backups\\20261220-165247-G00-CMNDAT.BIN.json",
+  "md5_before": "90d86e8bfbeb4f0c8cc5d7069772cc1f",
+  "md5_after": "01c46c94e61e3810d9268f1d1102c195",
+  "payload_diff": 1,
+  "payload_offsets": [
+    4692707
+  ],
+  "file_diff": 24330,
+  "roundtrip_ok": true,
+  "unchanged": false,
+  "stream_identical": false,
+  "undo": [
+    "pkp save undo C:/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-tools/workspaces/t_f15c9f6a/backups\\20261220-165247-G00-CMNDAT.BIN --yes",
+    "  (o a mano: copiar C:/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-tools/workspaces/t_f15c9f6a/backups\\20261220-165247-G00-CMNDAT.BIN sobre C:\\Users\\eduar\\AppData\\Local\\hermes\\kanban\\boards\\pokopia-tools\\workspaces\\t_f15c9f6a\\save-copia\\G00\\CMNDAT.BIN)"
+  ],
+  "notes": [],
+  "mod": "migrate-ids-3-0-0@0.1.0",
+  "types": [
+    "Items"
+  ],
+  "rules": [
+    {
+      "type": "Items",
+      "old": 2035,
+      "new": 2036,
+      "where": "migrate_ids[0].pairs[0]"
+    }
+  ],
+  "changes": [
+    {
+      "slot": 13,
+      "old": 2035,
+      "new": 2036,
+      "count": 52,
+      "variant": 0
+    }
+  ],
+  "changed_slots": 1
+}

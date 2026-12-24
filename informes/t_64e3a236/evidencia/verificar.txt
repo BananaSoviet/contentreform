@@ -1,0 +1,99 @@
+== dump 3.0.0: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+OK   md5 LD_C0_R.BIN                                                
+OK   md5 LI_C0_R.IDX                                                
+OK   entradas 12897                                                 12897
+OK   entradas con payload 10507                                     
+OK   #1097 336064 B, count 6000, stride 56, ver 3                   
+OK   #1097 grupos {0:1822,1:3107,9:119,10:605,11:347}               {0: 1822, 1: 3107, 9: 119, 10: 605, 11: 347}
+OK   grupo 10: 575 filas con nombre, 387 nombres distintos, 354 con desc (575, 387, 354)
+OK   grupo 11: 334 filas con nombre, 249 nombres distintos, 166 con desc (334, 249, 166)
+OK   grupo 10 +38 (13 categorias)                                   
+OK   grupo 11 +38 (15 categorias, con ropa=7:66)                    
+OK   +8 grupo 10: 0:49 1:204 100:116 1000:24                        
+OK   familia regalo de filas g10/g11 = (61, 22)                     (61, 22)
+OK   familia papel    filas g10/g11 = (40, 16)                      (40, 16)
+OK   familia kit      filas g10/g11 = (10, 2)                       (10, 2)
+OK   familia set      filas g10/g11 = (8, 4)                        (8, 4)
+OK   familia poster   filas g10/g11 = (24, 0)                       (24, 0)
+OK   familia vinilo   filas g10/g11 = (0, 28)                       (0, 28)
+OK   familia batido   filas g10/g11 = (9, 0)                        (9, 0)
+OK   familia semillas filas g10/g11 = (6, 5)                        (6, 5)
+OK   familia cancion  filas g10/g11 = (10, 5)                       (10, 5)
+OK   Ball decorativa: g10 14 filas / 7 nombres; g1 0                
+OK   mapa del tesoro: g10 6/6; peluche: g10 1/1 y g11 1/1           
+OK   +12: 1454 ids, 361 compartidos entre grupos                    
+OK   +12: g10 usa 453 ids (184 exclusivos), g11 270 (135)           (453, 184, 270, 135)
+OK   filas de item con 'césped' en el nombre ES: 12, todas grupo 1  grupos=[1]
+OK   terreno/césped marino del DLC: 7 filas g10 con +38/+12 medidos []
+OK   'hierba alta marina' = seabed tall grass (EN) en grupo 10      
+OK   discos 3.0.0: 58, grupos {1:43,10:10,11:5}                     {1: 43, 10: 10, 11: 5}
+OK   discos g10: filas 2279..2288, ordinales 55..64                 
+OK   discos g11: filas 2595..2599, ordinales 70..74                 
+OK   3.0.0: 3 listas de cues por ordinal (A/B/C)                    3
+OK   cues g1=249 g10=45 g11=24                                      
+OK   flags #23: g1 0x0100:83/0x0b00:166                             {'0x0100': 83, '0x0b00': 166}
+OK   flags #23: g10 0x0a00:15/0x0b00:30                             {'0x0a00': 15, '0x0b00': 30}
+OK   flags #23: g11 0x0b00:24                                       {'0x0b00': 24}
+OK   srst: los 318 cues de disco resuelven a una pista              318/318
+OK   srst g10: 0x9d464c3c x15 y 0x25768c1b x30                      
+OK   srst g11: 0x25768c1b x24                                       
+OK   bancos de audio: 16/83/145/220/22 streams                      [16, 83, 145, 220, 22]
+OK   g10: 15 cues en banco 0xb02fe669 y 30 en 0x38602648            {('b02fe669',): 15, ('38602648',): 30}
+OK   g11: 24 cues en banco 0x38602648                               {('38602648',): 24}
+OK   #69: celdas de disco g1=258/43, g10=20/10, g11=10/5            
+OK   #69: g10 = [1280,4352]; g11 = [9,4352]                         
+OK   #1227: cada disco g10/g11 con set peso 10000                   
+OK   #1227: sets 4004..4013 (g10) y 4014..4018 (g11)                
+OK   estaticos: 10, todos del grupo 1; ninguno g10/g11              
+OK   apariencia (icono item_%04d) en los 15 discos del DLC          
+
+== dump 2.0.1a: C:/Proyectos/dev/Switch2/Pokopia_v2.0.1a/updates/655360/romfs
+OK   2.0.1a #983: count 4600 stride 68; grupos {0:769,1:3107,9:119,10:605} sin 11 {0: 769, 1: 3107, 9: 119, 10: 605}
+OK   2.0.1a discos: 53, grupos {1:43,10:10}; 1 lista de cues        53 {1: 43, 10: 10} listas=1
+OK   2.0.1a cues: g1=83, g10=15 (una sola lista)                    
+OK   nombres g10 en 2.0.1a: 386/387; g11: 3/249 (246 nuevos)        (386, 3)
+OK   tabla de nombres ES: 3.0.0 #4919 10060 no vacios vs 2.0.1a #4650 9076 10060/9076
+OK   9 idiomas: 387/390 (g10) y 249/251 (g11) con nombre            []
+
+== barrido de columnas 'grupo'
+OK   3.0.0: 152 columnas u8 con firma; 68 fuertes en 64 tablas      (152, 68, 64)
+OK   2.0.1a: 128 columnas u8 con firma; 48 fuertes en 44 tablas     (128, 48, 44)
+OK   valor 11: 73 columnas en 3.0.0 (60 fuertes); 16 en 2.0.1a      
+OK   #1097 +42 grupos (ya comprobado) coincide con el barrido       
+OK   #1654 +8: {10:61,11:23}; homologa 2.0.1a #1506 sin 11          {0: 622, 1: 340, 10: 61, 9: 1}
+OK   #1147 +270: {10:61,11:25}                                      {0: 65, 1: 849, 11: 25, 9: 1, 10: 61}
+OK   #45 +10 variantes: {10:361,11:200}                             {0: 1933, 1: 1488, 9: 114, 10: 361, 11: 200}
+OK   #23 +9 cues: {10:36,11:230}                                    {1: 735, 10: 36, 11: 230}
+OK   #70 +47 peticiones: {10:69,11:34}                              {0: 515, 1: 583, 10: 69, 11: 34}
+OK   #69 +8 celdas: {0:224,10:288}                                  {0: 224, 10: 288}
+OK   #1 y #3 (100 filas, {0:34,11:66}) solo en el barrido de 3.0.0  
+OK   3.0.0 fuertes con homologa que gana 11: 27                     27
+OK   3.0.0 fuertes con 11 ya en 2.0.1a: 6                           6
+
+== crecimiento 3.0.0
+OK   entradas nuevas (id >= 12298) con payload: 401; suma 174712100 B 401 174712100
+OK   nuevas: 138 con cabecera count=1000; 72 cero; 12 blob comprimido 80800100 (138, 72, 12)
+
+== q10 terminos en textpool + q11 familias de las 401 + q12 cesped en suelo y assets
+OK   q10: 2693 tablas textpool, 42567072 B                          2693 42567072
+OK   q10: peinados -> 1 fila g10/g11: (494, 11)                     [(494, 11)]
+OK   q10: recetas -> 26 filas g10/g11; incluye 525,527,1486         26
+OK   q10: tutoriales -> 0 filas g10/g11                             []
+OK   q10: mecanicas -> 61 filas g10/g11; incluye 2181,2281,2335,2390 61
+OK   q11: familias 401: pares 17/161186392, 80800100 12/4915224, e803 138/2961224, otro 234/5649260 ({'otro': 234, 'hex:80800100': 12, 'e8030000_pares': 138, 'pares_01000000': 17}, {'otro': 5649260, 'hex:80800100': 4915224, 'e8030000_pares': 2961224, 'pares_01000000': 161186392})
+OK   q11: e8030000_pares ids 12670..12854                           
+OK   q11: 11 entradas > 4 MB en el tramo nuevo; ids exactos         [12878, 12879, 12882, 12883, 12884, 12885, 12886, 12888, 12889, 12891, 12892]
+OK   q11: kth(nombre ES) g10 = 387 distintos; b∩kth = 0 en las 11 grandes 387 0
+OK   q11: 0 columnas u8 con criterio de grupo en las 11 grandes; b∩name_hash(.fdata) = 0 0 0
+OK   q12: STGDAT05 G00 ver 0x0300018b 168 chunks; 0200: 500=37265 514=1179 503=321 504=359 202=32 430=20 431=16 (50332043, 168, {3: 0, 81: 0, 161: 627, 163: 0, 165: 0, 200: 0, 201: 0, 202: 32, 407: 57, 430: 20, 431: 16, 500: 37265, 503: 321, 504: 359, 514: 1179, 527: 0, 529: 0})
+OK   q12: STGDAT05 G00 7e1d: 500=36820 514=1092 503=306 504=369; 527=529=0 en ambos (50332043, 168, {3: 0, 81: 0, 161: 1317, 163: 0, 165: 0, 200: 0, 201: 0, 202: 32, 407: 57, 430: 20, 431: 16, 500: 36820, 503: 306, 504: 369, 514: 1092, 527: 0, 529: 0})
+OK   q12: 20 STGDAT legibles; suma 500=110905 514=3395 503=933 504=1221 202=286 430=60 431=48 {3: 138753, 81: 127504, 161: 236294, 163: 49349, 165: 75357, 200: 0, 201: 0, 202: 286, 407: 513, 430: 60, 431: 48, 500: 110905, 503: 933, 504: 1221, 514: 3395, 527: 0, 529: 0}
+OK   q12: 527=529=200=201=0 en los 20 STGDAT; base 3=138753 161=236294 527=0 529=0 3=138753 161=236294
+OK   q12: desc ES 880 contiene 'bajo el agua'; 346 contiene 'Follaje' y 'hierba alta' 
+OK   q12: 623 'tierra musgosa marina' y 561 'musgo marino' con desc de fondo del mar 'tierra musgosa marina' 'musgo marino'
+OK   q12b: 4751 texinfo 3.0.0 (4341 en 2.0.1a); 971 nombres nuevos, todos en 0x00184b41.fdata 4751 4341 971
+OK   q12b: 4 peinados nuevos (icon_characre_hair_0021..0024) y 136 iconos icon_pc_hair_0021..0024 4 136
+OK   q12b: 0 nombres de sprite con grass/seabed/lawn/cesped entre los 10033 
+OK   q12b: #521 610 nombres de paquete, 0 con terminos de cesped/coral 610 0
+
+RESUMEN: 88 OK, 0 FALLO

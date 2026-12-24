@@ -1,0 +1,9 @@
+mod: C:\Proyectos\dev\contentreform-kit\build\shinydex-gyarados   fdata 719767549 -> 719767549 B  sha256 d45000ae4f709f79
+0x255da9c0 slots 1                region=cabeza  1048576 repintados de 1048576 (100.00%)  fuera_vis_max=0.0 fuera_medio=0.000 restante=0
+0x68f55f96 slots 0                region=cabeza  1048576 repintados de 1048576 (100.00%)  fuera_vis_max=0.0 fuera_medio=0.000 restante=0
+0xb25fcecf slots 4                region=sombra  1048576 repintados de 1048576 (100.00%)  fuera_vis_max=0.0 fuera_medio=0.000 restante=0
+0xb99c195f slots 6                region=cuerpo  1048576 repintados de 1048576 (100.00%)  fuera_vis_max=0.0 fuera_medio=0.000 restante=0
+0xfd33cf35 slots 5                region=cuerpo  1048576 repintados de 1048576 (100.00%)  fuera_vis_max=0.0 fuera_medio=0.000 restante=0
+paquete: C:\Proyectos\dev\contentreform-kit\build\pkmod\shinydex-gyarados-0.1.0.pkmod  711989702 B  sha256 deb3de3aba18e106
+validacion en frio: OK (0 errores)
+informe: build/shinydex-gyarados.json

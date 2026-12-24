@@ -1,0 +1,23 @@
+== srst 0x272c6efb ==
+fichero 946606936 B ; pistas 145 ; duracion total 11229.7 s (3.12 h) ; audio 946601608 B
+bytes de audio por segundo: 84294.4 B/s (674.4 kbps)
+tamano medio por pista: 6528287 B ; duracion media 77.4 s
+tope u32 size_in_container: 4294967295 B -> libre 3348360359 B (3.35 GB)
+pistas de 180 s que caben en ese libre: 220
+pistas de 360 s que caben en ese libre: 110
+horas de audio que caben en ese libre: 11.0 h
+payload_size u64 en cabecera: 946606880 ; claves del prefijo: 56 B (offset al KTSR)
+
+== curva del banco 0x3A160928 con route=grow (ranura 19180 B, entry_size 19236) ==
+   N      raw   lvl9   exceso_vs_ranura   banco_final   desplazamiento_aprox
+   1   121904   18791       -389          19236             12
+  17   128048   19180         +0          19236             12
+  18   128432   19204        +24          19260             28
+  25   131120   19398       +218          19454            220
+  30   133040   19709       +529          19765            540
+  60   144560   20363      +1183          20419           1196
+ 120   167600   22159      +2979          22215           2988
+ 240   213680   25452      +6272          25508           6284
+ 423   283952   30454     +11274          30510          11276
+ 600   351920   35275     +16095          35331          16108
+ 800   428720   40835     +21655          40891          21660

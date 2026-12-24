@@ -1,0 +1,250 @@
+........................................................................ [  6%]
+.......................................................sss.............. [ 12%]
+.............................................s.......................... [ 18%]
+............s........................................................... [ 25%]
+.......................F....s.sssssssssssssssssssssss...........s....... [ 31%]
+.sss.........................................ss.........s.....s......... [ 37%]
+........s............................................................... [ 43%]
+........................................................................ [ 50%]
+........................................................................ [ 56%]
+.................................................s...................... [ 62%]
+........................................................................ [ 68%]
+.............................s....s...ssss.............................. [ 75%]
+...Fs.................................................................s. [ 81%]
+.......................sssssss.......................................... [ 87%]
+........................................FF.FF.ss........................ [ 93%]
+.....................................................................    [100%]
+================================== FAILURES ===================================
+____________________ test_tiled_size_con_relleno_y_sin_el _____________________
+
+    def test_tiled_size_con_relleno_y_sin_el():
+        """Un BC7 4x4 no llena un GOB: 16 B utiles, 512 guardados; sin relleno, filas."""
+        fmt = g1t.format_of(0x66)
+        assert g1t.tiled_size(4, 4, fmt) == 512
+        assert g1t.tiled_size(512, 256, fmt) == 131072
+        assert g1t.tile_map(4, 4, fmt) == [0]
+        # formatos no swizzled: tamano exacto
+>       assert g1t.tiled_size(64, 64, g1t.format_of(0x59)) == 2048
+E       AssertionError: assert 2048 == 4096
+E        +  where 2048 = <function tiled_size at 0x000001B250B09620>(64, 64, Format(code=89, name='dxt1', block=8, block_px=4, channels=4, swizzled=False, tile=8))
+E        +    where <function tiled_size at 0x000001B250B09620> = g1t.tiled_size
+E        +    and   Format(code=89, name='dxt1', block=8, block_px=4, channels=4, swizzled=False, tile=8) = <function format_of at 0x000001B250ADF560>(89)
+E        +      where <function format_of at 0x000001B250ADF560> = g1t.format_of
+
+tests\test_g1t.py:338: AssertionError
+____________________ test_bc6h_con_helper_se_edita_y_relee ____________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B203286D10>
+
+    def test_bc6h_con_helper_se_edita_y_relee(monkeypatch):
+        """BC6H (0x65) con el helper vendorizado: se sustituye el bloque y se relee."""
+        from pokopia import textures_bc6h as bc6h
+        from pokopia.mod import area_edit
+    
+        if os.environ.get(bc6h.ENV):
+            pass
+        elif not bc6h.available():
+            pytest.skip("sin helper BC6H compilado (tools/bc6h_enc/compile.bat)")
+        fmt = g1t.format_of(0x65)
+        assert fmt.code == 0x65
+        # 8x8 con cuatro bloques planos a distintos grises, hechos con el helper.
+        bloques = []
+        for gris in (0, 60, 120, 240):
+            bloque = np.zeros((4, 4, 4), dtype=np.uint8)
+            bloque[..., :3] = gris
+            bloque[..., 3] = 255
+            bloques.append((bloque.astype(np.float32) / 255.0).tobytes())
+        payload = textures.encode_rgba(
+            np.zeros((8, 8, 4), dtype=np.uint8), 8, 8, fmt)  # 4 bloques de 16 B
+        # Se construye a mano bloque a bloque en orden lineal (sin swizzle: tile
+        # 8x8 no cabe en 2x2 bloques y degrada a 1).
+        assert len(payload) == 4 * 16
+        doc = g1t.parse(_g1t(8, 8, 0x65, payload))
+        assert doc.textures[0].width == 8 and doc.textures[0].height == 8
+        parche = np.zeros((4, 4, 4), dtype=np.uint8)
+        parche[..., 0] = 250
+        parche[..., 1] = 20
+        parche[..., 2] = 20
+        parche[..., 3] = 255
+>       nuevo = area_edit.apply_image_patch(_g1t(8, 8, 0x65, payload), 0,
+                                            _png(parche),
+                                            area_edit.Area(0, 0, 4, 4),
+                                            area_edit.Area(0, 0, 4, 4), "Replace")
+
+tests\test_paridad_k_editarea.py:274: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+pokopia\mod\area_edit.py:588: in apply_image_patch
+    base = textures.decode_rgba(original[:tex.mip0_size],
+pokopia\textures.py:131: in decode_rgba
+    ic = _ic()
+         ^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    def _ic() -> Any:
+        try:
+            import imagecodecs
+        except ImportError:  # pragma: no cover - depende del entorno
+>           raise TextureBackendMissing(
+                "falta imagecodecs (decodificador BC y PNG): instala el extra de texturas\n"
+                "  uv pip install -e \".[textures]\"") from None
+E           pokopia.textures.TextureBackendMissing: falta imagecodecs (decodificador BC y PNG): instala el extra de texturas
+E             uv pip install -e ".[textures]"
+
+pokopia\textures.py:73: TextureBackendMissing
+_________ test_proyeccion_cabeza_pinta_azul_a_rojo_y_blanco_a_blanco __________
+
+    def test_proyeccion_cabeza_pinta_azul_a_rojo_y_blanco_a_blanco():
+        rec = shinificar.cargar_receta(RECETA)
+        reglas = rec["regiones"][0]["reglas"]          # cabeza: proyeccion azul->blanco a rojo->blanco
+        azul = (52, 181, 233, 255)
+        blanco = (214, 216, 214, 255)
+        img = _px(azul, blanco)
+>       nuevo, info = shinificar.aplicar_reglas(img, reglas)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_shinificar_regresion.py:126: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+rgba = array([[[ 52, 181, 233, 255],
+        [214, 216, 214, 255]]], dtype=uint8)
+reglas = [{'tipo': 'conservar', 'nombre': 'conservar_boca', 'piezas': ['cabeza', 'mandibulas', 'boca_fondo']}, {'tipo': 'proyec...ino': [252.0, 252.0, 252.0], 'piezas': ['aleta_mejilla', 'aleta_dorsal', 'aleta_cola', 'espigas', 'frillo'], ...}, ...]
+mascaras = None
+
+    
+    
+    def aplicar_reglas(rgba, reglas: list[dict], mascaras: dict | None = None):
+        """Aplica las reglas de una textura. Devuelve (nuevo, info).
+    
+        `mascaras` (opcional) = nombre de pieza -> mascara bool (h,w), calculada de la
+        geometria del g1m (ver `piezas.py`). Una regla puede declarar `piezas` (se
+        limita a la union de esas piezas) o `resto` (fuera de todas las piezas de la
+        region); las reglas se evaluan TODAS sobre la textura original y se pintan en
+        el orden de la receta. Una regla que pisa pixeles ya pintados por otra debe
+        declarar `pisa: true` (prioridad explicita); sin `pisa`, dos reglas que
+        reclaman el mismo pixel son un error de receta (`SystemExit`).
+        """
+        np = _np()
+        rgb = rgba[..., :3].astype(np.float32)
+        alfa = rgba[..., 3] > 0
+        h, s, v = _hsv(rgb / 255.0)
+        evaluadas = []
+        for regla in reglas:
+            ev = _EVALUADORES[regla["tipo"]](regla, rgb, h, s, v, alfa)
+>           if regla.get("piezas") or regla.get("resto"):
+E           SystemExit: la regla 'conservar_boca' usa piezas/resto y no hay mascaras
+
+tools\modelos\shinificar.py:830: SystemExit
+_____ test_mezcla_azul_blanco_se_recolorea_por_la_recta_y_no_por_el_tono ______
+
+    def test_mezcla_azul_blanco_se_recolorea_por_la_recta_y_no_por_el_tono():
+        rec = shinificar.cargar_receta(RECETA)
+        reglas = rec["regiones"][0]["reglas"]
+        azul = (52, 181, 233, 255)
+        blanco = (214, 216, 214, 255)
+        medio = tuple(int(round((a + b) / 2)) for a, b in zip(azul[:3], blanco[:3])) + (255,)
+        img = _px(medio)
+>       nuevo, info = shinificar.aplicar_reglas(img, reglas)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_shinificar_regresion.py:151: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+rgba = array([[[133, 198, 224, 255]]], dtype=uint8)
+reglas = [{'tipo': 'conservar', 'nombre': 'conservar_boca', 'piezas': ['cabeza', 'mandibulas', 'boca_fondo']}, {'tipo': 'proyec...ino': [252.0, 252.0, 252.0], 'piezas': ['aleta_mejilla', 'aleta_dorsal', 'aleta_cola', 'espigas', 'frillo'], ...}, ...]
+mascaras = None
+
+    
+    
+    def aplicar_reglas(rgba, reglas: list[dict], mascaras: dict | None = None):
+        """Aplica las reglas de una textura. Devuelve (nuevo, info).
+    
+        `mascaras` (opcional) = nombre de pieza -> mascara bool (h,w), calculada de la
+        geometria del g1m (ver `piezas.py`). Una regla puede declarar `piezas` (se
+        limita a la union de esas piezas) o `resto` (fuera de todas las piezas de la
+        region); las reglas se evaluan TODAS sobre la textura original y se pintan en
+        el orden de la receta. Una regla que pisa pixeles ya pintados por otra debe
+        declarar `pisa: true` (prioridad explicita); sin `pisa`, dos reglas que
+        reclaman el mismo pixel son un error de receta (`SystemExit`).
+        """
+        np = _np()
+        rgb = rgba[..., :3].astype(np.float32)
+        alfa = rgba[..., 3] > 0
+        h, s, v = _hsv(rgb / 255.0)
+        evaluadas = []
+        for regla in reglas:
+            ev = _EVALUADORES[regla["tipo"]](regla, rgb, h, s, v, alfa)
+>           if regla.get("piezas") or regla.get("resto"):
+E           SystemExit: la regla 'conservar_boca' usa piezas/resto y no hay mascaras
+
+tools\modelos\shinificar.py:830: SystemExit
+__________ test_cuerpo_proyecta_mezclas_y_palidos_a_la_familia_roja ___________
+
+    def test_cuerpo_proyecta_mezclas_y_palidos_a_la_familia_roja():
+        rec = shinificar.cargar_receta(RECETA)
+        reglas = rec["regiones"][1]["reglas"]          # cuerpo: azul->crema a rojo->crema + palidos
+        azul = (52, 181, 233, 255)
+        crema = (228, 215, 126, 255)
+        blanco = (214, 216, 214, 255)
+        gris = (172, 194, 176, 255)
+        img = _px(azul, crema, blanco, gris)
+>       nuevo, info = shinificar.aplicar_reglas(img, reglas)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_shinificar_regresion.py:178: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+rgba = array([[[ 52, 181, 233, 255],
+        [228, 215, 126, 255],
+        [214, 216, 214, 255],
+        [172, 194, 176, 255]]], dtype=uint8)
+reglas = [{'tipo': 'conservar', 'nombre': 'conservar_boca_dientes', 'piezas': ['boca_dientes']}, {'tipo': 'proyeccion', 'nombre...xtremos': [[52.0, 181.0, 233.0], [228.0, 215.0, 126.0]], 'destino': [[233.0, 52.0, 60.0], [228.0, 215.0, 126.0]], ...}]
+mascaras = None
+
+    
+    
+    def aplicar_reglas(rgba, reglas: list[dict], mascaras: dict | None = None):
+        """Aplica las reglas de una textura. Devuelve (nuevo, info).
+    
+        `mascaras` (opcional) = nombre de pieza -> mascara bool (h,w), calculada de la
+        geometria del g1m (ver `piezas.py`). Una regla puede declarar `piezas` (se
+        limita a la union de esas piezas) o `resto` (fuera de todas las piezas de la
+        region); las reglas se evaluan TODAS sobre la textura original y se pintan en
+        el orden de la receta. Una regla que pisa pixeles ya pintados por otra debe
+        declarar `pisa: true` (prioridad explicita); sin `pisa`, dos reglas que
+        reclaman el mismo pixel son un error de receta (`SystemExit`).
+        """
+        np = _np()
+        rgb = rgba[..., :3].astype(np.float32)
+        alfa = rgba[..., 3] > 0
+        h, s, v = _hsv(rgb / 255.0)
+        evaluadas = []
+        for regla in reglas:
+            ev = _EVALUADORES[regla["tipo"]](regla, rgb, h, s, v, alfa)
+>           if regla.get("piezas") or regla.get("resto"):
+E           SystemExit: la regla 'conservar_boca_dientes' usa piezas/resto y no hay mascaras
+
+tools\modelos\shinificar.py:830: SystemExit
+___________ test_dos_regiones_que_reclaman_el_mismo_pixel_se_niegan ___________
+
+    def test_dos_regiones_que_reclaman_el_mismo_pixel_se_niegan():
+        rec = shinificar.cargar_receta(RECETA)
+        regla = next(r for r in rec["regiones"][1]["reglas"])   # cuerpo: azul<->crema
+        doble = [dict(regla), dict(regla)]
+        img = _px((52, 181, 233, 255))
+>       with pytest.raises(SystemExit, match="solapad"):
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'solapad'
+E         Actual message: "la regla 'conservar_boca_dientes' usa piezas/resto y no hay mascaras"
+
+tests\test_shinificar_regresion.py:191: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_g1t.py::test_tiled_size_con_relleno_y_sin_el - AssertionErr...
+FAILED tests/test_paridad_k_editarea.py::test_bc6h_con_helper_se_edita_y_relee
+FAILED tests/test_shinificar_regresion.py::test_proyeccion_cabeza_pinta_azul_a_rojo_y_blanco_a_blanco
+FAILED tests/test_shinificar_regresion.py::test_mezcla_azul_blanco_se_recolorea_por_la_recta_y_no_por_el_tono
+FAILED tests/test_shinificar_regresion.py::test_cuerpo_proyecta_mezclas_y_palidos_a_la_familia_roja
+FAILED tests/test_shinificar_regresion.py::test_dos_regiones_que_reclaman_el_mismo_pixel_se_niegan
+6 failed, 1087 passed, 57 skipped in 232.27s (0:03:52)
+interprete : python 3.11.15 | zlib 1.3.2 (compilado 1.3.2)
+declarado  : requires-python >=3.11,<3.12 | zlib 1.3.2
+cwd        : C:\Proyectos\dev\contentreform-kit

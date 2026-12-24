@@ -1,0 +1,52 @@
+pack: C:/Proyectos/dev/contentreform-kit\build\t_15db2ada-demo\gbsound-grow-demo-0.1.0.pack
+
+== 1. 0x05d525ae.fdata derivado ==
+  PASS  mismas entradas: 21930 / 21930
+  PASS  el banco sigue en el indice 21900
+  PASS  el banco no se ha movido: offset 0x32217790
+  PASS  el fdata crece 464 B (918225824 -> 918226288)
+  PASS  ranura ampliada: entry_size 19236 -> 19709 (+473), comprimido 19180 -> 19653
+  PASS  la siguiente entrada empieza en align16(banco=0x3221c48d)=0x3221c490
+  PASS  relleno de alineacion tras el banco (3 B) a cero
+  PASS  las 21900 entradas anteriores al banco no se han movido
+  PASS  ni han cambiado de forma
+  PASS  bytes [0, 0x32217790) identicos al dump
+  PASS  29 entradas de detras
+  PASS  las 29 de detras desplazadas exactamente +464 B
+  PASS  las 29 conservan name_hash y entry_size
+  PASS  el dump acaba en la ultima entrada (918225824)
+  PASS  bytes desde el fin del banco hasta EOF: identicos desplazados +464
+  PASS  banco derivado: 175 streams, 372 chunks
+  PASS  audio_id 0x3CDC3E84
+  PASS  los 30 streams nuevos son externos (apuntan al srst)
+  PASS  el blob minimo del payload (19653 B, nivel 9) cabe en la ranura nueva (19653 B)
+  PASS  ranura de partida del dump: 19180 B
+
+== 2. root.rdb derivado ==
+  PASS  mismas entradas: 65017 / 65017
+  PASS  bundle 6: 21936 entradas en rdb (21.930 casan con el fdata)
+  PASS  fdata_offset de las 21.930 entradas del bundle 6 = offset real en el fdata derivado
+  PASS  entry_off de las 21.930 = entry_size del fdata derivado
+  PASS  file_size de las 21.930 = uncompressed_size del fdata derivado
+  PASS  entrada del banco en rdb: fdata_offset 0x32217790, entry_off 19709, file_size 133040 = derivado
+  PASS  banco en rdb: file_size 121520 -> 133040, entry_off 19236 -> 19709
+  PASS  en rdb cambian de fdata_offset exactamente las 29 desplazadas (+464 B)
+  PASS  y son las mismas 29 entradas
+  PASS  srst derivado: 947697976 B, payload_size u64 947697920 = tamano-56
+  PASS  srst en rdb: file_size=947697920, size_in_container=947697976 (External)
+  PASS  el campo opaco de la cola External (0x3460b648) queda igual que en el dump (no es offset de ninguna entrada del fdata: 878753352%16=8)
+  PASS  srst en rdb crece: file_size 946606880 -> 947697920, size_in_container 946606936 -> 947697976
+  PASS  rdb del mismo tamano (6156592 B)
+  PASS  solo cambian 68 bytes, todos en los campos declarados (2 del banco + 2 del srst + 29 fdata_offset)
+  PASS  entradas del rdb identicas campo a campo: 64986 (las demas: banco, srst y 29 desplazadas)
+
+== 3. srst 0x272c6efb derivado ==
+  PASS  pistas: 175
+  PASS  las 145 vanilla conservan sound_id y orden
+  PASS  sus datos (desde la primera pista hasta EOF del dump) identicos byte a byte
+  info  30 pistas nuevas, 60.0 s, srst 946606936 -> 947697976 B (+1091040 B) = 18184 B/s (145.5 kbps)
+  info  cupo u32 hasta 4 GiB: 3347269319 B libres = 51.1 h de audio a ese ritmo
+  PASS  los sound_id de las 30 nuevas = sus cue_id de #23
+
+== resumen ==
+checks: 40 ; fallos: 0

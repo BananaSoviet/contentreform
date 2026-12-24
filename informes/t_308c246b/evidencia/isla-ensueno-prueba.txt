@@ -1,0 +1,21 @@
+prueba isla ensueno (stage 0xb) — falsacion en frio
+origen (solo lectura): C:/Games/switch2/Recompia-0.25.5/save/account/020000000000000070636552484e4341/G00
+origen sha256 antes = despues: True
+copia: C:/Proyectos/dev/contentreform-kit\build\t_308c246b\isla-ensueno\banco-copia\G00
+zonas en la copia: ['STGDAT01.BIN', 'STGDAT02.BIN', 'STGDAT03.BIN', 'STGDAT04.BIN', 'STGDAT05.BIN', 'STGDAT11.BIN', 'STGDAT12.BIN']
+STGDAT11.BIN escrito: C:/Proyectos/dev/contentreform-kit\build\t_308c246b\isla-ensueno\banco-copia\G00\STGDAT11.BIN  md5=183c7fdb3fc884a3dce2b424998c4bcb  roundtrip=True  wrote=True  bytes=8349081
+celda propia en la zona 11: (991,68,766) = 161 (suelo en y=60, id=161)  [leida=161]
+huellas de la copia:
+  CMNDAT.BIN     a50125a585d66ee463182865cd146ef62481a0dfdf793e9f1e6ef37d13035725
+  SCSHDAT.BIN    1776503461e6166f3f8e2dfd9b8c0f8ee00f6d5dd532cc2938010588ca387448
+  STGDAT01.BIN   6ea803dfdfd7259a71a861fd4ff6a73f91551d344869250a012fa19c1325430e
+  STGDAT02.BIN   862c7cbfb5bb49787ee0d7338a7162d68459b75f19ec7f0330879986886cb38f
+  STGDAT03.BIN   502ea8129bfafe8a90c35820f267c0c1f42a88b9e335ae83a83ae1acb2e0ab3e
+  STGDAT04.BIN   6bdedb86761085e1631224e464b2d8bbe8f3e7ca352d15e0d4e8e3762ea82310
+  STGDAT05.BIN   c570a2c67a11996ab46a670d3d05def713135bcf09ec0b41e3ca2923bd78ee99
+  STGDAT11.BIN   b468e19d5b6d322cdea774b581ee11b787bda807d4cf1e5ff29d68eb021b8bb4
+  STGDAT12.BIN   51a462bd3690e2d0d26ec6ef8bf623d1505bf7c951ac736f32843f63a5fda183
+
+PREDICCION: al viajar a una isla ensueno (peluche) con esta copia, la rejilla NO es la
+inyectada: el generador del stage 0xb (0x163de0..0x16ff20) la sintetiza del seed del dia.
+Si la isla mostrara la celda marcada -> la prediccion cae: ruta viva, medir load_mode.

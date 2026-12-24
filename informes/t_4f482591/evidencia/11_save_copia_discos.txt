@@ -1,0 +1,36 @@
+== copia: C:/Proyectos/dev/contentreform-kit/build/t_4f482591-demo/save-copia/account/020000000000000070636552484e4341
+pagina    : G00   destino C:\Proyectos\dev\contentreform-kit\build\t_4f482591-demo\save-copia\account\020000000000000070636552484e4341\G00\CMNDAT.BIN
+md5 antes : 90d86e8bfbeb4f0c8cc5d7069772cc1f
+md5 nuevo : 658be44ce576b349865fcef59a7e4079
+payload   : 2 byte(s) distinto(s) en 0x479CA0, 0x479CA4
+fichero   : 398 byte(s) distinto(s) (el cuerpo se recomprime)
+ida       : el fichero descomprime al payload pedido
+  el fichero cambia de tamano: 80894 -> 80896 B (al recomprimir con el mismo zlib del juego el flujo puede salir de otra longitud; se reescribe la longitud declarada)
+backup    : C:\Proyectos\dev\contentreform-kit\build\backups\20261220-175946-G00-CMNDAT.BIN
+manifiesto: C:\Proyectos\dev\contentreform-kit\build\backups\20261220-175946-G00-CMNDAT.BIN.json
+deshacer  :
+  pkp save undo C:\Proyectos\dev\contentreform-kit\build\backups\20261220-175946-G00-CMNDAT.BIN --yes
+    (o a mano: copiar C:\Proyectos\dev\contentreform-kit\build\backups\20261220-175946-G00-CMNDAT.BIN sobre C:\Proyectos\dev\contentreform-kit\build\t_4f482591-demo\save-copia\account\020000000000000070636552484e4341\G00\CMNDAT.BIN)
+pagina    : G00   destino C:\Proyectos\dev\contentreform-kit\build\t_4f482591-demo\save-copia\account\020000000000000070636552484e4341\G00\CMNDAT.BIN
+md5 antes : 658be44ce576b349865fcef59a7e4079
+md5 nuevo : a017dc068764b9f0498cb7285b63affe
+payload   : 2 byte(s) distinto(s) en 0x479CA5, 0x479CA9
+fichero   : 391 byte(s) distinto(s) (el cuerpo se recomprime)
+ida       : el fichero descomprime al payload pedido
+  el fichero cambia de tamano: 80896 -> 80900 B (al recomprimir con el mismo zlib del juego el flujo puede salir de otra longitud; se reescribe la longitud declarada)
+backup    : C:\Proyectos\dev\contentreform-kit\build\backups\20261220-175946-G00-CMNDAT.BIN-1
+manifiesto: C:\Proyectos\dev\contentreform-kit\build\backups\20261220-175946-G00-CMNDAT.BIN-1.json
+deshacer  :
+  pkp save undo C:\Proyectos\dev\contentreform-kit\build\backups\20261220-175946-G00-CMNDAT.BIN-1 --yes
+    (o a mano: copiar C:\Proyectos\dev\contentreform-kit\build\backups\20261220-175946-G00-CMNDAT.BIN-1 sobre C:\Proyectos\dev\contentreform-kit\build\t_4f482591-demo\save-copia\account\020000000000000070636552484e4341\G00\CMNDAT.BIN)
+== lectura copia
+save      : C:\Proyectos\dev\contentreform-kit\build\t_4f482591-demo\save-copia\account\020000000000000070636552484e4341\G00\CMNDAT.BIN
+pagina    : G00   juego 3.0.0   version 0x02000258
+fichero   : 80900 B   md5 a017dc068764b9f0498cb7285b63affe   declarado 80794 B
+cuerpo    : 4700837 B crudos
+regiones  : inventory@0x479AA2 x130(5B,measured)
+inventario: 114 / 130 huecos   110 ids distintos
+  hueco   0  id    63  cant   9
+  hueco   1  id    64  cant  10
+  hueco 102  id     1  cant   1
+  hueco 103  id     2  cant   1

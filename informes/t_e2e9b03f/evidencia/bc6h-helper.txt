@@ -1,0 +1,14 @@
+== venv y binario
+3.11.16 (main, Sep  1 2026, 14:15:24) [MSC v.1944 64 bit (AMD64)]
+compilacion 1 y 2 (cmd //c tools\bc6h_enc\compile.bat), sha256 de harness.exe antes y despues:
+c72c9b41a5d7aafc6b82d1a184464c33f1914d20151d34601a7c38f2e83f7e72 *build/t_e2e9b03f/harness_a.exe
+c72c9b41a5d7aafc6b82d1a184464c33f1914d20151d34601a7c38f2e83f7e72 *build/bc6h_enc/harness.exe
+
+== status() y KAT
+{'available': True, 'verificado': 'kat', 'sha256': 'c72c9b41a5d7aafc6b82d1a184464c33f1914d20151d34601a7c38f2e83f7e72'}
+KAT_ENC 1e488039c51a538e3b2d71f366cc8001 exacto True
+KAT dec max error 0.1055 <= 0.15
+dec(KAT_PLANO) da 0.498 (127/255 = 0.498)
+
+== prueba: helper falso
+{'available': False, 'verificado': 'kat', 'reason': 'no se pudo ejecutar el helper BC6H: [WinError 216] Esta versión de %1 no es compatible con la versión de Windows que está ejecutando. Compruebe la información de sistema del equipo y después póngase en contacto con el anunciante de software'}

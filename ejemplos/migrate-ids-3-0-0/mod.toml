@@ -1,0 +1,19 @@
+# Demo de `[[migrate_ids]]` (Content Patcher `MigrateIds`, tipo `Items`) sobre una
+# COPIA del save 3.0.0. No lleva contenedor ni datos del juego (D-020).
+# Se aplica con: pkp save migrate-ids --mod <pack> --save <copia> [--yes]
+# La accion de CP se dispara en DayStarted+HostOnly; el kit no tiene runtime de
+# triggers: la ejecucion es explicita sobre la copia (docs/MOD-FORMAT.md §16).
+id = "migrate-ids-3-0-0"
+version = "0.1.0"
+name = "MigrateIds demo 3.0.0"
+authors = ["ContentReForm"]
+description = "Demo de [[migrate_ids]] (MigrateIds, tipo Items): migra el id de un objeto en un hueco de la bolsa de una COPIA del save 3.0.0 (hueco 13, id 2035 -> 2036; cantidad y bits de variante intactos)."
+license = "GPL-3.0-or-later"
+game = ["3.0.0"]
+title = "pokopia"
+mod_format = 1
+container_md5 = { "LD_C0_R.BIN" = "13b92e73cb22de116762d9a838a7e4a3", "LI_C0_R.IDX" = "4b20a3165d10e7eb672d527754a5e328" }
+
+[[migrate_ids]]
+type = "Items"
+pairs = [[2035, 2036]]

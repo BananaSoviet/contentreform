@@ -1,0 +1,678 @@
+{
+ "esquema": 1,
+ "id": "gyarados",
+ "especie": "Gyarados",
+ "forma": 121,
+ "cadena": {
+  "paquete": "PM00130_GYARADOSU_00_00",
+  "modelo_oid": "0x96e42e0b",
+  "g1m": "0x709613eb",
+  "ktid": "0xefb6f7f0"
+ },
+ "objetivo": {
+  "tono": 357.24,
+  "fuente_shiny": "Artwork oficial del shiny (Pokemon Gyarados): PokeAPI/sprites, sprites/pokemon/other/official-artwork/shiny/130.png (https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/130.png), descargado y medido el 2026-12-20: 20.276 px rojos de 60.163 opacos, RGB medio [164,70,69], H=0.8, S=0.59. Copia de referencia que dio Edu el 19-dic-2026 (Shiny_Gyarados_661f67.webp, 896x1082, native-inputs): 144.548 px rojos de 369.447 opacos, RGB medio [204,83,90], H=356.8, S=0.59, V=0.80.",
+  "fuente_normal": "Captura en juego del Gyarados normal que dio Edu (gyarados_normal_751290.jpg, 1262x714, 19-dic-2026): azul dominante RGB medio [99,129,202], H=227.8, S=0.49. Sirve de control del azul de partida; en la textura el ancla azul medida es (52,181,233) H=197.2.",
+  "nota": "H del destino = H del ancla azul (197.24) + 160 = 357.24, el rojo que Edu acepto en G3; S y V se conservan del pixel. El artwork de Edu marca H=356.8 y el de PokeAPI H=360.8: los tres caen en la misma familia roja (350..360)."
+ },
+ "fdata_mundo": "motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata",
+ "seleccion": {
+  "formato": "dxt1",
+  "ancho": 1024,
+  "alto": 1024
+ },
+ "regiones": [
+  {
+   "nombre": "cabeza",
+   "g1t": [
+    "0x68f55f96",
+    "0x255da9c0"
+   ],
+   "materiales": {
+    "0": [
+     "0x68f55f96",
+     "0x255da9c0"
+    ],
+    "1": [
+     "0xfd33cf35",
+     "0xb99c195f"
+    ]
+   },
+   "mascaras": [
+    "corona",
+    "cabeza",
+    "frillo",
+    "mandibulas",
+    "boca_fondo",
+    "espigas",
+    "aleta_mejilla",
+    "aleta_dorsal",
+    "aleta_cola"
+   ],
+   "reglas": [
+    {
+     "tipo": "conservar",
+     "nombre": "conservar_boca",
+     "piezas": [
+      "cabeza",
+      "mandibulas",
+      "boca_fondo"
+     ]
+    },
+    {
+     "tipo": "proyeccion",
+     "nombre": "fondo_familia",
+     "extremos": [
+      [
+       52.0,
+       181.0,
+       233.0
+      ],
+      [
+       214.0,
+       217.0,
+       214.0
+      ]
+     ],
+     "destino": [
+      [
+       233.0,
+       52.0,
+       60.0
+      ],
+      [
+       252.0,
+       252.0,
+       252.0
+      ]
+     ],
+     "cuantizar": true,
+     "umbral": 0.5,
+     "palidos": {
+      "sat_max": 0.12,
+      "rampa": [
+       [
+        252.0,
+        252.0,
+        252.0
+       ],
+       [
+        252.0,
+        252.0,
+        252.0
+       ]
+      ],
+      "v_min": 0.55,
+      "v_max": 0.88
+     },
+     "resto": true
+    },
+    {
+     "tipo": "giro_banda",
+     "nombre": "fondo_azul_rojo",
+     "hue_min": 150.0,
+     "hue_max": 255.0,
+     "shift": 160.0,
+     "min_sat": 0.12,
+     "pisa": true
+    },
+    {
+     "tipo": "proyeccion",
+     "nombre": "cabeza_igual_cuerpo",
+     "extremos": [
+      [
+       52.0,
+       181.0,
+       233.0
+      ],
+      [
+       214.0,
+       217.0,
+       214.0
+      ]
+     ],
+     "destino": [
+      [
+       233.0,
+       52.0,
+       60.0
+      ],
+      [
+       252.0,
+       252.0,
+       252.0
+      ]
+     ],
+     "reservar": [
+      [
+       129.0,
+       50.0,
+       55.0
+      ],
+      [
+       225.0,
+       123.0,
+       118.0
+      ]
+     ],
+     "radio_reserva": 35.0,
+     "piezas": [
+      "cabeza",
+      "mandibulas",
+      "boca_fondo"
+     ],
+     "pisa": true,
+     "cuantizar": true,
+     "umbral": 0.5
+    },
+    {
+     "tipo": "escala",
+     "nombre": "palidos_blanco",
+     "par": [
+      [
+       252.0,
+       252.0,
+       252.0
+      ],
+      [
+       252.0,
+       252.0,
+       252.0
+      ]
+     ],
+     "v_min": 0.55,
+     "v_max": 0.88,
+     "filtro": {
+      "s_max": 0.12
+     },
+     "pisa": true
+    },
+    {
+     "tipo": "solido",
+     "nombre": "aletas_blanco",
+     "destino": [
+      252.0,
+      252.0,
+      252.0
+     ],
+     "piezas": [
+      "aleta_mejilla",
+      "aleta_dorsal",
+      "aleta_cola",
+      "espigas",
+      "frillo"
+     ],
+     "pisa": true
+    },
+    {
+     "tipo": "solido",
+     "nombre": "corona_rojo_oscuro",
+     "destino": [
+      150.0,
+      28.0,
+      32.0
+     ],
+     "piezas": [
+      "corona"
+     ],
+     "pisa": true
+    }
+   ]
+  },
+  {
+   "nombre": "cuerpo",
+   "g1t": [
+    "0xfd33cf35",
+    "0xb99c195f"
+   ],
+   "mascaras": [
+    "cuerpo",
+    "boca_dientes",
+    "bigotes"
+   ],
+   "exenciones": [
+    "boca_dientes"
+   ],
+   "reglas": [
+    {
+     "tipo": "conservar",
+     "nombre": "conservar_boca_dientes",
+     "piezas": [
+      "boca_dientes"
+     ]
+    },
+    {
+     "tipo": "proyeccion",
+     "nombre": "cuerpo_rojo_crema",
+     "extremos": [
+      [
+       52.0,
+       181.0,
+       233.0
+      ],
+      [
+       228.0,
+       215.0,
+       126.0
+      ]
+     ],
+     "destino": [
+      [
+       233.0,
+       52.0,
+       60.0
+      ],
+      [
+       228.0,
+       215.0,
+       126.0
+      ]
+     ],
+     "piezas": [
+      "cuerpo"
+     ],
+     "palidos": {
+      "sat_max": 0.18,
+      "rampa": [
+       [
+        228.0,
+        215.0,
+        126.0
+       ],
+       [
+        228.0,
+        215.0,
+        126.0
+       ]
+      ],
+      "v_min": 0.5,
+      "v_max": 0.97
+     },
+     "cuantizar": true,
+     "umbral": 0.5,
+     "pisa": true
+    },
+    {
+     "tipo": "giro_banda",
+     "nombre": "boca_dientes_rojo",
+     "hue_min": 150.0,
+     "hue_max": 255.0,
+     "shift": 160.0,
+     "min_sat": 0.12,
+     "piezas": [
+      "boca_dientes"
+     ],
+     "pisa": true
+    },
+    {
+     "tipo": "escala",
+     "nombre": "boca_dientes_blanco",
+     "par": [
+      [
+       224.0,
+       226.0,
+       232.0
+      ],
+      [
+       252.0,
+       252.0,
+       252.0
+      ]
+     ],
+     "v_min": 0.6,
+     "v_max": 0.93,
+     "filtro": {
+      "s_max": 0.12
+     },
+     "piezas": [
+      "boca_dientes"
+     ],
+     "pisa": true
+    },
+    {
+     "tipo": "solido",
+     "nombre": "bigotes_rojo",
+     "destino": [
+      233.0,
+      52.0,
+      60.0
+     ],
+     "piezas": [
+      "bigotes"
+     ],
+     "pisa": true
+    },
+    {
+     "tipo": "proyeccion",
+     "nombre": "fondo_familia",
+     "extremos": [
+      [
+       52.0,
+       181.0,
+       233.0
+      ],
+      [
+       228.0,
+       215.0,
+       126.0
+      ]
+     ],
+     "destino": [
+      [
+       233.0,
+       52.0,
+       60.0
+      ],
+      [
+       228.0,
+       215.0,
+       126.0
+      ]
+     ],
+     "cuantizar": true,
+     "umbral": 0.5,
+     "palidos": {
+      "sat_max": 0.18,
+      "rampa": [
+       [
+        228.0,
+        215.0,
+        126.0
+       ],
+       [
+        228.0,
+        215.0,
+        126.0
+       ]
+      ],
+      "v_min": 0.5,
+      "v_max": 0.97
+     },
+     "resto": true
+    }
+   ]
+  },
+  {
+   "nombre": "sombra",
+   "g1t": [
+    "0xb25fcecf"
+   ],
+   "reglas": [
+    {
+     "tipo": "solido",
+     "nombre": "sombra_neutra",
+     "destino": [
+      255.0,
+      255.0,
+      255.0
+     ]
+    }
+   ]
+  }
+ ],
+ "iconos": {
+  "numeros": [
+   "0130"
+  ],
+  "buscar_en": [
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata",
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/MountPoint_1/0x00176283.fdata",
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/MountPoint_2/0x0017d6e2.fdata",
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/MountPoint_3/0x00184b41.fdata"
+  ],
+  "reglas": [
+   {
+    "tipo": "giro_banda",
+    "nombre": "icono",
+    "hue_min": 170.0,
+    "hue_max": 230.0,
+    "shift": 160.0,
+    "min_sat": 0.2
+   }
+  ]
+ },
+ "validacion": {
+  "diff_fuera_visible_max": 96,
+  "diff_fuera_medio_max": 1.0,
+  "familia_restante_max": 0,
+  "azules_restantes_max": 0,
+  "palidos_frios_max": 0,
+  "alfa_transparentes_pintados_max": 0,
+  "solapes_max": 0,
+  "pixeles_repintados_min": 1,
+  "sin_clasificar_max": 0
+ },
+ "mod": {
+  "id": "shinydex-gyarados",
+  "version": "0.1.0",
+  "nombre": "Shinydex piloto: Gyarados",
+  "cabecera": [
+   "# Shinydex piloto 3.0.0 - Gyarados (forma 121, modelo g1m 0x709613eb).",
+   "# Generado por `tools/modelos/shinificar.py construir`; no contiene texto ni",
+   "# assets del juego (solo hashes, tamanos y esta receta)."
+  ],
+  "etiqueta_iconos": "regla anterior",
+  "descripcion": "Piloto Shinydex 3.0.0: repinta Gyarados a rojo shiny por PIEZA ANATOMICA del g1m (huella UV de cada componente conexa, con 3 texeles de margen): cuerpo y cabeza rojo escarlata (233,52,60), crema del vientre y manchas intacta, corona rojo oscuro (150,28,32), aletas/espigas/membrana de cola blanco (252,252,252), dientes blancos, boca/lengua intactas, bigotes rojos; receta v5 (t_130cbd5b).",
+  "comentario": [
+   "Receta v5 (piezas anatomicas + margen UV, t_130cbd5b):",
+   "  piezas: componentes conexas del g1m 0x709613eb (SM0 corona; SM2 cabeza/frillo/mandibulas/boca_fondo/espigas/",
+   "    aleta_mejilla/aleta_dorsal/aleta_cola; SM1 cuerpo/boca_dientes; SM5 bigotes), rasterizadas en el atlas y",
+   "    dilatadas 3 texeles (piezas.dilatar=3): el atlas del dump no trae margen UV y el filtrado BC1/bilinear",
+   "    hacia asomar el fondo (rojo/blanco) como motas dentro de aletas y cresta",
+   "  cabeza (0x68f55f96/0x255da9c0): boca/lengua reservadas (conservar); proyeccion cuantizada (umbral 0.5) sobre",
+   "    azul(52,181,233)<->blanco(214,217,214) a rojo vivo(233,52,60)<->blanco(252,252,252): cabeza = cuerpo;",
+   "    palidos (S<=0.12) -> blanco; aletas mejilla/dorsal, espigas, frillo y membrana de cola -> solido blanco",
+   "    (252,252,252); corona -> solido rojo oscuro (150,28,32); resto del atlas por la misma familia",
+   "  cuerpo (0xfd33cf35/0xb99c195f): proyeccion cuantizada azul<->crema a rojo(233,52,60)<->crema(228,215,126);",
+   "    palidos (S<=0.18) -> crema; boca_dientes: azul -> rojo, palidos -> blanco (dientes), crema de labios intacta;",
+   "    bigotes -> rojo; resto del atlas: azul -> rojo, crema -> crema",
+   "  sombra (0xb25fcecf, type 2 de mat0): mapa uniforme blanco (identidad; no se gira: es multiplicador compartido",
+   "    y girarlo tinta de rojo la cabeza)",
+   "  gates: sin_clasificar=0 (ningun texel de pieza sin regla), azules_restantes=0, palidos_frios=0, diff_fuera_medio<=1.0"
+  ],
+  "why_mundo": "bundle de personajes 3.0.0 con los 5 g1t DXT1 1024x1024 de Gyarados repintados por pieza anatomica (mascaras UV de las componentes conexas del g1m, dilatadas 3 texeles): cuerpo y cabeza rojo vivo, crema intacta, corona rojo oscuro, aletas/espigas/membrana de cola blanco, dientes blancos, bigotes rojos; mapa de sombreado uniforme blanco; resto de entradas byte a byte del dump",
+  "why_iconos": "bundle de iconos 3.0.0 con los 2 g1t BC7 de Gyarados repintados (HSV: tono [170,230) +160, sat>=0.20, alfa>0; recortes 156x156 y 48x48); resto de entradas byte a byte del dump"
+ },
+ "regresion": {
+  "fdata_original_sha256": {
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata": "d7103a512d173309ffd9af157741398b3ecffb284c498f38caca851e9d452cba",
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata": "7f2dc33958b035eb975fc1bd7028fa1a38086a36ed38e9aa80b0ad4788bfd223"
+  },
+  "fdata_sha256": {
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata": "4b7d80b8466dbec5fac9ce2a521512dd7071df6246ba184f0ee07ccbd9ecd8d8",
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata": "352787a43c34a6f0926b0af0215cd7ffb4aa163132d7fe0c4056f5c918652b3d"
+  },
+  "g1t": {
+   "0x68f55f96": {
+    "sha256_antes": "82b94fad169d0dca93efe0096b716308f83ae0f133024048e333887d583bbd56",
+    "sha256_despues": "092ae68c36281041a2a7a245c2054262e074af82788e1cf5763bc711c50bd770",
+    "repintados": 1048576
+   },
+   "0x255da9c0": {
+    "sha256_antes": "7065a905e9551506691ce62c1c89d9c81991b9aee38a03a1e12ffe0749f883e7",
+    "sha256_despues": "fd90b4f86fe5f178dff16cfd077e70ac723460931a06c559cda1be31efc7cc8b",
+    "repintados": 1048576
+   },
+   "0xb25fcecf": {
+    "sha256_antes": "26bd7feb00502f4a3d8b135e7a1e157e9d0351e0cff13601cea0bb1d412f815b",
+    "sha256_despues": "d590b4a73b18e3ba1df3743d22ac1bf291a5706bd0a93d52ef7b460d1048c16f",
+    "repintados": 1048576
+   },
+   "0xfd33cf35": {
+    "sha256_antes": "d0ec3b41f9873a4de64093a9915a96ae20c7d9d97870165dc67e45bd716ddae6",
+    "sha256_despues": "b921c820cbe94c9996d95e07d2ece5aa5df7f115777ee971eb02928db9792a49",
+    "repintados": 1048576
+   },
+   "0xb99c195f": {
+    "sha256_antes": "ea638a4ed09b75b00ab5415da4068a703330db53638f8351b5b4d2fbde303e35",
+    "sha256_despues": "b96f82bd31b6f7322bde3dec5326249976f495f4219b81f63b72cdc011e5a896",
+    "repintados": 1048576
+   },
+   "0x1969d79c": {
+    "sha256_antes": "d6a01befc260b2fcc883ef75361a8bb8ffe0f75fe53771cf935dd6af2537d4bb",
+    "sha256_despues": "a7794a427e2ae66b2fbbc728deeaaed26c9459a0eb62516e027e1480922568c9",
+    "repintados": 3026
+   },
+   "0x41a54d0b": {
+    "sha256_antes": "4f25b8f74321f816a60543479f6ebaa17582aa567ec63eb3f25083f5dc82dd0a",
+    "sha256_despues": "d3c5e2337b22020576a5dfb3636415785b876268c83722c3375a28a6b6eab3e2",
+    "repintados": 520
+   }
+  }
+ },
+ "piezas": {
+  "g1m": "0x709613eb",
+  "definiciones": {
+   "corona": {
+    "submalla": 0,
+    "raices": [
+     90,
+     91,
+     93,
+     127
+    ]
+   },
+   "cabeza": {
+    "submalla": 2,
+    "raices": [
+     1100
+    ]
+   },
+   "frillo": {
+    "submalla": 2,
+    "raices": [
+     746,
+     1377
+    ]
+   },
+   "mandibulas": {
+    "submalla": 2,
+    "raices": [
+     2030,
+     2046
+    ]
+   },
+   "boca_fondo": {
+    "submalla": 2,
+    "raices": [
+     141,
+     803,
+     108,
+     1295,
+     644,
+     1289,
+     520,
+     1397
+    ]
+   },
+   "espigas": {
+    "submalla": 2,
+    "raices": [
+     265,
+     859,
+     270,
+     860,
+     411,
+     428,
+     798,
+     877,
+     698,
+     666,
+     1312,
+     1314,
+     448,
+     1093
+    ]
+   },
+   "aleta_mejilla": {
+    "submalla": 2,
+    "raices": [
+     1898,
+     2452
+    ]
+   },
+   "aleta_dorsal": {
+    "submalla": 2,
+    "raices": [
+     1693,
+     1737,
+     1769,
+     1858,
+     1593,
+     1511,
+     1620,
+     1648
+    ]
+   },
+   "aleta_cola": {
+    "submalla": 2,
+    "raices": [
+     1429,
+     2120,
+     586,
+     1230,
+     582,
+     1224,
+     72,
+     74,
+     571,
+     1216
+    ]
+   },
+   "cuerpo": {
+    "submalla": 1,
+    "raices": [
+     29,
+     44,
+     61,
+     76,
+     93,
+     108,
+     125,
+     140,
+     170,
+     251,
+     283,
+     286,
+     335,
+     336,
+     338,
+     361,
+     396,
+     397,
+     409,
+     411,
+     575,
+     628,
+     636,
+     765
+    ]
+   },
+   "boca_dientes": {
+    "submalla": 1,
+    "raices": [
+     1096,
+     1117,
+     1137,
+     1140,
+     1177,
+     1180,
+     1219,
+     1242,
+     1268,
+     1285,
+     1304,
+     1322
+    ]
+   },
+   "bigotes": {
+    "submalla": 5,
+    "raices": [
+     46,
+     104
+    ]
+   }
+  },
+  "dilatar": 3
+ }
+}

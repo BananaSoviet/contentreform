@@ -1,0 +1,150 @@
+== t_54d705f5 — entrada de codigo de la Isla Ensueno (stage 0xb) en main 3.0.0
+   main: C:/Games/switch2/Recompia-0.25.5\nup_dump/base/exefs/main  build_id 24b7f2793553d9d274609fdd0db4b90f
+   text.bin base 0x0  rodata base 0x2890000  data base 0x3394000
+
+-- 1. cadena de mando del generador (llamadores BL/B de cada nodo)
+   0x4f2d68  0xd503237f  llamadores=[]  Event::CbIslandTrip (cb 103): billete -> tema/semilla
+   0xa68254  0xd503237f  llamadores=['0x4f2df4']  resuelve tema desde el peluche y escribe el estado
+   0xa6fc4c  0xd503237f  llamadores=['0x4f2f14', '0x5b3f48', '0x5b3fac']  Travel::RequestIslandTrip (entrada de la peticion)
+   0x162924  0xd503237f  llamadores=['0xa64bc8', '0xa66510']  semilla del dia derivada del reloj -> R+0xa1ec
+   0x2464a0  0xd503237f  llamadores=['0x2462cc']  paso de la tarea: llama al generador 0x163de0
+   0x163de0  0xd503237f  llamadores=['0x246580', '0x2465d4']  GENERADOR: 2 fases -> 0x164120 / 0x1655c0
+   0x164120  0xd503237f  llamadores=['0x163fd0']  fase 1 (tema): PRNG de +0xa1ec, tabla 256 B, 0x168440
+   0x168440  0xd503237f  llamadores=['0x16553c']  plan de 4 capas -> 0x16ff20
+   0x16ff20  0xb4003687  llamadores=['0x168530']  escribe celdas (strh x2 + ocupacion)
+   0x1655c0  0xd503237f  llamadores=['0x1640ac']  fase 2 (64x64, flag +0xa1f2)
+
+-- 1.1 relaciones BL verificadas
+  [ok] CbIslandTrip -> resuelve tema (0xa68254)  (0x4f2df4 -> 0xa68254)   word=0x9415d518 destino=0xa68254
+  [ok] CbIslandTrip -> RequestIslandTrip (0xa6fc4c)  (0x4f2f14 -> 0xa6fc4c)   word=0x9415f34e destino=0xa6fc4c
+  [ok] tema -> calculo 0x16bbc4 (w1=100, x2=&semilla)  (0xa6834c -> 0x16bbc4)   word=0x97dc0e1e destino=0x16bbc4
+  [ok] generador -> 0xa68480(id tema) -> indice 1..31  (0x163e50 -> 0xa68480)   word=0x9424118c destino=0xa68480
+  [ok] generador -> fase 1 (0x164120)  (0x163fd0 -> 0x164120)   word=0x94000054 destino=0x164120
+  [ok] generador -> fase 2 (0x1655c0)  (0x1640ac -> 0x1655c0)   word=0x94000545 destino=0x1655c0
+  [ok] fase 1 -> plan (0x168440)  (0x16553c -> 0x168440)   word=0x94000bc1 destino=0x168440
+  [ok] plan -> celdas (0x16ff20)  (0x168530 -> 0x16ff20)   word=0x94001e7c destino=0x16ff20
+  [ok] generador -> cierre (0x162da0)  (0x1640d8 -> 0x162da0)   word=0x97fffb32 destino=0x162da0
+  [ok] tarea 0x2464a0 -> generador (fase tema)  (0x246580 -> 0x163de0)   word=0x97fc7618 destino=0x163de0
+  [ok] tarea 0x2464a0 -> generador (fase 64x64)  (0x2465d4 -> 0x163de0)   word=0x97fc7603 destino=0x163de0
+  [ok] tema -> 0xa68480 (peluche -> indice)  (0xa6829c -> 0xa68480)   word=0x94000079 destino=0xa68480
+
+-- 1.2 tarea 0x2464a0: modo de la tarea y rama de [obj+0x50] (fase 2 vs 0x16e120)
+  [ok] 0x2464a0: modo [x19+0x1e] != 0 y w21&1 -> 0x163de0(R, w2=1, w3=1, w4=0) (solo fase 1)
+  [ok] 0x2464a0: [obj+0x50] -> w21; w23=(w21-0x20)&0xff; cmp w23,#0xe1; cset w3,lo (para 0x163180)
+  [ok] 0x2464a0: w23 >= 0xe1 (w21 en 1..31) -> b.hs 0x24661c -> 0x16e120(R, w21)
+  [ok] 0x2464a0: w23 < 0xe1 (w21 = 0 o 32..255) -> 0x163de0(R, w2=1, w3=0, w4=1) (solo fase 2)
+
+-- 2. 0x163de0: generador (entrada del parche; x0 = estado R)
+  [ok] 0x163de0: primera palabra pacibsp 0xd503237f (word del punto de hook)   word=0xd503237f
+  [ok] 0x163de0: x27 = x0 + 0xa1ec (bloque de la isla dentro de R)
+  [ok] 0x163de0: guarda x0 en x19 (R) y w4 en w20 (flag fase 2)
+  [ok] 0x163de0: fase 1 si w3&1 (tbz w3, #0)
+  [ok] 0x163de0: fase 1 se salta si R+0xa200 != 0 (ldr w8, [x27, #0x14] + cbnz)
+  [ok] 0x163de0: lee el id de tema u16 de R+0xa1f0 ([x27, #4])
+  [ok] 0x163de0: rango de tema 1..0x176f (w9=w8-1; cmp w10=0x176f, w9, uxth; csel w0, w8, w9, hi) y default 0x61d
+  [ok] 0x163de0: default del u16 en main+0x35f98a0 (ldr x10, [x10, #0x8a0])
+  [ok] 0x163de0: indice de tema 1..31 ((w0-1)&0xff <= 0x1e) o salta la fase 1
+  [ok] 0x163de0: aplica el tema con 0x62d730 y 0x62daa0(indice)
+  [ok] 0x163de0: registro del tema por vtable [+0x38] tipo 0 y [+0x30] indice
+  [ok] 0x163de0: lee u8 en +0xc y +0xd del registro (ancho, alto en celdas)
+  [ok] 0x163de0: limites de la zona con 0x839060 -> centro/2 - mitad (asr #4 = 16 u/celda)
+  [ok] 0x163de0: reintento hasta 0x62 (99..100) llamando a 0x164120 con w1=[rec+0xf], w6=semilla, w7=1
+  [ok] 0x163de0: fase 2 solo si w4&1 y R+0xa200 == 0
+  [ok] 0x163de0: fase 2 lee el byte +0x51 del jugador ([[main+0x35fa560]+0x51]) y lo acota a 1..0x20
+  [ok] 0x163de0: fase 2 pasa 0x40, 0x40 (64x64) a 0x1655c0
+  [ok] 0x163de0: suelta R+0xa1f8 (free 0x12807dc) y cierra con 0x162da0 + R+0xa200 = 1
+
+-- 3. peluche -> tema: 0xa68480 y la lista de main+0x295aa84
+  [ok] 0xa68480: primera palabra pacibsp (word para un hook, si se quiere)   word=0xd503237f
+  [ok] 0xa68480: lista en main+0x295a84 (adrp 0x295a000 + 0xa84)
+  [ok] 0xa68480: recorre 0x12 B = 9 u16 (cmp x22, #0x12)
+   lista de 9 u16 en main+0x295aa84: [1565, 1564, 1270, 1689, 1682, 1508, 1506, 540, 2497]
+  [ok] 0xa68480: la lista tiene los 9 peluches (ids 1565..2497)   [1565, 1564, 1270, 1689, 1682, 1508, 1506, 540, 2497]
+  [ok] 0xa68480: casos especiales 0x5e2 y 0x5e4 (Ditto 1506, sustituto 1508) con cset w28, ne
+  [ok] 0xa68480: el registro del tema lleva el id del peluche en u16 +0 ([rec]) y se compara con w19
+  [ok] 0xa68480: con 0x5e2/0x5e4 el tema sale de la semilla (resto por el recuento)
+  [ok] 0xa68480: devuelve el indice de tema en w21 (mov w0, w21) y 0 si no
+   9 ids -> nombres del juego (medido con pokopia.nombres.NameIndex; ver nombres_9.py):
+     1565 Eevee / 1564 Pikachu / 1270 Clefairy / 1689 Arcanine / 1682 Dragonite /
+     1508 sustituto (0x5e4) / 1506 Ditto (0x5e2) / 540 Starmie / 2497 Butterfree
+   -> los 2 aleatorios (Ditto y sustituto) eligen tema por semilla; los otros 7 tienen tema fijo
+
+  [ok] 0xa68254: llama a 0xa68480 y escribe el id de tema en R+0xa1f0 (strh w8, [x22])
+  [ok] 0xa68254: lee u16 +0 del registro del tema y lo acota a 1..0x176f (csel w8, w8, wzr, lo)
+  [ok] 0xa68254: llama 0x16bbc4(R, 100, &semilla) para el flag de +0xa1f2
+  [ok] 0xa68254: escribe el byte de +0xa1f2 ([x22,#2]) segun el registro/cmp
+  [ok] 0xa68254: lee la semilla con 0x2473b4 via [main+0x3671fd8]+0x6c050b8
+
+-- 4. semilla: 0x162924 (hash del reloj -> R+0xa1ec)
+  [ok] 0x162924: primera palabra pacibsp   word=0xd503237f
+  [ok] 0x162924: constante del mezclador 0x9e3779b9
+  [ok] 0x162924: constante del mezclador 0xc6ef3720
+  [ok] 0x162924: constante del mezclador 0x8dde6e40
+  [ok] 0x162924: constante del mezclador 0x00bc602f
+  [ok] 0x162924: guarda la semilla en R+0xa1ec (str w8, [x19, x9] con w9 = 0xa1ec)
+  [ok] 0x162924: lee el reloj con 0x126f0e4 (Clock::SetNow) y 0x2e325c
+  [ok] 0x162924: llamadores = FSM 0xa65958 (0xa66510) y 0xa64b00 (0xa64bc8)   ['0xa64bc8', '0xa66510']
+   lectores/escritores del estado (cadena [main+0x36e3c50] -> +0xb8 -> R):
+  [ok] 0x2473b4: leer semilla R+0xa1ec (via [main+0x36e3c50]+0xb8)
+  [ok] 0x2473dc: escribir semilla R+0xa1ec (via [main+0x36e3c50]+0xb8)
+  [ok] 0x2473fc: leer tema R+0xa1f0 (via [main+0x36e3c50]+0xb8)
+  [ok] 0x247424: escribir tema R+0xa1f0 (acota 1..0x176e) (via [main+0x36e3c50]+0xb8)
+  [ok] 0x247458: leer byte R+0xa1f2 (via [main+0x36e3c50]+0xb8)
+
+-- 5. fase 1 (0x164120): PRNG de la semilla y tabla de 256 B; plan y celdas
+  [ok] 0x164120: primera palabra pacibsp   word=0xd503237f
+  [ok] 0x164120: acepta w1 en 1..31 ((w1-0x20)&0xff >= 0xe1 si no, sale)
+  [ok] 0x164120: exige el mundo [main+0x3671fd8] (adrp 0x3671000 + 0xfd8)
+  [ok] 0x164120: siembra el PRNG con 0x1246ac0(w1 = semilla + 0x1e19c847)
+  [ok] 0x164120: tabla de 256 B en R+0xa010 (strb w27, [x9, x8]; cmp x8, #0x100)
+  [ok] 0x164120: punteros R+0xa008 / R+0xa010 / R+0xa110
+  [ok] 0x164120: llama a 0x168440 (plan) y a 0x161680 (constructor de parte 0x68 B)
+  [ok] 0x168440: bucle de 4 capas (cmp w24, #4) con el mezclador 0x9e3779b9/0xc6ef3720
+  [ok] 0x168440: pasa +0xa1ec (mov w8, #0xa1ec) y llama 0x16ff20 (celdas)
+  [ok] 0x16ff20: escribe 2 u16 por celda y marca ocupacion (strh w15, [x8]; strh w12, [x8, #2]; strb w8, [x5, x12])
+  [ok] 0x16ff20: no tiene prologo pacibsp (word 0xb4003687): hook por offset dentro de funcion, no replace
+  [ok] 0x1655c0: primera palabra pacibsp (fase 2, 64x64)
+  [ok] 0x1655c0: lee R+0xa1e4 / R+0xa008 y usa 0x168ba0 / 0x161680
+
+-- 6. contenedor 3.0.0 y saves (solo lectura)
+   [NP] contenedor no leido: ContainerNotFound: no encuentro LI_C0_R.IDX, LD_C0_R.BIN en C:\c\Games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+  el kit no incluye el contenedor: apunta a la carpeta que tiene tus dos
+  ficheros con PKP_ROMFS=<carpeta>, o pasala con --container <carpeta>.
+  por defecto se busca en ./romfs
+   export PKP_ROMFS="C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs"
+
+-- 6.1 saves 3.0.0: zonas presentes (STGDATnn.BIN)
+   zonas ['01'] en 3 carpetas
+   zonas ['01', '02', '03'] en 3 carpetas
+   zonas ['01', '02', '03', '04', '05', '12'] en 3 carpetas
+   zonas ['01', '02', '03', '04', '12'] en 6 carpetas
+   zonas ['01', '02', '03', '12'] en 3 carpetas
+  [ok] ningun STGDAT11.BIN en los saves 3.0.0 (la isla ensueno no se guarda en disco)   [('01',), ('01', '02', '03'), ('01', '02', '03', '04', '05', '12'), ('01', '02', '03', '04', '12'), ('01', '02', '03', '12')]
+
+-- 7. Modtopia en la instalacion (Recompia 0.25.5)
+   modtopia/runtime.json: {"tag": "v0.12.4", "core_version": "0.12.4", "host_abi": 1, "library": "versions/v0.12.4/modtopia.dll"}
+  [ok] core de Modtopia 0.12.4   0.12.4
+   build/mod-hooks-built.tsv: 4 lineas
+     # modtopia hooks 1
+     # game 3.0.0
+     # hash 
+     # module	offset	kind	word	site
+  [ok] 0 puntos de hook construidos en el binario instalado (cualquier hook de mod apaga el mod)   0 puntos
+   mods/.modtopia/hooks.tsv existe: False
+   build/done.json: finished=2026-12-19 05:14:27  mod_hooks=''  seconds={'verify': 0.3, 'lift': 509.6, 'compile': 70.3, 'link': 149.7}  total=729.9 s (12.2 min)
+  [ok] el ultimo build se hizo SIN hooks (mod_hooks vacio)
+  [ok] coste medido del Set up completo (lift+compile+link) > 10 min   729.9 s
+
+-- 8. plan de hooks de Modtopia (formato leido en modplan.py / mt_plan_write)
+   mod.toml:
+     [[hooks."3.0.0"]]
+     name = "isla_generar"
+     target = "main+0x163de0"
+     kind = "take_over"
+     word = 0xd503237f
+   -> linea que escribira el loader en mods/.modtopia/hooks.tsv:
+     main\t0x163de0\ttake_over\t0xd503237f
+   -> registrada como sitio midhook/entryhook en build/mod-hooks-built.tsv al hacer Set up
+  [ok] la palabra del punto 0x163de0 coincide con la declarada
+
+== RESUMEN: 79 comprobaciones, 0 fallos

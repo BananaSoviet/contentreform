@@ -1,0 +1,7 @@
+0x255da9c0 slots 1                region=cabeza  1048576 repintados de 1048576 (100.00%)  fuera_vis_max=0.0 fuera_medio=0.000 restante=0
+0x68f55f96 slots 0                region=cabeza  1048576 repintados de 1048576 (100.00%)  fuera_vis_max=0.0 fuera_medio=0.000 restante=0
+0xb25fcecf slots 4                region=sombra  1048576 repintados de 1048576 (100.00%)  fuera_vis_max=0.0 fuera_medio=0.000 restante=0
+0xb99c195f slots 6                region=cuerpo  1048576 repintados de 1048576 (100.00%)  fuera_vis_max=0.0 fuera_medio=0.000 restante=0
+0xfd33cf35 slots 5                region=cuerpo  1048576 repintados de 1048576 (100.00%)  fuera_vis_max=0.0 fuera_medio=0.000 restante=0
+validacion de pixeles: OK (0 fallos)
+total: 5 g1t dxt1 1024x1024 + 0 iconos (sin escribir nada)

@@ -1,0 +1,87 @@
+# mod.toml del kit ContentReForm (pkp). Manifiesto adoptado en D-025/D-028.
+# Modtopia lee id, version, name, authors, description, game y [[dependencies]]
+# e ignora el resto: mt_manifest_parse solo pide las claves que conoce.
+id = "objeto-nuevo-3-0-0"
+version = "1.0.0"
+name = "objeto-nuevo-3-0-0"
+authors = ["worker (t_e2e9b03f)"]
+description = "Objeto nuevo por add+copy en la base 3.0.0: fila 6000 de #1097 clonada de la 4001, nombre en #4919 (id 4001) y descripcion en #4910 (fila 3998 = nameIndex). Textos inventados para el banco; no contiene texto del juego."
+game = ["3.0.0"]
+mod_format = 1
+title = "pokopia"
+container_md5 = { "LD_C0_R.BIN" = "13b92e73cb22de116762d9a838a7e4a3", "LI_C0_R.IDX" = "4b20a3165d10e7eb672d527754a5e328" }
+
+[[text]]
+table = 4910
+id = 3998
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Un césped inventado para el banco: no existe en el juego."
+why = "descripcion es del objeto nuevo: fila 3998 del textpool #4910 = nameIndex 3998 (la fila del textpool es el nameIndex, no nameIndex+3); vacia en la base"
+
+[[text]]
+table = 4906
+id = 3998
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "An invented turf for the test bench: it does not exist in the game."
+why = "descripcion en del objeto nuevo: fila 3998 del textpool #4906; vacia en la base"
+
+[[text]]
+table = 4905
+id = 3998
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "An invented turf for the test bench: it does not exist in the game."
+why = "descripcion jp del objeto nuevo (texto inventado en latin, igual que en): fila 3998 de #4905; vacia en la base"
+
+[[add]]
+table = 1097
+copy_from = 4001
+why = "fila nueva 6000 de #1097: clon de la fila 4001 para que el motor reciba una fila completa; su nameIndex lo fija `copy` en 3998"
+
+[[copy]]
+table = 1097
+row = 6000
+source_id = 4
+new_id = 4001
+langs = ["jp", "en", "es"]
+singular = "Césped de Prueba"
+plural = "Céspedes de Prueba"
+why = "clona el bloque de 6 slots del texto 4 al id nuevo 4001 en las 9 tablas de nombres y escribe jp/en/es con el nombre del objeto nuevo; el es lleva el nombre en castellano por `settings`"
+
+# El clon del id fuente 4 en [[copy]] trae tambien sus slots +3/+5 (el segundo
+# grupo singular/plural del bloque): se sobrescriben para que el objeto nuevo no
+# herede el nombre de otro objeto. En jp el id 4 solo tiene el slot +0.
+
+[[text]]
+table = 4919
+id = 4001
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Césped de Prueba"
+why = "slot +3 (singular del segundo grupo) del bloque de nombres es del objeto nuevo: el clon de [[copy]] traia el del id fuente 4"
+
+[[text]]
+table = 4919
+id = 4001
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Céspedes de Prueba"
+why = "slot +5 (plural del segundo grupo) del bloque de nombres es del objeto nuevo"
+
+[[text]]
+table = 4915
+id = 4001
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Césped de Prueba"
+why = "slot +3 del bloque de nombres en del objeto nuevo: el clon de [[copy]] traia el del id fuente 4"
+
+[[text]]
+table = 4915
+id = 4001
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Céspedes de Prueba"
+why = "slot +5 del bloque de nombres en del objeto nuevo"

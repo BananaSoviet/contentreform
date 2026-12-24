@@ -1,0 +1,41 @@
+{
+  "cuando": "2026-12-20 18:00:54",
+  "mods_dir": "C:/games/switch2/Recompia-0.25.5\\mods",
+  "ficheros": [
+    {
+      "nombre": ".modtopia",
+      "dir": true
+    },
+    {
+      "nombre": "README.txt",
+      "bytes": 370
+    },
+    {
+      "nombre": "_retirados",
+      "dir": true
+    },
+    {
+      "nombre": "community_achievements-0.4.3.pkmod",
+      "bytes": 271839,
+      "sha256": "ade35a58ae21cef59e2e90b87dd06db6b0ebcd586706af6131cb88b10d795fea",
+      "mod_id": "community_achievements"
+    },
+    {
+      "nombre": "gbsound-demo-biblioteca-0.1.0.pkmod",
+      "bytes": 2006432299,
+      "sha256": "49049b329b27bdea73424372da814fe89aebd5b7df73f238fd230f3cb463ae29",
+      "mod_id": "gbsound-demo-biblioteca"
+    },
+    {
+      "nombre": "modtopia.toml",
+      "bytes": 92
+    }
+  ],
+  "modtopia_toml": "order = [\"community_achievements\", \"fs-retirados\", \"gbsound-demo-biblioteca\"]\ndisabled = []\n",
+  "order": [
+    "community_achievements",
+    "fs-retirados",
+    "gbsound-demo-biblioteca"
+  ],
+  "disabled": []
+}

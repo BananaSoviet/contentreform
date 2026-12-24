@@ -171,6 +171,10 @@ def test_query_operadores_aritmeticos_logicos_in_y_like(contenedor):
     assert q("'{{spouse}}' LIKE 'Abi*'") is True
     assert q("'{{spouse}}' LIKE '*gail'") is True
     assert q("'{{spouse}}' = 'abigail'") is True       # insensible a mayusculas
+    assert q("{{days}} = 30") is True
+    assert q("{{days}} <> 30") is False
+    assert q("{{days}} <> 28") is True
+    assert q("{{days}} != 30") is False
     assert q("7 % 4 = 3") is True
 
 

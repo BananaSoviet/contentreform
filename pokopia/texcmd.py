@@ -215,7 +215,7 @@ def cmd_tex_extract(args) -> int:
         if not 0 <= i < len(doc.textures):
             raise TexError("indice %d fuera de rango (0..%d)" % (i, len(doc.textures) - 1))
         tex = doc.textures[i]
-        imagen = textures.decode_rgba(doc.payload(tex)[:tex.mip0_size],
+        imagen = textures.decode_rgba(doc.payload(tex)[:tex.mip0_store_size],
                                       tex.width, tex.height, tex.format)
         destino = _destino_png(args, nombre, i)
         paths.guard_writable(destino)
@@ -266,8 +266,12 @@ def cmd_tex_inject(args) -> int:
             raise TexError("el PNG mide %dx%d y la textura %dx%d: no se reescala"
                            % (imagen.shape[1], imagen.shape[0], tex.width, tex.height))
         mip0 = textures.encode_rgba(imagen, tex.width, tex.height, tex.format)
-        nuevo_payload = mip0 + payload[tex.mip0_size:]
-        antes = textures.decode_rgba(payload[:tex.mip0_size], tex.width, tex.height,
+        almacen = tex.mip0_store_size
+        if len(mip0) != almacen:
+            raise TexError("el mip 0 codificado mide %d B y el hueco %d B"
+                           % (len(mip0), almacen))
+        nuevo_payload = mip0 + payload[almacen:]
+        antes = textures.decode_rgba(payload[:almacen], tex.width, tex.height,
                                      tex.format)
         cambio = float(abs(antes.astype("int32") - imagen.astype("int32")).mean())
     salida = doc.with_payload(i, nuevo_payload)

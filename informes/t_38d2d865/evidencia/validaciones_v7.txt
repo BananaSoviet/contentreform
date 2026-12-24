@@ -1,0 +1,25 @@
+### shinificar validar
+motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata: OK  entradas 7711  cambiados 5  bytes fuera de ranuras 0
+validacion en frio: OK (0 errores)
+rc=0
+### mod validate
+mod: shinydex-gyarados@0.1.0  (0 ediciones de bytes, 0 de texto, 1 fichero(s) de overlay)
+  contenedor: C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0-copia-contenedor
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)
+rc=0
+### mod apply --dry-run
+mod: shinydex-gyarados@0.1.0
+contenedor: C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0-copia-contenedor   [dry-run]
+md5 antes : BIN 13b92e73cb22de116762d9a838a7e4a3  IDX 4b20a3165d10e7eb672d527754a5e328
+  ningun parche activo tras evaluar when: no se escribe nada
+resultado: OK
+rc=0
+### mod try --seco
+[seco] validado: shinydex-gyarados@0.1.0 base 3.0.0 contra C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+[seco] celdas: sin celdas declaradas
+[seco] usaria el paquete: C:\Proyectos\dev\contentreform-kit\build\pkmod\shinydex-gyarados-0.1.0.pkmod
+[seco] instalaria: C:\games\switch2\Recompia-0.25.5\mods\shinydex-gyarados-0.1.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "shinydex-gyarados"; disabled -= "shinydex-gyarados"  (no se escribe nada)
+[seco] mira en pantalla: Piloto Shinydex 3.0.0 (ronda 4, v7): repinta Gyarados por COLOR del normal -> shiny, sin mapa anatomico: cabeza entera, cresta/corona, frillos, cuernos, bigotes, aletas dorsales y aleta caudal al mismo rojo del cuerpo (233,52,58); la crema del vientre y los dientes quedan intactos; boca y lengua originales se conservan; mapa de sombreado neutro (identidad). Solo 0x738d2a35.fdata; los iconos (0x00011c54.fdata, G3) no se tocan.
+rc=0

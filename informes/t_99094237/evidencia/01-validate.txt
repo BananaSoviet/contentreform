@@ -1,0 +1,8 @@
+mod: banco-paridad-1-0@0.1.0  (6 ediciones de bytes, 62 de texto, 7 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)
+
+real	0m2,306s
+user	0m0,000s
+sys	0m0,015s

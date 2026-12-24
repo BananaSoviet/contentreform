@@ -1,0 +1,8 @@
+### fecha: 2026-12-20T18:05:06+01:00  runner: Python 3.11.16
+### PKP_ROMFS=<romfs 3.0.0> pytest -q tests/test_mod_update_runtime.py tests/test_mod_merge.py
+.......................................                                  [100%]
+39 passed in 0.69s
+### + tests/test_mod_validate.py
+...........................................................s..s......... [ 97%]
+..                                                                       [100%]
+72 passed, 2 skipped in 8.85s

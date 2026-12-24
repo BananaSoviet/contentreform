@@ -1,0 +1,335 @@
+$ pkp.py mod validate out-bib/pack --container romfs
+mod: gbsound-demo-biblioteca@0.1.0  (29 ediciones de bytes, 88 de texto, 3 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)
+
+$ pkp.py mod apply out-bib/pack --dry-run --container romfs
+mod: gbsound-demo-biblioteca@0.1.0
+contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs   [dry-run]
+md5 antes : BIN 13b92e73cb22de116762d9a838a7e4a3  IDX 4b20a3165d10e7eb672d527754a5e328
+tabla #23: 12080 -> 12080 B  flag=1 blockSize=0x10000
+  diff: 15 tramo(s), 51 byte(s)
+    +64     0x00 -> 0x01
+    +65     0x00 -> 0xee
+    +66     0x00 -> 0xff
+    +67     0x00 -> 0xc0
+    +68     0x00 -> 0x02
+    +73     0x01 -> 0x0b
+    +88     0x00 -> 0x01
+    +89     0x00 -> 0xee
+    +90     0x00 -> 0xff
+    +91     0x00 -> 0xc0
+    +92     0x00 -> 0x02
+    +112    0x00 -> 0x01
+    +113    0x00 -> 0xee
+    +114    0x00 -> 0xff
+    +115    0x00 -> 0xc0
+    +116    0x00 -> 0x02
+    +121    0x01 -> 0x0b
+    +136    0x00 -> 0x02
+    +137    0x00 -> 0xee
+    +138    0x00 -> 0xff
+    +139    0x00 -> 0xc0
+    +140    0x00 -> 0x02
+    +145    0x01 -> 0x0b
+    +160    0x00 -> 0x02
+    +161    0x00 -> 0xee
+    +162    0x00 -> 0xff
+    +163    0x00 -> 0xc0
+    +164    0x00 -> 0x02
+    +184    0x00 -> 0x02
+    +185    0x00 -> 0xee
+    +186    0x00 -> 0xff
+    +187    0x00 -> 0xc0
+    +188    0x00 -> 0x02
+    +193    0x01 -> 0x0b
+    +208    0x00 -> 0x03
+    +209    0x00 -> 0xee
+    +210    0x00 -> 0xff
+    +211    0x00 -> 0xc0
+    +212    0x00 -> 0x02
+    +217    0x01 -> 0x0b
+    +232    0x00 -> 0x03
+    +233    0x00 -> 0xee
+    +234    0x00 -> 0xff
+    +235    0x00 -> 0xc0
+    +236    0x00 -> 0x02
+    +256    0x00 -> 0x03
+    +257    0x00 -> 0xee
+    +258    0x00 -> 0xff
+    +259    0x00 -> 0xc0
+    +260    0x00 -> 0x02
+    +265    0x01 -> 0x0b
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #69: 6208 -> 6208 B  flag=1 blockSize=0x10000
+  diff: 50 tramo(s), 66 byte(s)
+    +3412   0x00 -> 0x01
+    +3414   0x00 -> 0x01
+    +3420   0x00 -> 0x0a
+    +3422   0x00 -> 0x09
+    +3423   0x0a -> 0x00
+    +3544   0x00 -> 0x01
+    +3546   0x00 -> 0x01
+    +3552   0x00 -> 0x0a
+    +3555   0x0a -> 0x01
+    +3556   0x00 -> 0x01
+    +3558   0x00 -> 0x01
+    +3564   0x00 -> 0x0a
+    +3567   0x0a -> 0x02
+    +3568   0x00 -> 0x01
+    +3570   0x00 -> 0x01
+    +3576   0x00 -> 0x0a
+    +3579   0x0a -> 0x03
+    +3580   0x00 -> 0x01
+    +3582   0x00 -> 0x01
+    +3588   0x00 -> 0x0a
+    +3591   0x0a -> 0x04
+    +3592   0x00 -> 0x01
+    +3594   0x00 -> 0x01
+    +3600   0x00 -> 0x0a
+    +3603   0x0a -> 0x05
+    +3604   0x00 -> 0x01
+    +3606   0x00 -> 0x01
+    +3612   0x00 -> 0x0a
+    +3615   0x0a -> 0x0c
+    +3616   0x00 -> 0x01
+    +3618   0x00 -> 0x01
+    +3624   0x00 -> 0x0a
+    +3627   0x0a -> 0x11
+    +3628   0x00 -> 0x02
+    +3630   0x00 -> 0x01
+    +3636   0x00 -> 0x0a
+    +3638   0x00 -> 0x09
+    +3639   0x0a -> 0x00
+    +3640   0x00 -> 0x02
+    +3642   0x00 -> 0x01
+    +3648   0x00 -> 0x0a
+    +3651   0x0a -> 0x01
+    +3652   0x00 -> 0x02
+    +3654   0x00 -> 0x01
+    +3660   0x00 -> 0x0a
+    +3663   0x0a -> 0x02
+    +3664   0x00 -> 0x02
+    +3666   0x00 -> 0x01
+    +3672   0x00 -> 0x0a
+    +3675   0x0a -> 0x03
+    +3676   0x00 -> 0x02
+    +3678   0x00 -> 0x01
+    +3684   0x00 -> 0x0a
+    +3687   0x0a -> 0x04
+    +3688   0x00 -> 0x02
+    +3690   0x00 -> 0x01
+    +3696   0x00 -> 0x0a
+    +3699   0x0a -> 0x05
+    +3700   0x00 -> 0x02
+    +3702   0x00 -> 0x01
+    +3708   0x00 -> 0x0a
+    +3711   0x0a -> 0x0c
+    +3712   0x00 -> 0x02
+    +3714   0x00 -> 0x01
+    +3720   0x00 -> 0x0a
+    +3723   0x0a -> 0x11
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #537: 4888 -> 4888 B  flag=1 blockSize=0x10000
+  diff: 10 tramo(s), 11 byte(s)
+    +66     0x00 -> 0x06
+    +70     0x00 -> 0x02
+    +72     0x00 -> 0x08
+    +76     0x00 -> 0x04
+    +78     0x00 -> 0x0a
+    +82     0x00 -> 0x01
+    +83     0x00 -> 0x01
+    +1120   0x00 -> 0x0c
+    +1126   0x00 -> 0x0e
+    +1132   0x00 -> 0x10
+    +1138   0x00 -> 0x01
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #1097: 336064 -> 336064 B  flag=1 blockSize=0x10000
+  diff: 18 tramo(s), 33 byte(s)
+    +128    0x00 -> 0xf4
+    +129    0x00 -> 0x01
+    +136    0x0f -> 0x28
+    +137    0x27 -> 0x0a
+    +140    0x00 -> 0x30
+    +146    0x00 -> 0x4a
+    +147    0x00 -> 0x3a
+    +152    0x0f -> 0x63
+    +153    0x27 -> 0x1e
+    +154    0x00 -> 0x9e
+    +158    0x00 -> 0x06
+    +162    0x00 -> 0x01
+    +164    0x00 -> 0x23
+    +165    0x00 -> 0x01
+    +166    0x00 -> 0x08
+    +174    0x00 -> 0x04
+    +184    0x00 -> 0xf4
+    +185    0x00 -> 0x01
+    +192    0x0f -> 0x29
+    +193    0x27 -> 0x0a
+    +196    0x00 -> 0x30
+    +202    0x00 -> 0x4b
+    +203    0x00 -> 0x3a
+    +208    0x0f -> 0x64
+    +209    0x27 -> 0x1e
+    +210    0x00 -> 0xfc
+    +214    0x00 -> 0x06
+    +215    0x00 -> 0x2c
+    +218    0x00 -> 0x01
+    +220    0x00 -> 0x23
+    +221    0x00 -> 0x01
+    +222    0x00 -> 0x08
+    +230    0x00 -> 0x04
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #4905: 282728 -> 282821 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 48 B  nuevo='Disco demo del pack A (dos canciones sinteticas)'
+    slot 252  0 B -> 45 B  nuevo='Disco demo del pack B (una cancion sintetica)'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4906: 184880 -> 184973 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 48 B  nuevo='Disco demo del pack A (dos canciones sinteticas)'
+    slot 252  0 B -> 45 B  nuevo='Disco demo del pack B (una cancion sintetica)'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4907: 200392 -> 200485 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 48 B  nuevo='Disco demo del pack A (dos canciones sinteticas)'
+    slot 252  0 B -> 45 B  nuevo='Disco demo del pack B (una cancion sintetica)'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4908: 190920 -> 191013 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 48 B  nuevo='Disco demo del pack A (dos canciones sinteticas)'
+    slot 252  0 B -> 45 B  nuevo='Disco demo del pack B (una cancion sintetica)'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4909: 198128 -> 198221 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 48 B  nuevo='Disco demo del pack A (dos canciones sinteticas)'
+    slot 252  0 B -> 45 B  nuevo='Disco demo del pack B (una cancion sintetica)'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4910: 193248 -> 193341 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 48 B  nuevo='Disco demo del pack A (dos canciones sinteticas)'
+    slot 252  0 B -> 45 B  nuevo='Disco demo del pack B (una cancion sintetica)'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4911: 168960 -> 169053 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 48 B  nuevo='Disco demo del pack A (dos canciones sinteticas)'
+    slot 252  0 B -> 45 B  nuevo='Disco demo del pack B (una cancion sintetica)'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4912: 189088 -> 189181 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 48 B  nuevo='Disco demo del pack A (dos canciones sinteticas)'
+    slot 252  0 B -> 45 B  nuevo='Disco demo del pack B (una cancion sintetica)'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4913: 163536 -> 163629 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 48 B  nuevo='Disco demo del pack A (dos canciones sinteticas)'
+    slot 252  0 B -> 45 B  nuevo='Disco demo del pack B (una cancion sintetica)'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4914: 219848 -> 219890 B  flag=1 blockSize=0x10000
+  slots totales: 23994 -> 23994; cambios:
+    slot 942  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 1506  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4915: 354104 -> 354384 B  flag=1 blockSize=0x10000
+  slots totales: 24000 -> 24000; cambios:
+    slot 942  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 944  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 945  0 B -> 48 B  nuevo='copy of <ininameicon>“♪Disco Alfa de A♪”'
+    slot 947  0 B -> 50 B  nuevo='copies of <ininameicon>“♪Disco Alfa de A♪”'
+    slot 1506  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1508  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1509  0 B -> 48 B  nuevo='copy of <ininameicon>“♪Disco Beta de B♪”'
+    slot 1511  0 B -> 50 B  nuevo='copies of <ininameicon>“♪Disco Beta de B♪”'
+  reempaquetado: ok  registros de texto: ok
+tabla #4916: 358336 -> 358516 B  flag=1 blockSize=0x10000
+  slots totales: 23999 -> 23999; cambios:
+    slot 942  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 944  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 945  0 B -> 24 B  nuevo='CD ♪Disco Alfa de A♪'
+    slot 947  0 B -> 24 B  nuevo='CD ♪Disco Alfa de A♪'
+    slot 1506  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1508  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1509  0 B -> 24 B  nuevo='CD ♪Disco Beta de B♪'
+    slot 1511  0 B -> 24 B  nuevo='CD ♪Disco Beta de B♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4917: 359920 -> 360116 B  flag=1 blockSize=0x10000
+  slots totales: 23995 -> 23995; cambios:
+    slot 942  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 944  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 945  0 B -> 28 B  nuevo='CD con ♪Disco Alfa de A♪'
+    slot 947  0 B -> 28 B  nuevo='CD con ♪Disco Alfa de A♪'
+    slot 1506  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1508  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1509  0 B -> 28 B  nuevo='CD con ♪Disco Beta de B♪'
+    slot 1511  0 B -> 28 B  nuevo='CD con ♪Disco Beta de B♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4918: 456136 -> 456510 B  flag=1 blockSize=0x10000
+  slots totales: 23999 -> 23999; cambios:
+    slot 942  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 943  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 944  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 945  0 B -> 41 B  nuevo='CD mit <ininameicon>♪Disco Alfa de A♪'
+    slot 946  0 B -> 41 B  nuevo='CD mit <ininameicon>♪Disco Alfa de A♪'
+    slot 947  0 B -> 42 B  nuevo='CDs mit <ininameicon>♪Disco Alfa de A♪'
+    slot 1506  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1507  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1508  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1509  0 B -> 41 B  nuevo='CD mit <ininameicon>♪Disco Beta de B♪'
+    slot 1510  0 B -> 41 B  nuevo='CD mit <ininameicon>♪Disco Beta de B♪'
+    slot 1511  0 B -> 42 B  nuevo='CDs mit <ininameicon>♪Disco Beta de B♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4919: 356232 -> 356412 B  flag=1 blockSize=0x10000
+  slots totales: 23995 -> 23995; cambios:
+    slot 942  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 944  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 945  0 B -> 24 B  nuevo='CD ♪Disco Alfa de A♪'
+    slot 947  0 B -> 24 B  nuevo='CD ♪Disco Alfa de A♪'
+    slot 1506  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1508  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1509  0 B -> 24 B  nuevo='CD ♪Disco Beta de B♪'
+    slot 1511  0 B -> 24 B  nuevo='CD ♪Disco Beta de B♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4920: 308160 -> 308328 B  flag=1 blockSize=0x10000
+  slots totales: 24001 -> 24001; cambios:
+    slot 942  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 944  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 945  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 947  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 1506  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1508  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1509  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1511  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4921: 339296 -> 339464 B  flag=1 blockSize=0x10000
+  slots totales: 23998 -> 23998; cambios:
+    slot 942  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 944  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 945  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 947  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 1506  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1508  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1509  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1511  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4922: 306584 -> 306752 B  flag=1 blockSize=0x10000
+  slots totales: 23998 -> 23998; cambios:
+    slot 942  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 944  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 945  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 947  0 B -> 21 B  nuevo='♪Disco Alfa de A♪'
+    slot 1506  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1508  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1509  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+    slot 1511  0 B -> 21 B  nuevo='♪Disco Beta de B♪'
+  reempaquetado: ok  registros de texto: ok
+  dry-run: no se ha escrito nada
+resultado: OK
+
+$ pkp.py mod try out-bib/pack --seco --container romfs --recompia inst
+[seco] validado: gbsound-demo-biblioteca@0.1.0 base 3.0.0 contra C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+[seco] celdas: #1097 fila 1 +0 bytes 000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000 -> 0000000000000000f401000000000000280a00003000000000004a3a00000000631e9e000000060000000100230108000000000000000400; #69 fila 279 +0 bytes 00000000ffffffff0000000a -> 01000100ffffffff0a000900; #69 fila 290 +0 bytes 00000000ffffffff0000000a -> 01000100ffffffff0a000001; #69 fila 291 +0 bytes 00000000ffffffff0000000a -> 01000100ffffffff0a000002; #69 fila 292 +0 bytes 00000000ffffffff0000000a -> 01000100ffffffff0a000003; #69 fila 293 +0 bytes 00000000ffffffff0000000a -> 01000100ffffffff0a000004; #69 fila 294 +0 bytes 00000000ffffffff0000000a -> 01000100ffffffff0a000005; #69 fila 295 +0 bytes 00000000ffffffff0000000a -> 01000100ffffffff0a00000c; #69 fila 296 +0 bytes 00000000ffffffff0000000a -> 01000100ffffffff0a000011; #537 fila 0 +0 bytes 000000000000000000000000000000000000000000000000 -> 00000600000002000800000004000a000000010100000000; #23 fila 0 +0 bytes 000000000000000000010000 -> 01eeffc002000000000b0000; #23 fila 2 +0 bytes 000000000000000000010000 -> 01eeffc00200000000010000; #23 fila 4 +0 bytes 000000000000000000010000 -> 01eeffc002000000000b0000; #23 fila 6 +0 bytes 000000000000000000010000 -> 02eeffc002000000000b0000; #23 fila 8 +0 bytes 000000000000000000010000 -> 02eeffc00200000000010000; #23 fila 10 +0 bytes 000000000000000000010000 -> 02eeffc002000000000b0000; #1097 fila 2 +0 bytes 000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000 -> 0000000000000000f401000000000000290a00003000000000004b3a00000000641efc000000062c00000100230108000000000000000400; #69 fila 297 +0 bytes 00000000ffffffff0000000a -> 02000100ffffffff0a000900; #69 fila 298 +0 bytes 00000000ffffffff0000000a -> 02000100ffffffff0a000001; #69 fila 299 +0 bytes 00000000ffffffff0000000a -> 02000100ffffffff0a000002; #69 fila 300 +0 bytes 00000000ffffffff0000000a -> 02000100ffffffff0a000003; #69 fila 301 +0 bytes 00000000ffffffff0000000a -> 02000100ffffffff0a000004; #69 fila 302 +0 bytes 00000000ffffffff0000000a -> 02000100ffffffff0a000005; #69 fila 303 +0 bytes 00000000ffffffff0000000a -> 02000100ffffffff0a00000c; #69 fila 304 +0 bytes 00000000ffffffff0000000a -> 02000100ffffffff0a000011; #537 fila 44 +0 bytes 000000000000000000000000000000000000000000000000 -> 0c00000000000e0000000000100000000000010000000000; #23 fila 12 +0 bytes 000000000000000000010000 -> 03eeffc002000000000b0000; #23 fila 14 +0 bytes 000000000000000000010000 -> 03eeffc00200000000010000; #23 fila 16 +0 bytes 000000000000000000010000 -> 03eeffc002000000000b0000; #4905 id 158 slots 0 -> "Disco demo del pack A (dos canciones sinteticas)"; #4905 id 252 slots 0 -> "Disco demo del pack B (una cancion sintetica)"; #4906 id 158 slots 0 -> "Disco demo del pack A (dos canciones sinteticas)"; #4906 id 252 slots 0 -> "Disco demo del pack B (una cancion sintetica)"; #4907 id 158 slots 0 -> "Disco demo del pack A (dos canciones sinteticas)"; #4907 id 252 slots 0 -> "Disco demo del pack B (una cancion sintetica)"; #4908 id 158 slots 0 -> "Disco demo del pack A (dos canciones sinteticas)"; #4908 id 252 slots 0 -> "Disco demo del pack B (una cancion sintetica)"; #4909 id 158 slots 0 -> "Disco demo del pack A (dos canciones sinteticas)"; #4909 id 252 slots 0 -> "Disco demo del pack B (una cancion sintetica)"; #4910 id 158 slots 0 -> "Disco demo del pack A (dos canciones sinteticas)"; #4910 id 252 slots 0 -> "Disco demo del pack B (una cancion sintetica)"; #4911 id 158 slots 0 -> "Disco demo del pack A (dos canciones sinteticas)"; #4911 id 252 slots 0 -> "Disco demo del pack B (una cancion sintetica)"; #4912 id 158 slots 0 -> "Disco demo del pack A (dos canciones sinteticas)"; #4912 id 252 slots 0 -> "Disco demo del pack B (una cancion sintetica)"; #4913 id 158 slots 0 -> "Disco demo del pack A (dos canciones sinteticas)"; #4913 id 252 slots 0 -> "Disco demo del pack B (una cancion sintetica)"; #4914 id 161 slots 0 -> "♪Disco Alfa de A♪"; #4914 id 255 slots 0 -> "♪Disco Beta de B♪"; #4915 id 161 slots 0,2,3,5 -> "copies of <ininameicon>“♪Disco Alfa de A♪”" / "copy of <ininameicon>“♪Disco Alfa de A♪”" / "♪Disco Alfa de A♪"; #4915 id 255 slots 0,2,3,5 -> "copies of <ininameicon>“♪Disco Beta de B♪”" / "copy of <ininameicon>“♪Disco Beta de B♪”" / "♪Disco Beta de B♪"; #4916 id 161 slots 0,2,3,5 -> "CD ♪Disco Alfa de A♪" / "♪Disco Alfa de A♪"; #4916 id 255 slots 0,2,3,5 -> "CD ♪Disco Beta de B♪" / "♪Disco Beta de B♪"; #4917 id 161 slots 0,2,3,5 -> "CD con ♪Disco Alfa de A♪" / "♪Disco Alfa de A♪"; #4917 id 255 slots 0,2,3,5 -> "CD con ♪Disco Beta de B♪" / "♪Disco Beta de B♪"; #4918 id 161 slots 0,1,2,3,4,5 -> "CD mit <ininameicon>♪Disco Alfa de A♪" / "CDs mit <ininameicon>♪Disco Alfa de A♪" / "♪Disco Alfa de A♪"; #4918 id 255 slots 0,1,2,3,4,5 -> "CD mit <ininameicon>♪Disco Beta de B♪" / "CDs mit <ininameicon>♪Disco Beta de B♪" / "♪Disco Beta de B♪"; #4919 id 161 slots 0,2,3,5 -> "CD ♪Disco Alfa de A♪" / "♪Disco Alfa de A♪"; #4919 id 255 slots 0,2,3,5 -> "CD ♪Disco Beta de B♪" / "♪Disco Beta de B♪"; #4920 id 161 slots 0,2,3,5 -> "♪Disco Alfa de A♪"; #4920 id 255 slots 0,2,3,5 -> "♪Disco Beta de B♪"; #4921 id 161 slots 0,2,3,5 -> "♪Disco Alfa de A♪"; #4921 id 255 slots 0,2,3,5 -> "♪Disco Beta de B♪"; #4922 id 161 slots 0,2,3,5 -> "♪Disco Alfa de A♪"; #4922 id 255 slots 0,2,3,5 -> "♪Disco Beta de B♪"
+[seco] compilaria: C:\Proyectos\dev\contentreform-kit\build\pkmod\gbsound-demo-biblioteca-0.1.0.pkmod
+[seco] instalaria: C:\games\switch2\Recompia-0.25.5\mods\gbsound-demo-biblioteca-0.1.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "gbsound-demo-biblioteca"; disabled -= "gbsound-demo-biblioteca"  (no se escribe nada)
+[seco] mira en pantalla: Los packs A y B en un solo .pkmod que convive

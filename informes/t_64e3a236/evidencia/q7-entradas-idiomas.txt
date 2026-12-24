@@ -1,0 +1,15 @@
+3.0.0: entradas=12897; con payload=10507; ultimas 5 no vacias: [12890, 12891, 12892, 12893, 12894]
+2.0.1a: entradas=12298; con payload=9792; ultimas 5 no vacias: [12291, 12292, 12293, 12294, 12295]
+
+base 3.0.0: tabla de nombres por idioma (id, slots, no_vacios, singulares DLC10/DLC11 con texto)
+   jp    #4914  slots= 23995 no_vacios= 2515 | DLC10 387/390  DLC11 249/251
+   en    #4915  slots= 24001 no_vacios=10060 | DLC10 387/390  DLC11 249/251
+   fr    #4916  slots= 24000 no_vacios=10060 | DLC10 387/390  DLC11 249/251
+   it    #4917  slots= 23996 no_vacios=10060 | DLC10 387/390  DLC11 249/251
+   de    #4918  slots= 24000 no_vacios=15090 | DLC10 387/390  DLC11 249/251
+   es    #4919  slots= 23996 no_vacios=10060 | DLC10 387/390  DLC11 249/251
+   zh-TW #4920  slots= 24002 no_vacios=10060 | DLC10 387/390  DLC11 249/251
+   kr    #4921  slots= 23999 no_vacios=10060 | DLC10 387/390  DLC11 249/251
+   zh-CN #4922  slots= 23999 no_vacios=10060 | DLC10 387/390  DLC11 249/251
+
+entradas de 3.0.0 con id >= 12298 (las que no existian en 2.0.1a): 401 con payload; mayores: [(12892, 15134496), (12889, 14931584), (12886, 14800736), (12884, 14740984), (12883, 14726648), (12888, 14513040), (12879, 14502648), (12882, 14502648)]

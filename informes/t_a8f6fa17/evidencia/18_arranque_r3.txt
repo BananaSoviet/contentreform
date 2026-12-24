@@ -1,0 +1,47 @@
+# 18_arranque_r3 (prueba de arranque del asistente, 21-dic-2026; log C:/games/switch2/Recompia-0.25.5\pkp-r3.log)
+# re-verificado por el worker sobre disco en solo lectura: 2026-12-21T00:44:41
+
+## fs: fsp-srv: RomFS  (1 linea(s))
+[  0.002704 I t15476 -] fs: fsp-srv: RomFS from 'nup_dump/base/romfs', save data in 'C:/Proyectos/dev/contentreform-kit/build/h0-banco-3.0.0/save-copia'
+
+## watchdog: FREEZE  (1 linea(s))
+[ 10.103548 E t2824 watchdog] watchdog: FREEZE: no frame tick for 10.1 s (frame count 0)
+
+## mods: on   (2 linea(s))
+[ 49.925100 I t15476 -] mods: mods: on    fs-retirados 0.0.0 [data] [LayeredFS] [gameplay]: none of its files is one of the game's (the wrong folder level?)
+[ 49.925105 I t15476 -] mods: mods: on    banco-unico-3-0-0 0.1.0 [data] [gameplay] [gameplay]: LD_C0_R.BIN holds shaders: the ones this mod changes are translated after the game closes, so its first run may miss some graphics
+
+## RomFS: 7 of  (1 linea(s))
+[ 50.857987 I t15476 main] fs: RomFS: 7 of the 61 files come from the mods' folder C:\games\switch2\Recompia-0.25.5\mods\.modtopia\banco-unico-3-0-0-0.1.0-4b9ef3c4c1c5\payload, 7 of them replace a game file
+
+## RomFS: 16 of  (1 linea(s))
+[ 50.857996 I t15476 main] fs: RomFS: 16 of the 61 files come from the mods' folder C:\games\switch2\Recompia-0.25.5\mods\_retirados, 0 of them replace a game file
+
+## a save loaded  (1 linea(s))
+[ 54.358539 I t15712 guest-139] j.quest: solo quest-table | in: the quest table filled (a save loaded); save root moved=no | out: 1000 quests past state 0: state1=463 state2=0 state3=25 state4=512 other=0 (+f flag set, /C /A /B its list)
+
+## past the title  (601 linea(s))
+[ 75.184618 I t15712 guest-139] j.travel: solo past the title 0xa88214 | in: x0=0x78d8a8a6b0 x1=0x7100261c40; stage=4 session=0x00 rec: phase=idle(-1) kind=4294967295 stage=0 arg=0xff f0c=0xffffffff b10..15=00 00 ff 00 00 00; from=0x261f20 | args not mapped
+[ 75.201501 I t15712 guest-139] j.travel: solo past the title 0xa88214 | in: x0=0x78d8a8a6b0 x1=0x7100261c40; stage=4 session=0x00 rec: phase=idle(-1) kind=4294967295 stage=0 arg=0xff f0c=0xffffffff b10..15=00 00 ff 00 00 00; from=0x261f20 | args not mapped
+... 599 mas; primera a 75.184618 s (linea 957), ultima a 85.184731 s (linea 1584)
+
+## recuento error/damaged/cannot unpack: 0
+## mods/modtopia.toml: order = ["community_achievements", "fs-retirados", "banco-unico-3-0-0"] | disabled = []
+## mods/banco-unico-3-0-0-0.1.0.pkmod 2864031730 B sha256 4b9ef3c4c1c5cc069f6fedf70c811fb8063809e1dd8b81c98597bc322bc01aa8
+## payload mods/.modtopia/banco-unico-3-0-0-0.1.0-4b9ef3c4c1c5/payload:
+  LD_C0_R.BIN 281570560 B 8b794ae5471873e65101e2ec0bb0af8b1dd3e02a6b4587ba996ed2acce89de05
+  LI_C0_R.IDX 412704 B 554ca277a53c5156f537d66b78b3bcb350c1ef72c625be8d5d6233e279c70512
+  motor_asset_re\KIDS_PLATFORM_OUNCE\0x00011c54.fdata 142246378 B 352787a43c34a6f0926b0af0215cd7ffb4aa163132d7fe0c4056f5c918652b3d
+  motor_asset_re\KIDS_PLATFORM_OUNCE\0x05d525ae.fdata 918225824 B 60dca3389427de10689e37dd4fb1ac668b4c0e8d03a6a1f7692620569755c7e4
+  motor_asset_re\KIDS_PLATFORM_OUNCE\0x738d2a35.fdata 719767549 B 4b7d80b8466dbec5fac9ce2a521512dd7071df6246ba184f0ee07ccbd9ecd8d8
+  motor_asset_re\KIDS_PLATFORM_OUNCE\root.rdb 6156592 B 8431a50a850779e80253da16d68e2a6ec596e851954e59f64155c3a9edc0dbd3
+  motor_asset_re\KIDS_PLATFORM_OUNCE\data\0x272c6efb.file 954356408 B 74719646cebf07756baaf8329a06ac488fb3f3e8d3cc468f4a6805bb9513e5be
+
+## dump y save real tras el arranque (solo lectura, re-verificado):
+  data/0x272c6efb.file 946606936 B sha256 75ebdc878780f0cccffb30f3ae966594860e9b955fac2cee5849a13315934df5
+  0x05d525ae.fdata 918225824 B sha256 dc57a18966c7463569e9a1a2fede0e324e7b05da652b2059c58be790eb56f8c7
+  root.rdb 6156592 B sha256 5001a50d6c5eb8275a2a131e97d787898087badadce2df2c7bb277625d05a960
+  0x738d2a35.fdata 719767549 B sha256 d7103a512d173309ffd9af157741398b3ecffb284c498f38caca851e9d452cba
+  0x00011c54.fdata 142246378 B sha256 7f2dc33958b035eb975fc1bd7028fa1a38086a36ed38e9aa80b0ad4788bfd223
+
+## save real account/020000000000000070636552484e4341/G00/CMNDAT.BIN md5 90d86e8bfbeb4f0c8cc5d7069772cc1f (mtime 2026-12-19 22:45:49, sin cambio)

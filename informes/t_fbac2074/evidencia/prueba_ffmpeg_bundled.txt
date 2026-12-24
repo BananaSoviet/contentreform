@@ -1,0 +1,2 @@
+ffmpeg resuelto: C:/Proyectos/dev/contentreform-kit/build/builder-exe/GBSoundMixtapes/_internal/ffmpeg.exe
+{"entrada": "C:/Proyectos/dev/contentreform-kit/build/t_fbac2074/audio_prueba/tono.ogg", "wav": "C:/Proyectos/dev/contentreform-kit/build/t_fbac2074/audio_prueba/work\\tono_a96cd8b85d.wav", "sha256_fuente": "a96cd8b85d9ecde0a87ac5ec9b31845541ef8ed94babbd2444186db698adc685", "bytes_wav": 576044, "sample_rate": 48000, "channels": 2, "duration": 3.0}

@@ -1,0 +1,2 @@
+ERROR: destino dentro del save configurado (solo lectura): C:\Users\eduar\AppData\Local\hermes\kanban\boards\pokopia-tools\workspaces\t_739db6cb\save-falso\G00\STGDAT02.BIN
+  copia la zona a una carpeta de trabajo y pasa --save <copia>

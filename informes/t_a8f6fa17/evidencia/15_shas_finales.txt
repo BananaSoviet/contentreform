@@ -1,0 +1,32 @@
+# 15_shas_finales (ronda 3, 2026-12-20)
+02821b42c0972990139db11cc46da354ec79cf97a1d142045a400c4a6a6d7a21 *build/banco-unico-3.0.0/mod.toml
+4b9ef3c4c1c5cc069f6fedf70c811fb8063809e1dd8b81c98597bc322bc01aa8 *build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+21943 2026-12-20 17:39:42.967397500 +0100 build/banco-unico-3.0.0/mod.toml
+2864031730 2026-12-20 17:38:47.377421900 +0100 build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+
+# dump intacto (srst/banco/root.rdb/fdata)
+75ebdc878780f0cccffb30f3ae966594860e9b955fac2cee5849a13315934df5 *C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file
+dc57a18966c7463569e9a1a2fede0e324e7b05da652b2059c58be790eb56f8c7 *C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata
+5001a50d6c5eb8275a2a131e97d787898087badadce2df2c7bb277625d05a960 *C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb
+d7103a512d173309ffd9af157741398b3ecffb284c498f38caca851e9d452cba *C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata
+7f2dc33958b035eb975fc1bd7028fa1a38086a36ed38e9aa80b0ad4788bfd223 *C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata
+
+# estado Recompia (no tocado por el worker)
+total 2122470
+drwxr-xr-x 1 eduar 197609          0 dic. 20 16:59 .
+drwxr-xr-x 1 eduar 197609          0 dic. 20 17:06 ..
+drwxr-xr-x 1 eduar 197609          0 dic. 20 16:42 .modtopia
+drwxr-xr-x 1 eduar 197609          0 dic. 20 16:41 _retirados
+-rw-r--r-- 1 eduar 197609     271839 dic. 19 07:17 community_achievements-0.4.3.pkmod
+-rw-r--r-- 1 eduar 197609         93 dic. 20 16:41 modtopia.toml
+-rw-r--r-- 1 eduar 197609  150325649 dic. 20 16:41 paridad-lote-datos-3-0-0-0.1.0.pkmod
+-rw-r--r-- 1 eduar 197609        370 dic. 19 07:17 README.txt
+drwxr-xr-x 1 eduar 197609          0 dic. 20 16:57 sh2hits-0.1.pack
+-rw-r--r-- 1 eduar 197609 2022771133 dic. 20 16:59 sh2hits-0.1.pkmod
+
+# save real
+c4f1a9f6ee77141c4b966cedbe87cb80 *C:/games/switch2/Recompia-0.25.5/save/account/010000000000000070636552484e4341/B00/CMNDAT.BIN
+9c468cccbb19069d935796b1aaf683a9 *C:/games/switch2/Recompia-0.25.5/save/account/010000000000000070636552484e4341/G00/CMNDAT.BIN
+a29280175166f6666effe9b5994b9241 *C:/games/switch2/Recompia-0.25.5/save/account/020000000000000070636552484e4341/B00/CMNDAT.BIN
+90d86e8bfbeb4f0c8cc5d7069772cc1f *C:/games/switch2/Recompia-0.25.5/save/account/020000000000000070636552484e4341/G00/CMNDAT.BIN
+3d6c8191c3a45c60bac181434905cdc1 *C:/games/switch2/Recompia-0.25.5/save/account/7e1dc468cceac8f4cddfc8811ec5020e/B00/CMNDAT.BIN

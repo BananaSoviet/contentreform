@@ -1,0 +1,9274 @@
+{
+ "paridad-lote": {
+  "ok": true,
+  "errors": [],
+  "edits": [],
+  "texts": [
+   {
+    "table": 4919,
+    "id": 1568,
+    "slot": 0,
+    "value": "When A: fichas=6000 y version=3 (hueco 34)",
+    "when": true
+   },
+   {
+    "table": 4919,
+    "id": 2382,
+    "slot": 0,
+    "value": "When B: rama si no (no debe verse; hueco 35)",
+    "when": true
+   },
+   {
+    "table": 4919,
+    "id": 1100,
+    "slot": 0,
+    "value": "When A2: fichas=9999 (no debe verse; hueco 36)",
+    "when": true
+   },
+   {
+    "table": 4919,
+    "id": 1661,
+    "slot": 0,
+    "value": "When B2: rama si no de una condicion falsa (hueco 37)",
+    "when": true
+   },
+   {
+    "table": 4919,
+    "id": 2351,
+    "slot": 0,
+    "value": "Include anidado: hueco 33",
+    "when": true
+   },
+   {
+    "table": 4919,
+    "id": 2281,
+    "slot": 0,
+    "value": "Objeto config: {{config:modo_demo}} (hueco 38)",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 1892,
+    "slot": 0,
+    "value": "{{i18n:demo_i18n}}",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 1892,
+    "slot": 0,
+    "value": "{{i18n:demo_i18n}}",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 1892,
+    "slot": 0,
+    "value": "{{i18n:demo_i18n}}",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 1892,
+    "slot": 0,
+    "value": "{{i18n:demo_i18n}}",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 1892,
+    "slot": 0,
+    "value": "{{i18n:demo_i18n}}",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 1892,
+    "slot": 0,
+    "value": "{{i18n:demo_i18n}}",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 1892,
+    "slot": 0,
+    "value": "{{i18n:demo_i18n}}",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 1892,
+    "slot": 0,
+    "value": "{{i18n:demo_i18n}}",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 1892,
+    "slot": 0,
+    "value": "{{i18n:demo_i18n}}",
+    "when": false
+   }
+  ],
+  "adds": [],
+  "copies": [],
+  "images": [],
+  "loads": [
+   {
+    "target": 4910,
+    "from": "assets/load_4910_es.bin"
+   }
+  ],
+  "romfs": [],
+  "maps": [],
+  "grid_maps": [],
+  "migrate": [],
+  "config_schema": true,
+  "settings": {
+   "lang": "default",
+   "i18n": null
+  },
+  "tokens": [
+   "fichas",
+   "version"
+  ],
+  "container_payload": true
+ },
+ "objeto-nuevo": {
+  "ok": true,
+  "errors": [],
+  "edits": [],
+  "texts": [
+   {
+    "table": 4910,
+    "id": 3998,
+    "slot": 0,
+    "value": "Un césped inventado para el banco: no existe en el juego.",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 3998,
+    "slot": 0,
+    "value": "An invented turf for the test bench: it does not exist in the game.",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 3998,
+    "slot": 0,
+    "value": "An invented turf for the test bench: it does not exist in the game.",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 4001,
+    "slot": 3,
+    "value": "Césped de Prueba",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 4001,
+    "slot": 5,
+    "value": "Céspedes de Prueba",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 4001,
+    "slot": 3,
+    "value": "Césped de Prueba",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 4001,
+    "slot": 5,
+    "value": "Céspedes de Prueba",
+    "when": false
+   }
+  ],
+  "adds": [
+   {
+    "table": 1097,
+    "row": 6000,
+    "copy_from": 4001
+   }
+  ],
+  "copies": [
+   {
+    "table": 1097,
+    "row": 6000,
+    "source_id": 4,
+    "new_id": 4001,
+    "langs": [
+     "jp",
+     "en",
+     "es"
+    ]
+   }
+  ],
+  "images": [],
+  "loads": [],
+  "romfs": [],
+  "maps": [],
+  "grid_maps": [],
+  "migrate": [],
+  "config_schema": false,
+  "settings": {
+   "lang": "default",
+   "i18n": null
+  },
+  "tokens": [],
+  "container_payload": true
+ },
+ "texturas": {
+  "ok": true,
+  "errors": [],
+  "edits": [],
+  "texts": [],
+  "adds": [],
+  "copies": [],
+  "images": [
+   {
+    "target": null,
+    "fdata": "motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata",
+    "entry": 1781241601,
+    "texture": 0
+   },
+   {
+    "target": 6187,
+    "fdata": "",
+    "entry": null,
+    "texture": 43
+   },
+   {
+    "target": 6187,
+    "fdata": "",
+    "entry": null,
+    "texture": 44
+   },
+   {
+    "target": null,
+    "fdata": "motor_asset_re/KIDS_PLATFORM_OUNCE/MountPoint_2/0xc884bce7.fdata",
+    "entry": 1496781504,
+    "texture": 0
+   }
+  ],
+  "loads": [],
+  "romfs": [],
+  "maps": [],
+  "grid_maps": [],
+  "migrate": [],
+  "config_schema": false,
+  "settings": {
+   "lang": "default",
+   "i18n": null
+  },
+  "tokens": [],
+  "container_payload": true
+ },
+ "editmap": {
+  "ok": true,
+  "errors": [],
+  "edits": [],
+  "texts": [],
+  "adds": [],
+  "copies": [],
+  "images": [],
+  "loads": [],
+  "romfs": [],
+  "maps": [],
+  "grid_maps": [
+   {
+    "target": 2
+   }
+  ],
+  "migrate": [],
+  "config_schema": false,
+  "settings": {
+   "lang": "default",
+   "i18n": null
+  },
+  "tokens": [],
+  "container_payload": false
+ },
+ "migrate-ids": {
+  "ok": true,
+  "errors": [],
+  "edits": [],
+  "texts": [],
+  "adds": [],
+  "copies": [],
+  "images": [],
+  "loads": [],
+  "romfs": [],
+  "maps": [],
+  "grid_maps": [],
+  "migrate": [
+   {
+    "type": "Items",
+    "old": 2035,
+    "new": 2036
+   }
+  ],
+  "config_schema": false,
+  "settings": {
+   "lang": "default",
+   "i18n": null
+  },
+  "tokens": [],
+  "container_payload": false
+ },
+ "update-zona": {
+  "ok": true,
+  "errors": [],
+  "edits": [
+   {
+    "table": 1097,
+    "row": 63,
+    "offset": 34,
+    "size": null,
+    "type": "u16"
+   }
+  ],
+  "texts": [
+   {
+    "table": 4919,
+    "id": 2966,
+    "slot": 0,
+    "value": "Baya de prueba",
+    "when": true
+   },
+   {
+    "table": 4919,
+    "id": 2966,
+    "slot": 2,
+    "value": "Bayas de prueba",
+    "when": true
+   },
+   {
+    "table": 4919,
+    "id": 2966,
+    "slot": 3,
+    "value": "Baya de prueba",
+    "when": true
+   },
+   {
+    "table": 4919,
+    "id": 2966,
+    "slot": 5,
+    "value": "Bayas de prueba",
+    "when": true
+   },
+   {
+    "table": 4919,
+    "id": 2966,
+    "slot": 0,
+    "value": "Baya de noche",
+    "when": true
+   },
+   {
+    "table": 4919,
+    "id": 2966,
+    "slot": 2,
+    "value": "Bayas de noche",
+    "when": true
+   },
+   {
+    "table": 4919,
+    "id": 2966,
+    "slot": 3,
+    "value": "Baya de noche",
+    "when": true
+   },
+   {
+    "table": 4919,
+    "id": 2966,
+    "slot": 5,
+    "value": "Bayas de noche",
+    "when": true
+   }
+  ],
+  "adds": [],
+  "copies": [],
+  "images": [],
+  "loads": [],
+  "romfs": [],
+  "maps": [],
+  "grid_maps": [],
+  "migrate": [],
+  "config_schema": false,
+  "settings": {
+   "lang": "default",
+   "i18n": null
+  },
+  "tokens": [],
+  "container_payload": true
+ },
+ "comp-nombre": {
+  "ok": true,
+  "errors": [],
+  "edits": [
+   {
+    "table": 1097,
+    "row": 64,
+    "offset": 34,
+    "size": null,
+    "type": "u16"
+   }
+  ],
+  "texts": [
+   {
+    "table": 4919,
+    "id": 2965,
+    "slot": 0,
+    "value": "Baya de prueba 2",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2965,
+    "slot": 2,
+    "value": "Bayas de prueba 2",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2965,
+    "slot": 3,
+    "value": "Baya de prueba 2",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2965,
+    "slot": 5,
+    "value": "Bayas de prueba 2",
+    "when": false
+   }
+  ],
+  "adds": [],
+  "copies": [],
+  "images": [],
+  "loads": [],
+  "romfs": [],
+  "maps": [],
+  "grid_maps": [],
+  "migrate": [],
+  "config_schema": false,
+  "settings": {
+   "lang": "default",
+   "i18n": null
+  },
+  "tokens": [],
+  "container_payload": true
+ },
+ "comp-desc": {
+  "ok": true,
+  "errors": [],
+  "edits": [],
+  "texts": [
+   {
+    "table": 4910,
+    "id": 2962,
+    "slot": 0,
+    "value": "Descripción de prueba 2",
+    "when": false
+   }
+  ],
+  "adds": [],
+  "copies": [],
+  "images": [],
+  "loads": [],
+  "romfs": [],
+  "maps": [],
+  "grid_maps": [],
+  "migrate": [],
+  "config_schema": false,
+  "settings": {
+   "lang": "default",
+   "i18n": null
+  },
+  "tokens": [],
+  "container_payload": true
+ },
+ "banco-unico-r3": {
+  "ok": true,
+  "errors": [],
+  "edits": [
+   {
+    "table": 1097,
+    "row": 63,
+    "offset": 34,
+    "size": null,
+    "type": "u16"
+   },
+   {
+    "table": 1097,
+    "row": 64,
+    "offset": 34,
+    "size": null,
+    "type": "u16"
+   },
+   {
+    "table": 1097,
+    "row": 54,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 75,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 619,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 620,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   }
+  ],
+  "texts": [
+   {
+    "table": 4919,
+    "id": 2966,
+    "slot": 0,
+    "value": "Baya de prueba",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2966,
+    "slot": 2,
+    "value": "Bayas de prueba",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2966,
+    "slot": 3,
+    "value": "Baya de prueba",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2966,
+    "slot": 5,
+    "value": "Bayas de prueba",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 2963,
+    "slot": 0,
+    "value": "Descripción de prueba",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2965,
+    "slot": 0,
+    "value": "Baya de prueba 2",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2965,
+    "slot": 2,
+    "value": "Bayas de prueba 2",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2965,
+    "slot": 3,
+    "value": "Baya de prueba 2",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2965,
+    "slot": 5,
+    "value": "Bayas de prueba 2",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 2962,
+    "slot": 0,
+    "value": "Descripción de prueba 2",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 161,
+    "slot": 0,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 161,
+    "slot": 0,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 161,
+    "slot": 2,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 161,
+    "slot": 3,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 161,
+    "slot": 5,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 161,
+    "slot": 0,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 161,
+    "slot": 2,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 161,
+    "slot": 3,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 161,
+    "slot": 5,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 161,
+    "slot": 0,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 161,
+    "slot": 2,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 161,
+    "slot": 3,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 161,
+    "slot": 5,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 0,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 1,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 2,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 3,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 4,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 5,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 161,
+    "slot": 0,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 161,
+    "slot": 2,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 161,
+    "slot": 3,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 161,
+    "slot": 5,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 161,
+    "slot": 0,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 161,
+    "slot": 2,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 161,
+    "slot": 3,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 161,
+    "slot": 5,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 161,
+    "slot": 0,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 161,
+    "slot": 2,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 161,
+    "slot": 3,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 161,
+    "slot": 5,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 161,
+    "slot": 0,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 161,
+    "slot": 2,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 161,
+    "slot": 3,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 161,
+    "slot": 5,
+    "value": "♪H0-NUEVO♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 158,
+    "slot": 0,
+    "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 158,
+    "slot": 0,
+    "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 158,
+    "slot": 0,
+    "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 158,
+    "slot": 0,
+    "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 158,
+    "slot": 0,
+    "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 158,
+    "slot": 0,
+    "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 158,
+    "slot": 0,
+    "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 158,
+    "slot": 0,
+    "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 158,
+    "slot": 0,
+    "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2282,
+    "slot": 0,
+    "op": "Append",
+    "value": "♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2282,
+    "slot": 2,
+    "op": "Append",
+    "value": "♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2282,
+    "slot": 3,
+    "op": "Append",
+    "value": "♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 2282,
+    "slot": 5,
+    "op": "Append",
+    "value": "♪",
+    "when": false
+   }
+  ],
+  "adds": [],
+  "copies": [],
+  "images": [],
+  "loads": [],
+  "romfs": [
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file",
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata",
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb",
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata",
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata"
+  ],
+  "maps": [],
+  "grid_maps": [],
+  "migrate": [],
+  "config_schema": false,
+  "settings": {
+   "lang": "default",
+   "i18n": null
+  },
+  "tokens": [],
+  "container_payload": true
+ },
+ "criterio5-grow": {
+  "ok": true,
+  "errors": [],
+  "edits": [
+   {
+    "table": 1097,
+    "row": 0,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 0,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 0,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 2,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 4,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 1,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 44,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 6,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 8,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 10,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 2,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 45,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 12,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 14,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 16,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 3,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 46,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 18,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 20,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 22,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 4,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 47,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 24,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 26,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 28,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 5,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 48,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 30,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 32,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 34,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 9,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 49,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 36,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 38,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 40,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 10,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 52,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 42,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 44,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 46,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 11,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 53,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 48,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 50,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 52,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 12,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 54,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 54,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 56,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 58,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   }
+  ],
+  "texts": [
+   {
+    "table": 4914,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 161,
+    "slot": 3,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 161,
+    "slot": 5,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 161,
+    "slot": 3,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 161,
+    "slot": 5,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 161,
+    "slot": 3,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 161,
+    "slot": 5,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 1,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 3,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 4,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 5,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 161,
+    "slot": 3,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 161,
+    "slot": 5,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 161,
+    "slot": 3,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 161,
+    "slot": 5,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 161,
+    "slot": 3,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 161,
+    "slot": 5,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 161,
+    "slot": 3,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 161,
+    "slot": 5,
+    "value": "♪Disco 01 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 255,
+    "slot": 3,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 255,
+    "slot": 5,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 255,
+    "slot": 3,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 255,
+    "slot": 5,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 255,
+    "slot": 3,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 255,
+    "slot": 5,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 255,
+    "slot": 1,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 255,
+    "slot": 3,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 255,
+    "slot": 4,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 255,
+    "slot": 5,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 255,
+    "slot": 3,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 255,
+    "slot": 5,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 255,
+    "slot": 3,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 255,
+    "slot": 5,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 255,
+    "slot": 3,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 255,
+    "slot": 5,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 255,
+    "slot": 3,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 255,
+    "slot": 5,
+    "value": "♪Disco 02 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 287,
+    "slot": 3,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 287,
+    "slot": 5,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 287,
+    "slot": 3,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 287,
+    "slot": 5,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 287,
+    "slot": 3,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 287,
+    "slot": 5,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 287,
+    "slot": 1,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 287,
+    "slot": 3,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 287,
+    "slot": 4,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 287,
+    "slot": 5,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 287,
+    "slot": 3,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 287,
+    "slot": 5,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 287,
+    "slot": 3,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 287,
+    "slot": 5,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 287,
+    "slot": 3,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 287,
+    "slot": 5,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 287,
+    "slot": 3,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 287,
+    "slot": 5,
+    "value": "♪Disco 03 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 288,
+    "slot": 3,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 288,
+    "slot": 5,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 288,
+    "slot": 3,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 288,
+    "slot": 5,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 288,
+    "slot": 3,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 288,
+    "slot": 5,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 288,
+    "slot": 1,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 288,
+    "slot": 3,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 288,
+    "slot": 4,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 288,
+    "slot": 5,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 288,
+    "slot": 3,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 288,
+    "slot": 5,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 288,
+    "slot": 3,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 288,
+    "slot": 5,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 288,
+    "slot": 3,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 288,
+    "slot": 5,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 288,
+    "slot": 3,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 288,
+    "slot": 5,
+    "value": "♪Disco 04 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 289,
+    "slot": 3,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 289,
+    "slot": 5,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 289,
+    "slot": 3,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 289,
+    "slot": 5,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 289,
+    "slot": 3,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 289,
+    "slot": 5,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 289,
+    "slot": 1,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 289,
+    "slot": 3,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 289,
+    "slot": 4,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 289,
+    "slot": 5,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 289,
+    "slot": 3,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 289,
+    "slot": 5,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 289,
+    "slot": 3,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 289,
+    "slot": 5,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 289,
+    "slot": 3,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 289,
+    "slot": 5,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 289,
+    "slot": 3,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 289,
+    "slot": 5,
+    "value": "♪Disco 05 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 290,
+    "slot": 3,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 290,
+    "slot": 5,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 290,
+    "slot": 3,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 290,
+    "slot": 5,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 290,
+    "slot": 3,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 290,
+    "slot": 5,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 290,
+    "slot": 1,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 290,
+    "slot": 3,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 290,
+    "slot": 4,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 290,
+    "slot": 5,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 290,
+    "slot": 3,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 290,
+    "slot": 5,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 290,
+    "slot": 3,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 290,
+    "slot": 5,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 290,
+    "slot": 3,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 290,
+    "slot": 5,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 290,
+    "slot": 3,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 290,
+    "slot": 5,
+    "value": "♪Disco 06 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 294,
+    "slot": 3,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 294,
+    "slot": 5,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 294,
+    "slot": 3,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 294,
+    "slot": 5,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 294,
+    "slot": 3,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 294,
+    "slot": 5,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 294,
+    "slot": 1,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 294,
+    "slot": 3,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 294,
+    "slot": 4,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 294,
+    "slot": 5,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 294,
+    "slot": 3,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 294,
+    "slot": 5,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 294,
+    "slot": 3,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 294,
+    "slot": 5,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 294,
+    "slot": 3,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 294,
+    "slot": 5,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 294,
+    "slot": 3,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 294,
+    "slot": 5,
+    "value": "♪Disco 07 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 295,
+    "slot": 3,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 295,
+    "slot": 5,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 295,
+    "slot": 3,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 295,
+    "slot": 5,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 295,
+    "slot": 3,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 295,
+    "slot": 5,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 295,
+    "slot": 1,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 295,
+    "slot": 3,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 295,
+    "slot": 4,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 295,
+    "slot": 5,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 295,
+    "slot": 3,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 295,
+    "slot": 5,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 295,
+    "slot": 3,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 295,
+    "slot": 5,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 295,
+    "slot": 3,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 295,
+    "slot": 5,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 295,
+    "slot": 3,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 295,
+    "slot": 5,
+    "value": "♪Disco 08 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 296,
+    "slot": 3,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 296,
+    "slot": 5,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 296,
+    "slot": 3,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 296,
+    "slot": 5,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 296,
+    "slot": 3,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 296,
+    "slot": 5,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 296,
+    "slot": 1,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 296,
+    "slot": 3,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 296,
+    "slot": 4,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 296,
+    "slot": 5,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 296,
+    "slot": 3,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 296,
+    "slot": 5,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 296,
+    "slot": 3,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 296,
+    "slot": 5,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 296,
+    "slot": 3,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 296,
+    "slot": 5,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 296,
+    "slot": 3,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 296,
+    "slot": 5,
+    "value": "♪Disco 09 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 297,
+    "slot": 3,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 297,
+    "slot": 5,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 297,
+    "slot": 3,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 297,
+    "slot": 5,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 297,
+    "slot": 3,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 297,
+    "slot": 5,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 297,
+    "slot": 1,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 297,
+    "slot": 3,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 297,
+    "slot": 4,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 297,
+    "slot": 5,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 297,
+    "slot": 3,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 297,
+    "slot": 5,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 297,
+    "slot": 3,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 297,
+    "slot": 5,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 297,
+    "slot": 3,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 297,
+    "slot": 5,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 297,
+    "slot": 3,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 297,
+    "slot": 5,
+    "value": "♪Disco 10 sin tope♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+    "when": false
+   }
+  ],
+  "adds": [],
+  "copies": [],
+  "images": [],
+  "loads": [],
+  "romfs": [
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file",
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata",
+   "motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb"
+  ],
+  "maps": [],
+  "grid_maps": [],
+  "migrate": [],
+  "config_schema": false,
+  "settings": {
+   "lang": "default",
+   "i18n": null
+  },
+  "tokens": [],
+  "container_payload": true
+ },
+ "h3-pack12": {
+  "ok": true,
+  "errors": [],
+  "edits": [
+   {
+    "table": 1097,
+    "row": 1,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 279,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 290,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 291,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 292,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 293,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 294,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 295,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 296,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 0,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 0,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 2,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 4,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 2,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 297,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 298,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 299,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 300,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 301,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 302,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 303,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 304,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 44,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 6,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 8,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 10,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 3,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 305,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 306,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 307,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 308,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 309,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 310,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 311,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 312,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 45,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 12,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 14,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 16,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 4,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 313,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 314,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 315,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 316,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 317,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 318,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 319,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 320,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 46,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 18,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 20,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 22,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 5,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 321,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 322,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 323,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 324,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 325,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 326,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 327,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 328,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 47,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 24,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 26,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 28,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 9,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 329,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 330,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 331,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 332,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 333,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 334,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 335,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 336,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 48,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 30,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 32,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 34,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 10,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 337,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 338,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 339,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 340,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 341,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 342,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 343,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 344,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 49,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 36,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 38,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 40,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 11,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 345,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 346,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 347,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 348,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 349,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 350,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 351,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 352,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 52,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 42,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 44,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 46,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 12,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 353,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 354,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 355,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 356,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 357,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 358,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 359,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 360,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 53,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 48,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 50,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 52,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 13,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 361,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 362,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 363,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 364,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 365,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 366,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 367,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 368,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 54,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 54,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 56,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 58,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 15,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 369,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 370,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 371,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 372,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 373,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 374,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 375,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 376,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 65,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 60,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 62,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 64,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 1097,
+    "row": 16,
+    "offset": 0,
+    "size": 56,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 377,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 378,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 379,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 380,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 381,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 382,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 383,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 384,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 537,
+    "row": 66,
+    "offset": 0,
+    "size": 24,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 66,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 68,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 23,
+    "row": 70,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 259,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 269,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 280,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   },
+   {
+    "table": 69,
+    "row": 285,
+    "offset": 0,
+    "size": 12,
+    "type": "bytes"
+   }
+  ],
+  "texts": [
+   {
+    "table": 4914,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 161,
+    "slot": 3,
+    "value": "copy of <ininameicon>“♪Prueba H3 01♪”",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 161,
+    "slot": 5,
+    "value": "copies of <ininameicon>“♪Prueba H3 01♪”",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 161,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 161,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 161,
+    "slot": 3,
+    "value": "CD con ♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 161,
+    "slot": 5,
+    "value": "CD con ♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 1,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 3,
+    "value": "CD mit <ininameicon>♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 4,
+    "value": "CD mit <ininameicon>♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 161,
+    "slot": 5,
+    "value": "CDs mit <ininameicon>♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 161,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 161,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 161,
+    "slot": 3,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 161,
+    "slot": 5,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 161,
+    "slot": 3,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 161,
+    "slot": 5,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 161,
+    "slot": 0,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 161,
+    "slot": 2,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 161,
+    "slot": 3,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 161,
+    "slot": 5,
+    "value": "♪Prueba H3 01♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco de prueba H3 1 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco de prueba H3 1 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco de prueba H3 1 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco de prueba H3 1 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco de prueba H3 1 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco de prueba H3 1 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco de prueba H3 1 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco de prueba H3 1 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 158,
+    "slot": 0,
+    "value": "Disco de prueba H3 1 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 255,
+    "slot": 3,
+    "value": "copy of <ininameicon>“♪Prueba H3 02♪”",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 255,
+    "slot": 5,
+    "value": "copies of <ininameicon>“♪Prueba H3 02♪”",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 255,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 255,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 255,
+    "slot": 3,
+    "value": "CD con ♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 255,
+    "slot": 5,
+    "value": "CD con ♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 255,
+    "slot": 1,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 255,
+    "slot": 3,
+    "value": "CD mit <ininameicon>♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 255,
+    "slot": 4,
+    "value": "CD mit <ininameicon>♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 255,
+    "slot": 5,
+    "value": "CDs mit <ininameicon>♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 255,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 255,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 255,
+    "slot": 3,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 255,
+    "slot": 5,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 255,
+    "slot": 3,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 255,
+    "slot": 5,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 255,
+    "slot": 0,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 255,
+    "slot": 2,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 255,
+    "slot": 3,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 255,
+    "slot": 5,
+    "value": "♪Prueba H3 02♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco de prueba H3 2 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco de prueba H3 2 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco de prueba H3 2 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco de prueba H3 2 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco de prueba H3 2 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco de prueba H3 2 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco de prueba H3 2 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco de prueba H3 2 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 252,
+    "slot": 0,
+    "value": "Disco de prueba H3 2 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 287,
+    "slot": 3,
+    "value": "copy of <ininameicon>“♪Prueba H3 03♪”",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 287,
+    "slot": 5,
+    "value": "copies of <ininameicon>“♪Prueba H3 03♪”",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 287,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 287,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 287,
+    "slot": 3,
+    "value": "CD con ♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 287,
+    "slot": 5,
+    "value": "CD con ♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 287,
+    "slot": 1,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 287,
+    "slot": 3,
+    "value": "CD mit <ininameicon>♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 287,
+    "slot": 4,
+    "value": "CD mit <ininameicon>♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 287,
+    "slot": 5,
+    "value": "CDs mit <ininameicon>♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 287,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 287,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 287,
+    "slot": 3,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 287,
+    "slot": 5,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 287,
+    "slot": 3,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 287,
+    "slot": 5,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 287,
+    "slot": 0,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 287,
+    "slot": 2,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 287,
+    "slot": 3,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 287,
+    "slot": 5,
+    "value": "♪Prueba H3 03♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco de prueba H3 3 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco de prueba H3 3 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco de prueba H3 3 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco de prueba H3 3 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco de prueba H3 3 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco de prueba H3 3 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco de prueba H3 3 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco de prueba H3 3 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 284,
+    "slot": 0,
+    "value": "Disco de prueba H3 3 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 288,
+    "slot": 3,
+    "value": "copy of <ininameicon>“♪Prueba H3 04♪”",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 288,
+    "slot": 5,
+    "value": "copies of <ininameicon>“♪Prueba H3 04♪”",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 288,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 288,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 288,
+    "slot": 3,
+    "value": "CD con ♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 288,
+    "slot": 5,
+    "value": "CD con ♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 288,
+    "slot": 1,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 288,
+    "slot": 3,
+    "value": "CD mit <ininameicon>♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 288,
+    "slot": 4,
+    "value": "CD mit <ininameicon>♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 288,
+    "slot": 5,
+    "value": "CDs mit <ininameicon>♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 288,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 288,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 288,
+    "slot": 3,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 288,
+    "slot": 5,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 288,
+    "slot": 3,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 288,
+    "slot": 5,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 288,
+    "slot": 0,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 288,
+    "slot": 2,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 288,
+    "slot": 3,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 288,
+    "slot": 5,
+    "value": "♪Prueba H3 04♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco de prueba H3 4 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco de prueba H3 4 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco de prueba H3 4 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco de prueba H3 4 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco de prueba H3 4 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco de prueba H3 4 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco de prueba H3 4 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco de prueba H3 4 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 285,
+    "slot": 0,
+    "value": "Disco de prueba H3 4 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 289,
+    "slot": 3,
+    "value": "copy of <ininameicon>“♪Prueba H3 05♪”",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 289,
+    "slot": 5,
+    "value": "copies of <ininameicon>“♪Prueba H3 05♪”",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 289,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 289,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 289,
+    "slot": 3,
+    "value": "CD con ♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 289,
+    "slot": 5,
+    "value": "CD con ♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 289,
+    "slot": 1,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 289,
+    "slot": 3,
+    "value": "CD mit <ininameicon>♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 289,
+    "slot": 4,
+    "value": "CD mit <ininameicon>♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 289,
+    "slot": 5,
+    "value": "CDs mit <ininameicon>♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 289,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 289,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 289,
+    "slot": 3,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 289,
+    "slot": 5,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 289,
+    "slot": 3,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 289,
+    "slot": 5,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 289,
+    "slot": 0,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 289,
+    "slot": 2,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 289,
+    "slot": 3,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 289,
+    "slot": 5,
+    "value": "♪Prueba H3 05♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco de prueba H3 5 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco de prueba H3 5 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco de prueba H3 5 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco de prueba H3 5 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco de prueba H3 5 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco de prueba H3 5 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco de prueba H3 5 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco de prueba H3 5 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 286,
+    "slot": 0,
+    "value": "Disco de prueba H3 5 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 290,
+    "slot": 3,
+    "value": "copy of <ininameicon>“♪Prueba H3 06♪”",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 290,
+    "slot": 5,
+    "value": "copies of <ininameicon>“♪Prueba H3 06♪”",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 290,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 290,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 290,
+    "slot": 3,
+    "value": "CD con ♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 290,
+    "slot": 5,
+    "value": "CD con ♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 290,
+    "slot": 1,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 290,
+    "slot": 3,
+    "value": "CD mit <ininameicon>♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 290,
+    "slot": 4,
+    "value": "CD mit <ininameicon>♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 290,
+    "slot": 5,
+    "value": "CDs mit <ininameicon>♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 290,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 290,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 290,
+    "slot": 3,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 290,
+    "slot": 5,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 290,
+    "slot": 3,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 290,
+    "slot": 5,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 290,
+    "slot": 0,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 290,
+    "slot": 2,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 290,
+    "slot": 3,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 290,
+    "slot": 5,
+    "value": "♪Prueba H3 06♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco de prueba H3 6 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco de prueba H3 6 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco de prueba H3 6 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco de prueba H3 6 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco de prueba H3 6 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco de prueba H3 6 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco de prueba H3 6 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco de prueba H3 6 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 287,
+    "slot": 0,
+    "value": "Disco de prueba H3 6 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 294,
+    "slot": 3,
+    "value": "copy of <ininameicon>“♪Prueba H3 07♪”",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 294,
+    "slot": 5,
+    "value": "copies of <ininameicon>“♪Prueba H3 07♪”",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 294,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 294,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 294,
+    "slot": 3,
+    "value": "CD con ♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 294,
+    "slot": 5,
+    "value": "CD con ♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 294,
+    "slot": 1,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 294,
+    "slot": 3,
+    "value": "CD mit <ininameicon>♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 294,
+    "slot": 4,
+    "value": "CD mit <ininameicon>♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 294,
+    "slot": 5,
+    "value": "CDs mit <ininameicon>♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 294,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 294,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 294,
+    "slot": 3,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 294,
+    "slot": 5,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 294,
+    "slot": 3,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 294,
+    "slot": 5,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 294,
+    "slot": 0,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 294,
+    "slot": 2,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 294,
+    "slot": 3,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 294,
+    "slot": 5,
+    "value": "♪Prueba H3 07♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco de prueba H3 7 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco de prueba H3 7 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco de prueba H3 7 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco de prueba H3 7 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco de prueba H3 7 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco de prueba H3 7 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco de prueba H3 7 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco de prueba H3 7 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 291,
+    "slot": 0,
+    "value": "Disco de prueba H3 7 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 295,
+    "slot": 3,
+    "value": "copy of <ininameicon>“♪Prueba H3 08♪”",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 295,
+    "slot": 5,
+    "value": "copies of <ininameicon>“♪Prueba H3 08♪”",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 295,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 295,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 295,
+    "slot": 3,
+    "value": "CD con ♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 295,
+    "slot": 5,
+    "value": "CD con ♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 295,
+    "slot": 1,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 295,
+    "slot": 3,
+    "value": "CD mit <ininameicon>♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 295,
+    "slot": 4,
+    "value": "CD mit <ininameicon>♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 295,
+    "slot": 5,
+    "value": "CDs mit <ininameicon>♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 295,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 295,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 295,
+    "slot": 3,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 295,
+    "slot": 5,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 295,
+    "slot": 3,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 295,
+    "slot": 5,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 295,
+    "slot": 0,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 295,
+    "slot": 2,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 295,
+    "slot": 3,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 295,
+    "slot": 5,
+    "value": "♪Prueba H3 08♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco de prueba H3 8 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco de prueba H3 8 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco de prueba H3 8 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco de prueba H3 8 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco de prueba H3 8 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco de prueba H3 8 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco de prueba H3 8 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco de prueba H3 8 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 292,
+    "slot": 0,
+    "value": "Disco de prueba H3 8 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 296,
+    "slot": 3,
+    "value": "copy of <ininameicon>“♪Prueba H3 09♪”",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 296,
+    "slot": 5,
+    "value": "copies of <ininameicon>“♪Prueba H3 09♪”",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 296,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 296,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 296,
+    "slot": 3,
+    "value": "CD con ♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 296,
+    "slot": 5,
+    "value": "CD con ♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 296,
+    "slot": 1,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 296,
+    "slot": 3,
+    "value": "CD mit <ininameicon>♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 296,
+    "slot": 4,
+    "value": "CD mit <ininameicon>♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 296,
+    "slot": 5,
+    "value": "CDs mit <ininameicon>♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 296,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 296,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 296,
+    "slot": 3,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 296,
+    "slot": 5,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 296,
+    "slot": 3,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 296,
+    "slot": 5,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 296,
+    "slot": 0,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 296,
+    "slot": 2,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 296,
+    "slot": 3,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 296,
+    "slot": 5,
+    "value": "♪Prueba H3 09♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco de prueba H3 9 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco de prueba H3 9 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco de prueba H3 9 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco de prueba H3 9 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco de prueba H3 9 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco de prueba H3 9 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco de prueba H3 9 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco de prueba H3 9 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 293,
+    "slot": 0,
+    "value": "Disco de prueba H3 9 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 297,
+    "slot": 3,
+    "value": "copy of <ininameicon>“♪Prueba H3 10♪”",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 297,
+    "slot": 5,
+    "value": "copies of <ininameicon>“♪Prueba H3 10♪”",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 297,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 297,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 297,
+    "slot": 3,
+    "value": "CD con ♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 297,
+    "slot": 5,
+    "value": "CD con ♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 297,
+    "slot": 1,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 297,
+    "slot": 3,
+    "value": "CD mit <ininameicon>♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 297,
+    "slot": 4,
+    "value": "CD mit <ininameicon>♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 297,
+    "slot": 5,
+    "value": "CDs mit <ininameicon>♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 297,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 297,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 297,
+    "slot": 3,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 297,
+    "slot": 5,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 297,
+    "slot": 3,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 297,
+    "slot": 5,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 297,
+    "slot": 0,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 297,
+    "slot": 2,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 297,
+    "slot": 3,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 297,
+    "slot": 5,
+    "value": "♪Prueba H3 10♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco de prueba H3 10 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco de prueba H3 10 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco de prueba H3 10 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco de prueba H3 10 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco de prueba H3 10 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco de prueba H3 10 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco de prueba H3 10 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco de prueba H3 10 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 294,
+    "slot": 0,
+    "value": "Disco de prueba H3 10 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 298,
+    "slot": 0,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 298,
+    "slot": 0,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 298,
+    "slot": 2,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 298,
+    "slot": 3,
+    "value": "copy of <ininameicon>“♪Prueba H3 11♪”",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 298,
+    "slot": 5,
+    "value": "copies of <ininameicon>“♪Prueba H3 11♪”",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 298,
+    "slot": 0,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 298,
+    "slot": 2,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 298,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 298,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 298,
+    "slot": 0,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 298,
+    "slot": 2,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 298,
+    "slot": 3,
+    "value": "CD con ♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 298,
+    "slot": 5,
+    "value": "CD con ♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 298,
+    "slot": 0,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 298,
+    "slot": 1,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 298,
+    "slot": 2,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 298,
+    "slot": 3,
+    "value": "CD mit <ininameicon>♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 298,
+    "slot": 4,
+    "value": "CD mit <ininameicon>♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 298,
+    "slot": 5,
+    "value": "CDs mit <ininameicon>♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 298,
+    "slot": 0,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 298,
+    "slot": 2,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 298,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 298,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 298,
+    "slot": 0,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 298,
+    "slot": 2,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 298,
+    "slot": 3,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 298,
+    "slot": 5,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 298,
+    "slot": 0,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 298,
+    "slot": 2,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 298,
+    "slot": 3,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 298,
+    "slot": 5,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 298,
+    "slot": 0,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 298,
+    "slot": 2,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 298,
+    "slot": 3,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 298,
+    "slot": 5,
+    "value": "♪Prueba H3 11♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 295,
+    "slot": 0,
+    "value": "Disco de prueba H3 11 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 295,
+    "slot": 0,
+    "value": "Disco de prueba H3 11 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 295,
+    "slot": 0,
+    "value": "Disco de prueba H3 11 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 295,
+    "slot": 0,
+    "value": "Disco de prueba H3 11 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 295,
+    "slot": 0,
+    "value": "Disco de prueba H3 11 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 295,
+    "slot": 0,
+    "value": "Disco de prueba H3 11 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 295,
+    "slot": 0,
+    "value": "Disco de prueba H3 11 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 295,
+    "slot": 0,
+    "value": "Disco de prueba H3 11 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 295,
+    "slot": 0,
+    "value": "Disco de prueba H3 11 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4914,
+    "id": 299,
+    "slot": 0,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 299,
+    "slot": 0,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 299,
+    "slot": 2,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 299,
+    "slot": 3,
+    "value": "copy of <ininameicon>“♪Prueba H3 12♪”",
+    "when": false
+   },
+   {
+    "table": 4915,
+    "id": 299,
+    "slot": 5,
+    "value": "copies of <ininameicon>“♪Prueba H3 12♪”",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 299,
+    "slot": 0,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 299,
+    "slot": 2,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 299,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4916,
+    "id": 299,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 299,
+    "slot": 0,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 299,
+    "slot": 2,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 299,
+    "slot": 3,
+    "value": "CD con ♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4917,
+    "id": 299,
+    "slot": 5,
+    "value": "CD con ♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 299,
+    "slot": 0,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 299,
+    "slot": 1,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 299,
+    "slot": 2,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 299,
+    "slot": 3,
+    "value": "CD mit <ininameicon>♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 299,
+    "slot": 4,
+    "value": "CD mit <ininameicon>♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4918,
+    "id": 299,
+    "slot": 5,
+    "value": "CDs mit <ininameicon>♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 299,
+    "slot": 0,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 299,
+    "slot": 2,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 299,
+    "slot": 3,
+    "value": "CD ♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4919,
+    "id": 299,
+    "slot": 5,
+    "value": "CD ♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 299,
+    "slot": 0,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 299,
+    "slot": 2,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 299,
+    "slot": 3,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4920,
+    "id": 299,
+    "slot": 5,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 299,
+    "slot": 0,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 299,
+    "slot": 2,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 299,
+    "slot": 3,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4921,
+    "id": 299,
+    "slot": 5,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 299,
+    "slot": 0,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 299,
+    "slot": 2,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 299,
+    "slot": 3,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4922,
+    "id": 299,
+    "slot": 5,
+    "value": "♪Prueba H3 12♪",
+    "when": false
+   },
+   {
+    "table": 4905,
+    "id": 296,
+    "slot": 0,
+    "value": "Disco de prueba H3 12 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4906,
+    "id": 296,
+    "slot": 0,
+    "value": "Disco de prueba H3 12 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4907,
+    "id": 296,
+    "slot": 0,
+    "value": "Disco de prueba H3 12 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4908,
+    "id": 296,
+    "slot": 0,
+    "value": "Disco de prueba H3 12 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4909,
+    "id": 296,
+    "slot": 0,
+    "value": "Disco de prueba H3 12 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4910,
+    "id": 296,
+    "slot": 0,
+    "value": "Disco de prueba H3 12 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4911,
+    "id": 296,
+    "slot": 0,
+    "value": "Disco de prueba H3 12 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4912,
+    "id": 296,
+    "slot": 0,
+    "value": "Disco de prueba H3 12 del builder (reparto #69).",
+    "when": false
+   },
+   {
+    "table": 4913,
+    "id": 296,
+    "slot": 0,
+    "value": "Disco de prueba H3 12 del builder (reparto #69).",
+    "when": false
+   }
+  ],
+  "adds": [],
+  "copies": [],
+  "images": [],
+  "loads": [],
+  "romfs": [],
+  "maps": [],
+  "grid_maps": [],
+  "migrate": [],
+  "config_schema": false,
+  "settings": {
+   "lang": "default",
+   "i18n": null
+  },
+  "tokens": [],
+  "container_payload": true
+ }
+}

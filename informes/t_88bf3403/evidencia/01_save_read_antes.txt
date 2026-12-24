@@ -1,0 +1,118 @@
+save      : C:\Users\eduar\AppData\Local\hermes\kanban\boards\pokopia-mods\workspaces\t_88bf3403\save-copia\G00\CMNDAT.BIN
+pagina    : G00   juego 3.0.0   version 0x02000258
+fichero   : 80894 B   md5 0cf4d07f8597f96969ed5b9974d948a7   declarado 80854 B
+cuerpo    : 4700837 B crudos
+regiones  : inventory@0x479AA2 x130(5B,measured)
+inventario: 112 / 130 huecos   108 ids distintos
+  hueco   0  id    63  cant   9
+  hueco   1  id    64  cant  10
+  hueco   2  id    61  cant   4
+  hueco   3  id    67  cant   9
+  hueco   4  id   708  cant  66
+  hueco   5  id    14  cant 255
+  hueco   6  id    14  cant  73
+  hueco   7  id     8  cant 255
+  hueco   8  id     8  cant  23
+  hueco   9  id    20  cant 255
+  hueco  10  id    20  cant  84
+  hueco  11  id    21  cant 255
+  hueco  12  id    21  cant  66
+  hueco  13  id  2035  cant  52
+  hueco  14  id     7  cant  56
+  hueco  15  id   519  cant  12
+  hueco  16  id     6  cant  22
+  hueco  17  id    36  cant   2
+  hueco  18  id    91  cant  36
+  hueco  19  id    77  cant   1
+  hueco  20  id    78  cant   1
+  hueco  21  id    79  cant   1
+  hueco  22  id    80  cant  12
+  hueco  23  id   107  cant  14
+  hueco  24  id   205  cant   3
+  hueco  25  id   202  cant  15
+  hueco  26  id  2558  cant   2
+  hueco  27  id  1214  cant   1
+  hueco  28  id  1220  cant   2
+  hueco  29  id  1205  cant   1
+  hueco  30  id  1322  cant   6
+  hueco  31  id  1323  cant   7
+  hueco  32  id  1320  cant   1
+  hueco  33  id  1333  cant   1  variante 0x12e000
+  hueco  34  id  1515  cant   1
+  hueco  35  id  1364  cant   1
+  hueco  36  id  2048  cant   1
+  hueco  37  id  1528  cant   2
+  hueco  38  id  1324  cant   1  variante 0x94000
+  hueco  39  id  1841  cant   1  variante 0xd6000
+  hueco  40  id  1681  cant   1  variante 0xa4000
+  hueco  41  id  2046  cant   1
+  hueco  42  id  1864  cant   1  variante 0x82000
+  hueco  43  id   464  cant   1  variante 0xe8000
+  hueco  44  id  1393  cant   1  variante 0x66000
+  hueco  45  id   655  cant   1  variante 0xbe000
+  hueco  46  id  1341  cant   1  variante 0xe2000
+  hueco  47  id  1588  cant   1  variante 0xe2000
+  hueco  48  id  1355  cant   1  variante 0x9c000
+  hueco  49  id  1551  cant   1  variante 0x60000
+  hueco  50  id  1531  cant   1
+  hueco  51  id  1532  cant   1
+  hueco  52  id  1763  cant   1
+  hueco  53  id  1590  cant   1
+  hueco  54  id  1259  cant   2
+  hueco  55  id  1270  cant   1
+  hueco  56  id  1682  cant   1
+  hueco  57  id  1506  cant   1
+  hueco  58  id  1508  cant   2
+  hueco  59  id  1778  cant   1
+  hueco  60  id  1410  cant   5
+  hueco  61  id  1392  cant   1  variante 0x74000
+  hueco  62  id  2061  cant   1
+  hueco  63  id  1849  cant   1
+  hueco  64  id  1471  cant   6
+  hueco  65  id  1521  cant   1
+  hueco  66  id  2108  cant  10
+  hueco  67  id  1522  cant   1
+  hueco  68  id  1808  cant   1  variante 0x48000
+  hueco  69  id  1391  cant   1  variante 0xba000
+  hueco  70  id  1002  cant  18
+  hueco  71  id  1089  cant   6
+  hueco  72  id  1037  cant  64
+  hueco  73  id  1039  cant   5
+  hueco  74  id  1036  cant  13
+  hueco  75  id  3100  cant   1
+  hueco  76  id  3998  cant   5
+  hueco  77  id  3768  cant   1
+  hueco  78  id   100  cant   1
+  hueco  79  id  1250  cant   1
+  hueco  80  id  2546  cant   1
+  hueco  81  id  2011  cant   1  variante 0x134000
+  hueco  82  id  2018  cant   1  variante 0xbe000
+  hueco  83  id  1901  cant   1
+  hueco  84  id  1902  cant   3
+  hueco  85  id  1903  cant   1
+  hueco  86  id  1904  cant   4
+  hueco  87  id  1908  cant   1
+  hueco  88  id  1710  cant   3
+  hueco  89  id  1713  cant   2
+  hueco  90  id  1715  cant   3
+  hueco  91  id  1716  cant   1
+  hueco  92  id   110  cant  16
+  hueco  93  id  3997  cant   1
+  hueco  94  id   113  cant   3
+  hueco  95  id  3764  cant   1
+  hueco  96  id  1905  cant   1
+  hueco  97  id  1712  cant   1
+  hueco  98  id  3751  cant   1
+  hueco  99  id   195  cant   3
+  hueco 100  id    95  cant   1
+  hueco 101  id   161  cant   3
+  hueco 120  id  2340  cant  29
+  hueco 121  id    22  cant   8
+  hueco 122  id    27  cant   9
+  hueco 123  id  3994  cant 108
+  hueco 124  id    39  cant   5
+  hueco 125  id    37  cant   4
+  hueco 126  id   396  cant  10
+  hueco 127  id   564  cant  36
+  hueco 128  id  1832  cant   5
+  hueco 129  id  1922  cant  12

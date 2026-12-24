@@ -11,6 +11,9 @@ declara `inventory` (130 registros de 5 B) y `pokopia/save/items.py` fija
 demas tipos se rechazan en el esquema: no hay recetas, eventos ni correo en el
 layout medido, y migrarlos seria inventar un anclaje.
 
+La region `inventory` esta medida en los dos layouts: 2.0.1a (`0x46ECEA`) y 3.0.0
+(`0x479AA2`); la migracion se pide por papel (`ROLE`), nunca por offset.
+
 No hay motor de triggers en el kit. La accion se declara en `mod.toml` y se
 ejecuta de forma explicita con `pkp save migrate-ids` sobre una copia; no se
 dispara sola al iniciar el juego.
@@ -94,8 +97,8 @@ def parse_migrate_ids(raw, rep: Report) -> list[Migration]:
         if canonico not in SUPPORTED_TYPES:
             rep.error("migrate_ids.type",
                       "%s: '%s' no tiene anclaje medido en el save del kit "
-                      "(solo se puede migrar Items: region inventory del layout "
-                      "2.0.1); no se implementa a ciegas" % (donde, canonico))
+                      "(solo se puede migrar Items: region inventory de los "
+                      "layouts 2.0.1a/3.0.0); no se implementa a ciegas" % (donde, canonico))
             continue
 
         pares = bloque.get("pairs")

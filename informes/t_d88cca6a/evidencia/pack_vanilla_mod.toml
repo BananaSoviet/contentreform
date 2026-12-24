@@ -1,0 +1,541 @@
+# GBSound Mixtapes 1.0 — pack de discos nuevos generado por el builder
+# (tools/mixtapes) desde el dump del usuario, base 3.0.0.
+# ediciones declarativas sobre una copia del contenedor + overlays derivados
+# del audio (srst, fdata, root.rdb). Ningún asset del juego va dentro del repo.
+id = "prueba-vanilla"
+version = "0.1.0"
+name = "Prueba vanilla"
+authors = ["worker"]
+description = "Prueba"
+license = "GPL-3.0-or-later"
+game = ["3.0.0"]
+mod_format = 1
+title = "pokopia"
+container_md5 = { "LD_C0_R.BIN" = "13b92e73cb22de116762d9a838a7e4a3", "LI_C0_R.IDX" = "4b20a3165d10e7eb672d527754a5e328" }
+contract = "1"
+
+[[edits]]
+table = 1097
+row = 1
+offset = 0
+type = "bytes"
+expect = "000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000"
+value = "0000000000000000f401000000000000280a0000300000000000423a00000000631efc000000062c00000100230108000000000000000400"
+why = "fila 1 de #1097 (plantilla vacía) = forma común de fila de disco (clon de la fila 3751, grupo (1, 1, 0)) con campos propios: +16=2600 y +32=7779 (huecos libres), +26=14914 (cabeza 3676, igual al icono de otro disco), +34=252 (nameIndex), +38=11270 (=256*44+6), +39=44"
+confidence = "verified"
+
+[[edits]]
+table = 69
+row = 279
+offset = 0
+type = "bytes"
+expect = "00000000ffffffff0000000a"
+value = "01000100ffffffff0a000900"
+why = "entrada del disco nuevo (fila 1 de #1097) en el grupo 0x0009 de #69 con la forma medida de las celdas vanilla: item=1, a=1, b=0xFFFF, c=0xFFFF, d=10, e=0, grupo=0x0009"
+confidence = "inference"
+
+[[edits]]
+table = 69
+row = 290
+offset = 0
+type = "bytes"
+expect = "00000000ffffffff0000000a"
+value = "01000100ffffffff0a000001"
+why = "entrada del disco nuevo (fila 1 de #1097) en el grupo 0x0100 de #69 con la forma medida de las celdas vanilla: item=1, a=1, b=0xFFFF, c=0xFFFF, d=10, e=0, grupo=0x0100"
+confidence = "inference"
+
+[[edits]]
+table = 69
+row = 291
+offset = 0
+type = "bytes"
+expect = "00000000ffffffff0000000a"
+value = "01000100ffffffff0a000002"
+why = "entrada del disco nuevo (fila 1 de #1097) en el grupo 0x0200 de #69 con la forma medida de las celdas vanilla: item=1, a=1, b=0xFFFF, c=0xFFFF, d=10, e=0, grupo=0x0200"
+confidence = "inference"
+
+[[edits]]
+table = 69
+row = 292
+offset = 0
+type = "bytes"
+expect = "00000000ffffffff0000000a"
+value = "01000100ffffffff0a000003"
+why = "entrada del disco nuevo (fila 1 de #1097) en el grupo 0x0300 de #69 con la forma medida de las celdas vanilla: item=1, a=1, b=0xFFFF, c=0xFFFF, d=10, e=0, grupo=0x0300"
+confidence = "inference"
+
+[[edits]]
+table = 69
+row = 293
+offset = 0
+type = "bytes"
+expect = "00000000ffffffff0000000a"
+value = "01000100ffffffff0a000004"
+why = "entrada del disco nuevo (fila 1 de #1097) en el grupo 0x0400 de #69 con la forma medida de las celdas vanilla: item=1, a=1, b=0xFFFF, c=0xFFFF, d=10, e=0, grupo=0x0400"
+confidence = "inference"
+
+[[edits]]
+table = 69
+row = 294
+offset = 0
+type = "bytes"
+expect = "00000000ffffffff0000000a"
+value = "01000100ffffffff0a000005"
+why = "entrada del disco nuevo (fila 1 de #1097) en el grupo 0x0500 de #69 con la forma medida de las celdas vanilla: item=1, a=1, b=0xFFFF, c=0xFFFF, d=10, e=0, grupo=0x0500"
+confidence = "inference"
+
+[[edits]]
+table = 69
+row = 295
+offset = 0
+type = "bytes"
+expect = "00000000ffffffff0000000a"
+value = "01000100ffffffff0a00000c"
+why = "entrada del disco nuevo (fila 1 de #1097) en el grupo 0x0C00 de #69 con la forma medida de las celdas vanilla: item=1, a=1, b=0xFFFF, c=0xFFFF, d=10, e=0, grupo=0x0C00"
+confidence = "inference"
+
+[[edits]]
+table = 69
+row = 296
+offset = 0
+type = "bytes"
+expect = "00000000ffffffff0000000a"
+value = "01000100ffffffff0a000011"
+why = "entrada del disco nuevo (fila 1 de #1097) en el grupo 0x1100 de #69 con la forma medida de las celdas vanilla: item=1, a=1, b=0xFFFF, c=0xFFFF, d=10, e=0, grupo=0x1100"
+confidence = "inference"
+
+[[edits]]
+table = 537
+row = 44
+offset = 0
+type = "bytes"
+expect = "000000000000000000000000000000000000000000000000"
+value = "020000000000040000000000060000000000010000000000"
+why = "fila 44 de #537 (ordinal): listas A=[2] B=[4] C=[6] (filas de #23 propias por lista; la B es la de filas de #23, medido) y cola [1, 0, 0, 0, 0, 0] = k por versión (moda de los discos vanilla con ese nº de versiones; semántica de k [NP])"
+confidence = "inference"
+
+[[edits]]
+table = 23
+row = 2
+offset = 0
+type = "bytes"
+expect = "000000000000000000010000"
+value = "03eeffc003000000000b0000"
+why = "fila 2 de #23 (plantilla vacía 0,0,0,256): cue_id 0xC0FFEE03 (3237998083), duración 3 s (ceil de la pista), bucle 0, flags 0xB00 (lista A; vanilla A y C 0xB00, B 0x100 en los discos con srst externo); mismo cue_id en las 3 listas: una pista en el srst y un stream en el banco"
+confidence = "inference"
+
+[[edits]]
+table = 23
+row = 4
+offset = 0
+type = "bytes"
+expect = "000000000000000000010000"
+value = "03eeffc00300000000010000"
+why = "fila 4 de #23 (plantilla vacía 0,0,0,256): cue_id 0xC0FFEE03 (3237998083), duración 3 s (ceil de la pista), bucle 0, flags 0x100 (lista B; vanilla A y C 0xB00, B 0x100 en los discos con srst externo); mismo cue_id en las 3 listas: una pista en el srst y un stream en el banco"
+confidence = "inference"
+
+[[edits]]
+table = 23
+row = 6
+offset = 0
+type = "bytes"
+expect = "000000000000000000010000"
+value = "03eeffc003000000000b0000"
+why = "fila 6 de #23 (plantilla vacía 0,0,0,256): cue_id 0xC0FFEE03 (3237998083), duración 3 s (ceil de la pista), bucle 0, flags 0xB00 (lista C; vanilla A y C 0xB00, B 0x100 en los discos con srst externo); mismo cue_id en las 3 listas: una pista en el srst y un stream en el banco"
+confidence = "inference"
+
+[[text]]
+table = 4914
+id = 255
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre jp: #4914 id 255 (= nameIndex 252 + 3), slot 0 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4915
+id = 255
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre en: #4915 id 255 (= nameIndex 252 + 3), slot 0 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4915
+id = 255
+slot = 2
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre en: #4915 id 255 (= nameIndex 252 + 3), slot 2 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4915
+id = 255
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "copy of <ininameicon>“Disco vanilla”"
+why = "nombre en: #4915 id 255 (= nameIndex 252 + 3), slot 3 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4915
+id = 255
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "copies of <ininameicon>“Disco vanilla”"
+why = "nombre en: #4915 id 255 (= nameIndex 252 + 3), slot 5 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4916
+id = 255
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre fr: #4916 id 255 (= nameIndex 252 + 3), slot 0 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4916
+id = 255
+slot = 2
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre fr: #4916 id 255 (= nameIndex 252 + 3), slot 2 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4916
+id = 255
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "CD Disco vanilla"
+why = "nombre fr: #4916 id 255 (= nameIndex 252 + 3), slot 3 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4916
+id = 255
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "CD Disco vanilla"
+why = "nombre fr: #4916 id 255 (= nameIndex 252 + 3), slot 5 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4917
+id = 255
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre it: #4917 id 255 (= nameIndex 252 + 3), slot 0 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4917
+id = 255
+slot = 2
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre it: #4917 id 255 (= nameIndex 252 + 3), slot 2 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4917
+id = 255
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "CD con Disco vanilla"
+why = "nombre it: #4917 id 255 (= nameIndex 252 + 3), slot 3 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4917
+id = 255
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "CD con Disco vanilla"
+why = "nombre it: #4917 id 255 (= nameIndex 252 + 3), slot 5 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4918
+id = 255
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre de: #4918 id 255 (= nameIndex 252 + 3), slot 0 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4918
+id = 255
+slot = 1
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre de: #4918 id 255 (= nameIndex 252 + 3), slot 1 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4918
+id = 255
+slot = 2
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre de: #4918 id 255 (= nameIndex 252 + 3), slot 2 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4918
+id = 255
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "CD mit <ininameicon>Disco vanilla"
+why = "nombre de: #4918 id 255 (= nameIndex 252 + 3), slot 3 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4918
+id = 255
+slot = 4
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "CD mit <ininameicon>Disco vanilla"
+why = "nombre de: #4918 id 255 (= nameIndex 252 + 3), slot 4 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4918
+id = 255
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "CDs mit <ininameicon>Disco vanilla"
+why = "nombre de: #4918 id 255 (= nameIndex 252 + 3), slot 5 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 255
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre es: #4919 id 255 (= nameIndex 252 + 3), slot 0 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 255
+slot = 2
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre es: #4919 id 255 (= nameIndex 252 + 3), slot 2 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 255
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "CD Disco vanilla"
+why = "nombre es: #4919 id 255 (= nameIndex 252 + 3), slot 3 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 255
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "CD Disco vanilla"
+why = "nombre es: #4919 id 255 (= nameIndex 252 + 3), slot 5 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4920
+id = 255
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre zh-TW: #4920 id 255 (= nameIndex 252 + 3), slot 0 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4920
+id = 255
+slot = 2
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre zh-TW: #4920 id 255 (= nameIndex 252 + 3), slot 2 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4920
+id = 255
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre zh-TW: #4920 id 255 (= nameIndex 252 + 3), slot 3 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4920
+id = 255
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre zh-TW: #4920 id 255 (= nameIndex 252 + 3), slot 5 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4921
+id = 255
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre kr: #4921 id 255 (= nameIndex 252 + 3), slot 0 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4921
+id = 255
+slot = 2
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre kr: #4921 id 255 (= nameIndex 252 + 3), slot 2 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4921
+id = 255
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre kr: #4921 id 255 (= nameIndex 252 + 3), slot 3 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4921
+id = 255
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre kr: #4921 id 255 (= nameIndex 252 + 3), slot 5 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4922
+id = 255
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre zh-CN: #4922 id 255 (= nameIndex 252 + 3), slot 0 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4922
+id = 255
+slot = 2
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre zh-CN: #4922 id 255 (= nameIndex 252 + 3), slot 2 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4922
+id = 255
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre zh-CN: #4922 id 255 (= nameIndex 252 + 3), slot 3 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4922
+id = 255
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Disco vanilla"
+why = "nombre zh-CN: #4922 id 255 (= nameIndex 252 + 3), slot 5 con la forma medida en los discos vanilla"
+confidence = "verified"
+
+[[text]]
+table = 4905
+id = 252
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Prueba vanilla"
+why = "descripción jp: #4905 fila 252 (= nameIndex)"
+confidence = "verified"
+
+[[text]]
+table = 4906
+id = 252
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Prueba vanilla"
+why = "descripción en: #4906 fila 252 (= nameIndex)"
+confidence = "verified"
+
+[[text]]
+table = 4907
+id = 252
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Prueba vanilla"
+why = "descripción fr: #4907 fila 252 (= nameIndex)"
+confidence = "verified"
+
+[[text]]
+table = 4908
+id = 252
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Prueba vanilla"
+why = "descripción it: #4908 fila 252 (= nameIndex)"
+confidence = "verified"
+
+[[text]]
+table = 4909
+id = 252
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Prueba vanilla"
+why = "descripción de: #4909 fila 252 (= nameIndex)"
+confidence = "verified"
+
+[[text]]
+table = 4910
+id = 252
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Prueba vanilla"
+why = "descripción es: #4910 fila 252 (= nameIndex)"
+confidence = "verified"
+
+[[text]]
+table = 4911
+id = 252
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Prueba vanilla"
+why = "descripción zh-TW: #4911 fila 252 (= nameIndex)"
+confidence = "verified"
+
+[[text]]
+table = 4912
+id = 252
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Prueba vanilla"
+why = "descripción kr: #4912 fila 252 (= nameIndex)"
+confidence = "verified"
+
+[[text]]
+table = 4913
+id = 252
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Prueba vanilla"
+why = "descripción zh-CN: #4913 fila 252 (= nameIndex)"
+confidence = "verified"

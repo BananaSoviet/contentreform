@@ -1,0 +1,6 @@
+[seco] validado: objeto-nuevo-3-0-0@1.0.0 base 3.0.0 contra C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+[seco] celdas: #4905 id 3998 slots 0 -> "An invented turf for the test bench: it does not exist in the game."; #4906 id 3998 slots 0 -> "An invented turf for the test bench: it does not exist in the game."; #4910 id 3998 slots 0 -> "Un césped inventado para el banco: no existe en el juego."; #4915 id 4001 slots 3,5 -> "Césped de Prueba" / "Céspedes de Prueba"; #4919 id 4001 slots 3,5 -> "Césped de Prueba" / "Céspedes de Prueba"
+[seco] usaria el paquete: C:\Proyectos\dev\contentreform-kit\build\t_e2e9b03f\pkmod\objeto-nuevo\objeto-nuevo-3-0-0-1.0.0.pkmod
+[seco] instalaria: C:\games\switch2\Recompia-0.25.5\mods\objeto-nuevo-3-0-0-1.0.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "objeto-nuevo-3-0-0"; disabled -= "objeto-nuevo-3-0-0"  (no se escribe nada)
+[seco] mira en pantalla: Objeto nuevo por add+copy en la base 3.0.0: fila 6000 de #1097 clonada de la 4001, nombre en #4919 (id 4001) y descripcion en #4910 (fila 3998 = nameIndex). Textos inventados para el banco; no contiene texto del juego.

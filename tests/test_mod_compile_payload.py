@@ -138,7 +138,7 @@ def _prepara_fuentes(tmp_path, monkeypatch):
 
     originales = {"LD_C0_R.BIN": b"bin-original", "LI_C0_R.IDX": b"idx-original"}
 
-    def falso_apply(mod, copia, *, write=True, keep_backup=False):
+    def falso_apply(mod, copia, *, write=True, keep_backup=False, romfs_dir=None):
         for nombre, datos in originales.items():
             with open(os.path.join(copia, nombre), "wb") as fh:
                 fh.write(datos + b"-editado")
@@ -305,6 +305,62 @@ def test_compila_mod_de_solo_edit_map(tmp_path):
         assert helpers.u32(nuevo, 64 + 1 * 68) == 9
 
 
+def test_compilado_lleva_includes_carga_config_e_i18n(tmp_path, monkeypatch):
+    """Regresión: `compile` copia al empaque los adjuntos que lee `empaquetar`.
+
+    Un `[[include]]` exige su JSON al recargar el empaque; un `[[load]]` exige
+    su `FromFile`; `config.json` e `i18n/*.json` viajan en el `.pkmod` (Lote C).
+    """
+    contenedor = tmp_path / "contenedor"
+    contenedor.mkdir()
+    (contenedor / paths.BIN_NAME).write_bytes(b"bin-original")
+    (contenedor / paths.IDX_NAME).write_bytes(b"idx-original")
+    fuente = tmp_path / "mod"
+    (fuente / "parches").mkdir(parents=True)
+    (fuente / "assets").mkdir()
+    (fuente / "i18n").mkdir()
+    (fuente / "parches" / "a.json").write_text(
+        json.dumps({"Changes": []}), encoding="utf-8")
+    (fuente / "assets" / "carga.bin").write_bytes(b"PAYLOAD-CARGA")
+    (fuente / "config.json").write_text(
+        json.dumps({"modo": "B"}), encoding="utf-8")
+    (fuente / "i18n" / "default.json").write_text(
+        json.dumps({"clave": "DEFECTO"}), encoding="utf-8")
+    (fuente / "i18n" / "es.json").write_text(
+        json.dumps({"clave": "ES"}), encoding="utf-8")
+    helpers.write_mod(str(fuente), {
+        "mod_format": 1, "name": "adjuntos-compile", "version": "0.1.0",
+        "authors": ["tests"], "description": "",
+        "game": {"title": "pokopia", "version": "2.0.1",
+                 "container_md5": {paths.BIN_NAME: "0" * 32,
+                                   paths.IDX_NAME: "1" * 32}},
+        "requires": [], "edits": [], "text": [], "files": [],
+        "ConfigSchema": {"modo": {"Default": "A", "AllowValues": ["A", "B"]}},
+        "include": [{"FromFile": "parches/a.json", "LogName": "inc"}],
+        "load": [{"Target": "#1", "FromFile": "assets/carga.bin"}],
+    })
+
+    def falso_apply(mod, copia, *, write=True, keep_backup=False, romfs_dir=None):
+        for nombre, datos in ((paths.BIN_NAME, b"bin-original"),
+                              (paths.IDX_NAME, b"idx-original")):
+            with open(os.path.join(copia, nombre), "wb") as fh:
+                fh.write(datos + b"-editado")
+        return {"ok": True, "written": True, "tables": [{"table": 1}],
+                "issues": [], "cambios": []}
+
+    monkeypatch.setattr(cp, "apply_mod", falso_apply)
+    resultado = cp.compilar(str(fuente), salida=str(tmp_path / "paquetes"),
+                            container_dir=str(contenedor),
+                            work=str(tmp_path / "trabajo"))
+    with zipfile.ZipFile(resultado["package"]) as zf:
+        nombres = set(zf.namelist())
+        assert {"parches/a.json", "assets/carga.bin", "config.json",
+                "i18n/default.json", "i18n/es.json"} <= nombres
+        assert zf.read("assets/carga.bin") == b"PAYLOAD-CARGA"
+        assert json.loads(zf.read("config.json")) == {"modo": "B"}
+        assert json.loads(zf.read("i18n/es.json")) == {"clave": "ES"}
+
+
 def test_compila_mod_de_solo_edit_image(tmp_path, monkeypatch):
     """Un mod con solo `[[edit_image]]` pasa la guarda y llega a `apply_mod`.
 
@@ -334,7 +390,7 @@ def test_compila_mod_de_solo_edit_image(tmp_path, monkeypatch):
 
     llamadas = []
 
-    def falso_apply(mod, copia, *, write=True, keep_backup=False):
+    def falso_apply(mod, copia, *, write=True, keep_backup=False, romfs_dir=None):
         llamadas.append(len(mod.images))
         for nombre, datos in (("LD_C0_R.BIN", b"bin-original"),
                               ("LI_C0_R.IDX", b"idx-original")):

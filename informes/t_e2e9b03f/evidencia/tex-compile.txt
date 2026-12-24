@@ -1,0 +1,10 @@
+mod: texturas-3-0-0@0.1.0
+origen: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs (solo lectura)
+ediciones: 4  tablas: #6187
+game: 3.0.0
+   281417728 B  sha256 a1e41e283bec…  ruta LD_C0_R.BIN
+      412704 B  sha256 b8f908f985f7…  ruta LI_C0_R.IDX
+   142246378 B  sha256 e7030006beac…  ruta motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata
+   146708582 B  sha256 8a2d0b09ee1c…  ruta motor_asset_re/KIDS_PLATFORM_OUNCE/MountPoint_2/0xc884bce7.fdata
+paquete: C:\Proyectos\dev\contentreform-kit\build\t_e2e9b03f\pkmod\texturas-3-0-0-0.1.0.pkmod
+sha256 : 694cc996f8e512a9540fcf9b500bfd126396555a916863a01d96f981c8b98eb4

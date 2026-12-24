@@ -1,0 +1,4 @@
+FAILED tests/test_check_repo.py::test_arbol_por_defecto_solo_audita_lo_publicable
+FAILED tests/test_check_repo.py::test_el_arbol_publicable_no_tiene_avisos - A...
+FAILED tests/test_check_contenido_juego.py::test_los_tests_que_viajan_no_contienen_las_semillas
+3 failed, 37 passed in 23.75s

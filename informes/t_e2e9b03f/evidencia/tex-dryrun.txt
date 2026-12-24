@@ -1,0 +1,11 @@
+mod: texturas-3-0-0@0.1.0
+contenedor: C:\Proyectos\dev\contentreform-kit\build\t_e2e9b03f\copia-tex   [dry-run]
+md5 antes : BIN 13b92e73cb22de116762d9a838a7e4a3  IDX 4b20a3165d10e7eb672d527754a5e328
+tabla #6187: 26114128 -> 26114128 B  flag=1 blockSize=0x80000
+  diff: 5470 tramo(s), 517734 byte(s)
+    ... (323187 lineas de detalle del diff omitidas; integras en build/t_e2e9b03f/tex-dryrun.full.txt)
+  reempaquetado: ok  prefijo de texto identico: n/a
+fdata: motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata 0x6a2b9701  131124 -> 131124 B  (ok)
+fdata: motor_asset_re/KIDS_PLATFORM_OUNCE/MountPoint_2/0xc884bce7.fdata 0x593712c0  352308 -> 352308 B  (ok)
+  dry-run: no se ha escrito nada
+resultado: OK

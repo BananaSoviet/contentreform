@@ -1,0 +1,9 @@
+FAIL - 4 problema(s):
+
+  - ruta absoluta con letra de unidad en tests/test_mixtapes_biblioteca.py:25
+  - ruta absoluta con letra de unidad en tests/test_mixtapes_iconos.py:14
+  - ruta absoluta con letra de unidad en tests/test_mixtapes_iconos.py:15
+  - ruta absoluta con letra de unidad en tests/test_mixtapes_ui.py:289
+
+     526 fichero(s) internos fuera de alcance (no viajan en la release): informes/ 456, tools/ 51, (raiz) 5, contentreform.egg-info/ 5, docs/ 5, vendor/ 3, fixtures/ 1
+     para auditar tambien el cuaderno de trabajo: --todo

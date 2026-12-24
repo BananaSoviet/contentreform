@@ -1,0 +1,13 @@
+== Modtopia 0.12.3 (CLI) — packs A y B sueltos, instalados a la vez
+  mods: gbsound-demo-pack-a state=ok enabled=True data=True conflicts=[]; gbsound-demo-pack-b state=ok enabled=True data=True conflicts=[]
+  overlay (gana el primero): C:\Proyectos\dev\contentreform-kit\build\t_4f482591-demo\mt-ab\mods\.modtopia\gbsound-demo-pack-b-0.1.0-40bd4980830e\payload ; C:\Proyectos\dev\contentreform-kit\build\t_4f482591-demo\mt-ab\mods\.modtopia\gbsound-demo-pack-a-0.1.0-f67c0d0a78e1\payload
+  mismo fichero en los dos (ruta identica): 5 -> LD_C0_R.BIN, LI_C0_R.IDX, motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata, motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file, motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb
+  resuelto (raiz B, primera): srst 146 pistas ['0xC0FFEE01']; banco 146 streams ['0xC0FFEE01']; #1097 {'1': {'name_index': 158, 'ordinal': 0}, '2': {'name_index': 0, 'ordinal': 0}}; #23 sound_ids ['0xC0FFEE01']; nombres ['♪Disco Beta de B♪']
+  oculto (raiz A, segunda): srst 147 pistas ['0xC0FFEE01', '0xC0FFEE02']; banco 147 streams ['0xC0FFEE01', '0xC0FFEE02']; #1097 {'1': {'name_index': 158, 'ordinal': 0}, '2': {'name_index': 0, 'ordinal': 0}}; #23 sound_ids ['0xC0FFEE01', '0xC0FFEE02']; nombres ['♪Disco Alfa de A♪']
+  Con A y B sueltos activos a la vez Modtopia da state=ok sin conflictos, pero el overlay resuelve un solo fichero por ruta: gana la raiz de B. El juego ve 146 pistas (solo la de B) y en #1097 la fila 1 de B (la de A esta pisada: las dos filas 1, ordinal 0, nameIndex 158 y cue 0xC0FFEE01); el disco y las dos pistas de A no se sirven.
+
+== Modtopia 0.12.3 (CLI) — biblioteca A+B (un solo .pkmod)
+  un mod: gbsound-demo-biblioteca state=ok enabled=True data=True conflicts=[]
+  raiz: C:\Proyectos\dev\contentreform-kit\build\t_4f482591-demo\mt-bib\mods\.modtopia\gbsound-demo-biblioteca-0.1.0-49049b329b27\payload
+  srst 148 pistas ['0xC0FFEE01', '0xC0FFEE02', '0xC0FFEE03']; banco 148 streams ['0xC0FFEE01', '0xC0FFEE02', '0xC0FFEE03']; #1097 {'1': {'name_index': 158, 'ordinal': 0}, '2': {'name_index': 252, 'ordinal': 44}}; #23 sound_ids ['0xC0FFEE01', '0xC0FFEE02', '0xC0FFEE03']; nombres ['♪Disco Alfa de A♪', '♪Disco Beta de B♪']
+  La biblioteca es un solo .pkmod con una raiz: sirve a la vez las 3 pistas (0xC0FFEE01..03) y los 2 discos (filas 1 y 2 de #1097, nameIndex 158 y 252); el juego ve srst 148 pistas y banco 148 streams.

@@ -1,0 +1,61 @@
+### ziplist compuesto pkmod
+File Name                                             Modified             Size
+mod.toml                                       1980-01-01 00:00:00         3011
+payload/LD_C0_R.BIN                            1980-01-01 00:00:00    281570048
+payload/LI_C0_R.IDX                            1980-01-01 00:00:00       412704
+
+### sha256 compuesto pkmod
+efdebdf031bd0e524b44ab786c6dea26e9e1afde6e1f04fb9ec41e84f569ca8f *build/t_c8258cdd/pkmod/compuesto-merge-3-0-0-0.1.0.pkmod
+
+### mod.toml del pkmod (cabecera)
+# mod.toml del kit ContentReForm (pkp). Manifiesto adoptado en D-025/D-028.
+# Modtopia lee id, version, name, authors, description, game y [[dependencies]]
+# e ignora el resto: mt_manifest_parse solo pide las claves que conoce.
+id = "compuesto-merge-3-0-0"
+version = "0.1.0"
+name = "compuesto-merge-3-0-0"
+authors = ["ContentReForm"]
+description = "composicion de pieza-nombre-hueco1@0.1.0 y pieza-desc-hueco1@0.1.0"
+license = "GPL-3.0-or-later"
+game = ["3.0.0"]
+mod_format = 1
+title = "pokopia"
+container_md5 = { "LD_C0_R.BIN" = "13b92e73cb22de116762d9a838a7e4a3", "LI_C0_R.IDX" = "4b20a3165d10e7eb672d527754a5e328" }
+data = "payload"
+compiled_payload = true
+
+...
+sha256 = "3616990d0616f9513bc39effa77c0c61ae9fd2f43e0d3daf9aa667203db49787"
+original_sha256 = "eca718fc01ded049d49aee399ce21fa3df8b5f9f77fed9040da9132d6817f4ce"
+
+[[merged_from]]
+name = "pieza-nombre-hueco1"
+version = "0.1.0"
+
+[[merged_from]]
+name = "pieza-desc-hueco1"
+version = "0.1.0"
+
+### validate pkmod compuesto
+mod: compuesto-merge-3-0-0@0.1.0  (1 ediciones de bytes, 5 de texto, 2 fichero(s) de overlay)
+  contenedor: (no comprobado)
+  img: (sin --img: no se comprueban los original_sha256)
+aviso: sin contenedor: no se ha comprobado container_md5 ni expect
+resultado: OK (0 errores, 1 avisos)
+rc=0
+
+### doctor pkmod compuesto
+aviso doctor.dump                                    sin --dump: la geometría solo se compara con el registro del kit
+ok    doctor.paquete.compuesto-merge-3-0-0           build/t_c8258cdd/pkmod/compuesto-merge-3-0-0-0.1.0.pkmod
+ok    tabla.#1097                                    mod 'compuesto-merge-3-0-0': tabla #1097 según el registro del kit (sin dump)
+resultado: sano con avisos (0 fallo(s), 1 aviso(s))
+rc=0
+
+### try --seco pkmod compuesto
+[seco] validado: compuesto-merge-3-0-0@0.1.0 base 3.0.0 contra C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+[seco] celdas: #1097 fila 64 +34 u16 2282 -> 2962; #4910 id 2962 slots 0 -> "Descripción de prueba 2"; #4919 id 2965 slots 0,2,3,5 -> "Baya de prueba 2" / "Bayas de prueba 2"
+[seco] usaria el paquete: C:\Proyectos\dev\contentreform-kit\build\t_c8258cdd\pkmod\compuesto-merge-3-0-0-0.1.0.pkmod
+[seco] instalaria: C:\games\switch2\Recompia-0.25.5\mods\compuesto-merge-3-0-0-0.1.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "compuesto-merge-3-0-0"; disabled -= "compuesto-merge-3-0-0"  (no se escribe nada)
+[seco] mira en pantalla: composicion de pieza-nombre-hueco1@0.1.0 y pieza-desc-hueco1@0.1.0
+rc=0

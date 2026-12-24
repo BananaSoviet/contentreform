@@ -1,0 +1,41 @@
+id = "isla-ensueno-semilla"
+version = "0.1.0"
+name = "Isla Ensueño: semilla y tema propios"
+authors = ["ContentReForm"]
+description = "Genera la Isla Ensueño con la semilla y el tema que eliges, con el generador del propio juego. Un punto de hook en el generador (take_over); el contenido del mod va por datos."
+license = "GPL-3.0-or-later"
+game = ["3.0.0"]
+loader = ">=0.12.0 <1.0.0"
+affects = ["gameplay"]
+entry = "mod_init"
+
+# Semilla de la isla (R+0xa1ec, u32). Por defecto 1: distinta de la del dia.
+[[settings]]
+key = "semilla"
+type = "number"
+min = 0
+max = 4294967295
+step = 1
+default = 1
+label = "Semilla de la isla"
+description = "Semilla que usa el generador de la Isla Ensueño. Cualquier numero de 0 a 4294967295; con 0 el mod no la cambia y el juego usa la suya."
+
+# Id de peluche = tema de la isla (R+0xa1f0, u16).
+[[settings]]
+key = "tema"
+type = "number"
+min = 1
+max = 9999
+step = 1
+default = 1565
+label = "Peluche del tema"
+description = "1565 Eevee, 1564 Pikachu, 1270 Clefairy, 1689 Arcanine, 1682 Dragonite, 1508 sustituto, 1506 Ditto, 540 Starmie, 2497 Butterfree."
+
+# Punto de hook en el generador de la isla (main 3.0.0, build 24b7f279...).
+# take_over en la entrada de la funcion 0x163de0; la palabra esperada es su
+# primera instruccion, pacibsp (0xd503237f).
+[[hooks."3.0.0"]]
+name = "isla_generar"
+target = "main+0x163de0"
+kind = "take_over"
+word = 0xd503237f

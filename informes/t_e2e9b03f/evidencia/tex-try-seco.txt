@@ -1,0 +1,6 @@
+[seco] validado: texturas-3-0-0@0.1.0 base 3.0.0 contra C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+[seco] celdas: sin celdas declaradas
+[seco] usaria el paquete: C:\Proyectos\dev\contentreform-kit\build\t_e2e9b03f\pkmod\texturas-3-0-0-0.1.0.pkmod
+[seco] instalaria: C:\games\switch2\Recompia-0.25.5\mods\texturas-3-0-0-0.1.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "texturas-3-0-0"; disabled -= "texturas-3-0-0"  (no se escribe nada)
+[seco] mira en pantalla: EditImage en 3.0.0: icono de Pikachu (g1t BC7 en .fdata), albedos de cesped del contenedor (DXT1, #6187) y textura BC6H en .fdata. Parches sinteticos.

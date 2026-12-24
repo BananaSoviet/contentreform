@@ -1,0 +1,32 @@
+{
+  "mod": "migrate-ids-3-0-0",
+  "mod_version": "0.1.0",
+  "manifest": "C:\\Proyectos\\dev\\contentreform-kit\\ejemplos\\migrate-ids-3-0-0\\mod.toml",
+  "container": "C:\\games\\switch2\\Recompia-0.25.5\\nup_dump\\base\\romfs",
+  "dry_run": true,
+  "written": false,
+  "ok": true,
+  "issues": [],
+  "md5_before": {
+    "LD_C0_R.BIN": "13b92e73cb22de116762d9a838a7e4a3",
+    "LI_C0_R.IDX": "4b20a3165d10e7eb672d527754a5e328"
+  },
+  "md5_after": {
+    "LD_C0_R.BIN": "13b92e73cb22de116762d9a838a7e4a3",
+    "LI_C0_R.IDX": "4b20a3165d10e7eb672d527754a5e328"
+  },
+  "tables": [],
+  "undo": [],
+  "backup": null,
+  "notes": [
+    "contenedor de solo lectura (dump): ensayo, no se escribe nunca aqui",
+    "ningun parche activo tras evaluar when: no se escribe nada"
+  ],
+  "container_protected": true,
+  "includes": [],
+  "when": {
+    "active": [],
+    "skipped": [],
+    "checks": []
+  }
+}

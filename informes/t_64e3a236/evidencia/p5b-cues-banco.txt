@@ -1,0 +1,55 @@
+banco 0xb02fe669: 16 streams, 16 ids, externos 16
+banco 0x1e474a88: 83 streams, 83 ids, externos 83
+banco 0x3a160928: 145 streams, 145 ids, externos 145
+banco 0x38602648: 220 streams, 220 ids, externos 220
+banco 0x0a00e0e7: 22 streams, 22 ids, externos 22
+grupo 10 fila 2279 cue r383  0xA579692A flags 0x0A00 dur  31 -> banco 0xB02FE669 stream 1 0.0s external=True externo
+grupo 10 fila 2279 cue r384  0x2BFF23C9 flags 0x0A00 dur  37 -> banco 0xB02FE669 stream 2 0.0s external=True externo
+grupo 10 fila 2279 cue r385  0xB284DE68 flags 0x0A00 dur  60 -> banco 0xB02FE669 stream 3 0.0s external=True externo
+grupo 10 fila 2279 cue r481  0x070678CA flags 0x0B00 dur  31 -> banco 0x38602648 stream 92 0.0s external=True externo
+grupo 10 fila 2279 cue r482  0x8D8C3369 flags 0x0B00 dur  37 -> banco 0x38602648 stream 93 0.0s external=True externo
+grupo 10 fila 2279 cue r483  0x1411EE08 flags 0x0B00 dur  60 -> banco 0x38602648 stream 94 0.0s external=True externo
+grupo 10 fila 2279 cue r579  0x60E1E30B flags 0x0B00 dur  31 -> banco 0x38602648 stream 198 0.0s external=True externo
+grupo 10 fila 2279 cue r580  0xE7679DAA flags 0x0B00 dur  37 -> banco 0x38602648 stream 199 0.0s external=True externo
+grupo 10 fila 2279 cue r581  0x6DED5849 flags 0x0B00 dur  60 -> banco 0x38602648 stream 200 0.0s external=True externo
+grupo 10 fila 2280 cue r386  0x7323CAEB flags 0x0A00 dur  44 -> banco 0xB02FE669 stream 4 0.0s external=True externo
+grupo 10 fila 2280 cue r387  0xF9A9858A flags 0x0A00 dur  64 -> banco 0xB02FE669 stream 5 0.0s external=True externo
+grupo 10 fila 2280 cue r484  0xD4B0DA8B flags 0x0B00 dur  44 -> banco 0x38602648 stream 95 0.0s external=True externo
+grupo 10 fila 2280 cue r485  0x5B36952A flags 0x0B00 dur  64 -> banco 0x38602648 stream 96 0.0s external=True externo
+grupo 10 fila 2280 cue r582  0x2E8C44CC flags 0x0B00 dur  44 -> banco 0x38602648 stream 201 0.0s external=True externo
+grupo 10 fila 2280 cue r583  0xB511FF6B flags 0x0B00 dur  64 -> banco 0x38602648 stream 202 0.0s external=True externo
+grupo 10 fila 2281 cue r388  0x40CE2CAC flags 0x0A00 dur  89 -> banco 0xB02FE669 stream 6 0.0s external=True externo
+grupo 10 fila 2281 cue r389  0xC753E74B flags 0x0A00 dur  93 -> banco 0xB02FE669 stream 7 0.0s external=True externo
+grupo 10 fila 2281 cue r486  0xA25B3C4C flags 0x0B00 dur  89 -> banco 0x38602648 stream 97 0.0s external=True externo
+grupo 10 fila 2281 cue r487  0x28E0F6EB flags 0x0B00 dur  93 -> banco 0x38602648 stream 98 0.0s external=True externo
+grupo 10 fila 2281 cue r584  0xFC36A68D flags 0x0B00 dur  89 -> banco 0x38602648 stream 203 0.0s external=True externo
+grupo 10 fila 2281 cue r585  0x82BC612C flags 0x0B00 dur  93 -> banco 0x38602648 stream 204 0.0s external=True externo
+grupo 10 fila 2282 cue r390  0x0E788E6D flags 0x0A00 dur  82 -> banco 0xB02FE669 stream 8 0.0s external=True externo
+grupo 10 fila 2282 cue r391  0x94FE490C flags 0x0A00 dur  87 -> banco 0xB02FE669 stream 9 0.0s external=True externo
+grupo 10 fila 2282 cue r488  0x70059E0D flags 0x0B00 dur  82 -> banco 0x38602648 stream 99 0.0s external=True externo
+grupo 10 fila 2282 cue r489  0xF68B58AC flags 0x0B00 dur  87 -> banco 0x38602648 stream 100 0.0s external=True externo
+grupo 10 fila 2282 cue r586  0xC9E1084E flags 0x0B00 dur  82 -> banco 0x38602648 stream 205 0.0s external=True externo
+grupo 10 fila 2282 cue r587  0x5066C2ED flags 0x0B00 dur  87 -> banco 0x38602648 stream 206 0.0s external=True externo
+grupo 10 fila 2283 cue r392  0xDC22F02E flags 0x0A00 dur  42 -> banco 0xB02FE669 stream 10 0.0s external=True externo
+grupo 10 fila 2283 cue r490  0x3DAFFFCE flags 0x0B00 dur  42 -> banco 0x38602648 stream 101 0.0s external=True externo
+grupo 10 fila 2283 cue r588  0x978B6A0F flags 0x0B00 dur  42 -> banco 0x38602648 stream 207 0.0s external=True externo
+grupo 10 fila 2284 cue r393  0xA9CD51EF flags 0x0A00 dur  51 -> banco 0xB02FE669 stream 11 0.0s external=True externo
+grupo 10 fila 2284 cue r491  0x0B5A618F flags 0x0B00 dur  51 -> banco 0x38602648 stream 102 0.0s external=True externo
+grupo 10 fila 2284 cue r589  0x6535CBD0 flags 0x0B00 dur  51 -> banco 0x38602648 stream 208 0.0s external=True externo
+grupo 10 fila 2285 cue r394  0x3361C445 flags 0x0A00 dur  84 -> banco 0xB02FE669 stream 12 0.0s external=True externo
+grupo 10 fila 2285 cue r492  0x94EED3E5 flags 0x0B00 dur  84 -> banco 0x38602648 stream 103 0.0s external=True externo
+grupo 10 fila 2285 cue r590  0xEECA3E26 flags 0x0B00 dur  84 -> banco 0x38602648 stream 209 0.0s external=True externo
+grupo 10 fila 2286 cue r395  0x010C2606 flags 0x0A00 dur  84 -> banco 0xB02FE669 stream 13 0.0s external=True externo
+grupo 10 fila 2286 cue r493  0x629935A6 flags 0x0B00 dur  84 -> banco 0x38602648 stream 104 0.0s external=True externo
+grupo 10 fila 2286 cue r591  0xBC749FE7 flags 0x0B00 dur  84 -> banco 0x38602648 stream 210 0.0s external=True externo
+grupo 10 fila 2287 cue r396  0xCEB687C7 flags 0x0A00 dur  95 -> banco 0xB02FE669 stream 14 0.0s external=True externo
+grupo 10 fila 2287 cue r494  0x30439767 flags 0x0B00 dur  95 -> banco 0x38602648 stream 105 0.0s external=True externo
+grupo 10 fila 2287 cue r592  0x8A1F01A8 flags 0x0B00 dur  95 -> banco 0x38602648 stream 211 0.0s external=True externo
+grupo 10 fila 2288 cue r397  0x9C60E988 flags 0x0A00 dur  83 -> banco 0xB02FE669 stream 15 0.0s external=True externo
+grupo 10 fila 2288 cue r495  0xFDEDF928 flags 0x0B00 dur  83 -> banco 0x38602648 stream 106 0.0s external=True externo
+grupo 10 fila 2288 cue r593  0x57C96369 flags 0x0B00 dur  83 -> banco 0x38602648 stream 212 0.0s external=True externo
+cues de los 58 discos: 318; con sound_id en algun banco: 318
+  grupo  1: 249 cues, 249 en banco
+  grupo 10: 45 cues, 45 en banco
+  grupo 11: 24 cues, 24 en banco
+flags de #23 en filas de disco: {'0x0100': 83, '0x0A00': 15, '0x0B00': 220}

@@ -1,0 +1,6 @@
+aviso doctor.dump                                    sin --dump: la geometría solo se compara con el registro del kit
+ok    doctor.paquete.guion-h0-disco                  build/compilados/guion-h0-disco-0.1.0.pkmod
+ok    tabla.#23                                      mod 'guion-h0-disco': tabla #23 según el registro del kit (sin dump)
+ok    tabla.#537                                     mod 'guion-h0-disco': tabla #537 según el registro del kit (sin dump)
+ok    tabla.#1097                                    mod 'guion-h0-disco': tabla #1097 según el registro del kit (sin dump)
+resultado: sano con avisos (0 fallo(s), 1 aviso(s))

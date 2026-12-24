@@ -1,0 +1,435 @@
+{
+  "romfs": "C:\\Games\\switch2\\Recompia-0.25.5\\nup_dump\\base\\romfs",
+  "base": "3.0.0",
+  "antes": {
+    "usadas": 11,
+    "propias": 12,
+    "propias_heads": [
+      3684,
+      3685,
+      3686,
+      3687,
+      3688,
+      3689,
+      3690,
+      3691,
+      3692,
+      3693,
+      3694,
+      3700
+    ],
+    "cd_visual": [
+      3674,
+      3675,
+      3676,
+      3677,
+      3678,
+      3679,
+      3680,
+      3681,
+      3682,
+      3683,
+      3684,
+      3685,
+      3686,
+      3687,
+      3688,
+      3689,
+      3690,
+      3691,
+      3692,
+      3693,
+      3694,
+      3695,
+      3700
+    ],
+    "captura": "antes_catalogo_fuente.png"
+  },
+  "despues": {
+    "usadas": [
+      3674,
+      3675,
+      3676,
+      3677,
+      3678,
+      3679,
+      3680,
+      3681,
+      3682,
+      3683,
+      3748
+    ],
+    "propias": [
+      3684,
+      3685,
+      3686,
+      3687,
+      3688,
+      3689,
+      3690,
+      3691,
+      3692,
+      3693
+    ],
+    "cd_visual": [
+      3674,
+      3675,
+      3676,
+      3677,
+      3678,
+      3679,
+      3680,
+      3681,
+      3682,
+      3683,
+      3684,
+      3685,
+      3686,
+      3687,
+      3688,
+      3689,
+      3690,
+      3691,
+      3692,
+      3693,
+      3694,
+      3695
+    ],
+    "captura": "despues_catalogo_exe.png"
+  },
+  "iconos": [
+    {
+      "head_row": 3674,
+      "sprite": "item_3674",
+      "grupo": "usada",
+      "discos": 17,
+      "medida": {
+        "aspecto": 0.982,
+        "relleno": 0.755,
+        "simetria_h": 0.975,
+        "simetria_v": 0.997,
+        "en_circulo": 0.992
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3675,
+      "sprite": "item_3675",
+      "grupo": "usada",
+      "discos": 4,
+      "medida": {
+        "aspecto": 0.982,
+        "relleno": 0.755,
+        "simetria_h": 0.975,
+        "simetria_v": 0.997,
+        "en_circulo": 0.992
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3676,
+      "sprite": "item_3676",
+      "grupo": "usada",
+      "discos": 5,
+      "medida": {
+        "aspecto": 0.982,
+        "relleno": 0.755,
+        "simetria_h": 0.975,
+        "simetria_v": 0.997,
+        "en_circulo": 0.992
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3677,
+      "sprite": "item_3677",
+      "grupo": "usada",
+      "discos": 6,
+      "medida": {
+        "aspecto": 0.982,
+        "relleno": 0.755,
+        "simetria_h": 0.975,
+        "simetria_v": 0.997,
+        "en_circulo": 0.992
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3678,
+      "sprite": "item_3678",
+      "grupo": "usada",
+      "discos": 5,
+      "medida": {
+        "aspecto": 0.982,
+        "relleno": 0.755,
+        "simetria_h": 0.975,
+        "simetria_v": 0.997,
+        "en_circulo": 0.992
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3679,
+      "sprite": "item_3679",
+      "grupo": "usada",
+      "discos": 4,
+      "medida": {
+        "aspecto": 0.982,
+        "relleno": 0.755,
+        "simetria_h": 0.975,
+        "simetria_v": 0.997,
+        "en_circulo": 0.992
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3680,
+      "sprite": "item_3680",
+      "grupo": "usada",
+      "discos": 4,
+      "medida": {
+        "aspecto": 0.982,
+        "relleno": 0.755,
+        "simetria_h": 0.975,
+        "simetria_v": 0.997,
+        "en_circulo": 0.992
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3681,
+      "sprite": "item_3681",
+      "grupo": "usada",
+      "discos": 5,
+      "medida": {
+        "aspecto": 0.982,
+        "relleno": 0.755,
+        "simetria_h": 0.975,
+        "simetria_v": 0.997,
+        "en_circulo": 0.992
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3682,
+      "sprite": "item_3682",
+      "grupo": "usada",
+      "discos": 5,
+      "medida": {
+        "aspecto": 0.982,
+        "relleno": 0.755,
+        "simetria_h": 0.975,
+        "simetria_v": 0.997,
+        "en_circulo": 0.992
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3683,
+      "sprite": "item_3683",
+      "grupo": "usada",
+      "discos": 1,
+      "medida": {
+        "aspecto": 0.982,
+        "relleno": 0.755,
+        "simetria_h": 0.975,
+        "simetria_v": 0.997,
+        "en_circulo": 0.992
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3748,
+      "sprite": "item_3748",
+      "grupo": "usada",
+      "discos": 2,
+      "medida": {
+        "aspecto": 0.982,
+        "relleno": 0.756,
+        "simetria_h": 0.972,
+        "simetria_v": 0.997,
+        "en_circulo": 0.993
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3684,
+      "sprite": "item_3684",
+      "grupo": "propia",
+      "discos": 0,
+      "medida": {
+        "aspecto": 0.951,
+        "relleno": 0.708,
+        "simetria_h": 0.825,
+        "simetria_v": 0.883,
+        "en_circulo": 0.954
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3685,
+      "sprite": "item_3685",
+      "grupo": "propia",
+      "discos": 0,
+      "medida": {
+        "aspecto": 0.951,
+        "relleno": 0.708,
+        "simetria_h": 0.826,
+        "simetria_v": 0.884,
+        "en_circulo": 0.954
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3686,
+      "sprite": "item_3686",
+      "grupo": "propia",
+      "discos": 0,
+      "medida": {
+        "aspecto": 0.951,
+        "relleno": 0.708,
+        "simetria_h": 0.825,
+        "simetria_v": 0.883,
+        "en_circulo": 0.954
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3687,
+      "sprite": "item_3687",
+      "grupo": "propia",
+      "discos": 0,
+      "medida": {
+        "aspecto": 0.951,
+        "relleno": 0.708,
+        "simetria_h": 0.825,
+        "simetria_v": 0.883,
+        "en_circulo": 0.954
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3688,
+      "sprite": "item_3688",
+      "grupo": "propia",
+      "discos": 0,
+      "medida": {
+        "aspecto": 0.951,
+        "relleno": 0.707,
+        "simetria_h": 0.826,
+        "simetria_v": 0.885,
+        "en_circulo": 0.954
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3689,
+      "sprite": "item_3689",
+      "grupo": "propia",
+      "discos": 0,
+      "medida": {
+        "aspecto": 0.951,
+        "relleno": 0.708,
+        "simetria_h": 0.825,
+        "simetria_v": 0.883,
+        "en_circulo": 0.954
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3690,
+      "sprite": "item_3690",
+      "grupo": "propia",
+      "discos": 0,
+      "medida": {
+        "aspecto": 0.951,
+        "relleno": 0.708,
+        "simetria_h": 0.825,
+        "simetria_v": 0.883,
+        "en_circulo": 0.954
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3691,
+      "sprite": "item_3691",
+      "grupo": "propia",
+      "discos": 0,
+      "medida": {
+        "aspecto": 0.951,
+        "relleno": 0.708,
+        "simetria_h": 0.825,
+        "simetria_v": 0.883,
+        "en_circulo": 0.954
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3692,
+      "sprite": "item_3692",
+      "grupo": "propia",
+      "discos": 0,
+      "medida": {
+        "aspecto": 0.951,
+        "relleno": 0.708,
+        "simetria_h": 0.825,
+        "simetria_v": 0.883,
+        "en_circulo": 0.954
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3693,
+      "sprite": "item_3693",
+      "grupo": "propia",
+      "discos": 0,
+      "medida": {
+        "aspecto": 0.951,
+        "relleno": 0.707,
+        "simetria_h": 0.825,
+        "simetria_v": 0.885,
+        "en_circulo": 0.954
+      },
+      "es_disco": true
+    },
+    {
+      "head_row": 3694,
+      "sprite": "item_3694",
+      "grupo": "FUERA",
+      "discos": 0,
+      "medida": {
+        "aspecto": 0.841,
+        "relleno": 0.642,
+        "simetria_h": 0.574,
+        "simetria_v": 0.574,
+        "en_circulo": 0.803
+      },
+      "es_disco": false,
+      "tiene_sprite": true
+    },
+    {
+      "head_row": 3695,
+      "sprite": "item_3695",
+      "grupo": "FUERA",
+      "discos": 0,
+      "medida": null,
+      "es_disco": null,
+      "tiene_sprite": false
+    },
+    {
+      "head_row": 3700,
+      "sprite": "item_3700",
+      "grupo": "FUERA",
+      "discos": 0,
+      "medida": {
+        "aspecto": 1.545,
+        "relleno": 0.599,
+        "simetria_h": 0.99,
+        "simetria_v": 0.458,
+        "en_circulo": 0.736
+      },
+      "es_disco": false,
+      "tiene_sprite": true
+    }
+  ]
+}

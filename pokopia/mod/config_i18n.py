@@ -30,6 +30,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import zipfile
 from dataclasses import dataclass, field
 
 from .. import tables
@@ -254,10 +255,15 @@ def parse_schema(raw: object, rep: Report, where: str = "ConfigSchema"
 def _leer_json(ruta: str, rep: Report) -> dict | None:
     try:
         with open(ruta, "r", encoding="utf-8") as fh:
-            doc = json.load(fh)
+            return _json_desde_texto(fh.read(), ruta, rep)
     except OSError as exc:
         rep.error("config.io", "no se pudo leer %s: %s" % (ruta, exc), ruta)
         return None
+
+
+def _json_desde_texto(texto: str, ruta: str, rep: Report) -> dict | None:
+    try:
+        doc = json.loads(texto)
     except (UnicodeError, json.JSONDecodeError) as exc:
         rep.error("config.json", "JSON invalido en %s: %s" % (ruta, exc), ruta)
         return None
@@ -267,97 +273,132 @@ def _leer_json(ruta: str, rep: Report) -> dict | None:
     return doc
 
 
-def load_settings(path: str, rep: Report,
-                  schema: dict[str, ConfigOption]) -> PackSettings:
-    """Lee `config.json` e `i18n/*.json` de la carpeta del pack (solo lectura).
+def _aplicar_config(settings: PackSettings, rep: Report,
+                    schema: dict[str, ConfigOption], doc: dict) -> None:
+    settings.files.append("config.json")
+    for clave, valor in doc.items():
+        where = "config.json"
+        if not isinstance(clave, str) or clave.lower() not in schema:
+            rep.error("config.unknown",
+                      "opcion desconocida en config.json: %r (declaradas: %s)"
+                      % (clave, ", ".join(sorted(schema)) or "ninguna"), where)
+            continue
+        opcion = schema[clave.lower()]
+        if isinstance(valor, bool):
+            texto = "true" if valor else "false"
+        elif isinstance(valor, (int, float)):
+            texto = str(valor)
+        elif isinstance(valor, str):
+            texto = valor.strip()
+        else:
+            rep.error("config.value", "%r debe ser cadena, booleano o numero"
+                      % clave, where)
+            continue
+        if not texto and not opcion.allow_blank:
+            rep.warning("config.blank",
+                        "%r vacio: se usa Default %r" % (clave, opcion.default),
+                        where)
+            texto = opcion.default
+        if texto and "," in texto and not opcion.allow_multiple:
+            rep.error("config.allow_multiple",
+                      "%r no admite varios valores (AllowMultiple=false)"
+                      % clave, where)
+            continue
+        canonico = opcion.acepta(texto)
+        if canonico is None:
+            rep.error("config.allow_values",
+                      "%r=%r no esta en AllowValues (%s)"
+                      % (clave, texto, ", ".join(opcion.allow_values)), where)
+            continue
+        settings.values[clave.lower()] = canonico
 
-    Nunca escribe en la carpeta: CP crea `config.json` al arrancar el juego,
-    pero aquí el autor lo crea y el jugador lo edita a mano.
-    """
-    settings = PackSettings(path=path, schema=schema)
-    if not path or not os.path.isdir(path):
-        return settings
-    config_path = os.path.join(path, "config.json")
-    if os.path.isfile(config_path):
-        doc = _leer_json(config_path, rep)
-        if doc is not None:
-            settings.files.append("config.json")
-            for clave, valor in doc.items():
-                where = "config.json"
-                if not isinstance(clave, str) or clave.lower() not in schema:
-                    rep.error("config.unknown",
-                              "opcion desconocida en config.json: %r (declaradas: %s)"
-                              % (clave, ", ".join(sorted(schema)) or "ninguna"), where)
-                    continue
-                opcion = schema[clave.lower()]
-                if isinstance(valor, bool):
-                    texto = "true" if valor else "false"
-                elif isinstance(valor, (int, float)):
-                    texto = str(valor)
-                elif isinstance(valor, str):
-                    texto = valor.strip()
-                else:
-                    rep.error("config.value", "%r debe ser cadena, booleano o numero"
-                              % clave, where)
-                    continue
-                if not texto and not opcion.allow_blank:
-                    rep.warning("config.blank",
-                                "%r vacio: se usa Default %r" % (clave, opcion.default),
-                                where)
-                    texto = opcion.default
-                if texto and "," in texto and not opcion.allow_multiple:
-                    rep.error("config.allow_multiple",
-                              "%r no admite varios valores (AllowMultiple=false)"
-                              % clave, where)
-                    continue
-                canonico = opcion.acepta(texto)
-                if canonico is None:
-                    rep.error("config.allow_values",
-                              "%r=%r no esta en AllowValues (%s)"
-                              % (clave, texto, ", ".join(opcion.allow_values)), where)
-                    continue
-                settings.values[clave.lower()] = canonico
 
-    i18n_dir = os.path.join(path, "i18n")
-    if os.path.isdir(i18n_dir):
-        for nombre in sorted(os.listdir(i18n_dir)):
-            if not nombre.endswith(".json"):
-                continue
-            lang = nombre[:-5].lower()
-            ruta = os.path.join(i18n_dir, nombre)
-            if lang not in IDIOMAS:
-                rep.warning("i18n.language",
-                            "idioma no reconocido en i18n/%s (hay: %s)"
-                            % (nombre, ", ".join(IDIOMAS)), ruta)
-                continue
-            doc = _leer_json(ruta, rep)
-            if doc is None:
-                continue
-            tabla: dict[str, str] = {}
-            for key, value in doc.items():
-                if not isinstance(key, str) or not isinstance(value, str):
-                    rep.error("i18n.formato",
-                              "las claves y los valores de %s deben ser cadenas" % nombre,
-                              ruta)
-                    continue
-                normal = key.strip().lower()
-                if normal in tabla:
-                    rep.warning("i18n.duplicate",
-                                "clave duplicada (sin distincion de mayusculas): %r"
-                                % key, ruta)
-                tabla[normal] = value
-            settings.translations[lang] = tabla
-            settings.files.append("i18n/" + nombre)
+def _aplicar_idioma(settings: PackSettings, rep: Report, nombre: str,
+                    ruta: str, doc: dict) -> None:
+    lang = nombre[:-5].lower()
+    if lang not in IDIOMAS:
+        rep.warning("i18n.language",
+                    "idioma no reconocido en i18n/%s (hay: %s)"
+                    % (nombre, ", ".join(IDIOMAS)), ruta)
+        return
+    tabla: dict[str, str] = {}
+    for key, value in doc.items():
+        if not isinstance(key, str) or not isinstance(value, str):
+            rep.error("i18n.formato",
+                      "las claves y los valores de %s deben ser cadenas" % nombre,
+                      ruta)
+            continue
+        normal = key.strip().lower()
+        if normal in tabla:
+            rep.warning("i18n.duplicate",
+                        "clave duplicada (sin distincion de mayusculas): %r"
+                        % key, ruta)
+        tabla[normal] = value
+    settings.translations[lang] = tabla
+    settings.files.append("i18n/" + nombre)
 
+
+def _elegir_idioma(settings: PackSettings, rep: Report,
+                   schema: dict[str, ConfigOption]) -> PackSettings:
     language = settings.value("language") if "language" in schema else "default"
     if language.lower() in IDIOMAS:
         settings.language = language.lower()
     else:
         rep.error("config.language",
-                  "idioma %r no reconocido (hay: %s)" % (language, ", ".join(IDIOMAS)),
-                  "config.json")
+                  "idioma %r no reconocido (hay: %s)"
+                  % (language, ", ".join(IDIOMAS)), "config.json")
         settings.language = "default"
     return settings
+
+
+def load_settings(path: str, rep: Report,
+                  schema: dict[str, ConfigOption]) -> PackSettings:
+    """Lee `config.json` e `i18n/*.json` del pack (carpeta o `.pkmod`).
+
+    Nunca escribe en la carpeta: CP crea `config.json` al arrancar el juego,
+    pero aquí el autor lo crea y el jugador lo edita a mano. Un `.pkmod`
+    trae esos mismos ficheros en el ZIP (Lote C: un paquete cargado sin
+    descomprimir debe resolver `{{config:...}}` y `{{i18n:...}}` igual).
+    """
+    settings = PackSettings(path=path, schema=schema)
+    if not path:
+        return settings
+    if os.path.isfile(path) and zipfile.is_zipfile(path):
+        with zipfile.ZipFile(path) as zf:
+            nombres = zf.namelist()
+            if "config.json" in nombres:
+                doc = _json_desde_texto(
+                    zf.read("config.json").decode("utf-8", "replace"),
+                    path + "!config.json", rep)
+                if doc is not None:
+                    _aplicar_config(settings, rep, schema, doc)
+            for nombre in sorted(nombres):
+                if not nombre.startswith("i18n/") or not nombre.endswith(".json") \
+                        or nombre.count("/") != 1:
+                    continue
+                doc = _json_desde_texto(
+                    zf.read(nombre).decode("utf-8", "replace"),
+                    path + "!" + nombre, rep)
+                if doc is not None:
+                    _aplicar_idioma(settings, rep, nombre[5:], path + "!" + nombre, doc)
+        return _elegir_idioma(settings, rep, schema)
+    if not os.path.isdir(path):
+        return settings
+    config_path = os.path.join(path, "config.json")
+    if os.path.isfile(config_path):
+        doc = _leer_json(config_path, rep)
+        if doc is not None:
+            _aplicar_config(settings, rep, schema, doc)
+    i18n_dir = os.path.join(path, "i18n")
+    if os.path.isdir(i18n_dir):
+        for nombre in sorted(os.listdir(i18n_dir)):
+            if not nombre.endswith(".json"):
+                continue
+            ruta = os.path.join(i18n_dir, nombre)
+            doc = _leer_json(ruta, rep)
+            if doc is not None:
+                _aplicar_idioma(settings, rep, nombre, ruta, doc)
+    return _elegir_idioma(settings, rep, schema)
 
 
 def _token_keys(args: str) -> dict[str, str]:

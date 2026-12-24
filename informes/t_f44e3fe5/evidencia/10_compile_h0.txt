@@ -1,0 +1,15 @@
+mod: guion-h0-disco@0.1.0
+origen: C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0-copia-contenedor (solo lectura)
+ediciones: 52  tablas: #23, #537, #1097, #4905, #4906, #4907, #4908, #4909, #4910, #4911, #4912, #4913, #4914, #4915, #4916, #4917, #4918, #4919, #4920, #4921, #4922
+game: 3.0.0
+   281570304 B  sha256 ef432efcfb78…  ruta LD_C0_R.BIN
+      412704 B  sha256 ab0e97c88ddd…  ruta LI_C0_R.IDX
+   918225824 B  sha256 129e66099869…  ruta motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata
+   967433368 B  sha256 95349b6964a9…  ruta motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file
+     6156592 B  sha256 b68953970281…  ruta motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb
+aviso: romfs[motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata]: sin --img no se puede anotar el original; uninstall no podra demostrar que vuelve
+aviso: romfs[motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file]: sin --img no se puede anotar el original; uninstall no podra demostrar que vuelve
+aviso: romfs[motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb]: sin --img no se puede anotar el original; uninstall no podra demostrar que vuelve
+paquete: C:\Proyectos\dev\contentreform-kit\build\compilados\guion-h0-disco-0.1.0.pkmod
+sha256 : 8eaaea741e49b0df63a04c43abd5912e3f283b603b3bec08152609d8422db553
+EXIT=0

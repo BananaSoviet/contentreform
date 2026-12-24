@@ -1016,9 +1016,10 @@ Content Patcher 2.9.0 documents the `Pathoschild.ContentPatcher_MigrateIds`
 trigger action with eight types (`Buildings`, `CookingRecipes`,
 `CraftingRecipes`, `Events`, `FarmAnimals`, `Items`, `Mail`, `Songs`). The kit
 ports **only `Items`**, the one type with a measured anchor: the `inventory`
-region of the 2.0.1 save layout (130 records × 5 B, `id = u32 & 0x1FFF`), read
-and written by `pokopia/save/items.py`. Every other type is a load error
-(`migrate_ids.type`), not a guess.
+region of the save layout (`130` records × 5 B, `id = u32 & 0x1FFF`, measured at
+`0x46ECEA` in 2.0.1a and `0x479AA2` in 3.0.0), read and written by
+`pokopia/save/items.py` through the layout's role, never a hard-coded offset. Every
+other type is a load error (`migrate_ids.type`), not a guess.
 
 ```toml
 [[migrate_ids]]
@@ -1040,17 +1041,22 @@ pkp save undo <backup> --yes
 ```
 
 `--page` selects `G00` (default) or `B00`; `--target` writes another file.
-There is deliberately **no** `--allow-live-save` here: a destination inside
-the configured save is refused. `--json` reports `changes`, `changed_slots`,
-`md5_before`, `md5_after`, `payload_diff`, `roundtrip_ok` and `undo`.
+`--mod` takes a mod folder or a `.pkmod` (a save-only `.pkmod` is a deterministic
+ZIP with `mod.toml` at the root; it carries no container, D-020). There is
+deliberately **no** `--allow-live-save` here: a destination inside the configured
+save is refused. `--json` reports `changes`, `changed_slots`, `md5_before`,
+`md5_after`, `payload_diff`, `payload_offsets`, `roundtrip_ok`, `backup` and
+`undo`. Demo on 3.0.0: `ejemplos/migrate-ids-3-0-0/` (`informes/t_f15c9f6a/INFORME.md`).
 
 **Limits, measured rather than assumed.** There is no trigger runtime in the
 kit, so this is an explicit CLI action, not something fired by `DayStarted`.
 Only the inventory region is migrated: `catalogue` is left alone (its bit
-semantics are inferred, not measured), and the new id is not checked against
-`#983` by the kit — the author must pick an existing id (the evidence script
-`informes/paridad-j/demo_save_copia.py` does this from the container). Nothing
-here claims an in-game observation. See `informes/paridad-j/INFORME.md`.
+semantics are inferred, not measured; not located in 3.0.0), and the new id is not
+checked against the active item table (`#983` in 2.0.1a, `#1097` in 3.0.0) by the
+kit — the author must pick an existing id (the demo's `verificar.py --text-ids`
+in `informes/t_f15c9f6a/` does this from the container). Nothing
+here claims an in-game observation. Demo and evidence: `informes/t_f15c9f6a/`.
+(`informes/paridad-j/` no existe en este árbol; se cita `ejemplos/` y la tarjeta.)
 
 ---
 
@@ -1132,3 +1138,175 @@ this container is compiled output (allowed in `payload/`, hash-checked), not a d
 package: last mod wins in the overlay.
 
 `compile` counts `[[text_ops]]`, `[[edit_image]]`, `[[edit_map]]` and `[[load]]` as edits too (the same list `apply` applies), and copies each `edit_image.from_file` PNG into the package.
+
+---
+
+## 19. `[[edit_map]]` — map properties (lote K) and the save grid (lote P, 2026-12-20)
+
+`[[edit_map]]` holds two kinds of block, told apart by the type of `target`:
+
+* **integer `target`** (with `properties[]`): lote K, a `(row, offset)` field of a
+  container table with a measured geometry (`pokopia/mod/area_edit.py`). It is applied by
+  `mod apply` / `mod compile` like `edits[]`.
+* **string `target = "STGDAT01".."STGDAT12"`**: lote P, the voxel grid of a save zone **on a
+  copy** (`pokopia/mod/editmap_save.py`, `pokopia/save/mapgrid.py`). It is applied only by
+  `pkp save edit-map` (below). `mod apply` skips it after evaluating `when` and says so in
+  `notes`; `mod compile` / `mod pack` do not carry save edits (a `.pkmod` only carries
+  container content). `FromArea`/`ToArea`/`PatchMode` on a **numeric** `target` are still
+  rejected, as before.
+
+Geometry measured on 3.0.0 (same constants in 2.0.1a save zones; sources GPL-3.0:
+`cycalo/Pokopia-Editor/pokopia_island.py` and `berichan/PokoHex` `StageSave.cs`):
+
+| piece | value |
+|---|---|
+| zone file | `<save>/<page>/STGDATnn.BIN`, header `0x124` B (magic `0x31227687`, ver `0x0300018b`, declared length at `+0x10`), zlib body of `138.411.448` B (`0x83FFDB8`), 16-byte tail kept |
+| chunk map | payload `+0x58571B`, 64×64 `u16`; `0xFFFF` = chunk not assigned; index `(z>>5)*64 + (x>>5)` |
+| counters | `ChunkCount` `i32` at payload `+0x58771B`; `PartCount` `i32` at `+0x58771F` |
+| grid | payload `+0x23FFEDC`; **slot** = chunk-map value; `0x60000` B per slot (`0x20000` cells × 3 B) |
+| cell | `GRID + (slot*0x20000 + ((y<<10) | ((z&31)<<5) | (x&31))) * 3`; `x,z` 0..2047, `y` 0..127; 3 B little-endian: low 11 bits = block id, high 13 = flags; `0` = air, `2047` = object sentinel (never a destination) |
+| grid md5 | md5 of `payload[GRID : GRID + assigned_chunks*0x60000]` (`ExpectGridMd5` and `grid_md5_*` in reports) |
+| block catalog | destination blocks = `u16` at `+12` of `#1097` (3.0.0: 6000×56 B, v3), 1..2046 → 1454 ids; it covers 169 of the 180 non-sentinel blocks seen in the 3.0.0 save zones (2.0.1a uses the `#983` rule of `extract_block_table.py`) |
+| part catalog | `#45` variation row → `partId` u16 `+4`; `#44` piece row → item u16 `+6`; `#48` model row → shape byte `+0x5B`; `#46` size row (4 B) → `(width,height,depth)` (3.0.0: 44/45/46/48, stride 84; 2.0.1a: 40/41/42/44, stride 80) |
+
+```toml
+[[edit_map]]
+target = "STGDAT02"                 # STGDAT01..STGDAT12 (zone of the copy)
+expectgridmd5 = "<grid md5>"         # optional; refuse when the grid differs
+why = "free text"
+
+[[edit_map.mapproperties]]
+name = "PartCount"                   # or "ChunkCount" (read-only)
+expect = 7004                        # current i32 in the copy
+value = 7004
+why = "free text"
+
+[[edit_map.maptiles]]                # (a) one cell
+x = 934
+y = 31
+z = 856
+block = 146                          # id inside the block catalog
+expect = 349                         # optional low-11-bit guard on the cell
+flags = 0                            # optional high 13 bits, default 0
+why = "free text"
+
+[[edit_map.maptiles]]                # (b) copy between areas of the same size
+fromarea = { x = 924, y = 31, z = 854, width = 4, height = 1, depth = 4 }
+toarea = { x = 916, y = 31, z = 858, width = 4, height = 1, depth = 4 }
+patchmode = "Replace"                # or "ReplaceByLayer" (skips air source cells)
+why = "free text"
+
+[[edit_map.maptiles]]                # (c) footprint of a placed part
+variation = 1
+x = 912
+y = 4
+z = 848
+direction = 0                        # 0..3, `MapPartInfo.GetBounds`
+block = 10
+why = "free text"
+```
+
+Rules:
+
+* Areas: `x,z` ≤ 2047, `y` ≤ 127, `width/height/depth` ≤ 32; `FromArea` and `ToArea` must have
+  the same size. A copy reads the already-edited buffer, so declared operations chain in order
+  (Content Patcher semantics). The footprint variant writes the part's box from the part
+  catalog; it creates **no** object record (the object pool is not touched).
+* `expect` on a cell compares the low 11 bits before writing; `PartCount` value must be in
+  `1..0xC8000`; `ChunkCount` value must equal the number of assigned chunks. Any mismatch stops
+  before writing anything.
+* `PartCount` may be changed as a number, but its in-game effect is **not measured** (the demo
+  only checks its identity). Grid size is fixed: areas never resize the map. The furniture
+  `soft` flag is only computed for 2.0.1a; on 3.0.0 it is left `False` (unverified).
+* `validate` (with a container) checks the blocks/variations of every grid patch against the
+  active base catalogs; `ExpectGridMd5`, `expect` and property values are checked when the zone
+  is opened by `save edit-map`.
+
+```sh
+# rehearsal by default: opens nothing for writing
+pkp --json save edit-map --save <COPY of save> --mod <folder|.pkmod>
+# real write to the copy: backup in PKP_BACKUP_DIR (or build/backups) + manifest + undo line
+pkp --json save edit-map --save <COPY of save> --mod <folder|.pkmod> --yes
+pkp save undo <backup> --yes
+```
+
+`--page` selects `G00` (default) or `B00`; `--container`/`PKP_ROMFS` supplies the two catalogs
+(read-only). A destination inside the configured save (`PKP_SAVE`) is refused; no
+`--allow-live-save` exists here. `--json` reports `grids[]` with `zone`, `md5_before/after`,
+`grid_md5_before/after`, `cells_changed`, `properties_changed`, `length_unchanged`,
+`roundtrip_ok`, `wrote`, `backup`, `undo`. The demo is `ejemplos/editmap-rejilla-3-0-0/`
+(see `informes/t_739db6cb/INFORME.md`).
+
+---
+
+## 20. `[[edit_image]]` — texturas en 3.0.0: contenedor, `.fdata` y BC6H (2026-12-21)
+
+`[[edit_image]]` sustituye un rectangulo del **mip 0** de una textura G1T. Se
+direcciona de dos maneras, excluyentes:
+
+```toml
+# (a) entrada GT1G del contenedor (LD_C0_R.BIN)
+[[edit_image]]
+target = 6187                          # indice de entrada del contenedor
+texture = 43                           # indice de textura dentro del G1T
+from_file = "assets/cesped.png"        # PNG propio (RGBA/RGB)
+from_area = { x = 0, y = 0, width = 1024, height = 512 }   # recorte dentro del PNG
+to_area   = { x = 0, y = 0, width = 1024, height = 512 }   # destino dentro del mip 0
+patch_mode = "Replace"                 # Replace | Multiply | Add | AlphaBlend | ...
+why = "texto obligatorio"
+
+# (b) entrada g1t de un .fdata del romfs
+[[edit_image]]
+fdata = "motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata"   # ruta relativa al romfs
+entry = "0x6a2b9701"                   # name_hash del g1t dentro de ese .fdata
+texture = 0
+from_file = "assets/pikachu.png"
+from_area = { x = 0, y = 0, width = 156, height = 156 }
+to_area   = { x = 0, y = 0, width = 156, height = 156 }
+patch_mode = "Replace"
+why = "texto obligatorio"
+```
+
+Reglas medidas en 3.0.0 (`pokopia/mod/area_edit.py`, `pokopia/mod/apply.py`,
+`pokopia/mod/compile_payload.py`):
+
+* `target` y `fdata`+`entry` se excluyen; `fdata` exige `entry`. `fdata` no sale
+  del romfs (`..`, ruta absoluta o unidad = error) y el fichero se abre solo en
+  lectura; el parcheado se escribe **en la copia** (`--container` para el
+  contenedor y para los `.fdata`, `--romfs` dice de donde se leen los
+  originales; por defecto el del contenedor).
+* Se reencodean **solo los bloques 4x4** que corta `to_area` (BC) o los pixeles
+  del rectangulo (crudo); el resto del mip 0 y los mips siguientes quedan byte a
+  byte. En BC, los bloques tocados incluyen pixeles fuera de `to_area`: se mide
+  que esos pixeles sigan la base dentro de la tolerancia.
+* El orden de fichero de los bloques sale de `g1t.tile_map(w, h, fmt,
+  almacen=tex.mip0_store_size)` (GOB de 512 B en formatos con `swizzled`), donde
+  `almacen` es el hueco real del mip 0 en el payload. Decidir por el relleno del
+  payload, y no por «llena un GOB», importa: en 3.0.0 hay texturas cuyo hueco es
+  mayor que sus bytes utiles (p. ej. 17 de las 4147 de `0x00011c54.fdata`, BC7
+  4x128 con 512 B utiles en un hueco de 2048 B: bloques 6 y 7 del orden de filas
+  son los 10 y 11 del GOB). `apply_image_patch` rechaza la textura si
+  `data_size < mip0_store_size` («truncada»).
+* Formatos: cualquier `g1t` con codificador (`textures.encodable`). **BC6H
+  (`0x65`)** pasa por el helper externo `vendor/bc6h_enc` (MIT, procedencia en
+  `vendor/bc6h_enc/PROCEDENCIA.md`): se compila con `tools/bc6h_enc/compile.bat`
+  a `build/bc6h_enc/harness.exe` (MSVC `/Brepro`) o se senala con
+  `PKP_BC6H_HELPER`; el binario no viaja en el repo ni en el wheel y se verifica
+  por conocido-vector (KAT), no por sha256 fijo.
+* Tolerancia de relectura (`TOLERANCIA` en `area_edit.py`), medida con texturas
+  reales del dump 3.0.0 y parches de ruido/plano/degradado en area
+  desalineada (evidencia: `informes/t_e2e9b03f/evidencia/tolerancia.txt`):
+  BC7 `0x60`/`0x66`/`0x65` (175, 40) / (215, 40) / (240, 30); BC1/BC3
+  `0x62`/`0x12` (175, 40); BC4 `0x63` y BC5 `0x64` **(34, 10)** (medido en
+  512x512 y 256x256 de `0x738d2a35.fdata`, 5-10 mips: peor caso max 31, media
+  8.78); crudos (0, 0); `0x0B`/`0x0D` (1, 1.0). Fuera de la tolerancia hay una
+  guardia exacta: los bloques tocados decodifican igual que recodificar lo
+  compuesto entero y lo no tocado decodifica igual que la base.
+* `validate` y `apply --dry-run` comprueban fichero, entrada, g1t, textura,
+  formato y areas sin escribir nada; `apply --yes` reempaqueta el `.fdata` en un
+  temporal y lo sustituye en la copia; `compile` mete el `.fdata` parcheado en
+  `payload/` y lo declara en `romfs[]`.
+* `save edit-image` no existe: `[[edit_image]]` solo toca contenedor y `.fdata`.
+
+Demos: `ejemplos/texturas-3-0-0/` (BC7 en `.fdata`, DXT1 de cesped en el
+contenedor `#6187`, BC6H en `.fdata`) e `informes/t_e2e9b03f/INFORME.md`.

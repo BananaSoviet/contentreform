@@ -1,0 +1,49 @@
+forma 28: pkg 28 -> PM00131_RAPURASU_00_00 ; modelo 0xae2da01c ; g1m 0xc19f427a ; ktid 0xbfd39b41
+modelo: 2922225692
+g1t distintos: 15
+  0xc7319021 slots 0                dxt1  1024x1024 mips=9  0x738d2a35.fdata
+  0x40e258b7 slots 1                dxt1  1024x1024 mips=9  0x738d2a35.fdata
+  0xff13f726 slots 2,8,13,19        rgba32f    1x1    mips=1  0x738d2a35.fdata
+  0x345c3253 slots 3                bc5   1024x1024 mips=9  0x738d2a35.fdata
+  0x3d3a04d9 slots 4                bc4   1024x1024 mips=9  0x738d2a35.fdata
+  0x3e227618 slots 5                rgba32f    1x1    mips=1  0x738d2a35.fdata
+  0xa946b374 slots 6                bgra8    1x1    mips=1  0x738d2a35.fdata
+  0xfb57f938 slots 7                rgba32f    1x1    mips=1  0x738d2a35.fdata
+  0xeed1d2d4 slots 9                bc5   1024x1024 mips=9  0x738d2a35.fdata
+  0x84057649 slots 10               dxt1  1024x1024 mips=9  0x738d2a35.fdata
+  0x36899f29 slots 11,17            dxt1   256x256  mips=7  0x738d2a35.fdata
+  0x29f26bd3 slots 12,18            dxt1   256x256  mips=7  0x738d2a35.fdata
+  0x2148eeb7 slots 14,20            bc5    256x256  mips=7  0x738d2a35.fdata
+  0xfdee9ff5 slots 15,21            r32f     1x1    mips=1  0x05d525ae.fdata
+  0x3948b442 slots 16,22            rgba32f    1x1    mips=1  0x738d2a35.fdata
+  colores 0xc7319021 (dxt1 1024x1024) clases>=0.5%: 7
+      59.31%  621950 px RGB=[93.0, 180.9, 229.9] H=201.5 S=0.60 V=0.90
+      31.15%  326658 px RGB=[239.0, 233.0, 156.0] H= 55.6 S=0.35 V=0.94
+       2.22%   23330 px RGB=[89.4, 176.9, 228.7] H=202.3 S=0.61 V=0.90
+       2.21%   23208 px RGB=[128.0, 49.0, 53.0] H=356.9 S=0.62 V=0.50
+       1.32%   13806 px RGB=[224.8, 122.9, 117.9] H=  2.8 S=0.48 V=0.88
+       0.76%    7933 px RGB=[44.0, 62.0, 99.0] H=220.4 S=0.56 V=0.39
+       0.74%    7781 px RGB=[76.3, 143.6, 184.5] H=202.8 S=0.59 V=0.72
+  colores 0x40e258b7 (dxt1 1024x1024) clases>=0.5%: 6
+      60.35%  632805 px RGB=[93.0, 180.9, 229.9] H=201.5 S=0.60 V=0.90
+      31.09%  326034 px RGB=[239.0, 233.0, 156.0] H= 55.7 S=0.35 V=0.94
+       2.24%   23455 px RGB=[89.2, 176.9, 228.4] H=202.2 S=0.61 V=0.90
+       2.21%   23172 px RGB=[127.9, 49.0, 53.0] H=356.9 S=0.62 V=0.50
+       1.33%   13908 px RGB=[224.7, 122.9, 117.8] H=  2.8 S=0.48 V=0.88
+       0.69%    7287 px RGB=[76.6, 143.9, 184.8] H=202.7 S=0.59 V=0.72
+  colores 0x84057649 (dxt1 1024x1024) clases>=0.5%: 2
+      85.08%  892169 px RGB=[8.0, 79.2, 251.8] H=222.5 S=0.97 V=0.99
+      14.92%  156406 px RGB=[8.0, 93.7, 248.5] H=218.6 S=0.97 V=0.97
+  colores 0x36899f29 (dxt1 256x256) clases>=0.5%: 5
+      78.65%   51541 px RGB=[241.0, 240.0, 241.0] H=300.0 S=0.00 V=0.95
+      14.61%    9575 px RGB=[16.1, 16.1, 16.1] H=  0.0 S=0.00 V=0.06
+       3.19%    2093 px RGB=[251.1, 251.1, 251.1] H=  0.0 S=0.00 V=0.98
+       0.63%     413 px RGB=[231.3, 233.7, 231.3] H=120.0 S=0.01 V=0.92
+       0.55%     360 px RGB=[24.4, 22.4, 24.4] H=300.0 S=0.09 V=0.10
+  colores 0x29f26bd3 (dxt1 256x256) clases>=0.5%: 5
+      78.65%   51541 px RGB=[241.0, 240.0, 241.0] H=300.0 S=0.00 V=0.95
+      14.61%    9575 px RGB=[16.1, 16.1, 16.1] H=  0.0 S=0.00 V=0.06
+       3.19%    2093 px RGB=[251.1, 251.1, 251.1] H=  0.0 S=0.00 V=0.98
+       0.63%     413 px RGB=[231.3, 233.7, 231.3] H=120.0 S=0.01 V=0.92
+       0.55%     360 px RGB=[24.4, 22.4, 24.4] H=300.0 S=0.09 V=0.10
+informe: C:/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-mods/workspaces/t_38d2d865/medir-28.json

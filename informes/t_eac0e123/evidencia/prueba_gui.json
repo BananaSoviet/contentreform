@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "pkmod": "C:\\Proyectos\\dev\\contentreform-kit\\build\\gui-e2e\\out\\gbsound-e2e-gui-0.1.0.pkmod",
+  "bytes": 2006194782,
+  "segundos": 140.7,
+  "discos": 2,
+  "pistas": 3,
+  "proyecto": "C:\\Proyectos\\dev\\contentreform-kit\\build\\gui-e2e\\proyecto.json",
+  "log": [
+    "P1 dump cargado en 1.6 s; 58 discos; 11 apariencias; filas catálogo=11",
+    "P2 disco1 apariencia=3680 versiones=2 -> [('tono-440', 2, 'tono-440.wav'), ('tono-550-44k-mono', 2, 'tono-550-44k-mono_577831e49b.wav')]",
+    "P2b mp3 convertido: 48000 Hz 2 ch 96000 frames (2.00 s)",
+    "P3 disco2 apariencia=3748 versiones=1 -> [('tono-660', 2)]",
+    "P4 validaciones visibles: OK (id inválido y descripción vacía detectados)",
+    "P5 proyecto guardado/cargado: C:\\Proyectos\\dev\\contentreform-kit\\build\\gui-e2e\\proyecto.json (2270 B, 2 discos, 3 pistas)",
+    "MSGBOX-INFO: Paquete construido: |  | C:\\Proyectos\\dev\\contentreform-kit\\build\\gui-e2e\\out\\gbsound-e2e-gui-0.1.0.pkmod |  | Tamaño: 1.9 GB | sha256: 68a09515d22bb0253e2a89ac5d235febce",
+    "P6 construir desde la GUI: 140.7 s -> C:\\Proyectos\\dev\\contentreform-kit\\build\\gui-e2e\\out\\gbsound-e2e-gui-0.1.0.pkmod (2006194782 B)",
+    "P7 log final:\n15:57:47 root.rdb: 6156592 B (2 entradas al día)\n15:57:47 mod.toml: 26624 B ; construccion.json escrito ; total 14.5 s\n15:57:47 carpeta del mod lista en 14.5 s: C:\\Proyectos\\dev\\contentreform-kit\\build\\gui-e2e\\out\\gbsound-e2e-gui-0.1.0.pack\n15:57:47 compilando .pkmod (valida + empaqueta el ZIP; 1–2 min)…\n15:57:47 pkmod: C:\\Proyectos\\dev\\contentreform-kit\\build\\gui-e2e\\out\\gbsound-e2e-gui-0.1.0.pkmod\n15:57:47 PKMOD LISTO: C:\\Proyectos\\dev\\contentreform-kit\\build\\gui-e2e\\out\\gbsound-e2e-gui-0.1.0.pkmod (1.9 GB, sha256 68a09515d22bb0253e2a89ac5d235febcef1772e3cb8f8372d9234f98d1db01e)"
+  ]
+}

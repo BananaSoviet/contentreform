@@ -1,0 +1,277 @@
+catalogo de bloques (+12 u16 1..2046): 1454 ids; por grupo {1: 930, 9: 103, 10: 227, 11: 194}
+bloques del grupo 10 (DLC 1): 227
+   bloque  261 <- fila  534 ni  410 'tarta de manzana'                 | Una tarta de manzana bien doradita cuya<br>forma recuerda al cuerpo de
+   bloque  295 <- fila  594 ni  363 'cartel de supermercado'           | Cartel que sirve para indicar la presencia de un<br>supermercado. Prue
+   bloque  470 <- fila 3471 ni 1885 'caja fuerte'                      | Una caja fuerte a la que se le puede poner<br>un código para proteger 
+   bloque  491 <- fila 3492 ni 1185 'bola de confeti'                  | Una bola enorme que se cuelga del techo. Prueba<br>a tirar de la cuerd
+   bloque  506 <- fila  689 ni  542 'pared con degradado baja'         | Pared con un degradado de color de abajo hacia<br>arriba que combina m
+   bloque  507 <- fila  690 ni  543 'baldosas escama coloridas'        | Bonitas baldosas con forma de escama<br>muy bien pulidas y de distinto
+   bloque  510 <- fila  693 ni  546 'pared opulenta media'             | Preciosa pared de mármol cuyo patrón<br>ondulante le da un toque de mi
+   bloque  515 <- fila  699 ni  624 'bloque flotante'                  | Estos bloques flotantes son útiles para dejar objetos a<br>flote y par
+   bloque  800 <- fila  538 ni 1247 'sofá de Pikachu'                  | El respaldo es la cara de Pikachu, y se<br>ve su cola por la parte tra
+   bloque  801 <- fila  539 ni  885 'farola de perla'                  | Preciosa farola con una gran perla que ilumina<br>los alrededores sin 
+   bloque  802 <- fila  523 ni  877 'farolillo de nácar'               | Farolillo que se puede usar incluso bajo el<br>agua y que siempre ilum
+   bloque  803 <- fila  721 ni  624 'bloque flotante'                  | Estos bloques flotantes son útiles para dejar objetos a<br>flote y par
+   bloque  812 <- fila  864 ni  349 'baldosas lisas coloridas'         | Baldosas lisas de tonos suaves, ideales para<br>aportar un toque de co
+   bloque  813 <- fila  926 ni  543 'baldosas escama coloridas'        | Bonitas baldosas con forma de escama<br>muy bien pulidas y de distinto
+   bloque  815 <- fila  928 ni  550 'pared blindada'                   | Una pared robusta hecha de metal pesado,<br>ideal para las paredes de 
+   bloque  816 <- fila  929 ni  626 'pared digital'                    | Una pared de aspecto digital que no<br>necesita electricidad para ilum
+   bloque  817 <- fila  930 ni  540 'pared bicolor'                    | Una pared suave y lisa con diseño bicolor.<br>Puedes apilar varias par
+   bloque  818 <- fila  931 ni  541 'pared con degradado alta'         | Pared con un degradado de color de arriba hacia<br>abajo que combina m
+   bloque  819 <- fila  932 ni  542 'pared con degradado baja'         | Pared con un degradado de color de abajo hacia<br>arriba que combina m
+   bloque  820 <- fila  933 ni  544 'suelo opulento'                   | Suelo muy elegante de mármol<br>con incrustaciones de metal.
+   bloque  821 <- fila  934 ni  545 'pared opulenta baja y alta'       | Preciosa pared de mármol y oro que combina<br>a la perfección con una 
+   bloque  822 <- fila  935 ni  546 'pared opulenta media'             | Preciosa pared de mármol cuyo patrón<br>ondulante le da un toque de mi
+   bloque  823 <- fila  936 ni  549 'pared barnizada'                  | Pared cubierta de una fina capa de barniz<br>brillante elaborado a par
+   bloque  824 <- fila  937 ni  551 'pared oriental'                   | Pared esculpida con un patrón muy refinado<br>que combina muy bien con
+   bloque  825 <- fila  938 ni  627 'zócalo de piedra'                 | Colócalos en horizontal para ampliar el patrón<br>tallado. Combinan ge
+   bloque  826 <- fila  939 ni  871 'cama oriental'                    | Cama con un estampado un tanto extraño que<br>recuerda a unas Poké Bal
+   bloque  827 <- fila  940 ni  872 'silla oriental'                   | Silla recia con detalles en oro que te hará sentir<br>como una eminenc
+   bloque  828 <- fila  941 ni  873 'mesa oriental'                    | Mesa tallada con diseños orientales que embellece<br>cualquier estanci
+   bloque  829 <- fila  942 ni  874 'mueble para tele oriental'        | Elegante mueble para tele con diseño de olas, cuyo<br>gran tamaño perm
+   bloque  830 <- fila  943 ni  875 'biombo oriental'                  | Un biombo con detalles en color turquesa que<br>aporta un toque elegan
+   bloque  831 <- fila  944 ni  876 'estantería decorativa oriental'   | Elegante mueble donde hay expuestos objetos de<br>valor, como una herm
+   bloque  832 <- fila  945 ni  886 'valla de madera puntiaguda'       | 
+   bloque  833 <- fila  946 ni  369 'valla en arco'                    | Preciosa valla de forma semicircular que<br>resulta ideal como barandi
+   bloque  834 <- fila  947 ni  593 'soporte de madera'                | Una viga fina que queda estupenda<br>en las esquinas o pegada a una pa
+   bloque  835 <- fila  948 ni  594 'soporte metálico'                 | 
+   bloque  836 <- fila  949 ni  592 'madero horizontal'                | Perfectos para usar como vigas en casas.<br>Las lámparas quedan genial
+   bloque  837 <- fila  950 ni  390 'red'                              | Red tejida con cuerdas robustas y resistentes.<br>Si se conectan varia
+   bloque  838 <- fila  971 ni  878 'tela decorativa'                  | Tela muy bonita con la que se puede decorar<br>una pared para dejar la
+   bloque  840 <- fila  973 ni  564 'capitel de columna en espiral'    | Una columna de diseño exquisito que<br>casa muy bien con paredes opule
+   bloque  842 <- fila  975 ni  566 'basa de columna en espiral'       | 
+   bloque  854 <- fila  987 ni  889 'ventana oriental'                 | Una elegante ventana equipada con una rejilla<br>que permite ver el ex
+   bloque  860 <- fila 2003 ni  890 'tejado acanalado plano'           | 
+   bloque  861 <- fila 2006 ni  891 'tejado acanalado inclinado'       | Se pueden alinear en diagonal o en horizontal,<br>como más te guste pa
+   bloque  862 <- fila 2007 ni  892 'tejado acanalado saliente'        | Ideal para rematar el borde de cualquier tejado.
+   bloque  863 <- fila 2008 ni  893 'tejado acanalado hundido'         | Innova en el diseño de cualquier tejado<br>colocando esta pieza como e
+   bloque  864 <- fila 2009 ni  895 'tejado acanalado con adorno'      | 
+   bloque  865 <- fila 2010 ni  894 'ornamento de tejado acanalado'    | Realza de maravilla cualquier tejado, ya sea<br>como acento puntual o 
+   bloque  866 <- fila 2012 ni  471 'tejado de escamas plano'          | 
+   bloque  867 <- fila 2019 ni  472 'tejado de escamas inclinado'      | Se pueden alinear en diagonal o en horizontal,<br>como más te guste pa
+   bloque  868 <- fila 2020 ni  473 'tejado de escamas saliente'       | Ideal para rematar el borde de cualquier tejado.
+   bloque  869 <- fila 2021 ni  474 'tejado de escamas hundido'        | Innova en el diseño de cualquier tejado<br>colocando esta pieza como e
+   bloque  870 <- fila 2022 ni  475 'alero de escamas'                 | Un alero hecho con tejas en forma de escama.<br>Coloca varios seguidos
+   bloque  871 <- fila 2023 ni  476 'ornamento de tejado de escamas'   | Realza de maravilla cualquier tejado, ya sea<br>como acento puntual o 
+   bloque  873 <- fila 2025 ni  361 'batidora'                         | Utensilio de cocina necesario para preparar batidos.<br>Tan solo tiene
+   bloque  874 <- fila 2026 ni  521 'poste inalámbrico'                | 
+   bloque  875 <- fila 2027 ni  538 'poste inalámbrico interrumpible'  | 
+   bloque  876 <- fila 2028 ni  556 'cofre del tesoro'                 | Un cofre de gran tamaño en el<br>que caben multitud de cosas.
+   bloque  877 <- fila 2029 ni  669 'farola con lámparas colgantes'    | Conéctala a la corriente para que sus lámparas<br>de cristal iluminen 
+   bloque  878 <- fila 2030 ni  568 'lámpara de cadena'                | Lámpara para colgar del techo. Se puede<br>ajustar su longitud uniendo
+   bloque  879 <- fila 2032 ni  602 'reloj de pared'                   | Reloj redondo de diseño sencillo,<br>perfecto para adornar una pared.
+   bloque  880 <- fila 2033 ni  620 'marco con pie'                    | Un marco con soporte para colocarlo en el suelo.<br>Úsalo para enmarca
+   bloque  881 <- fila 2034 ni  391 'letrero colgante'                 | Letrero colgante y estilizado que<br>se coloca perpendicular a la pare
+   bloque  882 <- fila 2036 ni  603 'cartel de piedra'                 | Un cartel de piedra muy estiloso que aporta un<br>toque elegante a la 
+   bloque  883 <- fila 2037 ni  604 'panel informativo pequeño'        | 
+   bloque  884 <- fila 2038 ni  649 'señal con flecha derecha'         | 
+   bloque  885 <- fila 2039 ni  649 'señal con flecha derecha'         | 
+   bloque  886 <- fila 2040 ni  582 'estantería de tienda'             | Típica estantería que se encuentra en las tiendas.<br>Está llena de ob
+   bloque  887 <- fila 2041 ni  583 'nevera de tienda'                 | Típica nevera que se encuentra en las tiendas.<br>Abre las puertas par
+   bloque  888 <- fila 2042 ni  597 'expositor de tienda'              | Típico expositor que se encuentra en las tiendas.<br>Lo que hay en su 
+   bloque  889 <- fila 2043 ni  598 'estante decorativo de tienda'     | Típico estante que se encuentra en las tiendas.<br>Ponlo en una pared 
+   bloque  890 <- fila 2044 ni  585 'jardinera con ondas'              | 
+   bloque  891 <- fila 2109 ni  557 'juguetes de playa'                | Un cubo, una pala y un rastrillo, perfectos<br>para jugar en la playa 
+   bloque  892 <- fila 2127 ni 1184 'metrónomo'                        | Los Pokémon no pueden evitar moverse<br>de lado a lado al son de este 
+   bloque  893 <- fila 2128 ni  668 'arpa'                             | Un arpa que produce hermosos<br>sonidos al tocar sus cuerdas.
+   bloque  894 <- fila 2129 ni  385 'cajita de música'                 | Una caja de música hecha de madera. Al darle<br>cuerda al sofisticado 
+   bloque  895 <- fila 2130 ni  584 'cama acolchada'                   | Cojín enorme que hace las veces de cama.<br>Podría acomodar hasta a un
+   bloque  896 <- fila 2131 ni  370 'accesorios brillantes'            | Accesorios muy relucientes hechos<br>de oro, perlas y piedras preciosa
+   bloque  897 <- fila 2132 ni  590 'barco en botella'                 | Maqueta de un barco dentro de una botella.<br>Fabricar algo tan difíci
+   bloque  898 <- fila 2133 ni  367 'caja de herramientas'             | Una caja de herramientas muy práctica que trae de<br>todo: llave, dest
+   bloque  899 <- fila 2134 ni  368 'panel de herramientas'            | Panel para organizar herramientas. Se puede<br>colgar en la pared para
+   bloque  900 <- fila 2135 ni  601 'servidor'                         | Un ordenador ultrapotente que se<br>ilumina al conectarlo a la corrien
+   bloque  901 <- fila 2136 ni  586 'servicio de té'                   | Un elegante servicio de té de porcelana,<br>ideal para lucirlo cuando 
+   bloque  902 <- fila 2137 ni  588 'platos decorativos'               | Platos decorativos con un bonito diseño que<br>quedan divinos en cualq
+   bloque  903 <- fila 2138 ni  618 'pila de libros'                   | Una pila de libros asombrosamente en equilibrio.<br>¿Se podrán apilar 
+   bloque  904 <- fila 2139 ni  571 'póster de combate'                | 
+   bloque  905 <- fila 2140 ni  572 'póster de sorpresa'               | 
+   bloque  906 <- fila 2141 ni  573 'póster de Onda Trueno'            | 
+   bloque  907 <- fila 2142 ni  574 'póster de la costa'               | 
+   bloque  908 <- fila 2143 ni  575 'póster del tipo Lucha'            | 
+   bloque  910 <- fila 2145 ni  577 'póster del atardecer'             | 
+   bloque  911 <- fila 2146 ni  578 'póster salvaje'                   | 
+   bloque  912 <- fila 2147 ni  579 'póster de mar embravecido'        | 
+   bloque  913 <- fila 2148 ni  580 'póster de calor abrasador'        | 
+   bloque  914 <- fila 2149 ni  523 'máquina de burbujas'              | Máquina que produce burbujas al conectarla a la<br>corriente. Úsala en
+   bloque  920 <- fila  847 ni  389 'terminal de almacenaje'           | Si colocas varias de estas curiosas máquinas, lo que<br>guardes en una
+   bloque  921 <- fila  845 ni  682 'tabique mediano'                  | 
+   bloque  922 <- fila  846 ni  683 'tabique pequeño'                  | 
+   bloque  923 <- fila 2155 ni  360 'montaña de arena'                 | Una montaña de arena con un agujero en cuyo<br>interior podría esconde
+   bloque  924 <- fila 2156 ni  534 'cojín bivalvo'                    | Abre esta coraza en forma de Clamperl y dentro<br>encontrarás un cojín
+   bloque  925 <- fila 2158 ni  569 'póster de bici'                   | 
+   bloque  926 <- fila 2159 ni  570 'póster de vigilancia'             | 
+   bloque  930 <- fila 2291 ni  954 'papel "Transformación"'           | 
+   bloque  931 <- fila 2292 ni  931 'papel "pared elegante"'           | 
+   bloque  932 <- fila 2293 ni  932 'papel "pared antigua"'            | 
+   bloque  933 <- fila 2294 ni  933 'papel "pared antigua clara"'      | 
+   bloque  934 <- fila 2295 ni  934 'papel "pared Centro Pokémon"'     | 
+   bloque  935 <- fila 2296 ni  935 'papel "pared de ladrillo elegante"' | 
+   bloque  936 <- fila 2297 ni  936 'papel "pilar de madera"'          | 
+   bloque  937 <- fila 2298 ni  937 'papel "pilar de piedra"'          | 
+   bloque  938 <- fila 2299 ni  938 'papel "pared pop"'                | 
+   bloque  939 <- fila 2300 ni  939 'papel "pared dulce"'              | 
+   bloque  940 <- fila 2301 ni  911 'pared de camarote'                | Emplea los mismos materiales que una pared de tela.<br>Se usaba en los
+   bloque  942 <- fila  551 ni  400 'calabazas iluminadas apiladas'    | Un pequeño Pikachu sobre un Mimikyu que se<br>pueden colocar sobre otr
+   bloque  943 <- fila  552 ni  401 'farola de Trevenant'              | Una farola con aspecto de Trevenant. Al colocar<br>dos juntas, las ram
+   bloque  945 <- fila 2306 ni  940 'papel "pared opulenta"'           | 
+   bloque  948 <- fila 2309 ni  551 'pared oriental'                   | Pared esculpida con un patrón muy refinado<br>que combina muy bien con
+   bloque  949 <- fila 2310 ni  348 'baldosas lisas'                   | Baldosas cuya superficie se ha esmaltado con cristal<br>fundido y se h
+   bloque  950 <- fila 2311 ni  349 'baldosas lisas coloridas'         | Baldosas lisas de tonos suaves, ideales para<br>aportar un toque de co
+   bloque  951 <- fila 2312 ni  543 'baldosas escama coloridas'        | Bonitas baldosas con forma de escama<br>muy bien pulidas y de distinto
+   bloque  952 <- fila 2313 ni  544 'suelo opulento'                   | Suelo muy elegante de mármol<br>con incrustaciones de metal.
+   bloque  953 <- fila 2314 ni  625 'baldosas rectangulares'           | Baldosas de aspecto simple y limpio.<br>Su acabado es tan liso que rep
+   bloque  954 <- fila 2315 ni  626 'pared digital'                    | Una pared de aspecto digital que no<br>necesita electricidad para ilum
+   bloque  955 <- fila 2316 ni  674 'bloque de oleaje'                 | Un elegante diseño con olas de diferentes tamaños.<br>Combina muy bien
+   bloque  956 <- fila 2317 ni  675 'bloque a rayas ondulantes'        | Las onditas de este diseño quedan genial tanto si<br>colocas varios bl
+   bloque  957 <- fila 2318 ni  676 'bloque náutico chic'              | Un diseño monocromático muy<br>bonito con anclas y timones.
+   bloque  958 <- fila 2319 ni  677 'bloque de anclas coloridas'       | Las pequeñas anclas rojizas y azuladas parecen<br>estar nadando en el 
+   bloque  959 <- fila 2320 ni  678 'bloque arrecife de coral'         | Un diseño elegante con una bonita<br>aglomeración de corales rosas y a
+   bloque  960 <- fila 2321 ni  679 'bloque corales coloridos'         | Todos estos corales juntos recuerdan a los grandes<br>arrecifes que se
+   bloque  961 <- fila 2322 ni  681 'bloque olas de Ditto'             | Un patrón con tres Ditto uno al lado del otro.<br>Al unir varios, ¡par
+   bloque  963 <- fila 2323 ni 1373 'bloque Transformación'            | Tiene dibujados muchos Pokémon de aspecto<br>blandito que, bien vistos
+   bloque  964 <- fila 2324 ni  674 'bloque de oleaje'                 | Un elegante diseño con olas de diferentes tamaños.<br>Combina muy bien
+   bloque  965 <- fila 2325 ni  675 'bloque a rayas ondulantes'        | Las onditas de este diseño quedan genial tanto si<br>colocas varios bl
+   bloque  966 <- fila 2326 ni  676 'bloque náutico chic'              | Un diseño monocromático muy<br>bonito con anclas y timones.
+   bloque  967 <- fila 2327 ni  677 'bloque de anclas coloridas'       | Las pequeñas anclas rojizas y azuladas parecen<br>estar nadando en el 
+   bloque  968 <- fila 2328 ni  678 'bloque arrecife de coral'         | Un diseño elegante con una bonita<br>aglomeración de corales rosas y a
+   bloque  969 <- fila 2329 ni  679 'bloque corales coloridos'         | Todos estos corales juntos recuerdan a los grandes<br>arrecifes que se
+   bloque  970 <- fila 2330 ni  681 'bloque olas de Ditto'             | Un patrón con tres Ditto uno al lado del otro.<br>Al unir varios, ¡par
+   bloque  971 <- fila 2331 ni  945 'Poké Ball decorativa'             | Una pequeña réplica con forma de Poké Ball.<br>¡Hazte con todas y expó
+   bloque  972 <- fila 2332 ni  946 'Super Ball decorativa'            | 
+   bloque  973 <- fila 2333 ni  947 'Sana Ball decorativa'             | 
+   bloque  974 <- fila 2334 ni  948 'Veloz Ball decorativa'            | 
+   bloque  975 <- fila 2335 ni  949 'Buceo Ball decorativa'            | 
+   bloque  976 <- fila 2336 ni  950 'Malla Ball decorativa'            | 
+   bloque  977 <- fila 2337 ni  951 'Cebo Ball decorativa'             | 
+   bloque  978 <- fila 2338 ni  563 'roca azul tallada'                | 
+   bloque 1084 <- fila  598 ni  368 'panel de herramientas'            | Panel para organizar herramientas. Se puede<br>colgar en la pared para
+   bloque 1085 <- fila  599 ni  369 'valla en arco'                    | Preciosa valla de forma semicircular que<br>resulta ideal como barandi
+   bloque 1087 <- fila  489 ni    0 ''                                 | 
+   bloque 1089 <- fila  600 ni  385 'cajita de música'                 | Una caja de música hecha de madera. Al darle<br>cuerda al sofisticado 
+   bloque 1090 <- fila  601 ni  386 'Inkay mecánico'                   | Un juguete de Inkay que flota con un suave<br>vaivén. Dale cuerda para
+   bloque 1091 <- fila  602 ni  389 'terminal de almacenaje'           | Si colocas varias de estas curiosas máquinas, lo que<br>guardes en una
+   bloque 1092 <- fila  603 ni  390 'red'                              | Red tejida con cuerdas robustas y resistentes.<br>Si se conectan varia
+   bloque 1093 <- fila  604 ni  391 'letrero colgante'                 | Letrero colgante y estilizado que<br>se coloca perpendicular a la pare
+   bloque 1094 <- fila  605 ni  521 'poste inalámbrico'                | 
+   bloque 1100 <- fila  609 ni  524 'portón marino'                    | Portón gigantesco esculpido con motivos de olas y<br>vieiras. Hasta lo
+   bloque 1102 <- fila  610 ni  525 'estatua de Primarina'             | Estatua de Primarina usando Surf. El acabado<br>del alabastro realza a
+   bloque 1103 <- fila  611 ni  526 'fuente de Gyarados'               | Fuente con un Gyarados que expulsa agua por<br>la boca. Colócala cerca
+   bloque 1104 <- fila  612 ni  564 'capitel de columna en espiral'    | Una columna de diseño exquisito que<br>casa muy bien con paredes opule
+   bloque 1106 <- fila  613 ni  565 'fuste de columna en espiral'      | 
+   bloque 1107 <- fila  614 ni  566 'basa de columna en espiral'       | 
+   bloque 1108 <- fila  615 ni  528 'bordillo luminoso recto'          | Ilumina zonas oscuras con este bordillo<br>que emite luz al conectarlo
+   bloque 1109 <- fila  617 ni  554 'bordillo luminoso esquina'        | 
+   bloque 1110 <- fila  618 ni  553 'bordillo luminoso pequeño'        | 
+   bloque 1112 <- fila  619 ni  529 'puerta de habitación'             | Una puerta sencilla fabricada con madera,<br>perfecta para la entrada 
+   bloque 1114 <- fila  620 ni  530 'puerta de submarino'              | Puerta metálica muy pesada que se<br>abre girando lentamente la manive
+   bloque 1115 <- fila  621 ni  531 'escotilla'                        | Acceso en el suelo para barcos y submarinos.<br>Si está cerrada, no de
+   bloque 1116 <- fila  622 ni  532 'portillo de submarino'            | Portillo de cristal grueso con un soporte de metal<br>robusto capaz de
+   bloque 1117 <- fila  623 ni  533 'lámpara de Cursola'               | Al conectarla a la corriente, el vientre de Cursola se<br>enciende y e
+   bloque 1119 <- fila  624 ni  535 'campanilla de Chimecho'           | Una campanilla con forma de Chimecho<br>que tintinea cuando sopla el v
+   bloque 1120 <- fila  625 ni  536 'alfombra familia Wiglett'         | Una alfombra con muchos Wiglett<br>y Wugtrio campando a sus anchas.
+   bloque 1121 <- fila  627 ni  537 'alfombra de Pokémon marinos'      | Una alfombra con un grupo de adorables<br>Pokémon que viven en el mar.
+   bloque 1122 <- fila  628 ni  569 'póster de bici'                   | 
+   bloque 1123 <- fila  629 ni  570 'póster de vigilancia'             | 
+   bloque 1124 <- fila  630 ni  571 'póster de combate'                | 
+   bloque 1125 <- fila  631 ni  572 'póster de sorpresa'               | 
+   bloque 1126 <- fila  632 ni  573 'póster de Onda Trueno'            | 
+   bloque 1130 <- fila  633 ni  574 'póster de la costa'               | 
+   bloque 1131 <- fila  634 ni  575 'póster del tipo Lucha'            | 
+   bloque 1133 <- fila  635 ni  576 'póster de safari'                 | 
+   bloque 1137 <- fila  637 ni  577 'póster del atardecer'             | 
+   bloque 1138 <- fila  638 ni  578 'póster salvaje'                   | 
+   bloque 1139 <- fila  639 ni  579 'póster de mar embravecido'        | 
+   bloque 1140 <- fila  640 ni  580 'póster de calor abrasador'        | 
+   bloque 1160 <- fila  651 ni  568 'lámpara de cadena'                | Lámpara para colgar del techo. Se puede<br>ajustar su longitud uniendo
+   bloque 1161 <- fila  652 ni  581 'planta colgante'                  | Planta que se puede colgar en la pared. Aunque<br>parezca que tiene fl
+   bloque 1162 <- fila  653 ni  582 'estantería de tienda'             | Típica estantería que se encuentra en las tiendas.<br>Está llena de ob
+   bloque 1163 <- fila  654 ni  583 'nevera de tienda'                 | Típica nevera que se encuentra en las tiendas.<br>Abre las puertas par
+   bloque 1164 <- fila  655 ni  584 'cama acolchada'                   | Cojín enorme que hace las veces de cama.<br>Podría acomodar hasta a un
+   bloque 1165 <- fila  656 ni  585 'jardinera con ondas'              | 
+   bloque 1177 <- fila  657 ni  586 'servicio de té'                   | Un elegante servicio de té de porcelana,<br>ideal para lucirlo cuando 
+   bloque 1178 <- fila  658 ni  588 'platos decorativos'               | Platos decorativos con un bonito diseño que<br>quedan divinos en cualq
+   bloque 1179 <- fila  659 ni  590 'barco en botella'                 | Maqueta de un barco dentro de una botella.<br>Fabricar algo tan difíci
+   bloque 1180 <- fila  660 ni  668 'arpa'                             | Un arpa que produce hermosos<br>sonidos al tocar sus cuerdas.
+   bloque 1181 <- fila  662 ni  670 'alfombra familia Swampert'        | Una adorable alfombra con Mudkip y<br>Marshtomp junto a su líder, Swam
+   bloque 1182 <- fila  663 ni  592 'madero horizontal'                | Perfectos para usar como vigas en casas.<br>Las lámparas quedan genial
+   bloque 1184 <- fila  664 ni  593 'soporte de madera'                | Una viga fina que queda estupenda<br>en las esquinas o pegada a una pa
+   bloque 1185 <- fila  665 ni  594 'soporte metálico'                 | 
+   bloque 1186 <- fila  666 ni  595 'panel de cristal diagonal'        | 
+   bloque 1187 <- fila  667 ni  596 'plancha de cristal diagonal'      | Cristal transparente y bien pulido. Perfecto<br>como ventana o para di
+   bloque 1188 <- fila  668 ni  597 'expositor de tienda'              | Típico expositor que se encuentra en las tiendas.<br>Lo que hay en su 
+   bloque 1189 <- fila  669 ni  598 'estante decorativo de tienda'     | Típico estante que se encuentra en las tiendas.<br>Ponlo en una pared 
+   bloque 1190 <- fila  670 ni  600 'deportivas'                       | Zapatillas deportivas muy ligeras.<br>¡Parecen cómodas y están como nu
+   bloque 1191 <- fila  671 ni  601 'servidor'                         | Un ordenador ultrapotente que se<br>ilumina al conectarlo a la corrien
+   bloque 1192 <- fila  672 ni  602 'reloj de pared'                   | Reloj redondo de diseño sencillo,<br>perfecto para adornar una pared.
+   bloque 1193 <- fila  673 ni  603 'cartel de piedra'                 | Un cartel de piedra muy estiloso que aporta un<br>toque elegante a la 
+   bloque 1194 <- fila  674 ni  604 'panel informativo pequeño'        | 
+   bloque 1195 <- fila  675 ni  617 'señal con flecha izquierda'       | Una señal simple con una flecha dibujada.<br>Colócala en una pared par
+   bloque 1196 <- fila  676 ni  618 'pila de libros'                   | Una pila de libros asombrosamente en equilibrio.<br>¿Se podrán apilar 
+   bloque 1197 <- fila  677 ni  619 'estructura metálica'              | Una estructura de hierro muy robusta con la que<br>construir andamios 
+   bloque 1198 <- fila  678 ni  620 'marco con pie'                    | Un marco con soporte para colocarlo en el suelo.<br>Úsalo para enmarca
+   bloque 1199 <- fila  680 ni  621 'Centro Pokémon de la cuenca'      | 
+   bloque 1201 <- fila  681 ni  622 'torre del reloj Dewgong'          | 
+   bloque 1212 <- fila  661 ni  669 'farola con lámparas colgantes'    | Conéctala a la corriente para que sus lámparas<br>de cristal iluminen 
+   bloque 1213 <- fila  716 ni  898 'casa señorial'                    | 
+   bloque 1214 <- fila  717 ni  899 'casoplón señorial'                | 
+   bloque 1217 <- fila  710 ni  427 'manzano meloso'                   | Este árbol da manzanas melosas. Tras pasar un<br>tiempo, repone los fr
+   bloque 1218 <- fila  712 ni  426 'manzanito meloso'                 | Un manzano meloso que está en pleno crecimiento.<br>No le falta mucho 
+   bloque 1219 <- fila  714 ni  425 'brote de manzano meloso'          | Un brote que ha crecido a partir de una semilla de<br>manzano meloso. 
+   bloque 1220 <- fila  715 ni  428 'tocón de manzano meloso'          | Tocón que quedó al talar un manzano meloso.<br>Tiene el tamaño justo p
+   bloque 1225 <- fila 2580 ni  945 'Poké Ball decorativa'             | Una pequeña réplica con forma de Poké Ball.<br>¡Hazte con todas y expó
+   bloque 1226 <- fila 2581 ni  946 'Super Ball decorativa'            | 
+   bloque 1227 <- fila 2582 ni  947 'Sana Ball decorativa'             | 
+   bloque 1228 <- fila 2583 ni  948 'Veloz Ball decorativa'            | 
+   bloque 1229 <- fila 2584 ni  949 'Buceo Ball decorativa'            | 
+   bloque 1230 <- fila 2585 ni  950 'Malla Ball decorativa'            | 
+   bloque 1231 <- fila 2586 ni  951 'Cebo Ball decorativa'             | 
+   bloque 1236 <- fila  492 ni 1386 ''                                 | 
+filas grupo 10 sin +12 (no bloque): 115
+
+### save 020000000000000070636552484e4341
+G00/STGDAT01.BIN  ver 0x0300025d  geometria NO medida (solo 0300018b se lee con las constantes medidas)
+G00/STGDAT02.BIN  ver 0x0300018b chunks 178 celdas  23330816 no-cero   5987744  celdas por grupo {1: 5937453, 10: 60, 11: 1624, 9: 220, 'sin_catalogo': 17391459}
+      bloques grupo 10 usados (4): [(1226, 36, 'Super Ball decorativa'), (1225, 13, 'Poké Ball decorativa'), (1163, 10, 'nevera de tienda'), (1229, 1, 'Buceo Ball decorativa')]
+G00/STGDAT03.BIN  ver 0x0300018b chunks 158 celdas  20709376 no-cero   8488003  celdas por grupo {1: 8425088, 10: 536, 11: 6, 9: 46, 'sin_catalogo': 12283700}
+      bloques grupo 10 usados (1): [(261, 536, 'tarta de manzana')]
+G00/STGDAT04.BIN  ver 0x0300025d  geometria NO medida (solo 0300018b se lee con las constantes medidas)
+G00/STGDAT05.BIN  ver 0x0300018b chunks 168 celdas  22020096 no-cero   7996292  celdas por grupo {1: 7985337, 10: 376, 11: 71, 9: 66, 'sin_catalogo': 14034246}
+      bloques grupo 10 usados (4): [(1226, 263, 'Super Ball decorativa'), (506, 49, 'pared con degradado baja'), (507, 42, 'baldosas escama coloridas'), (1225, 22, 'Poké Ball decorativa')]
+G00/STGDAT12.BIN  ver 0x0300025d  geometria NO medida (solo 0300018b se lee con las constantes medidas)
+B00/STGDAT01.BIN  ver 0x0300018b chunks 164 celdas  21495808 no-cero   5314415  celdas por grupo {1: 4911700, 10: 10, 11: 321865, 9: 63, 'sin_catalogo': 16262170}
+      bloques grupo 10 usados (2): [(1226, 8, 'Super Ball decorativa'), (1225, 2, 'Poké Ball decorativa')]
+B00/STGDAT02.BIN  ver 0x0300018b chunks 178 celdas  23330816 no-cero   5988025  celdas por grupo {1: 5937452, 10: 60, 11: 1624, 9: 220, 'sin_catalogo': 17391460}
+      bloques grupo 10 usados (4): [(1226, 36, 'Super Ball decorativa'), (1225, 13, 'Poké Ball decorativa'), (1163, 10, 'nevera de tienda'), (1229, 1, 'Buceo Ball decorativa')]
+B00/STGDAT03.BIN  ver 0x0300018b chunks 158 celdas  20709376 no-cero   8477616  celdas por grupo {1: 8425095, 10: 536, 11: 14, 9: 50, 'sin_catalogo': 12283681}
+      bloques grupo 10 usados (1): [(261, 536, 'tarta de manzana')]
+B00/STGDAT04.BIN  ver 0x0300018b chunks 177 celdas  23199744 no-cero   1103763  celdas por grupo {1: 1061875, 11: 12, 9: 88, 'sin_catalogo': 22137769}
+      bloques grupo 10 usados (0): []
+B00/STGDAT12.BIN  ver 0x0300018b chunks 180 celdas  23592960 no-cero   4877657  celdas por grupo {1: 4793260, 11: 81041, 9: 24, 'sin_catalogo': 18718635}
+      bloques grupo 10 usados (0): []
+
+### save 7e1dc468cceac8f4cddfc8811ec5020e
+G00/STGDAT01.BIN  ver 0x0300018b chunks 164 celdas  21495808 no-cero   5299926  celdas por grupo {1: 4912088, 10: 10, 11: 321947, 9: 59, 'sin_catalogo': 16261704}
+      bloques grupo 10 usados (2): [(1226, 8, 'Super Ball decorativa'), (1225, 2, 'Poké Ball decorativa')]
+G00/STGDAT02.BIN  ver 0x0300018b chunks 178 celdas  23330816 no-cero   5979164  celdas por grupo {1: 5936001, 10: 54, 11: 1610, 9: 229, 'sin_catalogo': 17392922}
+      bloques grupo 10 usados (5): [(1226, 28, 'Super Ball decorativa'), (1225, 13, 'Poké Ball decorativa'), (1163, 11, 'nevera de tienda'), (1160, 1, 'lámpara de cadena'), (1229, 1, 'Buceo Ball decorativa')]
+G00/STGDAT03.BIN  ver 0x0300018b chunks 158 celdas  20709376 no-cero   8465063  celdas por grupo {1: 8425324, 10: 535, 11: 5, 9: 60, 'sin_catalogo': 12283452}
+      bloques grupo 10 usados (1): [(261, 535, 'tarta de manzana')]
+G00/STGDAT04.BIN  ver 0x0300018b chunks 177 celdas  23199744 no-cero   1090330  celdas por grupo {1: 1062320, 11: 12, 9: 57, 'sin_catalogo': 22137355}
+      bloques grupo 10 usados (0): []
+G00/STGDAT05.BIN  ver 0x0300018b chunks 168 celdas  22020096 no-cero   8010837  celdas por grupo {1: 7984818, 10: 659, 11: 72, 9: 68, 'sin_catalogo': 14034479}
+      bloques grupo 10 usados (4): [(510, 301, 'pared opulenta media'), (1226, 266, 'Super Ball decorativa'), (506, 50, 'pared con degradado baja'), (507, 42, 'baldosas escama coloridas')]
+G00/STGDAT12.BIN  ver 0x0300018b chunks 236 celdas  30932992 no-cero   6618161  celdas por grupo {1: 6452879, 10: 15, 11: 80634, 9: 57, 'sin_catalogo': 24399407}
+      bloques grupo 10 usados (1): [(261, 15, 'tarta de manzana')]
+B00/STGDAT01.BIN  ver 0x0300018b chunks 164 celdas  21495808 no-cero   5300003  celdas por grupo {1: 4912147, 10: 10, 11: 321954, 9: 59, 'sin_catalogo': 16261638}
+      bloques grupo 10 usados (2): [(1226, 8, 'Super Ball decorativa'), (1225, 2, 'Poké Ball decorativa')]
+B00/STGDAT02.BIN  ver 0x0300018b chunks 178 celdas  23330816 no-cero   5979181  celdas por grupo {1: 5935947, 10: 62, 11: 1610, 9: 229, 'sin_catalogo': 17392968}
+      bloques grupo 10 usados (5): [(1226, 36, 'Super Ball decorativa'), (1225, 13, 'Poké Ball decorativa'), (1163, 11, 'nevera de tienda'), (1160, 1, 'lámpara de cadena'), (1229, 1, 'Buceo Ball decorativa')]
+B00/STGDAT03.BIN  ver 0x0300018b chunks 158 celdas  20709376 no-cero   8465071  celdas por grupo {1: 8425328, 10: 535, 11: 5, 9: 60, 'sin_catalogo': 12283448}
+      bloques grupo 10 usados (1): [(261, 535, 'tarta de manzana')]
+B00/STGDAT04.BIN  ver 0x0300018b chunks 177 celdas  23199744 no-cero   1090717  celdas por grupo {1: 1062489, 11: 12, 9: 57, 'sin_catalogo': 22137186}
+      bloques grupo 10 usados (0): []
+B00/STGDAT05.BIN  ver 0x0300018b chunks 168 celdas  22020096 no-cero   8010829  celdas por grupo {1: 7984719, 10: 659, 11: 72, 9: 68, 'sin_catalogo': 14034578}
+      bloques grupo 10 usados (4): [(510, 301, 'pared opulenta media'), (1226, 266, 'Super Ball decorativa'), (506, 50, 'pared con degradado baja'), (507, 42, 'baldosas escama coloridas')]
+B00/STGDAT12.BIN  ver 0x0300018b chunks 236 celdas  30932992 no-cero   6617754  celdas por grupo {1: 6452693, 10: 15, 11: 80643, 9: 57, 'sin_catalogo': 24399584}
+      bloques grupo 10 usados (1): [(261, 15, 'tarta de manzana')]

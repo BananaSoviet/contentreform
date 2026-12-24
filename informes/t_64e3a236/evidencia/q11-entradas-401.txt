@@ -1,0 +1,35 @@
+== q11 entradas nuevas de 3.0.0 (id >= 12298): clasificacion por familia y grupo ==
+2.0.1a tiene 12298 entradas (id max 12297); nuevas con payload: 401; vacias en el tramo: 198; bytes: 174712100
+
+-- clasificacion por familia (n, bytes, ids, cabecera/geometria):
+pares_01000000       17  161186392  ids 12878..12894   hdr=u32 1 | u32 N          N=798..1891811; size=8+8N
+hex:80800100         12    4915224  ids 12603..12641   hdr=80800100               len=[409602]
+e8030000_pares      138    2961224  ids 12670..12854   hdr=u32 1000 | u32 8004    pares tras 8 B: N=999..13567 (resto != 0: 70)
+otro (resto)        234    5649260  ids 12304..12877   130 cabeceras distintas; top: [('00000000', 74), ('08000000', 7), ('00000100', 5), ('0d000000', 3), ('20000000', 3), ('b4000100', 2)]
+   SUMA entradas: 401; bytes: 174712100
+
+-- pares_01000000: 17 entradas, 161186392 B, ids 12878..12894
+-- de ellas, raw_size > 4000000 B: 11 entradas (q6 las excluia en silencio por MAXB): ids [12878, 12879, 12882, 12883, 12884, 12885, 12886, 12888, 12889, 12891, 12892]
+   entradas > 4 MB en TODO el tramo nuevo: 11; de ellas pares_01000000: 11; otras familias: 0
+
+   tests de vinculo g10: filas g10=605, kth(nombre ES) distintos=387, name_hash .fdata=85189
+id             bytes         N forma  cols     a_min     a_max  b_dis   b∩kth    b∩fh en2.0.1a
+12878       14484512   1810563 A         0         0   4125659    409       0       0        0
+12879       14502648   1812830 B         0         0   4903300    774       0       0        0
+12882       14502648   1812830 B         0         0   4903304    774       0       0        0
+12883       14726648   1840830 B         0         0   4972296    774       0       0        0
+12884       14740984   1842622 B         0         0   4975624    774       0       0        0
+12885       14492976   1811621 A         0         0   4127891    418       0       0        0
+12886       14800736   1850091 B         0         0   4989836    787       0       0        0
+12888       14513040   1814129 A         0         0   4656364    424       0       0        0
+12889       14931584   1866447 B         0         0   5797663    800       0       0        0
+12891       14268664   1783582 A         0         0   4700836    431       0       0        0
+12892       15134496   1891811 B         0         0   5842934    822       0       0        0
+   AGREGADO 11 grandes: columnas u8 con criterio de grupo=0; b∩kth(g10)=0; b∩name_hash(.fdata)=0
+   conclusion: ninguna de las 11 tiene columna de grupo, ninguna existe en 2.0.1a (id >= 12298) y sus b no coinciden con
+   hashes de nombres g10 ni de .fdata -> no son tablas de contenido del DLC 1; son contenido nuevo de 3.0.0 (semantica [NP]).
+   muestra #12878: por offset de 8 B, valores distintos en 200k pares: [(0, 256, [(249, 1020), (153, 1019)]), (1, 256, [(97, 937), (98, 919)]), (2, 12, [(10, 39348), (9, 39347)]), (3, 1, [(0, 200000)]), (4, 112, [(39, 6130), (83, 6130)]), (5, 106, [(179, 10160), (59, 6300)]), (6, 107, [(10, 10790), (89, 10160)]), (7, 112, [(114, 11210), (243, 10160)])]
+
+-- e8030000_pares (u32 1000 | u32 8004 + pares): 138 entradas, 2961224 B, ids 12670..12854
+   mayor #12775 bytes=108548 N=13567 resto=4 x0=[216, 148, 148, 148] y0=[8220, 8368, 8516, 8664] columnas u8 de grupo=0
+== fin q11 ==

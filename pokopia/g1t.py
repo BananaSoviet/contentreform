@@ -339,11 +339,16 @@ class Texture:
         pos = 0
         ancho, alto = self.width, self.height
         for _ in range(self.mip_count):
-            ocupado = _alinear(self.format.size(ancho, alto), MIP_ALIGN)
+            ocupado = store_size(ancho, alto, self.format)
             salida.append((pos, ancho, alto, ocupado))
             pos += ocupado
             ancho, alto = max(1, ancho // 2), max(1, alto // 2)
         return salida
+
+    @property
+    def mip0_store_size(self) -> int:
+        """Bytes del mip 0 en el fichero (con el relleno GOB/512 medido)."""
+        return store_size(self.width, self.height, self.format)
 
     @property
     def chain_size_aligned(self) -> int:
@@ -562,19 +567,8 @@ def is_g1t(path: str) -> bool:
 
 
 # ---------------------------------------------------------------------------
-# Swizzle: tiles de `format.tile` x `format.tile` bloques, con orden Z dentro
+# Swizzle: GOB de 512 B (orden de PokoHex)
 # ---------------------------------------------------------------------------
-
-def _morton(x: int, y: int) -> int:
-    """Valor Z de (x, y): bits de y en las posiciones pares, x en las impares."""
-    m = 0
-    bit = 0
-    while (x >> bit) or (y >> bit):
-        m |= ((y >> bit) & 1) << (2 * bit)
-        m |= ((x >> bit) & 1) << (2 * bit + 1)
-        bit += 1
-    return m
-
 
 def _grid(width: int, height: int, fmt: Format) -> tuple[int, int]:
     if fmt.compressed:
@@ -582,34 +576,99 @@ def _grid(width: int, height: int, fmt: Format) -> tuple[int, int]:
     return width, height
 
 
-def tile_map(width: int, height: int, fmt: Format) -> list[int]:
-    """Para cada bloque en orden de filas, el indice del bloque en el fichero.
+def _gob_height(bh: int) -> int:
+    """Cuanto se apilan los GOB en alto antes de pasar a la columna siguiente."""
+    g = 1
+    while g < 16 and g * 8 < bh:
+        g *= 2
+    return g
 
-    El tile se recorta cuando la textura es mas pequena que el: en Tegra el tile son
-    8x8 bloques, pero una textura de 4x16 bloques no puede usar tiles de 8 (no caben
-    y el tamano guardado es exacto, sin relleno), asi que baja a la potencia de 2 que
-    divide las dos dimensiones. Es la misma restriccion que aplica `gust_g1t.c`.
+
+def tiled_size(width: int, height: int, fmt: Format) -> int:
+    """Bytes del mip 0 en el fichero con el orden GOB.
+
+    Si `fmt.swizzled` es falso son los bytes exactos (`bw*bh*block`). Si es
+    verdadero el fichero guarda GOB completos de 512 B (64 B de ancho x 8 filas
+    de bloque), asi que una textura que no llena un GOB ocupa el hueco igual: un
+    BC7 4x4 tiene 16 B utiles y `data_size` 512 (medido en 3.0.0).
     """
     bw, bh = _grid(width, height, fmt)
     if not fmt.swizzled:
+        return bw * bh * fmt.block
+    row_bytes = bw * fmt.block
+    gobs_across = (row_bytes + 63) // 64
+    gob_h = _gob_height(bh)
+    gob_rows = (bh + 7) // 8
+    super_rows = (gob_rows + gob_h - 1) // gob_h
+    return super_rows * gob_h * gobs_across * 512
+
+
+def store_size(width: int, height: int, fmt: Format) -> int:
+    """Bytes que ocupa un nivel de mip en el fichero (con el relleno medido).
+
+    Formatos swizzled: orden GOB, asi que el nivel ocupa `tiled_size` (multiplo
+    de 512 y con el relleno de filas/columnas del GOB; medido en 3.0.0: 15.895
+    texturas cumplen `data_size == suma(tiled_size(mip))` y las 363 con relleno
+    GOB son las que la regla vieja de 512 B por nivel no explicaba).
+    Formatos crudos: `_alinear(size, MIP_ALIGN)` (512 B minimo por nivel).
+    """
+    if fmt.swizzled:
+        return tiled_size(width, height, fmt)
+    return _alinear(fmt.size(width, height), MIP_ALIGN)
+
+
+def tile_map(width: int, height: int, fmt: Format,
+             almacen: int | None = None) -> list[int]:
+    """Para cada unidad en orden de filas (bloque 4x4 en BC, pixel en crudo),
+    el indice de esa unidad en el fichero.
+
+    Orden GOB de PokoHex (`GameTexture.Untile` en `PokoHex.Parsing`, GPL-3.0):
+    GOB de 512 B, 64 B de ancho y 8 filas de bloque; los GOB se apilan
+    `gobHeight` en alto y luego en columnas; dentro del GOB la direccion, de bit
+    bajo a alto, es x0..x3, y0, y1, x4, y2, x5 (x en bytes, y en filas de
+    bloque). Contrastado byte a byte contra el PNG de referencia de PokoHex
+    (icono 0130, BC7 256x256): diff max 0 (informes/t_e2e9b03f/INFORME.md).
+
+    `almacen` son los bytes que el nivel ocupa en el fichero (el payload real o
+    `mip_layout()`): con el relleno GOB (`almacen >= tiled_size`) se aplica el
+    orden GOB; si el payload no trae ese relleno (`almacen < tiled_size`, p. ej.
+    un texto sintetico de 4x4) se devuelve el orden de filas: no hay hueco donde
+    colocar la direccion GOB. Sin `almacen` se conserva la regla historica
+    (GOB solo si `tiled_size == bw*bh*block`).
+    """
+    bw, bh = _grid(width, height, fmt)
+    exacto = bw * bh * fmt.block
+    if not fmt.swizzled:
         return list(range(bw * bh))
-    t = max(1, fmt.tile)
-    while t > 1 and (t > bw or t > bh or bw % t or bh % t):
-        t //= 2
-    columnas = (bw + t - 1) // t
+    tiled = tiled_size(width, height, fmt)
+    if almacen is None:
+        almacen = tiled if tiled == exacto else exacto
+    if almacen < tiled:
+        return list(range(bw * bh))
+    b = fmt.block
+    row_bytes = bw * b
+    gobs_across = (row_bytes + 63) // 64
+    gob_h = _gob_height(bh)
     indice = [0] * (bw * bh)
     for y in range(bh):
-        for x in range(bw):
-            tile = (y // t) * columnas + (x // t)
-            dentro = _morton(x % t, y % t)
-            indice[y * bw + x] = tile * t * t + dentro
+        gob_row = y // 8
+        ybits = ((y & 1) << 4) | (((y >> 1) & 1) << 5) | (((y >> 2) & 1) << 7)
+        gob_base = (gob_row // gob_h) * gobs_across * gob_h + gob_row % gob_h
+        for i in range(bw):
+            x = i * b
+            inner = (x & 15) | ybits | (((x >> 4) & 1) << 6) | (((x >> 5) & 1) << 8)
+            indice[y * bw + i] = ((gob_base + (x // 64) * gob_h) * 512 + inner) // b
     return indice
 
 
 def untile(payload: bytes, width: int, height: int, fmt: Format) -> bytes:
-    """Pasa los pixeles del orden del fichero al orden de filas."""
+    """Pasa los pixeles del orden del fichero al orden de filas.
+
+    El orden se decide por el relleno real del payload (`len(payload)`): si trae
+    los GOB completos, orden GOB; si no, orden de filas.
+    """
     bw, bh = _grid(width, height, fmt)
-    mapa = tile_map(width, height, fmt)
+    mapa = tile_map(width, height, fmt, almacen=len(payload))
     b = fmt.block
     salida = bytearray(bw * bh * b)
     for i, origen in enumerate(mapa):
@@ -617,12 +676,19 @@ def untile(payload: bytes, width: int, height: int, fmt: Format) -> bytes:
     return bytes(salida)
 
 
-def retile(blocks: bytes, width: int, height: int, fmt: Format) -> bytes:
-    """Pasa los pixeles del orden de filas al orden del fichero (inversa de `untile`)."""
+def retile(blocks: bytes, width: int, height: int, fmt: Format,
+           almacen: int | None = None) -> bytes:
+    """Pasa los pixeles del orden de filas al orden del fichero (inversa de `untile`).
+
+    Con `almacen` (bytes que ocupara el nivel en el fichero) decide el orden por
+    ese tamano, como `tile_map`; sin el, el nivel ocupa `bw*bh*block`.
+    """
     bw, bh = _grid(width, height, fmt)
-    mapa = tile_map(width, height, fmt)
+    if almacen is None:
+        almacen = bw * bh * fmt.block
+    mapa = tile_map(width, height, fmt, almacen=almacen)
     b = fmt.block
-    salida = bytearray(bw * bh * b)
+    salida = bytearray(almacen)
     for i, destino in enumerate(mapa):
         salida[destino * b:destino * b + b] = blocks[i * b:(i + 1) * b]
     return bytes(salida)
@@ -651,6 +717,8 @@ __all__ = [
     "parse",
     "parse_file",
     "retile",
+    "store_size",
+    "tiled_size",
     "tile_map",
     "untile",
 ]

@@ -1,0 +1,26 @@
+biblioteca: 2 pack(s), 2 disco(s), 3 cancion(es) -> un solo .pkmod (gbsound-demo-biblioteca 0.1.0)
+  pack 1/2: Pack A — Polvo de Luna [gbsound-demo-pack-a] -> 1 disco(s) en indices [0]
+  pack 2/2: Pack B — Botas de Agua [gbsound-demo-pack-b] -> 1 disco(s) en indices [1]
+romfs: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+salida: C:\Proyectos\dev\contentreform-kit\build\t_4f482591-demo\out-bib\pack
+contenedor: LD 13b92e73cb22de116762d9a838a7e4a3  LI 4b20a3165d10e7eb672d527754a5e328  (58 discos vanilla)
+— preparando 3 pista(s) de audio
+  disco 1 (♪Disco Alfa de A♪) v1: a1.wav -> 0:00:02  1.600 s (2 s en #23) 307244 B 48000 Hz 2 ch
+  disco 1 (♪Disco Alfa de A♪) v2: a2.wav -> 0:00:02  2.000 s (2 s en #23) 384044 B 48000 Hz 2 ch
+  disco 2 (♪Disco Beta de B♪) v1: b1.wav -> 0:00:02  1.800 s (2 s en #23) 345644 B 48000 Hz 2 ch
+  disco 1: icono propio por defecto = cabeza 3684 (item_3684)
+  disco 2: icono propio por defecto = cabeza 3685 (item_3685)
+— plan: 2 disco(s), 3 pista(s) (filas de #23: 9 = 3 por pista)
+  pista 1/3 (disco 1 ♪Disco Alfa de A♪ v1) codificada en 2.4 s
+  pista 2/3 (disco 1 ♪Disco Alfa de A♪ v2) codificada en 2.3 s
+  pista 3/3 (disco 2 ♪Disco Beta de B♪ v1) codificada en 2.3 s
+srst 0x272c6efb.file: 145 -> 148 pistas, 946870328 B
+banco 0x3A160928: 121520 B -> 122672 B, streams 145 -> 148, chunks 312 -> 318
+fdata 0x05d525ae.fdata: 918225824 B, banco 0x3A160928 121520 -> 122672 B (streams 145 -> 148, chunks 312 -> 318), route slot
+root.rdb: 6156592 B (3 campos al día)
+reparto #69: 2 disco(s) nuevo(s) × 8 grupo(s) = 16 fila(s) de entrada; 0 fila(s) de retirada; estáticos intactos: 10
+mod.toml: 37550 B ; construccion.json escrito ; total 15.7 s
+biblioteca: reparto disjunto OK: filas #1097 [1, 2] ; ordinales #537 [0, 44] ; cue_rows #23 9
+biblioteca.json escrito en C:/Proyectos/dev/contentreform-kit/build/t_4f482591-demo/out-bib/pack\biblioteca.json
+pkmod: C:\Proyectos\dev\contentreform-kit\build\t_4f482591-demo\out-bib\dist\gbsound-demo-biblioteca-0.1.0.pkmod
+BUILD bib OK: C:/Proyectos/dev/contentreform-kit/build/t_4f482591-demo/out-bib/dist/gbsound-demo-biblioteca-0.1.0.pkmod (2006432299 B) construir 15.7s compilar 110.2s

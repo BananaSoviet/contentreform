@@ -1,0 +1,131 @@
+# demo-update-zona — demo de la fila 14 (`Update`) vivida en Recompia.
+#
+# El objeto del hueco 0 de la bolsa (id 63 -> #1097 fila 63: nameIndex 2281 ->
+# 2963) cambia de nombre segun la ZONA del juego: en la zona 4 (la de inicio)
+# es «Baya de prueba» y en la zona 12 es «Baya de noche».
+#
+# Es un mod declarativo normal: `[[edits]]` + `[[text]]` sobre #4919 con `when`
+# y `update = "OnLocationChange"`. El paquete compilado deja en el payload el
+# valor de partida (el estado de los `values` declarados de `zona`: 4) y lleva
+# ademas el componente `update_runtime` (runtime.toml) que reevalua `when` en
+# partida contra la zona viva (`AreaEntered`, mappings 3.0.0) y reescribe el
+# hueco del nombre con `Item::GetItemNameText`. Ver informes/t_c8258cdd/GUION-BANCO.md.
+# Los valores son propios; ningun texto del juego va aqui (D-020).
+id = "demo-update-zona"
+version = "0.1.0"
+name = "Demo Update: nombre por zona"
+authors = ["ContentReForm"]
+description = "Fila 14 (Update) en partida: el objeto del hueco 0 de la bolsa se llama «Baya de prueba» en la zona 4 y «Baya de noche» en la zona 12; el runtime reevalua la condicion al cambiar de zona."
+license = "GPL-3.0-or-later"
+game = ["3.0.0"]
+mod_format = 1
+title = "pokopia"
+container_md5 = { "LD_C0_R.BIN" = "13b92e73cb22de116762d9a838a7e4a3", "LI_C0_R.IDX" = "4b20a3165d10e7eb672d527754a5e328" }
+contract = "1"
+
+# Token cuyo valor se conoce en partida. `values` es el valor de partida que
+# usa el empaquetado (el estado en el que se aplica el payload); en juego lo
+# da el runtime (runtime.toml: [source] zona = "area").
+[[token_context]]
+name = "zona"
+category = "world"
+values = ["4"]
+why = "id de area del juego: [core] area = GameMgr.stage en mappings/3.0.0.toml de Recompia 0.25.5; el evento AreaEntered lo entrega al runtime; el log de Recompia 0.25.5 da stage=4 en la carga de partida y stages 1..5 y 12 en los niveles del save (informes/t_c8258cdd/evidencia/area-log.txt)"
+
+[[edits]]
+table = 1097
+row = 63
+offset = 34
+type = "u16"
+expect = "2281"
+value = 2963
+why = "nameIndex de la fila 63 (objeto del hueco 0 de la bolsa): 2281 -> 2963; el id de texto de su nombre es 2963 + 3 = 2966"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2966
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Baya de prueba"
+when = { "zona" = ["4"] }
+update = "OnLocationChange"
+why = "slot +0 (singular) de #4919 id 2966 (fila 2963): nombre en la zona 4; bloque vacio en la base 3.0.0"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2966
+slot = 2
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Bayas de prueba"
+when = { "zona" = ["4"] }
+update = "OnLocationChange"
+why = "slot +2 (plural) del mismo bloque, zona 4"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2966
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Baya de prueba"
+when = { "zona" = ["4"] }
+update = "OnLocationChange"
+why = "slot +3 (singular del segundo grupo) del mismo bloque, zona 4"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2966
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Bayas de prueba"
+when = { "zona" = ["4"] }
+update = "OnLocationChange"
+why = "slot +5 (plural del segundo grupo) del mismo bloque, zona 4"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2966
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Baya de noche"
+when = { "zona" = ["12"] }
+update = "OnLocationChange"
+why = "slot +0: nombre en la zona 12 (stage=12 de los niveles del save); el runtime lo escribe en el hueco vivo al entrar"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2966
+slot = 2
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Bayas de noche"
+when = { "zona" = ["12"] }
+update = "OnLocationChange"
+why = "slot +2: plural en la zona 12"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2966
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Baya de noche"
+when = { "zona" = ["12"] }
+update = "OnLocationChange"
+why = "slot +3: singular del segundo grupo en la zona 12"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2966
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Bayas de noche"
+when = { "zona" = ["12"] }
+update = "OnLocationChange"
+why = "slot +5: plural del segundo grupo en la zona 12"
+confidence = "verified"

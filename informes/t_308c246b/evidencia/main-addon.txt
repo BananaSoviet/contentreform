@@ -1,0 +1,143 @@
+main 3.0.0 (nup_dump/base/exefs/main, md5 daa7f2edaf33ff5a064f20d9cf151dd4) - capstone ARM64
+
+--- Item::InitAddOnEntries @0x14dc14 ---
+  0x14dc14 pacibsp 
+  0x14dc18 sub    sp, sp, #0x60
+  0x14dc1c stp    x29, x30, [sp, #0x40]
+  0x14dc20 stp    x20, x19, [sp, #0x50]
+  0x14dc24 add    x29, sp, #0x40
+  0x14dc28 add    x8, sp, #8
+  0x14dc2c mov    x19, x0
+  0x14dc30 str    wzr, [sp, #0x1c]
+  0x14dc34 add    x20, x8, #4
+  0x14dc38 mov    w8, #1
+  0x14dc3c stur   xzr, [sp, #0x14]
+  0x14dc40 adrp   x2, #0x28d7000
+  0x14dc44 add    x2, x2, #0xc06
+  0x14dc48 stur   xzr, [sp, #0xc]
+  0x14dc4c mov    x0, x20
+  0x14dc50 mov    w1, #0x11
+  0x14dc54 str    w8, [sp, #8]
+  0x14dc58 bl     #0x1268e70
+  0x14dc5c ldp    x8, x9, [sp, #8]
+  0x14dc60 str    wzr, [sp, #0x38]
+  0x14dc64 ldur   x10, [sp, #0x15]
+  0x14dc68 stur   wzr, [sp, #0x35]
+  0x14dc6c stp    x8, x9, [sp, #0x20]
+  0x14dc70 ldrh   w8, [x19, #0x1a]
+  0x14dc74 ldrh   w9, [x19, #0x18]
+  0x14dc78 stur   x10, [sp, #0x2d]
+  0x14dc7c cmp    w8, w9
+  0x14dc80 b.hs   #0x14dcc0
+  0x14dc84 ldr    x9, [x19, #0x10]
+  0x14dc88 lsl    x10, x8, #5
+  0x14dc8c add    x9, x9, x10
+  0x14dc90 ldp    x11, x12, [sp, #0x20]
+  0x14dc94 stp    x11, x12, [x9]
+  0x14dc98 ldr    x11, [sp, #0x30]
+--- Item::RefreshAddOns @0x14dec0 ---
+  0x14dec0 pacibsp 
+  0x14dec4 sub    sp, sp, #0x40
+  0x14dec8 stp    x29, x30, [sp, #0x10]
+  0x14decc stp    x22, x21, [sp, #0x20]
+  0x14ded0 stp    x20, x19, [sp, #0x30]
+  0x14ded4 add    x29, sp, #0x10
+  0x14ded8 mov    x19, x0
+  0x14dedc bl     #0x288c170
+  0x14dee0 cmp    w0, #1
+  0x14dee4 b.lt   #0x14dfc8
+  0x14dee8 adrp   x22, #0x35fa000
+  0x14deec mov    w21, w0
+  0x14def0 ldr    x22, [x22, #0x780]
+  0x14def4 mov    w8, #0x35
+  0x14def8 ubfiz  x2, x21, #2, #0x20
+  0x14defc str    w8, [sp]
+  0x14df00 mov    x4, sp
+  0x14df04 mov    w1, #1
+  0x14df08 str    xzr, [sp, #8]
+  0x14df0c mov    w3, #0x10
+  0x14df10 ldr    x0, [x22]
+  0x14df14 bl     #0x1267d68
+  0x14df18 cbz    x0, #0x14dfcc
+  0x14df1c mov    w1, wzr
+  0x14df20 mov    w2, w21
+  0x14df24 mov    x20, x0
+  0x14df28 bl     #0x288c180
+  0x14df2c cmp    w0, #1
+  0x14df30 b.lt   #0x14dfe0
+  0x14df34 ldr    x12, [x19, #0x10]
+  0x14df38 mov    x8, xzr
+  0x14df3c mov    w9, w0
+  0x14df40 ldrh   w10, [x19, #0x1a]
+  0x14df44 mov    w11, #1
+  0x14df48 mov    x13, x12
+  0x14df4c b      #0x14df74
+  0x14df50 nop    
+  0x14df54 nop    
+  0x14df58 nop    
+  0x14df5c nop    
+  0x14df60 mov    x0, x13
+  0x14df64 add    x8, x8, #1
+  0x14df68 mov    x13, x0
+  0x14df6c cmp    x8, x9
+  0x14df70 b.eq   #0x14dfe0
+  0x14df74 tst    w10, #0xffff
+--- Item::IsAddOnOwnedHere (inicio) @0x1243c0 ---
+  0x1243c0 and    w9, w1, #0xff
+  0x1243c4 sub    w9, w9, #1
+  0x1243c8 cmp    w9, #1
+  0x1243cc b.hi   #0x124410
+  0x1243d0 mov    x8, x0
+  0x1243d4 mov    w0, wzr
+  0x1243d8 ldrh   w9, [x8, #0x1a]
+  0x1243dc cbz    w9, #0x124414
+  0x1243e0 ldr    x8, [x8, #0x10]
+  0x1243e4 cbz    x8, #0x124414
+  0x1243e8 mov    x10, x8
+  0x1243ec ldr    w11, [x10]
+  0x1243f0 cmp    w11, #1
+  0x1243f4 b.eq   #0x124418
+  0x1243f8 ldrh   w10, [x10, #0x1c]
+  0x1243fc add    w11, w10, #1
+  0x124400 and    x10, x11, #0xffff
+  0x124404 cmp    w9, w11, uxth
+  0x124408 add    x10, x8, x10, lsl #5
+  0x12440c b.hi   #0x1243ec
+  0x124410 mov    w0, wzr
+  0x124414 ret    
+  0x124418 ldr    w0, [x10, #0x18]
+  0x12441c ret    
+  0x124420 pacibsp 
+  0x124424 stp    x29, x30, [sp, #-0x20]!
+  0x124428 str    x19, [sp, #0x10]
+  0x12442c mov    x29, sp
+  0x124430 mov    w19, w0
+  0x124434 and    w8, w0, #0xff
+--- helper offline 0x3f809c @0x3f809c ---
+  0x3f809c and    w8, w0, #0xff
+  0x3f80a0 sub    w8, w8, #1
+  0x3f80a4 cmp    w8, #1
+  0x3f80a8 b.hi   #0x3f80d8
+  0x3f80ac adrp   x8, #0x36e3000
+  0x3f80b0 add    x8, x8, #0xf68
+  0x3f80b4 ldr    x8, [x8]
+  0x3f80b8 add    x8, x8, #0xb1, lsl #12
+  0x3f80bc add    x8, x8, #0x84
+  0x3f80c0 ldrb   w9, [x8, #0x30]
+  0x3f80c4 ldrb   w8, [x8]
+  0x3f80c8 cmp    w9, #0
+  0x3f80cc ubfx   w8, w8, #1, #1
+  0x3f80d0 csel   w0, wzr, w8, eq
+  0x3f80d4 ret    
+  0x3f80d8 mov    w0, wzr
+  0x3f80dc ret    
+  0x3f80e0 and    w8, w0, #0xff
+  0x3f80e4 cmp    w8, #1
+  0x3f80e8 b.hi   #0x3f8148
+  0x3f80ec adrp   x8, #0x36e3000
+  0x3f80f0 add    x8, x8, #0xca8
+BL a IsAddOnOwnedHere: 0 sitios []
+BL a IsAddOnUsableInWorld: 6 sitios ['0xb7bb24', '0xb7ce70', '0xb7d270', '0xb9d244', '0xb9de54', '0xb9f1a0']
+BL a IsAddOnOwnedForSession: 9 sitios ['0x3b8a24', '0x3bc180', '0x3f6e88', '0x401034', '0x401568', '0x4fb4b8', '0x4fb6c4', '0x53d128', '0x540600']
+BL a helper 0x3f809c: 0 sitios []
+BL a 0x1154a0: 0 sitios []

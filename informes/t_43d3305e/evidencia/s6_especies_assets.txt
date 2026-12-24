@@ -1,0 +1,178 @@
+== s6 especies DLC1 -> modelo/ktid/g1t/icono (solo lectura) ==
+romfs: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+contenedor: 12897 entradas
+A) nombres de especie ES #5216: count=1024 no_vacias=402
+   #1654: count=1024 version=3 stride=20 (len 20544)
+   grupo +8=0  filas=599 con_nombre=5    (filas con nombre: [384, 385, 386, 387, 388])
+   grupo +8=1  filas=340 con_nombre=312  (filas con nombre: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] ...)
+   grupo +8=9  filas=1   con_nombre=1    (filas con nombre: [402])
+   grupo +8=10 filas=61  con_nombre=61   (filas con nombre: [400, 401, 405, 406, 407, 408, 409, 410, 411, 450, 451, 452] ...)
+   grupo +8=11 filas=23  con_nombre=23   (filas con nombre: [205, 484, 485, 505, 506, 507, 508, 509, 510, 511, 512, 513] ...)
+   grupo 10: 61 especies con nombre; grupo 11: 23
+   nombres ES grupo 10: 400=Feebas, 401=Milotic, 405=Pumpkaboo, 406=Gourgeist, 407=Applin, 408=Flapple, 409=Appletun, 410=Dipplin, 411=Hydrapple, 450=Shellder, 451=Cloyster, 452=Horsea, 453=Seadra, 454=Totodile, 455=Croconaw, 456=Feraligatr, 457=Chinchou, 458=Lanturn, 459=Kingdra, 460=Barboach, 461=Whiscash, 462=Popplio, 463=Brionne, 464=Primarina, 465=Staryu, 466=Starmie, 467=Corsola, 468=Mudkip, 469=Marshtomp, 470=Swampert, 471=Carvanha, 472=Sharpedo, 473=Corphish, 474=Crawdaunt, 475=Phione, 476=Manaphy, 477=Mareanie, 478=Toxapex, 479=Dhelmise, 480=Frillish, 481=Frillish, 482=Jellicent, 483=Jellicent, 486=Wiglett, 487=Wugtrio, 488=Alomomola, 489=Inkay, 490=Malamar, 491=Luvdisc, 492=Stunfisk, 493=Veluza, 494=Chewtle, 495=Drednaw, 496=Buizel, 497=Floatzel, 498=Finneon, 499=Lumineon, 500=Bruxish, 501=Wimpod, 502=Golisopod, 503=Pincurchin
+   nombres ES grupo 11: 205=Delibird, 484=Swirlix, 485=Slurpuff, 505=Caterpie, 506=Metapod, 507=Butterfree, 508=Doduo, 509=Dodrio, 510=Snubbull, 511=Granbull, 512=Skitty, 513=Delcatty, 514=Turtwig, 515=Grotle, 516=Torterra, 517=Cresselia, 518=Petilil, 519=Lilligant, 520=Fennekin, 521=Braixen, 522=Delphox, 523=Milcery, 524=Alcremie
+B) definiciones de forma: entrada #1147 stride=296 count=1001 version=3
+   formas grupo 0 : 64
+   formas grupo 1 : 849
+   formas grupo 9 : 1
+   formas grupo 10: 61
+   formas grupo 11: 25
+   grupos: 10->61 formas, 11->25 formas (especies: 10->61, 11->23)
+C) cadena forma -> pkg -> modelo -> ktid -> g1t (grupos 10 y 11)
+   tabla de paquetes #521: 610 filas con nombre
+   kidsobjdb escaneados: 4894 entradas, 491721 oids
+   entradas .fdata indexadas: 85189
+   g10 form 341 pkg 401 PM00116_TATTSU_00_00       idx=1951 model=0xdde7d719 g1m=0x5f81879d ktid=0xde39fa7e pares=29 g1t=29 (reales 16) 0xc884bce7.fdata
+   g10 form 342 pkg 402 PM00728_ASHIMARI_00_00     idx=2194 model=0x4bf42431 g1m=0xa3227985 ktid=0x0eb74596 pares=35 g1t=35 (reales 24) 0xc884bce7.fdata
+   g10 form 343 pkg 403 PM00158_WANINOKO_00_00     idx=1983 model=0xf5af1c9c g1m=0x0c2e95fa ktid=0xc72eb7c1 pares=36 g1t=36 (reales 19) 0xc884bce7.fdata
+   g10 form 344 pkg 404 PM00340_NAMAZUN_00_00      idx=2075 model=0x2fef56cd g1m=0xccacd069 ktid=0x1677cb32 pares=32 g1t=32 (reales 22) 0xc884bce7.fdata
+   g10 form 345 pkg 405 PM00090_SHIERUDA_00_00     idx=1933 model=0xbf4301e8 g1m=0x1295082e ktid=0x8d968c0d pares=34 g1t=34 (reales 20) 0xc884bce7.fdata
+   g10 form 346 pkg 406 PM00729_OSHAMARI_00_00     idx=2195 model=0x8621b508 g1m=0xdfe7090e ktid=0x6a84a72d pares=35 g1t=35 (reales 20) 0xc884bce7.fdata
+   g10 form 347 pkg 407 PM00730_ASHIRENU_00_00     idx=2196 model=0xc48e5339 g1m=0xfc0f5f7d ktid=0xd3671e9e pares=25 g1t=25 (reales 16) 0xc884bce7.fdata
+   g10 form 348 pkg 408 PM00341_HEIGANI_00_00      idx=2076 model=0x5966a183 g1m=0xe0191b73 ktid=0x7094e168 pares=33 g1t=32 (reales 22) 0xc884bce7.fdata
+   g10 form 349 pkg 409 PM00342_SHIZARIGA_00_00    idx=2077 model=0xd364decf g1m=0x511c35a7 ktid=0x1ff50db4 pares=22 g1t=22 (reales 14) 0xc884bce7.fdata
+   g10 form 350 pkg 410 PM00489_FUIONE_00_00       idx=2134 model=0x1857577b g1m=0xf97e707b ktid=0x83da2d60 pares=17 g1t=17 (reales 10) 0xc884bce7.fdata
+   g10 form 351 pkg 411 PM00490_MANAFUI_00_00      idx=2135 model=0xd1e0b850 g1m=0x246942c6 ktid=0xb649a475 pares=38 g1t=38 (reales 26) 0xc884bce7.fdata
+   g10 form 352 pkg 412 PM00710_BAKETCHA_00_00     idx=2186 model=0xff6be367 g1m=0x584a200f ktid=0xfe84704c pares=42 g1t=42 (reales 20) 0xc884bce7.fdata
+   g10 form 353 pkg 413 PM00711_PAMPUJIN_00_00     idx=2187 model=0xf6c477bb g1m=0x9402f83b ktid=0x39e69da0 pares=30 g1t=30 (reales 18) 0xc884bce7.fdata
+   g10 form 354 pkg 414 PM00091_PARUSHIEN_00_00    idx=1934 model=0x364bce63 g1m=0x22af3a93 ktid=0x80c2a648 pares=22 g1t=22 (reales 14) 0xc884bce7.fdata
+   g10 form 355 pkg 415 PM00117_SHIDORA_00_00      idx=1952 model=0x72c9e1f7 g1m=0xb1b99b7f ktid=0xd30462dc pares=17 g1t=17 (reales 10) 0xc884bce7.fdata
+   g10 form 356 pkg 416 PM00159_ARIGEITSU_00_00    idx=1984 model=0x9a45658a g1m=0x02ec95cc ktid=0xa830b22f pares=24 g1t=24 (reales 14) 0xc884bce7.fdata
+   g10 form 357 pkg 417 PM00160_ODAIRU_00_00       idx=1985 model=0xdd85471d g1m=0x2769f219 ktid=0x135edf82 pares=24 g1t=24 (reales 14) 0xc884bce7.fdata
+   g10 form 358 pkg 418 PM00170_CHONCHI_00_00      idx=1991 model=0x146ecc5c g1m=0xf05f3e3a ktid=0x69131781 pares=17 g1t=0  (reales 0 ) 
+   g10 form 359 pkg 419 PM00171_RANTAN_00_00       idx=1992 model=0x754c669b g1m=0x9f1b955b ktid=0x91e1a480 pares=34 g1t=34 (reales 18) 0xc884bce7.fdata
+   g10 form 360 pkg 420 PM00230_KINGUDORA_00_00    idx=2021 model=0xc2c7b179 g1m=0x9c02693d ktid=0x31d54cde pares=22 g1t=22 (reales 14) 0xc884bce7.fdata
+   g10 form 361 pkg 421 PM00339_DOJOTCHI_00_00     idx=2074 model=0x313b918b g1m=0xf2f9e06b ktid=0xb9ccbb70 pares=23 g1t=23 (reales 14) 0xc884bce7.fdata
+   g10 form 362 pkg 422 PM00349_HIMBASU_00_00      idx=2078 model=0xd51b8957 g1m=0xc5e6d01f ktid=0x447dc23c pares=23 g1t=23 (reales 14) 0xc884bce7.fdata
+   g10 form 363 pkg 423 PM00350_MIROKAROSU_01_00   idx=2079 model=0xce9a9bf3 g1m=0x25994703 ktid=0xdb1a27d8 pares=18 g1t=18 (reales 11) 0xc884bce7.fdata
+   g10 form 364 pkg 424 PM00318_KIBANIA_00_00      idx=2064 model=0x9bc539d5 g1m=0x62a68261 ktid=0x3fb4583a pares=22 g1t=22 (reales 14) 0xc884bce7.fdata
+   g10 form 365 pkg 425 PM00319_SAMEHADA_00_00     idx=2065 model=0xdee4abf1 g1m=0xc93949c5 ktid=0xab7a7d56 pares=22 g1t=22 (reales 14) 0xc884bce7.fdata
+   g10 form 366 pkg 426 PM00747_HIDOIDE_00_00      idx=2200 model=0x8dd4360a g1m=0x247b154c ktid=0xb87222af pares=22 g1t=22 (reales 14) 0xc884bce7.fdata
+   g10 form 367 pkg 427 PM00748_DOHIDOIDE_00_00    idx=2201 model=0x69034ba0 g1m=0xaf21a176 ktid=0x829d1bc5 pares=22 g1t=22 (reales 14) 0xc884bce7.fdata
+   g10 form 368 pkg 428 PM00618_MAGGYO_00_00       idx=2164 model=0x4e569fc5 g1m=0x2ef97271 ktid=0xfdbf6a2a pares=18 g1t=18 (reales 10) 0xc884bce7.fdata
+   g10 form 369 pkg 429 PM00976_MIGARUSA_00_00     idx=2255 model=0x7e177223 g1m=0x8dc46ed3 ktid=0x7853fa08 pares=22 g1t=22 (reales 14) 0xc884bce7.fdata
+   g10 form 370 pkg 430 PM00592_PURURIRU_01_00     idx=2154 model=0x332d5fff g1m=0xe3989277 ktid=0xdd044ae4 pares=23 g1t=23 (reales 14) 0xc884bce7.fdata
+   g10 form 371 pkg 431 PM00222_SANIGO_00_00       idx=2019 model=0xa8fa76d3 g1m=0x4c957823 ktid=0x93a41ab8 pares=28 g1t=28 (reales 15) 0xc884bce7.fdata
+   g10 form 372 pkg 432 PM00592_PURURIRU_00_00     idx=2153 model=0x6a2c68be g1m=0xf2c78b18 ktid=0xb3b46663 pares=23 g1t=23 (reales 14) 0xc884bce7.fdata
+   g10 form 373 pkg 433 PM00593_BURUNGERU_00_00    idx=2155 model=0x2c11907a g1m=0x890de0dc ktid=0xe638c91f pares=22 g1t=22 (reales 14) 0xc884bce7.fdata
+   g10 form 374 pkg 434 PM00593_BURUNGERU_01_00    idx=2156 model=0x832f8159 g1m=0xb25dc55d ktid=0xe6e574be pares=23 g1t=23 (reales 14) 0xc884bce7.fdata
+   g10 form 375 pkg 435 PM00120_HITODEMAN_00_00    idx=1953 model=0xdb32dc1e g1m=0x994773b8 ktid=0xdd3191c3 pares=12 g1t=12 (reales 7 ) 0xc884bce7.fdata
+   g10 form 376 pkg 436 PM00121_SUTAMI_00_00       idx=1954 model=0xb9390357 g1m=0x0d71961f ktid=0xee4bbc3c pares=12 g1t=12 (reales 7 ) 0xc884bce7.fdata
+   g10 form 377 pkg 437 PM00258_MIZUGORO_00_00     idx=2040 model=0x9e59554b g1m=0x56d0f4ab ktid=0xd0d82f30 pares=35 g1t=35 (reales 20) 0xc884bce7.fdata
+   g10 form 378 pkg 438 PM00259_NUMAKURO_00_00     idx=2041 model=0xbb98b606 g1m=0xb906bad0 ktid=0xb55b2dab pares=29 g1t=29 (reales 18) 0xc884bce7.fdata
+   g10 form 379 pkg 439 PM00260_RAGURAJI_00_00     idx=2042 model=0x31d46933 g1m=0x9c7b41c3 ktid=0x40778518 pares=23 g1t=23 (reales 14) 0xc884bce7.fdata
+   g10 form 380 pkg 440 PM00370_RABUKASU_00_00     idx=2083 model=0xef015e44 g1m=0xb2b4cd52 ktid=0xf16f6b69 pares=17 g1t=0  (reales 0 ) 
+   g10 form 381 pkg 441 PM00418_BUIZERU_00_00      idx=2103 model=0x55c98471 g1m=0x20e6c145 ktid=0x497bf5d6 pares=36 g1t=36 (reales 22) 0xc884bce7.fdata
+   g10 form 382 pkg 442 PM00419_FUROZERU_00_00     idx=2104 model=0x94675b54 g1m=0x7f2a5a42 ktid=0xb3ab7c79 pares=24 g1t=24 (reales 16) 0xc884bce7.fdata
+   g10 form 383 pkg 443 PM00456_KEIKOO_01_00       idx=2120 model=0xfe9921ac g1m=0x7f551aea ktid=0xb8d8d0d1 pares=22 g1t=22 (reales 14) 0xc884bce7.fdata
+   g10 form 384 pkg 444 PM00457_NEORANTO_01_00     idx=2121 model=0x7bf904c7 g1m=0x24a41aaf ktid=0xbd69c9ac pares=29 g1t=29 (reales 18) 0xc884bce7.fdata
+   g10 form 385 pkg 445 PM00594_MAMAMBO_00_00      idx=2157 model=0x770b9454 g1m=0xb8efc142 ktid=0xb292f579 pares=17 g1t=17 (reales 10) 0xc884bce7.fdata
+   g10 form 388 pkg 448 PM00686_MAIKA_00_00        idx=2175 model=0xf9d74cd1 g1m=0x8fa274e5 ktid=0xb236b636 pares=22 g1t=22 (reales 14) 0xc884bce7.fdata
+   g10 form 389 pkg 449 PM00687_KARAMANERO_00_00   idx=2176 model=0x14e2e87a g1m=0xf5a388dc ktid=0x0c58211f pares=53 g1t=53 (reales 29) 0xc884bce7.fdata
+   g10 form 390 pkg 450 PM00767_KOSOKUMUSHI_00_00  idx=2202 model=0x4ca3080c g1m=0xe87b708a ktid=0x747d2f31 pares=30 g1t=30 (reales 17) 0xc884bce7.fdata
+   g10 form 391 pkg 451 PM00768_GUSOKUMUSHA_00_00  idx=2203 model=0x9cb8d27b g1m=0x033bd57b ktid=0xb1c96860 pares=24 g1t=24 (reales 16) 0xc884bce7.fdata
+   g10 form 392 pkg 452 PM00779_HAGIGISHIRI_00_00  idx=2205 model=0xc560e599 g1m=0x1920891d ktid=0x587b28fe pares=17 g1t=17 (reales 10) 0xc884bce7.fdata
+   g10 form 393 pkg 453 PM00781_DADARIN_00_00      idx=2206 model=0x5bdddf3f g1m=0x1c3f1b37 ktid=0xb92eda24 pares=17 g1t=17 (reales 12) 0xc884bce7.fdata
+   g10 form 394 pkg 454 PM00833_KAMUKAME_00_00     idx=2216 model=0x404a1bde g1m=0xc23a8bf8 ktid=0xd2a18183 pares=17 g1t=17 (reales 10) 0xc884bce7.fdata
+   g10 form 395 pkg 455 PM00834_KAJIRIGAME_00_00   idx=2217 model=0x9016db0d g1m=0x320d7429 ktid=0x5d2b9f72 pares=34 g1t=34 (reales 22) 0xc884bce7.fdata
+   g10 form 396 pkg 456 PM00840_KAJITCHU_00_00     idx=2221 model=0x1dbfd0f5 g1m=0xcf631f41 ktid=0x6a8b575a pares=17 g1t=17 (reales 10) 0xc884bce7.fdata
+   g10 form 397 pkg 457 PM00841_APPURYU_00_00      idx=2222 model=0xa76f2141 g1m=0xb4a30675 ktid=0x2d4856a6 pares=36 g1t=36 (reales 20) 0xc884bce7.fdata
+   g10 form 398 pkg 458 PM00842_TARUPPURU_00_00    idx=2223 model=0xdf8cc8f0 g1m=0xb5a15626 ktid=0x4c13fd15 pares=24 g1t=24 (reales 14) 0xc884bce7.fdata
+   g10 form 399 pkg 459 PM00871_BACHINUNI_00_00    idx=2231 model=0xf8122e8b g1m=0x7023636b ktid=0xe1d39870 pares=24 g1t=24 (reales 13) 0xc884bce7.fdata
+   g10 form 400 pkg 460 PM00960_UMIDEIGUDA_00_00   idx=2251 model=0x96b6c8a3 g1m=0x4f5a2853 ktid=0xe9757088 pares=17 g1t=17 (reales 10) 0xc884bce7.fdata
+   g10 form 401 pkg 461 PM00961_UMITORIO_00_00     idx=2252 model=0x1658031a g1m=0xd654d23c ktid=0x41d003bf pares=23 g1t=23 (reales 14) 0xc884bce7.fdata
+   g10 form 402 pkg 462 PM01011_KAMITCHU_00_00     idx=2263 model=0x6abe67f3 g1m=0x39dcfb03 ktid=0x4f4cf3d8 pares=17 g1t=0  (reales 0 ) 
+   g10 form 403 pkg 463 PM01019_KAMITSUOROCHI_00_00 idx=2264 model=0xb8410945 g1m=0x1f71f8f1 ktid=0x1c57b3aa pares=35 g1t=35 (reales 20) 0xc884bce7.fdata
+   g11 form 207 pkg 226 PM00225_DERIBADO_00_00     idx=2020 model=0x00014fe5 g1m=0x391b9651 ktid=0x37e1c24a pares=36 g1t=36 (reales 16) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 386 pkg 446 PM00684_PEROPPAFU_00_00    idx=2173 model=0x019f9aa2 g1m=0x12e09fb4 ktid=0x96bde547 pares=17 g1t=0  (reales 0 ) 
+   g11 form 387 pkg 447 PM00685_PERORIMU_00_00     idx=2174 model=0x5a4e9cf4 g1m=0x0d3bdca2 ktid=0xe7ca4619 pares=17 g1t=0  (reales 0 ) 
+   [FALLO] g11 form 420 pkg 499 BP02737_A08_DRONE_CAMERA00_00 err=sin_objeto_d40b3c8f
+   g11 form 421 pkg 500 PM00010_KYATAPI_00_00      idx=1875 model=0xd4d24ada g1m=0xa579e27c ktid=0x574cfb7f pares=18 g1t=18 (reales 10) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 422 pkg 501 PM00011_TORANSERU_00_00    idx=1876 model=0x32fd945b g1m=0x0c5d7f9b ktid=0xccdd0240 pares=17 g1t=17 (reales 10) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 423 pkg 502 PM00012_BATAFURI_01_00     idx=1877 model=0x4a0bae92 g1m=0xa739a1c4 ktid=0x8d852537 pares=18 g1t=18 (reales 11) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 424 pkg 503 PM00209_BURU_00_00         idx=2015 model=0x3584ab57 g1m=0x4bdeee1f ktid=0x7d89643c pares=48 g1t=48 (reales 30) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 425 pkg 504 PM00210_GURAMBURU_00_00    idx=2016 model=0xcda2c2c9 g1m=0x116509ed ktid=0x68c6c22e pares=24 g1t=24 (reales 14) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 426 pkg 505 PM00300_ENEKO_00_00        idx=2054 model=0x53042265 g1m=0xdba353d1 ktid=0xe651b4ca pares=18 g1t=0  (reales 0 ) 
+   g11 form 427 pkg 506 PM00301_ENEKORORO_00_00    idx=2055 model=0x62aaece0 g1m=0xc9f24836 ktid=0xc1e14d05 pares=30 g1t=30 (reales 17) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 428 pkg 507 PM00387_NAETORU_00_00      idx=2089 model=0xed2371f4 g1m=0x4f1a27a2 ktid=0xe1b55b19 pares=34 g1t=34 (reales 20) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 429 pkg 508 PM00388_HAYASHIGAME_00_00  idx=2090 model=0x3c6ad76a g1m=0xa5bb8fec ktid=0x5f40fc0f pares=29 g1t=29 (reales 17) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 430 pkg 509 PM00389_DODAITOSU_00_00    idx=2091 model=0x1deed9a4 g1m=0x4562adf2 ktid=0xb47d9ec9 pares=29 g1t=29 (reales 16) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 431 pkg 510 PM00488_KURESERIA_00_00    idx=2133 model=0x4a0bade1 g1m=0xe2601dd5 ktid=0xb72e2b46 pares=29 g1t=29 (reales 13) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 432 pkg 511 PM00548_CHURINE_00_00      idx=2145 model=0x4ecc3fc9 g1m=0x0b47aced ktid=0xab387f2e pares=29 g1t=29 (reales 16) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 433 pkg 512 PM00549_DOREDEIA_00_00     idx=2146 model=0xf27c06f5 g1m=0xd62ca941 ktid=0x3cf30d5a pares=34 g1t=34 (reales 20) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 434 pkg 513 PM00653_FUOKKO_00_00       idx=2167 model=0x09afbad7 g1m=0xf4028e9f ktid=0xd9d9d3bc pares=30 g1t=30 (reales 18) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 435 pkg 514 PM00654_TERUNA_00_00       idx=2168 model=0x2cfbe280 g1m=0x74a29696 ktid=0x6d3acaa5 pares=55 g1t=55 (reales 34) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 436 pkg 515 PM00655_MAFUOKUSHI_00_00   idx=2169 model=0x1601b6ea g1m=0x75b5606c ktid=0x8e813b8f pares=37 g1t=37 (reales 21) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 437 pkg 516 PM00868_MAHOMIRU_00_00     idx=2228 model=0x483aa732 g1m=0x7cafcd24 ktid=0x66d465d7 pares=24 g1t=24 (reales 14) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 438 pkg 517 PM00869_MAHOIPPU_00_01     idx=2230 model=0x6fbeda65 g1m=0x686b9bd1 ktid=0xf2926cca pares=42 g1t=42 (reales 22) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 439 pkg 518 PM00084_DODO_01_00         idx=1929 model=0x7ce966c9 g1m=0xabdce5ed ktid=0x1d4a662e pares=23 g1t=23 (reales 14) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 440 pkg 519 PM00085_DODORIO_00_00      idx=1930 model=0x86bda7e1 g1m=0x612663d5 ktid=0x1130a546 pares=24 g1t=24 (reales 14) 0xb6a6f383.fdata,0xfd6af828.fdata
+   g11 form 441 pkg 517 PM00869_MAHOIPPU_00_01     idx=2230 model=0x6fbeda65 g1m=0x686b9bd1 ktid=0xf2926cca pares=42 g1t=42 (reales 22) 0xb6a6f383.fdata,0xfd6af828.fdata
+   RESUMEN formas=85 con_modelo=85 g1m=85 ktid=85 pares=2246 pares_sin_g1t=104 g1t=2142 distintos=1277 reales(>1px)=1267 sin_modelo=[(11, 420, 499, 'BP02737_A08_DRONE_CAMERA00_00', 'sin_objeto_d40b3c8f')]
+   dex distintos en nombres de paquete (grupos 10/11): 82
+D) iconos de especie en los 31 .fdata (tablas texinfo icon_poke*)
+   texinfo: 4751 tablas en 31 .fdata; nombres de sprite indexados: 10033; duplicados: 89
+   sprites icon_poke*: 842
+   g10 form 345 dex 0090 PM00090_SHIERUDA_00_00     icon_poke_0090_00_00_00 texinfo=0x2d08bf99 g1t=0x3eda8264 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xeda86208 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 354 dex 0091 PM00091_PARUSHIEN_00_00    icon_poke_0091_00_00_00 texinfo=0x7ac8379a g1t=0xf95022e5 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xdef9f189 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 341 dex 0116 PM00116_TATTSU_00_00       icon_poke_0116_00_00_00 texinfo=0x000cf4e8 g1t=0x7e33b733 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x8de357d7 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 355 dex 0117 PM00117_SHIDORA_00_00      icon_poke_0117_00_00_00 texinfo=0x4dcc6ce9 g1t=0x38a957b4 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x7f34e758 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 375 dex 0120 PM00120_HITODEMAN_00_00    icon_poke_0120_00_00_00 texinfo=0xabf128c1 g1t=0x2575bf8c 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x8267f730 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 376 dex 0121 PM00121_SUTAMI_00_00       icon_poke_0121_00_00_00 texinfo=0xf9b0a0c2 g1t=0xdfeb600d 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x73b986b1 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 343 dex 0158 PM00158_WANINOKO_00_00     icon_poke_0158_00_00_00 texinfo=0x950ff466 g1t=0x0b2e25b1 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xe23e6855 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 356 dex 0159 PM00159_ARIGEITSU_00_00    icon_poke_0159_00_00_00 texinfo=0xe2cf6c67 g1t=0xc5a3c632 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xd38ff7d6 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 357 dex 0160 PM00160_ODAIRU_00_00       icon_poke_0160_00_00_00 texinfo=0xa575383d g1t=0x3d84ed08 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xf41fe8ac 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 358 dex 0170 PM00170_CHONCHI_00_00      icon_poke_0170_00_00_00 texinfo=0x23d63c1c g1t=0x4388b867 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x908de50b 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 359 dex 0171 PM00171_RANTAN_00_00       icon_poke_0171_00_00_00 texinfo=0x7195b41d g1t=0xfdfe58e8 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x81df748c 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 371 dex 0222 PM00222_SANIGO_00_00       icon_poke_0222_00_00_00 texinfo=0x3aff9d04 g1t=0xab16cd4f 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x40cc91f3 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 360 dex 0230 PM00230_KINGUDORA_00_00    icon_poke_0230_00_00_00 texinfo=0x1de1b0e1 g1t=0x3c2f57ac 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xfa976f50 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 377 dex 0258 PM00258_MIZUGORO_00_00     icon_poke_0258_00_00_00 texinfo=0x889f78a7 g1t=0x1be3f272 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xbdffe416 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 378 dex 0259 PM00259_NUMAKURO_00_00     icon_poke_0259_00_00_00 texinfo=0xd65ef0a8 g1t=0xd65992f3 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xaf517397 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 379 dex 0260 PM00260_RAGURAJI_00_00     icon_poke_0260_00_00_00 texinfo=0x9904bc7e g1t=0x4e3ab9c9 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xcfe1646d 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 364 dex 0318 PM00318_KIBANIA_00_00      icon_poke_0318_00_00_00 texinfo=0x82aaed6c g1t=0x148a91b7 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x28096e5b 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 365 dex 0319 PM00319_SAMEHADA_00_00     icon_poke_0319_00_00_00 texinfo=0xd06a656d g1t=0xcf003238 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x195afddc 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 361 dex 0339 PM00339_DOJOTCHI_00_00     icon_poke_0339_00_00_00 texinfo=0xcd2c6d2b g1t=0xdb07c8f6 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x5236f69a 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 344 dex 0340 PM00340_NAMAZUN_00_00      icon_poke_0340_00_00_00 texinfo=0x8fd23901 g1t=0x52e8efcc 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x72c6e770 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 348 dex 0341 PM00341_HEIGANI_00_00      icon_poke_0341_00_00_00 texinfo=0xdd91b102 g1t=0x0d5e904d 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x641876f1 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 349 dex 0342 PM00342_SHIZARIGA_00_00    icon_poke_0342_00_00_00 texinfo=0x2b512903 g1t=0xc7d430ce 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x556a0672 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 362 dex 0349 PM00349_HIMBASU_00_00      icon_poke_0349_00_00_00 texinfo=0x4b8d710a g1t=0xe10b9455 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xeea4f2f9 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 363 dex 0350 PM00350_MIROKAROSU_01_00   icon_poke_0350_00_00_00 texinfo=0x0e333ce0 g1t=0x58ecbb2b 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x0f34e3cf 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 380 dex 0370 PM00370_RABUKASU_00_00     icon_poke_0370_00_00_00 texinfo=0x0af5449e g1t=0x64f451e9 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x4810dc8d 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 381 dex 0418 PM00418_BUIZERU_00_00      icon_poke_0418_00_00_00 texinfo=0x763a71ad g1t=0x25405e78 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x03caea1c 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 382 dex 0419 PM00419_FUROZERU_00_00     icon_poke_0419_00_00_00 texinfo=0xc3f9e9ae g1t=0xdfb5fef9 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xf51c799d 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 383 dex 0456 PM00456_KEIKOO_01_00       icon_poke_0456_00_00_00 texinfo=0xd43f9127 g1t=0xc8644af2 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x92dfbc96 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 384 dex 0457 PM00457_NEORANTO_01_00     icon_poke_0457_00_00_00 texinfo=0x21ff0928 g1t=0x82d9eb73 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x84314c17 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 350 dex 0489 PM00489_FUIONE_00_00       icon_poke_0489_00_00_00 texinfo=0x38a104c7 g1t=0x09d08e92 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x3c1e6036 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 351 dex 0490 PM00490_MANAFUI_00_00      icon_poke_0490_00_00_00 texinfo=0xfb46d09d g1t=0x81b1b568 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x5cae510c 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 370 dex 0592 PM00592_PURURIRU_01_00     icon_poke_0592_00_00_00 texinfo=0x8a5544e0 g1t=0x0752c32b 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x1b12ebcf 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 372 dex 0592 PM00592_PURURIRU_00_00     icon_poke_0592_00_00_00 texinfo=0x8a5544e0 g1t=0x0752c32b 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x1b12ebcf 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 373 dex 0593 PM00593_BURUNGERU_00_00    icon_poke_0593_00_00_00 texinfo=0xd814bce1 g1t=0xc1c863ac 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x0c647b50 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 374 dex 0593 PM00593_BURUNGERU_01_00    icon_poke_0593_00_00_00 texinfo=0xd814bce1 g1t=0xc1c863ac 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x0c647b50 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 385 dex 0594 PM00594_MAMAMBO_00_00      icon_poke_0594_00_00_00 texinfo=0x25d434e2 g1t=0x7c3e042d 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xfdb60ad1 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 368 dex 0618 PM00618_MAGGYO_00_00       icon_poke_0618_00_00_00 texinfo=0x5d597a2f g1t=0x46abf7fa 0x0017d6e2.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xbb4de19e 0x0017d6e2.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 390 dex 0767 PM00767_KOSOKUMUSHI_00_00  icon_poke_0767_00_00_00 texinfo=0xdba3effb g1t=0x14d133c6 0x00011c54.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x721570ea 0x00011c54.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 397 dex 0841 PM00841_APPURYU_00_00      icon_poke_0841_00_00_00 texinfo=0x21136978 g1t=0xad4af3c3 0x00011c54.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x1801e3e7 0x00011c54.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 398 dex 0842 PM00842_TARUPPURU_00_00    icon_poke_0842_00_00_00 texinfo=0x46a77279 g1t=0x3a85a544 0x00011c54.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xd2778468 0x00011c54.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 369 dex 0976 PM00976_MIGARUSA_00_00     icon_poke_0976_00_00_00 texinfo=0x09eee45b g1t=0x3c855826 0x00011c54.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xdf0f354a 0x00011c54.fdata 64x64 bc7 mips=1 usz=4148
+   g10 form 402 dex 1011 PM01011_KAMITCHU_00_00     icon_poke_1011_00_00_00 texinfo=0xece94572 g1t=0xf911dcbd 0x00011c54.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x0d3532e1 0x00011c54.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 421 dex 0010 PM00010_KYATAPI_00_00      icon_poke_0010_00_00_00 texinfo=0xc230e080 g1t=0xff8d2ecb 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x9268beef 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 422 dex 0011 PM00011_TORANSERU_00_00    icon_poke_0011_00_00_00 texinfo=0x0ff05881 g1t=0xba02cf4c 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x83ba4e70 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 423 dex 0012 PM00012_BATAFURI_01_00     icon_poke_0012_00_00_00 texinfo=0x5dafd082 g1t=0x74786fcd 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x750bddf1 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 439 dex 0084 PM00084_DODO_01_00         icon_poke_0084_00_00_00 texinfo=0x6dd5db9d g1t=0x137e4068 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x9eb0e38c 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 440 dex 0085 PM00085_DODORIO_00_00      icon_poke_0085_00_00_00 texinfo=0xbb95539e g1t=0xcdf3e0e9 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x9002730d 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 424 dex 0209 PM00209_BURU_00_00         icon_poke_0209_00_00_00 texinfo=0xe6aa1d2c g1t=0xa917a177 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x295bc59b 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 425 dex 0210 PM00210_GURAMBURU_00_00    icon_poke_0210_00_00_00 texinfo=0xa94fe902 g1t=0x20f8c84d 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x49ebb671 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 207 dex 0225 PM00225_DERIBADO_00_00     icon_poke_0225_00_00_00 texinfo=0xac6e44e6 g1t=0xcb48b631 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x9cf18055 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 426 dex 0300 PM00300_ENEKO_00_00        icon_poke_0300_00_00_00 texinfo=0x1e7e6964 g1t=0x2baac9af 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x893f35d3 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 427 dex 0301 PM00301_ENEKORORO_00_00    icon_poke_0301_00_00_00 texinfo=0x6c3de165 g1t=0xe6206a30 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x7a90c554 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 428 dex 0387 PM00387_NAETORU_00_00      icon_poke_0387_00_00_00 texinfo=0x31c2d063 g1t=0x7500882e 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x05ea0552 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 429 dex 0388 PM00388_HAYASHIGAME_00_00  icon_poke_0388_00_00_00 texinfo=0x7f824864 g1t=0x2f7628af 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xf73b94d3 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 430 dex 0389 PM00389_DODAITOSU_00_00    icon_poke_0389_00_00_00 texinfo=0xcd41c065 g1t=0xe9ebc930 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xe88d2454 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 431 dex 0488 PM00488_KURESERIA_00_00    icon_poke_0488_00_00_00 texinfo=0x7311cca5 g1t=0x402bf570 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0xd2fd1094 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 432 dex 0548 PM00548_CHURINE_00_00      icon_poke_0548_00_00_00 texinfo=0x6d1d416a g1t=0x38d294b5 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x3d069ad9 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   g11 form 433 dex 0549 PM00549_DOREDEIA_00_00     icon_poke_0549_00_00_00 texinfo=0xbadcb96b g1t=0xf3483536 0x00184b41.fdata 256x256 bc7 mips=1 usz=65588 | uni=0x2e582a5a 0x00184b41.fdata 64x64 bc7 mips=1 usz=4148
+   RESUMEN iconos: dex con icon_poke_0000=58 de 85; con icon_poke_uni=58; sin icono=[(10, 388, 686, 'PM00686_MAIKA_00_00'), (10, 389, 687, 'PM00687_KARAMANERO_00_00'), (10, 352, 710, 'PM00710_BAKETCHA_00_00'), (10, 353, 711, 'PM00711_PAMPUJIN_00_00'), (10, 342, 728, 'PM00728_ASHIMARI_00_00'), (10, 346, 729, 'PM00729_OSHAMARI_00_00'), (10, 347, 730, 'PM00730_ASHIRENU_00_00'), (10, 366, 747, 'PM00747_HIDOIDE_00_00'), (10, 367, 748, 'PM00748_DOHIDOIDE_00_00'), (10, 391, 768, 'PM00768_GUSOKUMUSHA_00_00'), (10, 392, 779, 'PM00779_HAGIGISHIRI_00_00'), (10, 393, 781, 'PM00781_DADARIN_00_00'), (10, 394, 833, 'PM00833_KAMUKAME_00_00'), (10, 395, 834, 'PM00834_KAJIRIGAME_00_00'), (10, 396, 840, 'PM00840_KAJITCHU_00_00'), (10, 399, 871, 'PM00871_BACHINUNI_00_00'), (10, 400, 960, 'PM00960_UMIDEIGUDA_00_00'), (10, 401, 961, 'PM00961_UMITORIO_00_00'), (10, 403, 1019, 'PM01019_KAMITSUOROCHI_00_00'), (11, 434, 653, 'PM00653_FUOKKO_00_00'), (11, 435, 654, 'PM00654_TERUNA_00_00'), (11, 436, 655, 'PM00655_MAFUOKUSHI_00_00'), (11, 386, 684, 'PM00684_PEROPPAFU_00_00'), (11, 387, 685, 'PM00685_PERORIMU_00_00'), (11, 437, 868, 'PM00868_MAHOMIRU_00_00'), (11, 438, 869, 'PM00869_MAHOIPPU_00_01'), (11, 441, 869, 'PM00869_MAHOIPPU_00_01')]
+   control base dex 0025 Pikachu  icon_poke=0x6a543db6 uni=0x70226925
+   control base dex 0130 Gyarados icon_poke=0xd8fab8d1 uni=0xe28fdec0
+   control base dex 0133 Eevee    icon_poke=0x49b6d3d4 uni=0x11f0c043
+== fin s6 ==

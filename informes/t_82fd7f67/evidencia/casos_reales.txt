@@ -1,0 +1,45 @@
+===  C:/Games/switch2/Recompia-0.25.5
+  -> romfs: C:\Games\switch2\Recompia-0.25.5\nup_dump\base\romfs base: 3.0.0 (0.03s)
+  nota: dump 3.0.0: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+===  C:/Games/switch2/Recompia-0.25.5/nup_dump
+  -> romfs: C:\Games\switch2\Recompia-0.25.5\nup_dump\base\romfs base: 3.0.0 (0.00s)
+  nota: dump 3.0.0: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+===  C:/Games/switch2/Recompia-0.25.5/nup_dump/base
+  -> romfs: C:\Games\switch2\Recompia-0.25.5\nup_dump\base\romfs base: 3.0.0 (0.00s)
+  nota: dump 3.0.0: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+===  C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+  -> romfs: C:\Games\switch2\Recompia-0.25.5\nup_dump\base\romfs base: 3.0.0 (0.00s)
+  nota: dump 3.0.0: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+===  C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs/LD_C0_R.BIN
+  -> romfs: C:\Games\switch2\Recompia-0.25.5\nup_dump\base\romfs base: 3.0.0 (0.00s)
+  nota: dump 3.0.0: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+===  C:/Games/switch2
+  -> romfs: C:\Games\switch2\Recompia-0.25.5\nup_dump\base\romfs base: 3.0.0 (0.10s)
+  nota: dump 3.0.0: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+  nota: 3.0.0 es la base activa del builder (vive en nup_dump/base/romfs); 2.0.1a no se usa en la 1.0
+  nota: otras bases encontradas (4):
+  nota:   · 2.0.1a en C:/Games/switch2/pokopia/recomp/0.21/nup_dump-201/romfs — no la usa el builder 1.0 (necesita 3.0.0)
+  nota:   · 2.0.1a en C:/Games/switch2/pokopia/recomp/0.25.3-split/nup_dump-201/romfs — no la usa el builder 1.0 (necesita 3.0.0)
+  nota:   · 3.0.0 en C:/Games/switch2/pokopia/recomp/0.21/nup_dump/base/romfs — base activa del builder
+  nota:   · 3.0.0 en C:/Games/switch2/pokopia/recomp/0.25.3-split/nup_dump/base/romfs — base activa del builder
+  nota: se usa la 3.0.0 de C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+===  C:/Games/switch2/pokopia
+  -> romfs: C:\Games\switch2\pokopia\recomp\0.21\nup_dump\base\romfs base: 3.0.0 (0.08s)
+  nota: dump 3.0.0: C:/Games/switch2/pokopia/recomp/0.21/nup_dump/base/romfs
+  nota: 3.0.0 es la base activa del builder (vive en nup_dump/base/romfs); 2.0.1a no se usa en la 1.0
+  nota: otras bases encontradas (7):
+  nota:   · 2.0.1a en C:/Games/switch2/pokopia/dump/Pokopia ROM/updates/655360/romfs — no la usa el builder 1.0 (necesita 3.0.0)
+  nota:   · 2.0.1a en C:/Games/switch2/pokopia/dump/Pokopia_v2.0.1a/updates/655360/romfs — no la usa el builder 1.0 (necesita 3.0.0)
+  nota:   · 2.0.1a en C:/Games/switch2/pokopia/recomp/0.21/nup_dump-201/base/romfs — no la usa el builder 1.0 (necesita 3.0.0)
+  nota:   · 2.0.1a en C:/Games/switch2/pokopia/recomp/0.21/nup_dump-201/romfs — no la usa el builder 1.0 (necesita 3.0.0)
+  nota:   · 2.0.1a en C:/Games/switch2/pokopia/recomp/0.25.3-split/nup_dump-201/base/romfs — no la usa el builder 1.0 (necesita 3.0.0)
+  nota:   · 2.0.1a en C:/Games/switch2/pokopia/recomp/0.25.3-split/nup_dump-201/romfs — no la usa el builder 1.0 (necesita 3.0.0)
+  nota:   · 3.0.0 en C:/Games/switch2/pokopia/recomp/0.25.3-split/nup_dump/base/romfs — base activa del builder
+  nota: se usa la 3.0.0 de C:/Games/switch2/pokopia/recomp/0.21/nup_dump/base/romfs
+===  C:/Games/switch2/pokopia/dump/Pokopia_v2.0.1a/updates/655360/romfs
+  EXC DumpBaseNoCompatible : En C:/Games/switch2/pokopia/dump/Pokopia_v2.0.1a/updates/655360/romfs hay un dump de Pokopia pero no es la base 3.0.0 que usa el builder 1.0 (encontrado: 2.0.1a); busca una carpeta de Recompia que contenga nup_dump/base/romfs (0.00s)
+===  C:/Games/switch2/Recompia-0.25.5/mods
+  -> romfs: C:\Games\switch2\Recompia-0.25.5\nup_dump\base\romfs base: 3.0.0 (0.00s)
+  nota: dump 3.0.0: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+===  C:/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-mods/workspaces/t_82fd7f67
+  EXC DumpNoEncontrado : En C:/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-mods/workspaces/t_82fd7f67 no hay dump de Pokopia; ¿es la carpeta de instalación de Recompia? Busca una que contenga nup_dump/base/romfs (0.00s)

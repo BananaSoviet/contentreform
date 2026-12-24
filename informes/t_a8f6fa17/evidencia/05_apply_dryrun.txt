@@ -1,0 +1,173 @@
+$ python3.11 pkp.py mod apply build/banco-unico-3.0.0 --container build/banco-unico-3.0.0-copia-contenedor --dry-run
+mod: banco-unico-3-0-0@0.1.0
+contenedor: C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0-copia-contenedor   [dry-run]
+md5 antes : BIN 13b92e73cb22de116762d9a838a7e4a3  IDX 4b20a3165d10e7eb672d527754a5e328
+tabla #23: 12080 -> 12080 B  flag=1 blockSize=0x10000
+  diff: 2 tramo(s), 10 byte(s)
+    +7492   0x00 -> 0x01
+    +7493   0x00 -> 0xee
+    +7494   0x00 -> 0xff
+    +7495   0x00 -> 0xc0
+    +7496   0x00 -> 0xd5
+    +7504   0x00 -> 0x02
+    +7505   0x00 -> 0xee
+    +7506   0x00 -> 0xff
+    +7507   0x00 -> 0xc0
+    +7508   0x00 -> 0xda
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #537: 4888 -> 4888 B  flag=1 blockSize=0x10000
+  diff: 4 tramo(s), 13 byte(s)
+    +1864   0x00 -> 0x6b
+    +1865   0x00 -> 0x02
+    +1866   0x00 -> 0x6c
+    +1867   0x00 -> 0x02
+    +1870   0x00 -> 0x6b
+    +1871   0x00 -> 0x02
+    +1872   0x00 -> 0x6c
+    +1873   0x00 -> 0x02
+    +1876   0x00 -> 0x6b
+    +1877   0x00 -> 0x02
+    +1878   0x00 -> 0x6c
+    +1879   0x00 -> 0x02
+    +1882   0x00 -> 0x02
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #1097: 336064 -> 336064 B  flag=1 blockSize=0x10000
+  diff: 12 tramo(s), 22 byte(s)
+    +3096   0x00 -> 0xf4
+    +3097   0x00 -> 0x01
+    +3104   0x0f -> 0xec
+    +3105   0x27 -> 0x08
+    +3108   0x00 -> 0x30
+    +3114   0x00 -> 0x44
+    +3115   0x00 -> 0x3a
+    +3120   0x0f -> 0x0e
+    +3121   0x27 -> 0x1e
+    +3122   0x00 -> 0x9e
+    +3126   0x00 -> 0x06
+    +3127   0x00 -> 0x4b
+    +3130   0x00 -> 0x0a
+    +3132   0x00 -> 0x23
+    +3133   0x00 -> 0x03
+    +3134   0x00 -> 0x08
+    +3136   0x00 -> 0x01
+    +3142   0x00 -> 0x04
+    +3626   0xe9 -> 0x93
+    +3627   0x08 -> 0x0b
+    +3682   0xea -> 0x92
+    +3683   0x08 -> 0x0b
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #4905: 282728 -> 282775 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 47 B  nuevo='H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4906: 184880 -> 184927 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 47 B  nuevo='H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4907: 200392 -> 200439 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 47 B  nuevo='H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4908: 190920 -> 190967 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 47 B  nuevo='H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4909: 198128 -> 198175 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 47 B  nuevo='H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4910: 193248 -> 193341 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 47 B  nuevo='H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS'
+    slot 2962  0 B -> 24 B  nuevo='Descripción de prueba 2'
+    slot 2963  0 B -> 22 B  nuevo='Descripción de prueba'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4911: 168960 -> 169007 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 47 B  nuevo='H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4912: 189088 -> 189135 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 47 B  nuevo='H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4913: 163536 -> 163583 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 47 B  nuevo='H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4914: 219848 -> 219862 B  flag=1 blockSize=0x10000
+  slots totales: 23994 -> 23994; cambios:
+    slot 942  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4915: 354104 -> 354160 B  flag=1 blockSize=0x10000
+  slots totales: 24000 -> 24000; cambios:
+    slot 942  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 944  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 945  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 947  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4916: 358336 -> 358392 B  flag=1 blockSize=0x10000
+  slots totales: 23999 -> 23999; cambios:
+    slot 942  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 944  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 945  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 947  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4917: 359920 -> 359976 B  flag=1 blockSize=0x10000
+  slots totales: 23995 -> 23995; cambios:
+    slot 942  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 944  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 945  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 947  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4918: 456136 -> 456220 B  flag=1 blockSize=0x10000
+  slots totales: 23999 -> 23999; cambios:
+    slot 942  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 943  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 944  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 945  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 946  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 947  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4919: 356232 -> 356428 B  flag=1 blockSize=0x10000
+  slots totales: 23995 -> 23995; cambios:
+    slot 942  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 944  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 945  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 947  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 13668  10 B -> 14 B  nuevo='<valor compuesto por text_ops>'
+    slot 13670  11 B -> 15 B  nuevo='<valor compuesto por text_ops>'
+    slot 13671  10 B -> 14 B  nuevo='<valor compuesto por text_ops>'
+    slot 13673  11 B -> 15 B  nuevo='<valor compuesto por text_ops>'
+    slot 17766  0 B -> 16 B  nuevo='Baya de prueba 2'
+    slot 17768  0 B -> 17 B  nuevo='Bayas de prueba 2'
+    slot 17769  0 B -> 16 B  nuevo='Baya de prueba 2'
+    slot 17771  0 B -> 17 B  nuevo='Bayas de prueba 2'
+    slot 17772  0 B -> 14 B  nuevo='Baya de prueba'
+    slot 17774  0 B -> 15 B  nuevo='Bayas de prueba'
+    slot 17775  0 B -> 14 B  nuevo='Baya de prueba'
+    slot 17777  0 B -> 15 B  nuevo='Bayas de prueba'
+  reempaquetado: ok  registros de texto: ok
+tabla #4920: 308160 -> 308216 B  flag=1 blockSize=0x10000
+  slots totales: 24001 -> 24001; cambios:
+    slot 942  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 944  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 945  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 947  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4921: 339296 -> 339352 B  flag=1 blockSize=0x10000
+  slots totales: 23998 -> 23998; cambios:
+    slot 942  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 944  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 945  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 947  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4922: 306584 -> 306640 B  flag=1 blockSize=0x10000
+  slots totales: 23998 -> 23998; cambios:
+    slot 942  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 944  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 945  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+    slot 947  0 B -> 14 B  nuevo='♪H0-NUEVO♪'
+  reempaquetado: ok  registros de texto: ok
+  dry-run: no se ha escrito nada
+resultado: OK
+EXIT=0

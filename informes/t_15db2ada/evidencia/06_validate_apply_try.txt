@@ -1,0 +1,963 @@
+### validate
+mod: gbsound-grow-demo@0.1.0  (50 ediciones de bytes, 440 de texto, 3 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)
+exit=0
+
+### apply --dry-run
+mod: gbsound-grow-demo@0.1.0
+contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs   [dry-run]
+md5 antes : BIN 13b92e73cb22de116762d9a838a7e4a3  IDX 4b20a3165d10e7eb672d527754a5e328
+tabla #23: 12080 -> 12080 B  flag=1 blockSize=0x10000
+  diff: 30 tramo(s), 150 byte(s)
+    +64     0x00 -> 0x01
+    +65     0x00 -> 0xee
+    +66     0x00 -> 0xff
+    +67     0x00 -> 0xc0
+    +68     0x00 -> 0x02
+    +88     0x00 -> 0x02
+    +89     0x00 -> 0xee
+    +90     0x00 -> 0xff
+    +91     0x00 -> 0xc0
+    +92     0x00 -> 0x02
+    +112    0x00 -> 0x03
+    +113    0x00 -> 0xee
+    +114    0x00 -> 0xff
+    +115    0x00 -> 0xc0
+    +116    0x00 -> 0x02
+    +136    0x00 -> 0x04
+    +137    0x00 -> 0xee
+    +138    0x00 -> 0xff
+    +139    0x00 -> 0xc0
+    +140    0x00 -> 0x02
+    +160    0x00 -> 0x05
+    +161    0x00 -> 0xee
+    +162    0x00 -> 0xff
+    +163    0x00 -> 0xc0
+    +164    0x00 -> 0x02
+    +184    0x00 -> 0x06
+    +185    0x00 -> 0xee
+    +186    0x00 -> 0xff
+    +187    0x00 -> 0xc0
+    +188    0x00 -> 0x02
+    +208    0x00 -> 0x07
+    +209    0x00 -> 0xee
+    +210    0x00 -> 0xff
+    +211    0x00 -> 0xc0
+    +212    0x00 -> 0x02
+    +232    0x00 -> 0x08
+    +233    0x00 -> 0xee
+    +234    0x00 -> 0xff
+    +235    0x00 -> 0xc0
+    +236    0x00 -> 0x02
+    +256    0x00 -> 0x09
+    +257    0x00 -> 0xee
+    +258    0x00 -> 0xff
+    +259    0x00 -> 0xc0
+    +260    0x00 -> 0x02
+    +280    0x00 -> 0x0a
+    +281    0x00 -> 0xee
+    +282    0x00 -> 0xff
+    +283    0x00 -> 0xc0
+    +284    0x00 -> 0x02
+    +304    0x00 -> 0x0b
+    +305    0x00 -> 0xee
+    +306    0x00 -> 0xff
+    +307    0x00 -> 0xc0
+    +308    0x00 -> 0x02
+    +328    0x00 -> 0x0c
+    +329    0x00 -> 0xee
+    +330    0x00 -> 0xff
+    +331    0x00 -> 0xc0
+    +332    0x00 -> 0x02
+    +352    0x00 -> 0x0d
+    +353    0x00 -> 0xee
+    +354    0x00 -> 0xff
+    +355    0x00 -> 0xc0
+    +356    0x00 -> 0x02
+    +376    0x00 -> 0x0e
+    +377    0x00 -> 0xee
+    +378    0x00 -> 0xff
+    +379    0x00 -> 0xc0
+    +380    0x00 -> 0x02
+    +400    0x00 -> 0x0f
+    +401    0x00 -> 0xee
+    +402    0x00 -> 0xff
+    +403    0x00 -> 0xc0
+    +404    0x00 -> 0x02
+    +424    0x00 -> 0x10
+    +425    0x00 -> 0xee
+    +426    0x00 -> 0xff
+    +427    0x00 -> 0xc0
+    +428    0x00 -> 0x02
+    +448    0x00 -> 0x11
+    +449    0x00 -> 0xee
+    +450    0x00 -> 0xff
+    +451    0x00 -> 0xc0
+    +452    0x00 -> 0x02
+    +472    0x00 -> 0x12
+    +473    0x00 -> 0xee
+    +474    0x00 -> 0xff
+    +475    0x00 -> 0xc0
+    +476    0x00 -> 0x02
+    +496    0x00 -> 0x13
+    +497    0x00 -> 0xee
+    +498    0x00 -> 0xff
+    +499    0x00 -> 0xc0
+    +500    0x00 -> 0x02
+    +520    0x00 -> 0x14
+    +521    0x00 -> 0xee
+    +522    0x00 -> 0xff
+    +523    0x00 -> 0xc0
+    +524    0x00 -> 0x02
+    +544    0x00 -> 0x15
+    +545    0x00 -> 0xee
+    +546    0x00 -> 0xff
+    +547    0x00 -> 0xc0
+    +548    0x00 -> 0x02
+    +568    0x00 -> 0x16
+    +569    0x00 -> 0xee
+    +570    0x00 -> 0xff
+    +571    0x00 -> 0xc0
+    +572    0x00 -> 0x02
+    +592    0x00 -> 0x17
+    +593    0x00 -> 0xee
+    +594    0x00 -> 0xff
+    +595    0x00 -> 0xc0
+    +596    0x00 -> 0x02
+    +616    0x00 -> 0x18
+    +617    0x00 -> 0xee
+    +618    0x00 -> 0xff
+    +619    0x00 -> 0xc0
+    +620    0x00 -> 0x02
+    +640    0x00 -> 0x19
+    +641    0x00 -> 0xee
+    +642    0x00 -> 0xff
+    +643    0x00 -> 0xc0
+    +644    0x00 -> 0x02
+    +664    0x00 -> 0x1a
+    +665    0x00 -> 0xee
+    +666    0x00 -> 0xff
+    +667    0x00 -> 0xc0
+    +668    0x00 -> 0x02
+    +688    0x00 -> 0x1b
+    +689    0x00 -> 0xee
+    +690    0x00 -> 0xff
+    +691    0x00 -> 0xc0
+    +692    0x00 -> 0x02
+    +712    0x00 -> 0x1c
+    +713    0x00 -> 0xee
+    +714    0x00 -> 0xff
+    +715    0x00 -> 0xc0
+    +716    0x00 -> 0x02
+    +736    0x00 -> 0x1d
+    +737    0x00 -> 0xee
+    +738    0x00 -> 0xff
+    +739    0x00 -> 0xc0
+    +740    0x00 -> 0x02
+    +760    0x00 -> 0x1e
+    +761    0x00 -> 0xee
+    +762    0x00 -> 0xff
+    +763    0x00 -> 0xc0
+    +764    0x00 -> 0x02
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #537: 4888 -> 4888 B  flag=1 blockSize=0x10000
+  diff: 97 tramo(s), 102 byte(s)
+    +66     0x00 -> 0x02
+    +68     0x00 -> 0x04
+    +72     0x00 -> 0x02
+    +74     0x00 -> 0x04
+    +78     0x00 -> 0x02
+    +80     0x00 -> 0x04
+    +82     0x00 -> 0x02
+    +83     0x00 -> 0x02
+    +84     0x00 -> 0x02
+    +1120   0x00 -> 0x06
+    +1122   0x00 -> 0x08
+    +1124   0x00 -> 0x0a
+    +1126   0x00 -> 0x06
+    +1128   0x00 -> 0x08
+    +1130   0x00 -> 0x0a
+    +1132   0x00 -> 0x06
+    +1134   0x00 -> 0x08
+    +1136   0x00 -> 0x0a
+    +1138   0x00 -> 0x02
+    +1139   0x00 -> 0x02
+    +1144   0x00 -> 0x0c
+    +1146   0x00 -> 0x0e
+    +1148   0x00 -> 0x10
+    +1150   0x00 -> 0x0c
+    +1152   0x00 -> 0x0e
+    +1154   0x00 -> 0x10
+    +1156   0x00 -> 0x0c
+    +1158   0x00 -> 0x0e
+    +1160   0x00 -> 0x10
+    +1162   0x00 -> 0x01
+    +1163   0x00 -> 0x01
+    +1168   0x00 -> 0x12
+    +1170   0x00 -> 0x14
+    +1172   0x00 -> 0x16
+    +1174   0x00 -> 0x12
+    +1176   0x00 -> 0x14
+    +1178   0x00 -> 0x16
+    +1180   0x00 -> 0x12
+    +1182   0x00 -> 0x14
+    +1184   0x00 -> 0x16
+    +1186   0x00 -> 0x01
+    +1187   0x00 -> 0x01
+    +1192   0x00 -> 0x18
+    +1194   0x00 -> 0x1a
+    +1196   0x00 -> 0x1c
+    +1198   0x00 -> 0x18
+    +1200   0x00 -> 0x1a
+    +1202   0x00 -> 0x1c
+    +1204   0x00 -> 0x18
+    +1206   0x00 -> 0x1a
+    +1208   0x00 -> 0x1c
+    +1210   0x00 -> 0x03
+    +1216   0x00 -> 0x1e
+    +1218   0x00 -> 0x20
+    +1220   0x00 -> 0x22
+    +1222   0x00 -> 0x1e
+    +1224   0x00 -> 0x20
+    +1226   0x00 -> 0x22
+    +1228   0x00 -> 0x1e
+    +1230   0x00 -> 0x20
+    +1232   0x00 -> 0x22
+    +1234   0x00 -> 0x03
+    +1240   0x00 -> 0x24
+    +1242   0x00 -> 0x26
+    +1244   0x00 -> 0x28
+    +1246   0x00 -> 0x24
+    +1248   0x00 -> 0x26
+    +1250   0x00 -> 0x28
+    +1252   0x00 -> 0x24
+    +1254   0x00 -> 0x26
+    +1256   0x00 -> 0x28
+    +1258   0x00 -> 0x01
+    +1312   0x00 -> 0x2a
+    +1314   0x00 -> 0x2c
+    +1316   0x00 -> 0x2e
+    +1318   0x00 -> 0x2a
+    +1320   0x00 -> 0x2c
+    +1322   0x00 -> 0x2e
+    +1324   0x00 -> 0x2a
+    +1326   0x00 -> 0x2c
+    +1328   0x00 -> 0x2e
+    +1330   0x00 -> 0x01
+    +1336   0x00 -> 0x30
+    +1338   0x00 -> 0x32
+    +1340   0x00 -> 0x34
+    +1342   0x00 -> 0x30
+    +1344   0x00 -> 0x32
+    +1346   0x00 -> 0x34
+    +1348   0x00 -> 0x30
+    +1350   0x00 -> 0x32
+    +1352   0x00 -> 0x34
+    +1354   0x00 -> 0x02
+    +1360   0x00 -> 0x36
+    +1362   0x00 -> 0x38
+    +1364   0x00 -> 0x3a
+    +1366   0x00 -> 0x36
+    +1368   0x00 -> 0x38
+    +1370   0x00 -> 0x3a
+    +1372   0x00 -> 0x36
+    +1374   0x00 -> 0x38
+    +1376   0x00 -> 0x3a
+    +1378   0x00 -> 0x01
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #1097: 336064 -> 336064 B  flag=1 blockSize=0x10000
+  diff: 99 tramo(s), 185 byte(s)
+    +72     0x00 -> 0xf4
+    +73     0x00 -> 0x01
+    +80     0x0f -> 0xe8
+    +81     0x27 -> 0x08
+    +84     0x00 -> 0x30
+    +90     0x00 -> 0x40
+    +91     0x00 -> 0x3a
+    +96     0x0f -> 0x0a
+    +97     0x27 -> 0x1e
+    +98     0x00 -> 0x9e
+    +102    0x00 -> 0x06
+    +106    0x00 -> 0x0a
+    +108    0x00 -> 0x23
+    +109    0x00 -> 0x03
+    +110    0x00 -> 0x08
+    +112    0x00 -> 0x01
+    +118    0x00 -> 0x04
+    +128    0x00 -> 0xf4
+    +129    0x00 -> 0x01
+    +136    0x0f -> 0xe9
+    +137    0x27 -> 0x08
+    +140    0x00 -> 0x30
+    +146    0x00 -> 0x41
+    +147    0x00 -> 0x3a
+    +152    0x0f -> 0x0b
+    +153    0x27 -> 0x1e
+    +154    0x00 -> 0xfc
+    +158    0x00 -> 0x06
+    +159    0x00 -> 0x2c
+    +162    0x00 -> 0x0a
+    +164    0x00 -> 0x23
+    +165    0x00 -> 0x03
+    +166    0x00 -> 0x08
+    +168    0x00 -> 0x01
+    +174    0x00 -> 0x04
+    +184    0x00 -> 0xf4
+    +185    0x00 -> 0x01
+    +192    0x0f -> 0xea
+    +193    0x27 -> 0x08
+    +196    0x00 -> 0x30
+    +202    0x00 -> 0x42
+    +203    0x00 -> 0x3a
+    +208    0x0f -> 0x0c
+    +209    0x27 -> 0x1e
+    +210    0x00 -> 0x1c
+    +211    0x00 -> 0x01
+    +214    0x00 -> 0x06
+    +215    0x00 -> 0x2d
+    +218    0x00 -> 0x0a
+    +220    0x00 -> 0x23
+    +221    0x00 -> 0x03
+    +222    0x00 -> 0x08
+    +224    0x00 -> 0x01
+    +230    0x00 -> 0x04
+    +240    0x00 -> 0xf4
+    +241    0x00 -> 0x01
+    +248    0x0f -> 0xeb
+    +249    0x27 -> 0x08
+    +252    0x00 -> 0x30
+    +258    0x00 -> 0x43
+    +259    0x00 -> 0x3a
+    +264    0x0f -> 0x0d
+    +265    0x27 -> 0x1e
+    +266    0x00 -> 0x1d
+    +267    0x00 -> 0x01
+    +270    0x00 -> 0x06
+    +271    0x00 -> 0x2e
+    +274    0x00 -> 0x0a
+    +276    0x00 -> 0x23
+    +277    0x00 -> 0x03
+    +278    0x00 -> 0x08
+    +280    0x00 -> 0x01
+    +286    0x00 -> 0x04
+    +296    0x00 -> 0xf4
+    +297    0x00 -> 0x01
+    +304    0x0f -> 0xec
+    +305    0x27 -> 0x08
+    +308    0x00 -> 0x30
+    +314    0x00 -> 0x44
+    +315    0x00 -> 0x3a
+    +320    0x0f -> 0x0e
+    +321    0x27 -> 0x1e
+    +322    0x00 -> 0x1e
+    +323    0x00 -> 0x01
+    +326    0x00 -> 0x06
+    +327    0x00 -> 0x2f
+    +330    0x00 -> 0x0a
+    +332    0x00 -> 0x23
+    +333    0x00 -> 0x03
+    +334    0x00 -> 0x08
+    +336    0x00 -> 0x01
+    +342    0x00 -> 0x04
+    +352    0x00 -> 0xf4
+    +353    0x00 -> 0x01
+    +360    0x0f -> 0xed
+    +361    0x27 -> 0x08
+    +364    0x00 -> 0x30
+    +370    0x00 -> 0x45
+    +371    0x00 -> 0x3a
+    +377    0x27 -> 0x1e
+    +378    0x00 -> 0x1f
+    +379    0x00 -> 0x01
+    +382    0x00 -> 0x06
+    +383    0x00 -> 0x30
+    +386    0x00 -> 0x0a
+    +388    0x00 -> 0x23
+    +389    0x00 -> 0x03
+    +390    0x00 -> 0x08
+    +392    0x00 -> 0x01
+    +398    0x00 -> 0x04
+    +576    0x00 -> 0xf4
+    +577    0x00 -> 0x01
+    +584    0x0f -> 0xee
+    +585    0x27 -> 0x08
+    +588    0x00 -> 0x30
+    +594    0x00 -> 0x46
+    +595    0x00 -> 0x3a
+    +600    0x0f -> 0x10
+    +601    0x27 -> 0x1e
+    +602    0x00 -> 0x23
+    +603    0x00 -> 0x01
+    +606    0x00 -> 0x06
+    +607    0x00 -> 0x31
+    +610    0x00 -> 0x0a
+    +612    0x00 -> 0x23
+    +613    0x00 -> 0x03
+    +614    0x00 -> 0x08
+    +616    0x00 -> 0x01
+    +622    0x00 -> 0x04
+    +632    0x00 -> 0xf4
+    +633    0x00 -> 0x01
+    +640    0x0f -> 0xef
+    +641    0x27 -> 0x08
+    +644    0x00 -> 0x30
+    +650    0x00 -> 0x47
+    +651    0x00 -> 0x3a
+    +656    0x0f -> 0x11
+    +657    0x27 -> 0x1e
+    +658    0x00 -> 0x24
+    +659    0x00 -> 0x01
+    +662    0x00 -> 0x06
+    +663    0x00 -> 0x34
+    +666    0x00 -> 0x0a
+    +668    0x00 -> 0x23
+    +669    0x00 -> 0x03
+    +670    0x00 -> 0x08
+    +672    0x00 -> 0x01
+    +678    0x00 -> 0x04
+    +688    0x00 -> 0xf4
+    +689    0x00 -> 0x01
+    +696    0x0f -> 0xf0
+    +697    0x27 -> 0x08
+    +700    0x00 -> 0x30
+    +706    0x00 -> 0x48
+    +707    0x00 -> 0x3a
+    +712    0x0f -> 0x12
+    +713    0x27 -> 0x1e
+    +714    0x00 -> 0x25
+    +715    0x00 -> 0x01
+    +718    0x00 -> 0x06
+    +719    0x00 -> 0x35
+    +722    0x00 -> 0x0a
+    +724    0x00 -> 0x23
+    +725    0x00 -> 0x03
+    +726    0x00 -> 0x08
+    +728    0x00 -> 0x01
+    +734    0x00 -> 0x04
+    +744    0x00 -> 0xf4
+    +745    0x00 -> 0x01
+    +752    0x0f -> 0x3d
+    +753    0x27 -> 0x05
+    +756    0x00 -> 0x30
+    +762    0x00 -> 0x49
+    +763    0x00 -> 0x3a
+    +768    0x0f -> 0x05
+    +769    0x27 -> 0x1e
+    +770    0x00 -> 0x26
+    +771    0x00 -> 0x01
+    +774    0x00 -> 0x06
+    +775    0x00 -> 0x36
+    +778    0x00 -> 0x01
+    +780    0x00 -> 0x23
+    +781    0x00 -> 0x01
+    +782    0x00 -> 0x08
+    +790    0x00 -> 0x04
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #4905: 282728 -> 283729 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 100 B  nuevo='Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 252  0 B -> 100 B  nuevo='Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 284  0 B -> 100 B  nuevo='Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 285  0 B -> 100 B  nuevo='Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 286  0 B -> 100 B  nuevo='Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 287  0 B -> 100 B  nuevo='Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 291  0 B -> 100 B  nuevo='Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 292  0 B -> 100 B  nuevo='Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 293  0 B -> 100 B  nuevo='Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 294  0 B -> 101 B  nuevo='Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 amp'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4906: 184880 -> 185881 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 100 B  nuevo='Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 252  0 B -> 100 B  nuevo='Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 284  0 B -> 100 B  nuevo='Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 285  0 B -> 100 B  nuevo='Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 286  0 B -> 100 B  nuevo='Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 287  0 B -> 100 B  nuevo='Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 291  0 B -> 100 B  nuevo='Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 292  0 B -> 100 B  nuevo='Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 293  0 B -> 100 B  nuevo='Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 294  0 B -> 101 B  nuevo='Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 amp'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4907: 200392 -> 201393 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 100 B  nuevo='Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 252  0 B -> 100 B  nuevo='Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 284  0 B -> 100 B  nuevo='Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 285  0 B -> 100 B  nuevo='Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 286  0 B -> 100 B  nuevo='Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 287  0 B -> 100 B  nuevo='Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 291  0 B -> 100 B  nuevo='Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 292  0 B -> 100 B  nuevo='Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 293  0 B -> 100 B  nuevo='Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 294  0 B -> 101 B  nuevo='Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 amp'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4908: 190920 -> 191921 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 100 B  nuevo='Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 252  0 B -> 100 B  nuevo='Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 284  0 B -> 100 B  nuevo='Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 285  0 B -> 100 B  nuevo='Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 286  0 B -> 100 B  nuevo='Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 287  0 B -> 100 B  nuevo='Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 291  0 B -> 100 B  nuevo='Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 292  0 B -> 100 B  nuevo='Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 293  0 B -> 100 B  nuevo='Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 294  0 B -> 101 B  nuevo='Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 amp'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4909: 198128 -> 199129 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 100 B  nuevo='Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 252  0 B -> 100 B  nuevo='Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 284  0 B -> 100 B  nuevo='Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 285  0 B -> 100 B  nuevo='Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 286  0 B -> 100 B  nuevo='Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 287  0 B -> 100 B  nuevo='Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 291  0 B -> 100 B  nuevo='Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 292  0 B -> 100 B  nuevo='Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 293  0 B -> 100 B  nuevo='Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 294  0 B -> 101 B  nuevo='Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 amp'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4910: 193248 -> 194249 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 100 B  nuevo='Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 252  0 B -> 100 B  nuevo='Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 284  0 B -> 100 B  nuevo='Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 285  0 B -> 100 B  nuevo='Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 286  0 B -> 100 B  nuevo='Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 287  0 B -> 100 B  nuevo='Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 291  0 B -> 100 B  nuevo='Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 292  0 B -> 100 B  nuevo='Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 293  0 B -> 100 B  nuevo='Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 294  0 B -> 101 B  nuevo='Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 amp'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4911: 168960 -> 169961 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 100 B  nuevo='Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 252  0 B -> 100 B  nuevo='Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 284  0 B -> 100 B  nuevo='Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 285  0 B -> 100 B  nuevo='Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 286  0 B -> 100 B  nuevo='Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 287  0 B -> 100 B  nuevo='Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 291  0 B -> 100 B  nuevo='Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 292  0 B -> 100 B  nuevo='Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 293  0 B -> 100 B  nuevo='Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 294  0 B -> 101 B  nuevo='Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 amp'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4912: 189088 -> 190089 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 100 B  nuevo='Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 252  0 B -> 100 B  nuevo='Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 284  0 B -> 100 B  nuevo='Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 285  0 B -> 100 B  nuevo='Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 286  0 B -> 100 B  nuevo='Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 287  0 B -> 100 B  nuevo='Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 291  0 B -> 100 B  nuevo='Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 292  0 B -> 100 B  nuevo='Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 293  0 B -> 100 B  nuevo='Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 294  0 B -> 101 B  nuevo='Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 amp'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4913: 163536 -> 164537 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 100 B  nuevo='Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 252  0 B -> 100 B  nuevo='Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 284  0 B -> 100 B  nuevo='Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 285  0 B -> 100 B  nuevo='Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 286  0 B -> 100 B  nuevo='Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 287  0 B -> 100 B  nuevo='Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 291  0 B -> 100 B  nuevo='Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 292  0 B -> 100 B  nuevo='Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 293  0 B -> 100 B  nuevo='Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampl'
+    slot 294  0 B -> 101 B  nuevo='Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 amp'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4914: 219848 -> 220078 B  flag=1 blockSize=0x10000
+  slots totales: 23994 -> 23994; cambios:
+    slot 942  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 1506  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1698  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1704  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1710  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1716  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1740  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1746  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1752  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1758  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4915: 354104 -> 355024 B  flag=1 blockSize=0x10000
+  slots totales: 24000 -> 24000; cambios:
+    slot 942  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 944  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 945  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 947  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 1506  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1508  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1509  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1511  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1698  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1700  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1701  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1703  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1704  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1706  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1707  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1709  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1710  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1712  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1713  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1715  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1716  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1718  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1719  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1721  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1740  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1742  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1743  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1745  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1746  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1748  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1749  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1751  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1752  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1754  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1755  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1757  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1758  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1760  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1761  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1763  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4916: 358336 -> 359256 B  flag=1 blockSize=0x10000
+  slots totales: 23999 -> 23999; cambios:
+    slot 942  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 944  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 945  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 947  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 1506  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1508  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1509  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1511  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1698  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1700  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1701  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1703  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1704  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1706  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1707  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1709  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1710  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1712  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1713  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1715  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1716  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1718  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1719  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1721  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1740  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1742  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1743  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1745  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1746  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1748  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1749  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1751  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1752  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1754  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1755  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1757  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1758  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1760  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1761  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1763  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4917: 359920 -> 360840 B  flag=1 blockSize=0x10000
+  slots totales: 23995 -> 23995; cambios:
+    slot 942  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 944  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 945  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 947  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 1506  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1508  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1509  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1511  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1698  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1700  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1701  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1703  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1704  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1706  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1707  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1709  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1710  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1712  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1713  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1715  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1716  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1718  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1719  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1721  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1740  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1742  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1743  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1745  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1746  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1748  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1749  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1751  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1752  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1754  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1755  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1757  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1758  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1760  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1761  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1763  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4918: 456136 -> 457516 B  flag=1 blockSize=0x10000
+  slots totales: 23999 -> 23999; cambios:
+    slot 942  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 943  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 944  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 945  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 946  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 947  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 1506  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1507  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1508  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1509  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1510  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1511  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1698  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1699  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1700  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1701  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1702  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1703  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1704  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1705  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1706  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1707  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1708  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1709  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1710  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1711  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1712  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1713  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1714  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1715  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1716  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1717  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1718  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1719  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1720  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1721  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1740  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1741  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1742  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1743  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1744  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1745  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1746  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1747  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1748  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1749  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1750  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1751  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1752  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1753  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1754  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1755  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1756  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1757  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1758  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1759  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1760  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1761  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1762  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1763  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4919: 356232 -> 357152 B  flag=1 blockSize=0x10000
+  slots totales: 23995 -> 23995; cambios:
+    slot 942  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 944  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 945  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 947  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 1506  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1508  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1509  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1511  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1698  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1700  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1701  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1703  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1704  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1706  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1707  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1709  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1710  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1712  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1713  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1715  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1716  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1718  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1719  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1721  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1740  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1742  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1743  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1745  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1746  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1748  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1749  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1751  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1752  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1754  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1755  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1757  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1758  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1760  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1761  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1763  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4920: 308160 -> 309080 B  flag=1 blockSize=0x10000
+  slots totales: 24001 -> 24001; cambios:
+    slot 942  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 944  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 945  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 947  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 1506  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1508  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1509  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1511  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1698  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1700  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1701  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1703  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1704  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1706  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1707  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1709  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1710  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1712  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1713  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1715  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1716  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1718  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1719  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1721  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1740  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1742  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1743  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1745  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1746  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1748  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1749  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1751  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1752  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1754  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1755  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1757  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1758  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1760  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1761  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1763  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4921: 339296 -> 340216 B  flag=1 blockSize=0x10000
+  slots totales: 23998 -> 23998; cambios:
+    slot 942  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 944  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 945  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 947  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 1506  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1508  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1509  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1511  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1698  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1700  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1701  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1703  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1704  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1706  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1707  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1709  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1710  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1712  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1713  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1715  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1716  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1718  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1719  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1721  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1740  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1742  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1743  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1745  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1746  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1748  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1749  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1751  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1752  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1754  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1755  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1757  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1758  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1760  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1761  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1763  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4922: 306584 -> 307504 B  flag=1 blockSize=0x10000
+  slots totales: 23998 -> 23998; cambios:
+    slot 942  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 944  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 945  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 947  0 B -> 23 B  nuevo='♪Disco 01 sin tope♪'
+    slot 1506  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1508  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1509  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1511  0 B -> 23 B  nuevo='♪Disco 02 sin tope♪'
+    slot 1698  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1700  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1701  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1703  0 B -> 23 B  nuevo='♪Disco 03 sin tope♪'
+    slot 1704  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1706  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1707  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1709  0 B -> 23 B  nuevo='♪Disco 04 sin tope♪'
+    slot 1710  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1712  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1713  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1715  0 B -> 23 B  nuevo='♪Disco 05 sin tope♪'
+    slot 1716  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1718  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1719  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1721  0 B -> 23 B  nuevo='♪Disco 06 sin tope♪'
+    slot 1740  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1742  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1743  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1745  0 B -> 23 B  nuevo='♪Disco 07 sin tope♪'
+    slot 1746  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1748  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1749  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1751  0 B -> 23 B  nuevo='♪Disco 08 sin tope♪'
+    slot 1752  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1754  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1755  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1757  0 B -> 23 B  nuevo='♪Disco 09 sin tope♪'
+    slot 1758  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1760  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1761  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+    slot 1763  0 B -> 23 B  nuevo='♪Disco 10 sin tope♪'
+  reempaquetado: ok  registros de texto: ok
+  dry-run: no se ha escrito nada
+resultado: OK
+exit=0
+
+### try --seco
+[seco] validado: gbsound-grow-demo@0.1.0 base 3.0.0 contra C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+[seco] celdas: #1097 fila 0 +0 bytes 000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000 -> 0000000000000000f401000000000000e8080000300000000000403a000000000a1e9e000000060000000a00230308000100000000000400; #537 fila 0 +0 bytes 000000000000000000000000000000000000000000000000 -> 000002000400000002000400000002000400020202000000; #23 fila 0 +0 bytes 000000000000000000010000 -> 01eeffc00200000000010000; #23 fila 2 +0 bytes 000000000000000000010000 -> 02eeffc00200000000010000; #23 fila 4 +0 bytes 000000000000000000010000 -> 03eeffc00200000000010000; #1097 fila 1 +0 bytes 000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000 -> 0000000000000000f401000000000000e9080000300000000000413a000000000b1efc000000062c00000a00230308000100000000000400; #537 fila 44 +0 bytes 000000000000000000000000000000000000000000000000 -> 060008000a00060008000a00060008000a00020200000000; #23 fila 6 +0 bytes 000000000000000000010000 -> 04eeffc00200000000010000; #23 fila 8 +0 bytes 000000000000000000010000 -> 05eeffc00200000000010000; #23 fila 10 +0 bytes 000000000000000000010000 -> 06eeffc00200000000010000; #1097 fila 2 +0 bytes 000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000 -> 0000000000000000f401000000000000ea080000300000000000423a000000000c1e1c010000062d00000a00230308000100000000000400; #537 fila 45 +0 bytes 000000000000000000000000000000000000000000000000 -> 0c000e0010000c000e0010000c000e001000010100000000; #23 fila 12 +0 bytes 000000000000000000010000 -> 07eeffc00200000000010000; #23 fila 14 +0 bytes 000000000000000000010000 -> 08eeffc00200000000010000; #23 fila 16 +0 bytes 000000000000000000010000 -> 09eeffc00200000000010000; #1097 fila 3 +0 bytes 000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000 -> 0000000000000000f401000000000000eb080000300000000000433a000000000d1e1d010000062e00000a00230308000100000000000400; #537 fila 46 +0 bytes 000000000000000000000000000000000000000000000000 -> 120014001600120014001600120014001600010100000000; #23 fila 18 +0 bytes 000000000000000000010000 -> 0aeeffc00200000000010000; #23 fila 20 +0 bytes 000000000000000000010000 -> 0beeffc00200000000010000; #23 fila 22 +0 bytes 000000000000000000010000 -> 0ceeffc00200000000010000; #1097 fila 4 +0 bytes 000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000 -> 0000000000000000f401000000000000ec080000300000000000443a000000000e1e1e010000062f00000a00230308000100000000000400; #537 fila 47 +0 bytes 000000000000000000000000000000000000000000000000 -> 18001a001c0018001a001c0018001a001c00030000000000; #23 fila 24 +0 bytes 000000000000000000010000 -> 0deeffc00200000000010000; #23 fila 26 +0 bytes 000000000000000000010000 -> 0eeeffc00200000000010000; #23 fila 28 +0 bytes 000000000000000000010000 -> 0feeffc00200000000010000; #1097 fila 5 +0 bytes 000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000 -> 0000000000000000f401000000000000ed080000300000000000453a000000000f1e1f010000063000000a00230308000100000000000400; #537 fila 48 +0 bytes 000000000000000000000000000000000000000000000000 -> 1e00200022001e00200022001e0020002200030000000000; #23 fila 30 +0 bytes 000000000000000000010000 -> 10eeffc00200000000010000; #23 fila 32 +0 bytes 000000000000000000010000 -> 11eeffc00200000000010000; #23 fila 34 +0 bytes 000000000000000000010000 -> 12eeffc00200000000010000; #1097 fila 9 +0 bytes 000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000 -> 0000000000000000f401000000000000ee080000300000000000463a00000000101e23010000063100000a00230308000100000000000400; #537 fila 49 +0 bytes 000000000000000000000000000000000000000000000000 -> 240026002800240026002800240026002800010000000000; #23 fila 36 +0 bytes 000000000000000000010000 -> 13eeffc00200000000010000; #23 fila 38 +0 bytes 000000000000000000010000 -> 14eeffc00200000000010000; #23 fila 40 +0 bytes 000000000000000000010000 -> 15eeffc00200000000010000; #1097 fila 10 +0 bytes 000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000 -> 0000000000000000f401000000000000ef080000300000000000473a00000000111e24010000063400000a00230308000100000000000400; #537 fila 52 +0 bytes 000000000000000000000000000000000000000000000000 -> 2a002c002e002a002c002e002a002c002e00010000000000; #23 fila 42 +0 bytes 000000000000000000010000 -> 16eeffc00200000000010000; #23 fila 44 +0 bytes 000000000000000000010000 -> 17eeffc00200000000010000; #23 fila 46 +0 bytes 000000000000000000010000 -> 18eeffc00200000000010000; #1097 fila 11 +0 bytes 000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000 -> 0000000000000000f401000000000000f0080000300000000000483a00000000121e25010000063500000a00230308000100000000000400; #537 fila 53 +0 bytes 000000000000000000000000000000000000000000000000 -> 300032003400300032003400300032003400020000000000; #23 fila 48 +0 bytes 000000000000000000010000 -> 19eeffc00200000000010000; #23 fila 50 +0 bytes 000000000000000000010000 -> 1aeeffc00200000000010000; #23 fila 52 +0 bytes 000000000000000000010000 -> 1beeffc00200000000010000; #1097 fila 12 +0 bytes 000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000 -> 0000000000000000f4010000000000003d050000300000000000493a00000000051e26010000063600000100230108000000000000000400; #537 fila 54 +0 bytes 000000000000000000000000000000000000000000000000 -> 360038003a00360038003a00360038003a00010000000000; #23 fila 54 +0 bytes 000000000000000000010000 -> 1ceeffc00200000000010000; #23 fila 56 +0 bytes 000000000000000000010000 -> 1deeffc00200000000010000; #23 fila 58 +0 bytes 000000000000000000010000 -> 1eeeffc00200000000010000; #4905 id 158 slots 0 -> "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4905 id 252 slots 0 -> "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4905 id 284 slots 0 -> "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4905 id 285 slots 0 -> "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4905 id 286 slots 0 -> "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4905 id 287 slots 0 -> "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4905 id 291 slots 0 -> "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4905 id 292 slots 0 -> "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4905 id 293 slots 0 -> "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4905 id 294 slots 0 -> "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4906 id 158 slots 0 -> "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4906 id 252 slots 0 -> "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4906 id 284 slots 0 -> "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4906 id 285 slots 0 -> "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4906 id 286 slots 0 -> "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4906 id 287 slots 0 -> "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4906 id 291 slots 0 -> "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4906 id 292 slots 0 -> "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4906 id 293 slots 0 -> "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4906 id 294 slots 0 -> "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4907 id 158 slots 0 -> "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4907 id 252 slots 0 -> "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4907 id 284 slots 0 -> "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4907 id 285 slots 0 -> "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4907 id 286 slots 0 -> "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4907 id 287 slots 0 -> "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4907 id 291 slots 0 -> "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4907 id 292 slots 0 -> "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4907 id 293 slots 0 -> "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4907 id 294 slots 0 -> "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4908 id 158 slots 0 -> "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4908 id 252 slots 0 -> "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4908 id 284 slots 0 -> "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4908 id 285 slots 0 -> "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4908 id 286 slots 0 -> "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4908 id 287 slots 0 -> "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4908 id 291 slots 0 -> "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4908 id 292 slots 0 -> "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4908 id 293 slots 0 -> "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4908 id 294 slots 0 -> "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4909 id 158 slots 0 -> "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4909 id 252 slots 0 -> "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4909 id 284 slots 0 -> "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4909 id 285 slots 0 -> "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4909 id 286 slots 0 -> "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4909 id 287 slots 0 -> "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4909 id 291 slots 0 -> "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4909 id 292 slots 0 -> "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4909 id 293 slots 0 -> "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4909 id 294 slots 0 -> "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4910 id 158 slots 0 -> "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4910 id 252 slots 0 -> "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4910 id 284 slots 0 -> "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4910 id 285 slots 0 -> "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4910 id 286 slots 0 -> "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4910 id 287 slots 0 -> "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4910 id 291 slots 0 -> "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4910 id 292 slots 0 -> "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4910 id 293 slots 0 -> "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4910 id 294 slots 0 -> "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4911 id 158 slots 0 -> "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4911 id 252 slots 0 -> "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4911 id 284 slots 0 -> "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4911 id 285 slots 0 -> "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4911 id 286 slots 0 -> "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4911 id 287 slots 0 -> "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4911 id 291 slots 0 -> "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4911 id 292 slots 0 -> "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4911 id 293 slots 0 -> "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4911 id 294 slots 0 -> "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4912 id 158 slots 0 -> "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4912 id 252 slots 0 -> "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4912 id 284 slots 0 -> "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4912 id 285 slots 0 -> "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4912 id 286 slots 0 -> "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4912 id 287 slots 0 -> "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4912 id 291 slots 0 -> "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4912 id 292 slots 0 -> "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4912 id 293 slots 0 -> "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4912 id 294 slots 0 -> "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4913 id 158 slots 0 -> "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4913 id 252 slots 0 -> "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4913 id 284 slots 0 -> "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4913 id 285 slots 0 -> "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4913 id 286 slots 0 -> "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4913 id 287 slots 0 -> "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4913 id 291 slots 0 -> "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4913 id 292 slots 0 -> "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4913 id 293 slots 0 -> "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4913 id 294 slots 0 -> "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow."; #4914 id 161 slots 0 -> "♪Disco 01 sin tope♪"; #4914 id 255 slots 0 -> "♪Disco 02 sin tope♪"; #4914 id 287 slots 0 -> "♪Disco 03 sin tope♪"; #4914 id 288 slots 0 -> "♪Disco 04 sin tope♪"; #4914 id 289 slots 0 -> "♪Disco 05 sin tope♪"; #4914 id 290 slots 0 -> "♪Disco 06 sin tope♪"; #4914 id 294 slots 0 -> "♪Disco 07 sin tope♪"; #4914 id 295 slots 0 -> "♪Disco 08 sin tope♪"; #4914 id 296 slots 0 -> "♪Disco 09 sin tope♪"; #4914 id 297 slots 0 -> "♪Disco 10 sin tope♪"; #4915 id 161 slots 0,2,3,5 -> "♪Disco 01 sin tope♪"; #4915 id 255 slots 0,2,3,5 -> "♪Disco 02 sin tope♪"; #4915 id 287 slots 0,2,3,5 -> "♪Disco 03 sin tope♪"; #4915 id 288 slots 0,2,3,5 -> "♪Disco 04 sin tope♪"; #4915 id 289 slots 0,2,3,5 -> "♪Disco 05 sin tope♪"; #4915 id 290 slots 0,2,3,5 -> "♪Disco 06 sin tope♪"; #4915 id 294 slots 0,2,3,5 -> "♪Disco 07 sin tope♪"; #4915 id 295 slots 0,2,3,5 -> "♪Disco 08 sin tope♪"; #4915 id 296 slots 0,2,3,5 -> "♪Disco 09 sin tope♪"; #4915 id 297 slots 0,2,3,5 -> "♪Disco 10 sin tope♪"; #4916 id 161 slots 0,2,3,5 -> "♪Disco 01 sin tope♪"; #4916 id 255 slots 0,2,3,5 -> "♪Disco 02 sin tope♪"; #4916 id 287 slots 0,2,3,5 -> "♪Disco 03 sin tope♪"; #4916 id 288 slots 0,2,3,5 -> "♪Disco 04 sin tope♪"; #4916 id 289 slots 0,2,3,5 -> "♪Disco 05 sin tope♪"; #4916 id 290 slots 0,2,3,5 -> "♪Disco 06 sin tope♪"; #4916 id 294 slots 0,2,3,5 -> "♪Disco 07 sin tope♪"; #4916 id 295 slots 0,2,3,5 -> "♪Disco 08 sin tope♪"; #4916 id 296 slots 0,2,3,5 -> "♪Disco 09 sin tope♪"; #4916 id 297 slots 0,2,3,5 -> "♪Disco 10 sin tope♪"; #4917 id 161 slots 0,2,3,5 -> "♪Disco 01 sin tope♪"; #4917 id 255 slots 0,2,3,5 -> "♪Disco 02 sin tope♪"; #4917 id 287 slots 0,2,3,5 -> "♪Disco 03 sin tope♪"; #4917 id 288 slots 0,2,3,5 -> "♪Disco 04 sin tope♪"; #4917 id 289 slots 0,2,3,5 -> "♪Disco 05 sin tope♪"; #4917 id 290 slots 0,2,3,5 -> "♪Disco 06 sin tope♪"; #4917 id 294 slots 0,2,3,5 -> "♪Disco 07 sin tope♪"; #4917 id 295 slots 0,2,3,5 -> "♪Disco 08 sin tope♪"; #4917 id 296 slots 0,2,3,5 -> "♪Disco 09 sin tope♪"; #4917 id 297 slots 0,2,3,5 -> "♪Disco 10 sin tope♪"; #4918 id 161 slots 0,1,2,3,4,5 -> "♪Disco 01 sin tope♪"; #4918 id 255 slots 0,1,2,3,4,5 -> "♪Disco 02 sin tope♪"; #4918 id 287 slots 0,1,2,3,4,5 -> "♪Disco 03 sin tope♪"; #4918 id 288 slots 0,1,2,3,4,5 -> "♪Disco 04 sin tope♪"; #4918 id 289 slots 0,1,2,3,4,5 -> "♪Disco 05 sin tope♪"; #4918 id 290 slots 0,1,2,3,4,5 -> "♪Disco 06 sin tope♪"; #4918 id 294 slots 0,1,2,3,4,5 -> "♪Disco 07 sin tope♪"; #4918 id 295 slots 0,1,2,3,4,5 -> "♪Disco 08 sin tope♪"; #4918 id 296 slots 0,1,2,3,4,5 -> "♪Disco 09 sin tope♪"; #4918 id 297 slots 0,1,2,3,4,5 -> "♪Disco 10 sin tope♪"; #4919 id 161 slots 0,2,3,5 -> "♪Disco 01 sin tope♪"; #4919 id 255 slots 0,2,3,5 -> "♪Disco 02 sin tope♪"; #4919 id 287 slots 0,2,3,5 -> "♪Disco 03 sin tope♪"; #4919 id 288 slots 0,2,3,5 -> "♪Disco 04 sin tope♪"; #4919 id 289 slots 0,2,3,5 -> "♪Disco 05 sin tope♪"; #4919 id 290 slots 0,2,3,5 -> "♪Disco 06 sin tope♪"; #4919 id 294 slots 0,2,3,5 -> "♪Disco 07 sin tope♪"; #4919 id 295 slots 0,2,3,5 -> "♪Disco 08 sin tope♪"; #4919 id 296 slots 0,2,3,5 -> "♪Disco 09 sin tope♪"; #4919 id 297 slots 0,2,3,5 -> "♪Disco 10 sin tope♪"; #4920 id 161 slots 0,2,3,5 -> "♪Disco 01 sin tope♪"; #4920 id 255 slots 0,2,3,5 -> "♪Disco 02 sin tope♪"; #4920 id 287 slots 0,2,3,5 -> "♪Disco 03 sin tope♪"; #4920 id 288 slots 0,2,3,5 -> "♪Disco 04 sin tope♪"; #4920 id 289 slots 0,2,3,5 -> "♪Disco 05 sin tope♪"; #4920 id 290 slots 0,2,3,5 -> "♪Disco 06 sin tope♪"; #4920 id 294 slots 0,2,3,5 -> "♪Disco 07 sin tope♪"; #4920 id 295 slots 0,2,3,5 -> "♪Disco 08 sin tope♪"; #4920 id 296 slots 0,2,3,5 -> "♪Disco 09 sin tope♪"; #4920 id 297 slots 0,2,3,5 -> "♪Disco 10 sin tope♪"; #4921 id 161 slots 0,2,3,5 -> "♪Disco 01 sin tope♪"; #4921 id 255 slots 0,2,3,5 -> "♪Disco 02 sin tope♪"; #4921 id 287 slots 0,2,3,5 -> "♪Disco 03 sin tope♪"; #4921 id 288 slots 0,2,3,5 -> "♪Disco 04 sin tope♪"; #4921 id 289 slots 0,2,3,5 -> "♪Disco 05 sin tope♪"; #4921 id 290 slots 0,2,3,5 -> "♪Disco 06 sin tope♪"; #4921 id 294 slots 0,2,3,5 -> "♪Disco 07 sin tope♪"; #4921 id 295 slots 0,2,3,5 -> "♪Disco 08 sin tope♪"; #4921 id 296 slots 0,2,3,5 -> "♪Disco 09 sin tope♪"; #4921 id 297 slots 0,2,3,5 -> "♪Disco 10 sin tope♪"; #4922 id 161 slots 0,2,3,5 -> "♪Disco 01 sin tope♪"; #4922 id 255 slots 0,2,3,5 -> "♪Disco 02 sin tope♪"; #4922 id 287 slots 0,2,3,5 -> "♪Disco 03 sin tope♪"; #4922 id 288 slots 0,2,3,5 -> "♪Disco 04 sin tope♪"; #4922 id 289 slots 0,2,3,5 -> "♪Disco 05 sin tope♪"; #4922 id 290 slots 0,2,3,5 -> "♪Disco 06 sin tope♪"; #4922 id 294 slots 0,2,3,5 -> "♪Disco 07 sin tope♪"; #4922 id 295 slots 0,2,3,5 -> "♪Disco 08 sin tope♪"; #4922 id 296 slots 0,2,3,5 -> "♪Disco 09 sin tope♪"; #4922 id 297 slots 0,2,3,5 -> "♪Disco 10 sin tope♪"
+[seco] compilaria: C:\Proyectos\dev\contentreform-kit\build\pkmod\gbsound-grow-demo-0.1.0.pkmod
+[seco] instalaria: C:\games\switch2\Recompia-0.25.5\mods\gbsound-grow-demo-0.1.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "gbsound-grow-demo"; disabled -= "gbsound-grow-demo"  (no se escribe nada)
+[seco] mira en pantalla: Demo de 10 discos x 3 pistas (30): banco ampliado.
+exit=0

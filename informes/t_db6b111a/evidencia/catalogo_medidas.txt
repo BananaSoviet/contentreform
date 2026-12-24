@@ -1,0 +1,25 @@
+escrito C:\Proyectos\dev\contentreform-kit\informes\t_db6b111a\evidencia\catalogo_antes_despues.json
+usada 3674 {'aspecto': 0.982, 'relleno': 0.755, 'simetria_h': 0.975, 'simetria_v': 0.997, 'en_circulo': 0.992} True 
+usada 3675 {'aspecto': 0.982, 'relleno': 0.755, 'simetria_h': 0.975, 'simetria_v': 0.997, 'en_circulo': 0.992} True 
+usada 3676 {'aspecto': 0.982, 'relleno': 0.755, 'simetria_h': 0.975, 'simetria_v': 0.997, 'en_circulo': 0.992} True 
+usada 3677 {'aspecto': 0.982, 'relleno': 0.755, 'simetria_h': 0.975, 'simetria_v': 0.997, 'en_circulo': 0.992} True 
+usada 3678 {'aspecto': 0.982, 'relleno': 0.755, 'simetria_h': 0.975, 'simetria_v': 0.997, 'en_circulo': 0.992} True 
+usada 3679 {'aspecto': 0.982, 'relleno': 0.755, 'simetria_h': 0.975, 'simetria_v': 0.997, 'en_circulo': 0.992} True 
+usada 3680 {'aspecto': 0.982, 'relleno': 0.755, 'simetria_h': 0.975, 'simetria_v': 0.997, 'en_circulo': 0.992} True 
+usada 3681 {'aspecto': 0.982, 'relleno': 0.755, 'simetria_h': 0.975, 'simetria_v': 0.997, 'en_circulo': 0.992} True 
+usada 3682 {'aspecto': 0.982, 'relleno': 0.755, 'simetria_h': 0.975, 'simetria_v': 0.997, 'en_circulo': 0.992} True 
+usada 3683 {'aspecto': 0.982, 'relleno': 0.755, 'simetria_h': 0.975, 'simetria_v': 0.997, 'en_circulo': 0.992} True 
+usada 3748 {'aspecto': 0.982, 'relleno': 0.756, 'simetria_h': 0.972, 'simetria_v': 0.997, 'en_circulo': 0.993} True 
+propia 3684 {'aspecto': 0.951, 'relleno': 0.708, 'simetria_h': 0.825, 'simetria_v': 0.883, 'en_circulo': 0.954} True 
+propia 3685 {'aspecto': 0.951, 'relleno': 0.708, 'simetria_h': 0.826, 'simetria_v': 0.884, 'en_circulo': 0.954} True 
+propia 3686 {'aspecto': 0.951, 'relleno': 0.708, 'simetria_h': 0.825, 'simetria_v': 0.883, 'en_circulo': 0.954} True 
+propia 3687 {'aspecto': 0.951, 'relleno': 0.708, 'simetria_h': 0.825, 'simetria_v': 0.883, 'en_circulo': 0.954} True 
+propia 3688 {'aspecto': 0.951, 'relleno': 0.707, 'simetria_h': 0.826, 'simetria_v': 0.885, 'en_circulo': 0.954} True 
+propia 3689 {'aspecto': 0.951, 'relleno': 0.708, 'simetria_h': 0.825, 'simetria_v': 0.883, 'en_circulo': 0.954} True 
+propia 3690 {'aspecto': 0.951, 'relleno': 0.708, 'simetria_h': 0.825, 'simetria_v': 0.883, 'en_circulo': 0.954} True 
+propia 3691 {'aspecto': 0.951, 'relleno': 0.708, 'simetria_h': 0.825, 'simetria_v': 0.883, 'en_circulo': 0.954} True 
+propia 3692 {'aspecto': 0.951, 'relleno': 0.708, 'simetria_h': 0.825, 'simetria_v': 0.883, 'en_circulo': 0.954} True 
+propia 3693 {'aspecto': 0.951, 'relleno': 0.707, 'simetria_h': 0.825, 'simetria_v': 0.885, 'en_circulo': 0.954} True 
+FUERA 3694 {'aspecto': 0.841, 'relleno': 0.642, 'simetria_h': 0.574, 'simetria_v': 0.574, 'en_circulo': 0.803} False True
+FUERA 3695 None None False
+FUERA 3700 {'aspecto': 1.545, 'relleno': 0.599, 'simetria_h': 0.99, 'simetria_v': 0.458, 'en_circulo': 0.736} False True

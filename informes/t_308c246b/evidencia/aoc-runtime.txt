@@ -1,0 +1,86 @@
+== Recompia runtime (Dittobyte/Recompia, GPL-3.0-or-later): servicios aoc ==
+
+--- common.cpp:378-408 (add_on_contents) ---
+378| const std::vector<AddOnContent>& add_on_contents() {
+379|     static std::once_flag once;
+380|     static std::vector<AddOnContent> list;
+381|     std::call_once(once, [] {
+382|         const std::string dir = config_get_str("fs", "aoc_dir", "");
+383|         if (dir.empty()) return;
+384|         const uint64_t base = profile().program_id + 0x1000;   // the add-on base id, as aoc:u GetAddOnContentBaseId answers
+385|         std::error_code ec;
+386|         for (const auto& e : std::filesystem::directory_iterator(std::filesystem::u8path(dir), ec)) {
+387|             const auto u8name = e.path().filename().u8string();
+388|             const std::string name(u8name.begin(), u8name.end());
+389|             const std::filesystem::path romfs = e.path() / "romfs";
+390|             if (name.size() != 16 || !std::all_of(name.begin(), name.end(), [](unsigned char c) { return std::isxdigit(c); }) ||
+391|                 !std::filesystem::is_directory(romfs, ec))
+392|                 continue;
+393|             const uint64_t id = std::strtoull(name.c_str(), nullptr, 16);
+394|             if ((id & ~0xFFFull) != base || id == base) {
+395|                 NXLOG_W("aoc", "[fs] aoc_dir: %s is not an add-on of this title (base id 0x%016llX): ignored", name.c_str(),
+396|                         static_cast<unsigned long long>(base));
+397|                 continue;
+398|             }
+399|             const auto u8romfs = romfs.u8string();
+400|             list.push_back({id, static_cast<int32_t>(id - base), std::string(u8romfs.begin(), u8romfs.end())});
+401|         }
+402|         if (ec) NXLOG_W("aoc", "[fs] aoc_dir '%s' cannot be read: %s", dir.c_str(), ec.message().c_str());
+403|         std::sort(list.begin(), list.end(), [](const AddOnContent& a, const AddOnContent& b) { return a.id < b.id; });
+404|         for (const AddOnContent& a : list)
+405|             NXLOG_I("aoc", "add-on content %d (0x%016llX) installed from %s", a.index, static_cast<unsigned long long>(a.id), a.romfs.c_str());
+406|     });
+407|     return list;
+408| }
+
+--- misc_aoc.cpp:15-28 (aoc_list) ---
+15| uint32_t aoc_list(Request& req, Response& rsp, size_t at, bool this_title, const char* what) {
+16|     const ipc::Buffer b = req.out_buf(0);
+17|     zero_buffer(b);
+18|     const auto& list = add_on_contents();
+19|     const uint32_t offset = req.arg<uint32_t>(at), count = req.arg<uint32_t>(at + 4);
+20|     const uint64_t room = b.addr ? b.size / sizeof(uint32_t) : 0;
+21|     const uint64_t want = std::min<uint64_t>(count, room);
+22|     uint32_t n = 0;
+23|     for (size_t i = offset; this_title && i < list.size() && n < want; ++i, ++n)
+24|         std::memcpy(buf_mut(b) + n * sizeof(uint32_t), &list[i].index, sizeof(uint32_t));
+25|     rsp.push<uint32_t>(n);
+26|     NXLOG_I("aoc", "%s(offset %u, count %u): %u of %zu add-ons", what, offset, count, n, this_title ? list.size() : size_t{0});
+27|     return 0;
+28| }
+
+--- misc_aoc.cpp:62-70 ---
+62|         s.add_cmd(2, "CountAddOnContent", [](Request&, Response& rsp) -> uint32_t {
+63|             const auto n = static_cast<int32_t>(add_on_contents().size());
+64|             rsp.push<int32_t>(n);
+65|             NXLOG_I("aoc", "CountAddOnContent: %d", n);
+66|             return 0;
+67|         });
+68|         s.add_cmd(3, "ListAddOnContent", [](Request& req, Response& rsp) -> uint32_t {
+69|             return aoc_list(req, rsp, 0, true, "ListAddOnContent");
+70|         });
+
+--- fs_recompia.cpp:937-948 ---
+937|     // (u8 storage id, 7 bytes padding, u64 data id): nn::fs::MountAddOnContent opens an add-on's RomFS this way
+938|     s->add_cmd(202, "OpenDataStorageByDataId", [](Request& req, Response& rsp) -> uint32_t {
+939|         const uint64_t id = req.arg<uint64_t>(8);
+940|         auto img = aoc_image(id);
+941|         NXLOG_I("fs", "OpenDataStorageByDataId(storage %u, 0x%016llX): %s", req.arg<uint8_t>(0), static_cast<unsigned long long>(id),
+942|                 img ? "served from [fs] aoc_dir" : "not installed");
+943|         if (!img) return fs::rc::kTargetNotFound;
+944|         rsp.push_object(make_storage_rom(img));
+945|         return 0;
+946|     });
+947|     s->add_cmd(203, "OpenPatchDataStorageByCurrentProcess", [](Request&, Response&) -> uint32_t { return fs::rc::kTargetNotFound; });
+948|     s->add_cmd(205, "OpenDataStorageWithProgramIndex", rom_storage);
+
+--- pkp.log (Recompia-0.25.5, arranque 3.0.0 registrado 20-dic 15:02) ---
+186| [ 13.961202 I t13468 main] sm: sm: GetServiceHandle(aoc:u)
+202| [ 14.114976 I t13468 main] aoc: add-on content 1 (0x0400A3A01EE4D001) installed from nup_dump/aoc\0400A3A01EE4D001\romfs
+203| [ 14.114983 I t13468 main] aoc: CountAddOnContent: 1
+770| [ 18.388561 I t12640 guest-135] aoc: CountAddOnContent: 1
+771| [ 18.388966 I t12640 guest-135] aoc: ListAddOnContent(offset 0, count 1): 1 of 1 add-ons
+OpenDataStorageByDataId en pkp.log: 0
+MountAddOnContent en pkp.log: 0
+PrepareAddOnContent en pkp.log: 0
+NotifyMountAddOnContent en pkp.log: 0

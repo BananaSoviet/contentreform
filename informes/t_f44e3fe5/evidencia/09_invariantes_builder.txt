@@ -1,0 +1,7 @@
+root.rdb: 6156592 -> 6156592 B, entradas 65017/65017, difieren ['0x272C6EFB', '0x3A160928']: OK
+fdata: 918225824 -> 918225824 B (igual=True), bytes distintos 841054121..841073329 dentro del banco [0x32217790..0x3221c2b4): OK
+  banco 0x3A160928: dump 121520 B/145 streams -> mod 122288 B/147 streams; nuevos 2: ['0xC0FFEE01:GBS_MIX_D01V1_000xxxxx', '0xC0FFEE02:GBS_MIX_D01V2_001xxxxx']
+srst: 946606936 -> 967433368 B, pistas 145 -> 147, prefijo vanilla intacto=True
+  pista nueva idx 146 sound_id=0xC0FFEE01 mode=+5 ch=2 rate=48000 muestras=10218824 dur=212.892 s loop_start=0 doff=0x386c1330 dsize=10299400
+  pista nueva idx 147 sound_id=0xC0FFEE02 mode=+5 ch=2 rate=48000 muestras=10444800 dur=217.600 s loop_start=0 doff=0x39093b60 dsize=10526956
+RESULTADO: OK (0 fallo(s))

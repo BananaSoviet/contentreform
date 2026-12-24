@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "mod": "editmap-rejilla-3-0-0@0.1.0",
+  "base": "3.0.0",
+  "save": "C:\\Users\\eduar\\AppData\\Local\\hermes\\kanban\\boards\\pokopia-tools\\workspaces\\t_739db6cb\\copia-evidencia",
+  "page": "G00",
+  "dry_run": true,
+  "grids": [
+    {
+      "target": "C:\\Users\\eduar\\AppData\\Local\\hermes\\kanban\\boards\\pokopia-tools\\workspaces\\t_739db6cb\\copia-evidencia\\G00\\STGDAT02.BIN",
+      "dry_run": true,
+      "md5_before": "6397983107e5b4379576197924f6cd48",
+      "md5_after": "86e007e30028e13d5c012d7180fd203c",
+      "grid_md5_before": "86ad0271e670289b34e213dac830e32f",
+      "grid_md5_after": "42c66812ba8a212f3e0da8f41eee1f6d",
+      "roundtrip_ok": true,
+      "wrote": false,
+      "unchanged": false,
+      "backup": "",
+      "manifest": "",
+      "undo": [],
+      "notes": [
+        "dry-run: no se ha escrito nada"
+      ],
+      "zone": "STGDAT02.BIN",
+      "page": "G00",
+      "cells_changed": 19,
+      "properties_changed": 0,
+      "length_unchanged": true
+    }
+  ],
+  "written": []
+}

@@ -1,0 +1,142 @@
+== s7 misiones/peticiones DLC1 + kidstask (solo lectura) ==
+romfs: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+contenedor: 12897 entradas
+A) definicion de peticiones: entrada #70 count=1201 version=3 len=67320 stride=56
+   filas con id propio (+18!=0): 686 ; raices (+12==+18): 614 ; hijos: 72
+   u16 +6: {0: 515, 466: 264, 467: 83, 468: 7, 470: 332}
+   u16 +6 solo filas con id propio: {466: 264, 467: 83, 468: 7, 470: 332}
+   +0  (B): 47 valores distintos, top [(0, 515), (6, 257), (13, 76), (42, 72), (36, 70), (7, 20)]
+   +2  (H): 70 valores distintos, top [(65535, 522), (1, 96), (0, 72), (404, 50), (1419, 42), (110, 33)]
+   +4  (B): 33 valores distintos, top [(255, 763), (10, 57), (5, 41), (30, 36), (50, 36), (20, 25)]
+   +11 (B): 5 valores distintos, top [(0, 999), (1, 192), (5, 6), (19, 3), (7, 1)]
+   +20 (H): 9 valores distintos, top [(4, 521), (0, 515), (1, 114), (10, 21), (6, 14), (8, 8)]
+   raices con hijos: {708: 31, 710: 21, 707: 11, 151: 9}
+   NOTA: 2.0.1a documentado en peticiones-grafo-de-datos.md: #65 count=1201 ver=3, 652 con id, 580 raices, 72 hijos en 4 raices (31+21+11+9), +6: 470x325/466x259/467x60/468x7/0x1
+B) tablas de texto de peticiones en 3.0.0 (#2412-#2429, idiomas x variantes)
+   #2412 count=1201 version=2 len=80032 no_vacias=614
+   #2413 count=1201 version=2 len=53200 no_vacias=614
+   #2414 count=1201 version=2 len=60096 no_vacias=614
+   #2415 count=1201 version=2 len=55936 no_vacias=614
+   #2416 count=1201 version=2 len=57184 no_vacias=614
+   #2417 count=1201 version=2 len=55912 no_vacias=614
+   #2418 count=1201 version=2 len=51648 no_vacias=614
+   #2419 count=1201 version=2 len=57792 no_vacias=614
+   #2420 count=1201 version=2 len=50968 no_vacias=614
+   #2421 count=1201 version=2 len=37656 no_vacias=686
+   #2422 count=1201 version=2 len=30456 no_vacias=686
+   #2423 count=1201 version=2 len=28592 no_vacias=686
+   #2424 count=1201 version=2 len=33288 no_vacias=686
+   #2425 count=1201 version=2 len=29248 no_vacias=686
+   #2426 count=1201 version=2 len=31304 no_vacias=686
+   #2427 count=1201 version=2 len=31608 no_vacias=686
+   #2428 count=1201 version=2 len=33496 no_vacias=686
+   #2429 count=1201 version=2 len=31760 no_vacias=686
+   #2426 (titulos ES) no_vacias=686 ; #2417 (desc ES) no_vacias=614 ; filas con id propio en #70=686 ; raices=614
+   (2.0.1a: 18 tablas #2233-#2250, count=1201, version=2; 1.195 desc ES con texto segun la ficha del vault)
+C) claves en las 18 tablas de texto y filas candidatas del DLC 1
+   clave 'Cuenca'               tablas=0 filas=0 []
+   clave 'Coralina'             tablas=0 filas=0 []
+   clave 'coral'                tablas=0 filas=0 []
+   clave 'Coral'                tablas=0 filas=0 []
+   clave 'buce'                 tablas=0 filas=0 []
+   clave 'Buce'                 tablas=0 filas=0 []
+   clave 'fondo del mar'        tablas=1 filas=1 [(2417, 1)]
+   clave 'bajo el mar'          tablas=1 filas=1 [(2417, 1)]
+   clave 'limpiar perlas'       tablas=1 filas=1 [(2417, 1)]
+   clave 'Drifloon'             tablas=3 filas=3 [(2413, 1), (2415, 1), (2417, 1)]
+   clave 'Isla Ensueño'         tablas=2 filas=2 [(2417, 1), (2426, 1)]
+   clave 'Islas Ensueño'        tablas=1 filas=96 [(2417, 96)]
+   clave 'remolinos relucientes' tablas=1 filas=1 [(2417, 1)]
+   filas ES desc candidatas (2417): [720, 741, 742, 743]
+   r720  def: +0=37 +2=1 +4=255 +6=467 +12=720 +14=20 +18=720 | md5_tit=a443cd613ad7 md5_desc=8dfe68fa5770
+   r741  def: +0=6 +2=436 +4=2 +6=466 +12=741 +14=36 +18=741 | md5_tit=4c74d9f54d70 md5_desc=d6ae30b035b2
+   r742  def: +0=62 +2=1 +4=255 +6=467 +12=742 +14=37 +18=742 | md5_tit=0542f461865d md5_desc=21d8b5a7f0ec
+   r743  def: +0=16 +2=37 +4=1 +6=467 +12=743 +14=38 +18=743 | md5_tit=f7f85addc23f md5_desc=9639270227ed
+   barrido global (todas las entradas, solo lectura):
+   literal 'Cuenca Coralina'      tablas=3 total=6 [(3488, 1), (4793, 4), (5369, 1)]
+   literal 'Coralina'             tablas=4 total=7 [(3479, 1), (3488, 1), (4793, 4), (5369, 1)]
+   literal 'fondo del mar'        tablas=17 total=24 [(2093, 1), (2147, 1), (2192, 1), (2388, 1), (2390, 1), (2417, 1), (2453, 1), (3506, 1), (3524, 1), (3731, 3), (4116, 1), (4908, 1)]
+   literal 'bajo el mar'          tablas=4 total=5 [(2417, 1), (3740, 2), (3857, 1), (4910, 1)]
+   literal 'limpiar perlas'       tablas=1 total=1 [(2417, 1)]
+   literal 'Rumbo a una Isla'     tablas=1 total=1 [(2426, 1)]
+   #5369 fila 5 nombre no vacio=True md5=6e90ed1b11e3
+D) campos de mision en rodata de main 3.0.0
+   main rodata strings m_*Quest/Request: 50
+     m_CloudGeneralQuestRequestTypeHistory
+     m_CloudGeneralQuestRequestTypeLastOccur
+     m_DailyQuestOccurCount
+     m_GeneralQuestCoolTime
+     m_GeneralQuestHistory
+     m_GeneralQuestHistoryVer2
+     m_GeneralQuestHistoryVer3.m_CurrentNum
+     m_GeneralQuestHistoryVer3.m_LimitDay
+     m_GeneralQuestHistoryVer3.m_PreStateForUI
+     m_GeneralQuestHistoryVer3.m_ReceiveStage
+     m_GeneralQuestHistoryVer3.m_RequestCharaTown
+     m_GeneralQuestHistoryVer3.m_RequestId
+     m_GeneralQuestHistoryVer3.m_RequestNum
+     m_GeneralQuestHistoryVer3.m_RequestType
+     m_GeneralQuestHistoryVer3.m_RewardItem
+     m_GeneralQuestHistoryVer3.m_RewardNum
+     m_GeneralQuestHistoryVer3.m_State
+     m_GeneralQuestHistoryVer3.m_bGeneralQuestActive
+     m_GeneralQuestHistoryVer3.m_bJulyQuest
+     m_Quest
+     m_Quest_v1
+     m_RequestUpdateDayInTargetStagesFlag
+     m_UserRequested
+     m_bRequestRegisterFree
+     m_bRequestRegisterStory
+     m_contentsQuestSaveData
+     m_contentsQuestSaveDataVer2
+     m_eQuestLastAchieveItem
+     m_fQuestLastAchieveItemDate
+     m_generalQuestRequestTypeHistory
+     m_generalQuestRequestTypeLastOccur
+     m_nQuestLastAchieveNum
+     m_questRequestTypeLastAchieve
+     m_questRequestTypeLastReceive
+     m_reportInfo.m_uRequestArg0
+     m_reportInfo.m_uRequestArg1
+     m_reportInfo.m_uRequestArg2
+     m_reportInfo.m_uRequestIconId
+     m_reportInfo.m_uRequestIconType
+     m_reportInfo.m_uRequestItem
+     m_reportInfo.m_uRequestType
+     m_storyQuestDLC1History
+     m_storyQuestDLC2History
+     m_storyQuestDLC3History
+     m_storyQuestHistory
+     m_storyQuestHistoryVer2
+     m_storyQuestUIPreStateForUI
+     m_storyQuestUIState
+     m_uniqueQuestHistory
+     m_uniqueQuestHistoryVer2
+   literal m_storyQuestDLC1History                  en rodata=1
+   literal m_storyQuestDLC2History                  en rodata=1
+   literal m_storyQuestDLC3History                  en rodata=1
+   literal m_storyQuestHistory                      en rodata=2
+   literal m_GeneralQuestHistoryVer3.m_RequestId    en rodata=1
+   literal m_contentsQuestSaveData                  en rodata=2
+E) kidstask (motor) con C:/Proyectos/dev/pokopia-tools/build/t_2097af8d/kidstypeinfodb.yml
+   YAML tipos=1374 propiedades=3583
+   fichero: C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs\motor_asset_re\KIDS_PLATFORM_OUNCE\0x38f972af.fdata (3868 B)
+   nodos=33 aristas=58 propiedades=137
+      7 SIN_TIPO(0x0)
+      7 TypeInfo::TaskNode::View::3D::RegisterScenePlaceableByListContainer
+      5 TypeInfo::TaskNode::View::3D::RegisterLightByListContainer
+      2 TypeInfo::TaskNode::Behavior::Update
+      1 TypeInfo::TaskNode::Util::FrameSync
+      1 TypeInfo::TaskNode::Physics::Simulate
+      1 TypeInfo::TaskNode::Util::UpdateLevelEvent
+      1 TypeInfo::TaskNode::Util::EvaluateScript
+      1 TypeInfo::TaskNode::Util::UpdatePlaceable
+      1 TypeInfo::TaskNode::Util::ApplicationCallback
+      1 TypeInfo::TaskNode::View::3D::BeginRegisterLight
+      1 TypeInfo::TaskNode::View::3D::RegisterWindByOctreeManager
+      1 TypeInfo::TaskNode::View::3D::EndRegisterLightAndBeginRegisterPrimitive
+      1 TypeInfo::TaskNode::System::Empty
+      1 TypeInfo::TaskNode::View::3D::EndRegisterPrimitive
+      1 TypeInfo::TaskNode::View::CommitToNextRender
+   propiedades con Request/Quest/Task en el nombre: []
+== fin s7 ==

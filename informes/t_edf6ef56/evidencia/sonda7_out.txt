@@ -1,0 +1,6 @@
+dump {'chunk_header_size': 10, 'compressed_size': 19180, 'data_offset': 841054152, 'end_offset': 841073344, 'entry_size': 19236, 'entry_type': 0, 'flags': 4194304, 'is_compressed': True, 'metadata_size': 8, 'name_hash': 974522664, 'offset': 841054096, 'type_ktid': 3151208237, 'type_name': 'srsa', 'uncompressed_size': 121520}
+H0   {'chunk_header_size': 10, 'compressed_size': 19180, 'data_offset': 841054152, 'end_offset': 841073344, 'entry_size': 19236, 'entry_type': 0, 'flags': 4194304, 'is_compressed': True, 'metadata_size': 8, 'name_hash': 974522664, 'offset': 841054096, 'type_ktid': 3151208237, 'type_name': 'srsa', 'uncompressed_size': 122288}
+srst 0x272c6efb: 145 pistas, payload 946606880 B, fichero 946606936 B
+  todo el srst: canales Counter({2: 145})  hz Counter({48000: 145})  modo Counter({5: 145})  codec Counter({'ka1a': 145})
+  cue_id de discos con flags 0x100: 83  presentes en este srst: 0
+  cue_id de discos (las 3 listas) presentes en este srst: 0 de 318

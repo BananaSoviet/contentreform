@@ -1,0 +1,26 @@
+csv: informes/t_64e3a236/evidencia/items-3.0.0-completo.csv 6000
+grupo  0 filas=1822 con_nombre=   0 nameIndex_distintos=   0 con_desc=   0 bloques(+12>0)=   0 +8=
+   +38: {}
+   +45: {}  +46: {}  +47: {}
+   primeras palabras top25: []
+   nameIndex repetidos: 0 max 0
+grupo  1 filas=3107 con_nombre=2891 nameIndex_distintos=1851 con_desc=2445 bloques(+12>0)=2430 +8=
+   +38: {0: 2, 4: 119, 5: 121, 6: 765, 8: 196, 10: 341, 11: 250, 12: 29, 13: 79, 14: 57, 15: 46, 16: 44, 17: 22, 18: 748, 19: 72}
+   +45: {0: 1671, 1: 1195, 2: 25}  +46: {0: 1, 1: 201, 2: 1104, 6: 179, 7: 432, 8: 57, 13: 126, 14: 31, 15: 709, 18: 12, 21: 39}  +47: {0: 1797, 2: 264, 3: 93, 4: 246, 5: 88, 6: 279, 7: 66, 8: 58}
+   primeras palabras top25: [('regalo', 292), ('papel', 165), ('pared', 101), ('trofeo', 100), ('brote', 66), ('kit', 57), ('flores', 50), ('semillas', 47), ('mesa', 44), ('arbusto', 43), ('suelo', 43), ('set', 42), ('póster', 42), ('roca', 41), ('bloque', 40), ('globo', 36), ('tejado', 34), ('lámpara', 33), ('cama', 31), ('pista', 31), ('semilla', 30), ('silla', 30), ('pieza', 27), ('alfombra', 26), ('diario', 23)]
+   nameIndex repetidos: 785 max 100
+grupo  9 filas= 119 con_nombre= 119 nameIndex_distintos=  17 con_desc= 114 bloques(+12>0)= 115 +8=
+   +38: {4: 4, 6: 5, 8: 1, 11: 103, 13: 1, 14: 1, 18: 3, 19: 1}
+   +45: {0: 105, 2: 12, 3: 2}  +46: {1: 1, 2: 111, 6: 1, 7: 3, 15: 3}  +47: {0: 107, 2: 1, 6: 1, 7: 10}
+   primeras palabras top25: [('trofeo', 100), ('papel', 5), ('bloque', 2), ('adorno', 1), ('lámpara', 1), ('alfombra', 1), ('mesita', 1), ('cama', 1), ('tocador', 1), ('armario', 1), ('reloj', 1), ('telescopio', 1), ('cañón', 1), ('kit', 1), ('regalo', 1)]
+   nameIndex repetidos: 4 max 100
+grupo 10 filas= 605 con_nombre= 575 nameIndex_distintos= 387 con_desc= 354 bloques(+12>0)= 490 +8=
+   +38: {4: 19, 5: 44, 6: 160, 8: 31, 10: 42, 11: 40, 12: 5, 13: 14, 14: 10, 15: 14, 16: 4, 18: 174, 19: 18}
+   +45: {0: 314, 2: 26, 3: 209, 6: 26}  +46: {1: 31, 2: 202, 6: 31, 7: 83, 8: 11, 13: 37, 14: 6, 15: 166, 21: 8}  +47: {0: 350, 2: 60, 3: 11, 4: 17, 5: 40, 6: 50, 7: 23, 8: 24}
+   primeras palabras top25: [('regalo', 61), ('papel', 40), ('bloque', 25), ('póster', 24), ('pared', 22), ('tejado', 18), ('baldosas', 13), ('kit', 10), ('panel', 8), ('set', 8), ('cartel', 7), ('puerta', 6), ('semillas', 6), ('batido', 6), ('plancha', 6), ('valla', 6), ('bordillo', 6), ('pista', 6), ('mapa', 6), ('flores', 5), ('coral', 5), ('cama', 5), ('roca', 5), ('farola', 5), ('boletín', 5)]
+   nameIndex repetidos: 162 max 6
+grupo 11 filas= 347 con_nombre= 334 nameIndex_distintos= 249 con_desc= 166 bloques(+12>0)= 299 +8=
+   +38: {4: 12, 5: 7, 6: 83, 7: 66, 8: 8, 10: 10, 11: 42, 12: 1, 13: 5, 14: 2, 15: 3, 16: 3, 17: 2, 18: 78, 19: 12}
+   +45: {0: 143, 2: 35, 4: 153, 6: 3}  +46: {1: 8, 2: 103, 5: 66, 6: 10, 7: 31, 8: 6, 13: 27, 14: 3, 15: 74, 18: 2, 21: 4}  +47: {0: 159, 2: 8, 3: 21, 4: 31, 5: 49, 6: 32, 7: 28, 8: 6}
+   primeras palabras top25: [('vinilo', 28), ('regalo', 22), ('bloque', 16), ('papel', 16), ('diario', 8), ('gafas', 7), ('corona', 7), ('bolsa', 7), ('sombrero', 6), ('caja', 6), ('cañón', 5), ('flores', 5), ('semillas', 5), ('lazo', 4), ('diadema', 4), ('gorra', 4), ('escenario', 4), ('monitor', 4), ('marca', 4), ('cortina', 4), ('separador', 4), ('set', 4), ('riel', 4), ('cofia', 3), ('guirnalda', 3)]
+   nameIndex repetidos: 78 max 5

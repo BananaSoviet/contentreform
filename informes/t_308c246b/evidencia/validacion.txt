@@ -1,0 +1,196 @@
+zona origen (copia leida): C:/Games/switch2/Recompia-0.25.5/save/account/020000000000000070636552484e4341/G00/STGDAT02.BIN
+zona 3.0.0: STGDAT02.BIN  chunks=178  grid_md5=ca9eab27c01b219774d736d898402fa7
+celda propia: (991,68,766) = 161 (suelo en y=60 id=161)
+STGDAT06 escrito: C:\Proyectos\dev\contentreform-kit\build\t_308c246b\demo\mapas\STGDAT06  md5=629cbf28afb3022edb8ee52137f57878  roundtrip=True  wrote=True  bytes=3569708
+backup: C:\Proyectos\dev\contentreform-kit\build\backups\20261220-161710-STGDAT02.BIN
+
+$ pkp.py mod validate C:/Proyectos/dev/contentreform-kit/build/t_308c246b\demo --container C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs
+[exit 0]
+{
+  "ok": true,
+  "errors": []
+}
+
+$ pkp.py mod apply C:/Proyectos/dev/contentreform-kit/build/t_308c246b\demo --container C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs --dry-run
+[exit 0]
+{
+  "mod": "aoc-indice2-demo",
+  "mod_version": "0.1.0",
+  "manifest": "C:\\Proyectos\\dev\\contentreform-kit\\build\\t_308c246b\\demo\\mod.toml",
+  "container": "C:\\Games\\switch2\\Recompia-0.25.5\\nup_dump\\base\\romfs",
+  "dry_run": true,
+  "written": false,
+  "ok": true,
+  "issues": [],
+  "md5_before": {
+    "LD_C0_R.BIN": "13b92e73cb22de116762d9a838a7e4a3",
+    "LI_C0_R.IDX": "4b20a3165d10e7eb672d527754a5e328"
+  },
+  "md5_after": {
+    "LD_C0_R.BIN": "13b92e73cb22de116762d9a838a7e4a3",
+    "LI_C0_R.IDX": "4b20a3165d10e7eb672d527754a5e328"
+  },
+  "tables": [],
+  "undo": [],
+  "backup": null,
+  "notes": [
+    "ningun parche activo tras evaluar when: no se escribe nada"
+  ],
+  "container_protected": false,
+  "includes": [],
+  "when": {
+    "active": [],
+    "skipped": [],
+    "checks": []
+  }
+}
+
+$ pkp.py mod try C:/Proyectos/dev/contentreform-kit/build/t_308c246b\demo --container C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs --recompia C:/Games/switch2/Recompia-0.25.5 --seco
+[exit 0]
+[seco] validado: aoc-indice2-demo@0.1.0 base 3.0.0 contra C:\Games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+[seco] celdas: sin celdas declaradas
+[seco] compilaria: C:\Proyectos\dev\contentreform-kit\build\pkmod\aoc-indice2-demo-0.1.0.pkmod
+[seco] instalaria: C:\Games\switch2\Recompia-0.25.5\mods\aoc-indice2-demo-0.1.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "aoc-indice2-demo"; disabled -= "aoc-indice2-demo"  (no se escribe nada)
+[seco] mira en pantalla: Declara un add-on de índice 2 con rejilla STGDAT06 propia en su RomFS; sirve al banco de 3.0.0.
+
+$ pkp.py mod pack C:/Proyectos/dev/contentreform-kit/build/t_308c246b\demo --container C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs -o C:/Proyectos/dev/contentreform-kit/build/t_308c246b\pkmod
+[exit 0]
+{
+  "ok": true,
+  "mod": "aoc-indice2-demo",
+  "version": "0.1.0",
+  "package": "C:\\Proyectos\\dev\\contentreform-kit\\build\\t_308c246b\\pkmod\\aoc-indice2-demo-0.1.0.pkmod",
+  "sha256": "6635c90db83a42f21c366d29447927fc17a24619f312425f65b4fda723d8e6c8",
+  "files": [],
+  "warnings": [],
+  "img": null,
+  "settings_files": [],
+  "include_files": [],
+  "image_sources": [],
+  "load_sources": [],
+  "aoc": [
+    {
+      "index": 2,
+      "id": "0400A3A01EE4D002",
+      "aoc_id": "0400A3A01EE4D002",
+      "name": "Localizacion custom demo",
+      "grid": "mapas/STGDAT06",
+      "files": [
+        {
+          "path": "aoc/0400A3A01EE4D002/romfs/STGDAT06",
+          "size": 3569708,
+          "sha256": "44858108142b4a62daf51f00e0fd365e6c597c3baba64cd76cfdd50481c54064",
+          "file": "mapas/STGDAT06"
+        },
+        {
+          "path": "aoc/0400A3A01EE4D002/romfs/placeholder.txt",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "generado": true
+        }
+      ]
+    }
+  ]
+}
+
+$ pkp.py mod install C:/Proyectos/dev/contentreform-kit/build/t_308c246b\pkmod\aoc-indice2-demo-0.1.0.pkmod --container C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs --overlay C:/Proyectos/dev/contentreform-kit/build/t_308c246b\store --crear --forzar
+[exit 0]
+{
+  "ok": true,
+  "mod": "aoc-indice2-demo",
+  "version": "0.1.0",
+  "store": "C:\\Proyectos\\dev\\contentreform-kit\\build\\t_308c246b\\store",
+  "dir": "C:\\Proyectos\\dev\\contentreform-kit\\build\\t_308c246b\\store\\mods\\aoc-indice2-demo",
+  "dry_run": false,
+  "files": [],
+  "conflictos": [],
+  "celdas": {
+    "declaradas": 0,
+    "conflictos_resueltos": []
+  },
+  "avisos": [],
+  "servido": [],
+  "aoc": [
+    {
+      "index": 2,
+      "id": "0400A3A01EE4D002",
+      "aoc_id": "0400A3A01EE4D002",
+      "name": "Localizacion custom demo",
+      "grid": "mapas/STGDAT06",
+      "files": [
+        {
+          "path": "aoc/0400A3A01EE4D002/romfs/STGDAT06",
+          "size": 3569708,
+          "sha256": "44858108142b4a62daf51f00e0fd365e6c597c3baba64cd76cfdd50481c54064",
+          "file": "aoc/0400A3A01EE4D002/romfs/STGDAT06"
+        },
+        {
+          "path": "aoc/0400A3A01EE4D002/romfs/placeholder.txt",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "generado": true
+        }
+      ]
+    }
+  ],
+  "overlay": "C:\\Proyectos\\dev\\contentreform-kit\\build\\t_308c246b\\store\\mods\\aoc-indice2-demo"
+}
+
+$ pkp.py mod aoc-ini C:/Games/switch2/Recompia-0.25.5\pkp.ini --copia C:/Proyectos/dev/contentreform-kit/build/t_308c246b\pkp-copia.ini --aoc-dir C:/Proyectos/dev/contentreform-kit/build/t_308c246b\store\aoc
+[exit 0]
+{
+  "origen": "C:\\Games\\switch2\\Recompia-0.25.5\\pkp.ini",
+  "copia": "C:\\Proyectos\\dev\\contentreform-kit\\build\\t_308c246b\\pkp-copia.ini",
+  "aoc_dir": "C:/Proyectos/dev/contentreform-kit/build/t_308c246b\\store\\aoc",
+  "sha256_origen": "ef17d95da02fd660d8f6de77a9a6ace216175165147bd774a9472bb054772474",
+  "sha256_copia": "9078e70e37336ad69aaf4ac905a6de8276d1ae80cce19a19db6feacd5f45c3c8"
+}
+
+--- copia ini (lineas con fs/aoc_dir/romfs) ---
+  [fs]
+  romfs = nup_dump/base/romfs
+  romfs_base = 
+  aoc_dir = C:/Proyectos/dev/contentreform-kit/build/t_308c246b\store\aoc
+  [nvn]
+  [mods]
+  [account]
+  [net]
+  [play]
+--- almacen tras install ---
+  installed.json  1310 B
+  aoc\0400A3A01EE4D002\romfs\placeholder.txt  0 B
+  aoc\0400A3A01EE4D002\romfs\STGDAT06  3569708 B
+$ pkp.py mod uninstall aoc-indice2-demo --container C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs --overlay C:/Proyectos/dev/contentreform-kit/build/t_308c246b\store --forzar
+[exit 1]
+ERROR: C:\Proyectos\dev\contentreform-kit\build\t_308c246b\store: sin --img (PKP_ROMFS_IMG) no se puede demostrar que el original vuelve: pasa la imagen o repite con --sin-verificar
+
+almacen existe tras uninstall: True  aoc/ existe: True
+
+$ pkp.py mod uninstall aoc-indice2-demo --overlay C:/Proyectos/dev/contentreform-kit/build/t_308c246b/store --container C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs --forzar --sin-verificar --json
+[exit 0]
+{
+  "ok": true,
+  "mod": "aoc-indice2-demo",
+  "store": "C:\\Proyectos\\dev\\contentreform-kit\\build\\t_308c246b\\store",
+  "dry_run": false,
+  "removed": true,
+  "files": 0,
+  "verificacion": [],
+  "restaurados": 0,
+  "sombreados": 0,
+  "sin_original": 0,
+  "aoc": {
+    "declarados": 2,
+    "verificados": 2,
+    "retirados": 2,
+    "reversion": "byte a byte",
+    "errores": []
+  },
+  "errores": []
+}
+
+almacen tras uninstall: ['installed.json']
+aoc/ existe tras uninstall: True
+sha256 pkp.ini real ahora: ef17d95da02fd660d8f6de77a9a6ace216175165147bd774a9472bb054772474
+sha256_origen que reporto aoc-ini: ef17d95da02fd660d8f6de77a9a6ace216175165147bd774a9472bb054772474

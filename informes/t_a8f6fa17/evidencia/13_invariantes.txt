@@ -1,0 +1,15 @@
+$ python3.11 /c/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-mods/workspaces/t_a8f6fa17/verificar_invariantes.py
+root.rdb dump    : 6156592 B sha 5001a50d6c5e declaradas=65017 leidas=65017
+root.rdb derivado: 6156592 B sha 8431a50a8507 declaradas=65017 leidas=65017
+  entradas iguales dump/derivado: OK (65017/65017)
+  entradas con bytes distintos: 2 [('0x272c6efb', 957708, 221529933), ('0x3a160928', 1403304, 3151208237)]
+  solo cambian 0x272c6efb y 0x3a160928: OK
+0x738d2a35.fdata: 719767549 B (dump 719767549 B, igual=True) sha 4b7d80b8466d; entradas=7711; root.rdb idx=24 con 7711 entradas; coinciden 7711/7711
+  invariante 7711/7711: OK
+0x00011c54.fdata: 142246378 B (dump 142246378 B, igual=True) sha 352787a43c34; entradas=7872; root.rdb idx=0 con 7872 entradas; coinciden 7872/7872
+  invariante 7872/7872: OK
+audio/0x05d525ae.fdata: mod 918225824 B, dump 918225824 B, igual=True, sha 60dca3389427
+audio/root.rdb: mod 6156592 B, dump 6156592 B, igual=True, sha 8431a50a8507
+audio/0x272c6efb.file: mod 954356408 B, dump 946606936 B, delta +7749472 (crece; esperado)
+RESULTADO: OK (0 fallo(s))
+EXIT=0

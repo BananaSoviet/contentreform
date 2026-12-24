@@ -1,0 +1,24 @@
+#1097 header count: dump 6000 -> copia 6001
+#1097 filas 0..5999 identicas byte a byte: True
+fila 6000 == fila 4001 salvo +34 (u16 nameIndex): True nameIndex 4001=1 6000=3998
+nombres #4914 (jp): slots 23994 -> 23994, cambiados [23982, 23984]
+   bloque id 4001: 'Césped de Prueba' ; '' ; 'Céspedes de Prueba' ; '' ; '' ; ''
+nombres #4915 (en): slots 24000 -> 24000, cambiados [23982, 23984, 23985, 23987]
+   bloque id 4001: 'Césped de Prueba' ; '' ; 'Céspedes de Prueba' ; 'Césped de Prueba' ; '' ; 'Céspedes de Prueba'
+nombres #4919 (es): slots 23995 -> 23995, cambiados [23982, 23984, 23985, 23987]
+   bloque id 4001: 'Césped de Prueba' ; '' ; 'Céspedes de Prueba' ; 'Césped de Prueba' ; '' ; 'Céspedes de Prueba'
+desc #4905 (jp): slots 4000 -> 4000, cambiados [3998] | fila 3998: 'An invented turf for the test bench: it does not exist in the game.'
+desc #4906 (en): slots 4000 -> 4000, cambiados [3998] | fila 3998: 'An invented turf for the test bench: it does not exist in the game.'
+desc #4910 (es): slots 4000 -> 4000, cambiados [3998] | fila 3998: 'Un césped inventado para el banco: no existe en el juego.'
+tabla #4907 sin cambios: True (slots 4000)
+tabla #4908 sin cambios: True (slots 4000)
+tabla #4909 sin cambios: True (slots 4000)
+tabla #4911 sin cambios: True (slots 4000)
+tabla #4912 sin cambios: True (slots 4000)
+tabla #4913 sin cambios: True (slots 4000)
+tabla #4916 sin cambios: True (slots 23999)
+tabla #4917 sin cambios: True (slots 23995)
+tabla #4918 sin cambios: True (slots 23999)
+tabla #4920 sin cambios: True (slots 24001)
+tabla #4921 sin cambios: True (slots 23998)
+tabla #4922 sin cambios: True (slots 23998)

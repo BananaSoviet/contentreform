@@ -1,0 +1,198 @@
+$ pkp.py mod apply build/t_db6b111a/e2e-frio/pack --container <copia fría> --yes
+mod: mixtape-frio-db6b111a@0.1.0
+contenedor: C:\Proyectos\dev\contentreform-kit\build\t_db6b111a\e2e-frio\cold-container
+md5 antes : BIN 13b92e73cb22de116762d9a838a7e4a3  IDX 4b20a3165d10e7eb672d527754a5e328
+tabla #23: 12080 -> 12080 B  flag=1 blockSize=0x10000
+  diff: 5 tramo(s), 17 byte(s)
+    +64     0x00 -> 0x01
+    +65     0x00 -> 0xee
+    +66     0x00 -> 0xff
+    +67     0x00 -> 0xc0
+    +68     0x00 -> 0x02
+    +73     0x01 -> 0x0b
+    +88     0x00 -> 0x01
+    +89     0x00 -> 0xee
+    +90     0x00 -> 0xff
+    +91     0x00 -> 0xc0
+    +92     0x00 -> 0x02
+    +112    0x00 -> 0x01
+    +113    0x00 -> 0xee
+    +114    0x00 -> 0xff
+    +115    0x00 -> 0xc0
+    +116    0x00 -> 0x02
+    +121    0x01 -> 0x0b
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #69: 6208 -> 6208 B  flag=1 blockSize=0x10000
+  diff: 26 tramo(s), 33 byte(s)
+    +3412   0x00 -> 0x01
+    +3414   0x00 -> 0x01
+    +3420   0x00 -> 0x0a
+    +3422   0x00 -> 0x09
+    +3423   0x0a -> 0x00
+    +3544   0x00 -> 0x01
+    +3546   0x00 -> 0x01
+    +3552   0x00 -> 0x0a
+    +3555   0x0a -> 0x01
+    +3556   0x00 -> 0x01
+    +3558   0x00 -> 0x01
+    +3564   0x00 -> 0x0a
+    +3567   0x0a -> 0x02
+    +3568   0x00 -> 0x01
+    +3570   0x00 -> 0x01
+    +3576   0x00 -> 0x0a
+    +3579   0x0a -> 0x03
+    +3580   0x00 -> 0x01
+    +3582   0x00 -> 0x01
+    +3588   0x00 -> 0x0a
+    +3591   0x0a -> 0x04
+    +3592   0x00 -> 0x01
+    +3594   0x00 -> 0x01
+    +3600   0x00 -> 0x0a
+    +3603   0x0a -> 0x05
+    +3604   0x00 -> 0x01
+    +3606   0x00 -> 0x01
+    +3612   0x00 -> 0x0a
+    +3615   0x0a -> 0x0c
+    +3616   0x00 -> 0x01
+    +3618   0x00 -> 0x01
+    +3624   0x00 -> 0x0a
+    +3627   0x0a -> 0x11
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #537: 4888 -> 4888 B  flag=1 blockSize=0x10000
+  diff: 3 tramo(s), 3 byte(s)
+    +70     0x00 -> 0x02
+    +76     0x00 -> 0x04
+    +82     0x00 -> 0x01
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #1097: 336064 -> 336064 B  flag=1 blockSize=0x10000
+  diff: 9 tramo(s), 16 byte(s)
+    +128    0x00 -> 0xf4
+    +129    0x00 -> 0x01
+    +136    0x0f -> 0x28
+    +137    0x27 -> 0x0a
+    +140    0x00 -> 0x30
+    +146    0x00 -> 0x4a
+    +147    0x00 -> 0x3a
+    +152    0x0f -> 0x63
+    +153    0x27 -> 0x1e
+    +154    0x00 -> 0x9e
+    +158    0x00 -> 0x06
+    +162    0x00 -> 0x01
+    +164    0x00 -> 0x23
+    +165    0x00 -> 0x01
+    +166    0x00 -> 0x08
+    +174    0x00 -> 0x04
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #4905: 282728 -> 282788 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 60 B  nuevo='Prueba en frío del catálogo corregido (icono propio 3684).'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4906: 184880 -> 184940 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 60 B  nuevo='Prueba en frío del catálogo corregido (icono propio 3684).'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4907: 200392 -> 200452 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 60 B  nuevo='Prueba en frío del catálogo corregido (icono propio 3684).'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4908: 190920 -> 190980 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 60 B  nuevo='Prueba en frío del catálogo corregido (icono propio 3684).'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4909: 198128 -> 198188 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 60 B  nuevo='Prueba en frío del catálogo corregido (icono propio 3684).'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4910: 193248 -> 193308 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 60 B  nuevo='Prueba en frío del catálogo corregido (icono propio 3684).'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4911: 168960 -> 169020 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 60 B  nuevo='Prueba en frío del catálogo corregido (icono propio 3684).'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4912: 189088 -> 189148 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 60 B  nuevo='Prueba en frío del catálogo corregido (icono propio 3684).'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4913: 163536 -> 163596 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 158  0 B -> 60 B  nuevo='Prueba en frío del catálogo corregido (icono propio 3684).'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4914: 219848 -> 219876 B  flag=1 blockSize=0x10000
+  slots totales: 23994 -> 23994; cambios:
+    slot 942  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4915: 354104 -> 354272 B  flag=1 blockSize=0x10000
+  slots totales: 24000 -> 24000; cambios:
+    slot 942  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 944  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 945  0 B -> 55 B  nuevo='copy of <ininameicon>“♪Disco frío t_db6b111a♪”'
+    slot 947  0 B -> 57 B  nuevo='copies of <ininameicon>“♪Disco frío t_db6b111a♪”'
+  reempaquetado: ok  registros de texto: ok
+tabla #4916: 358336 -> 358454 B  flag=1 blockSize=0x10000
+  slots totales: 23999 -> 23999; cambios:
+    slot 942  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 944  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 945  0 B -> 31 B  nuevo='CD ♪Disco frío t_db6b111a♪'
+    slot 947  0 B -> 31 B  nuevo='CD ♪Disco frío t_db6b111a♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4917: 359920 -> 360046 B  flag=1 blockSize=0x10000
+  slots totales: 23995 -> 23995; cambios:
+    slot 942  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 944  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 945  0 B -> 35 B  nuevo='CD con ♪Disco frío t_db6b111a♪'
+    slot 947  0 B -> 35 B  nuevo='CD con ♪Disco frío t_db6b111a♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4918: 456136 -> 456365 B  flag=1 blockSize=0x10000
+  slots totales: 23999 -> 23999; cambios:
+    slot 942  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 943  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 944  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 945  0 B -> 48 B  nuevo='CD mit <ininameicon>♪Disco frío t_db6b111a♪'
+    slot 946  0 B -> 48 B  nuevo='CD mit <ininameicon>♪Disco frío t_db6b111a♪'
+    slot 947  0 B -> 49 B  nuevo='CDs mit <ininameicon>♪Disco frío t_db6b111a♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4919: 356232 -> 356350 B  flag=1 blockSize=0x10000
+  slots totales: 23995 -> 23995; cambios:
+    slot 942  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 944  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 945  0 B -> 31 B  nuevo='CD ♪Disco frío t_db6b111a♪'
+    slot 947  0 B -> 31 B  nuevo='CD ♪Disco frío t_db6b111a♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4920: 308160 -> 308272 B  flag=1 blockSize=0x10000
+  slots totales: 24001 -> 24001; cambios:
+    slot 942  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 944  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 945  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 947  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4921: 339296 -> 339408 B  flag=1 blockSize=0x10000
+  slots totales: 23998 -> 23998; cambios:
+    slot 942  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 944  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 945  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 947  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+  reempaquetado: ok  registros de texto: ok
+tabla #4922: 306584 -> 306696 B  flag=1 blockSize=0x10000
+  slots totales: 23998 -> 23998; cambios:
+    slot 942  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 944  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 945  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+    slot 947  0 B -> 28 B  nuevo='♪Disco frío t_db6b111a♪'
+  reempaquetado: ok  registros de texto: ok
+  contenedor sustituido en la copia C:\Proyectos\dev\contentreform-kit\build\t_db6b111a\e2e-frio\cold-container
+md5 despues: BIN 38edb84d4d1e0f767d2862594bf09cc4  IDX b3e91269fd526bd234d95f9fcadb8192
+backup: C:\Proyectos\dev\contentreform-kit\build\t_db6b111a\e2e-frio\cold-container\.pkp-backup\20261221-015941
+deshacer:
+  cp C:\Proyectos\dev\contentreform-kit\build\t_db6b111a\e2e-frio\cold-container\.pkp-backup\20261221-015941\LD_C0_R.BIN C:\Proyectos\dev\contentreform-kit\build\t_db6b111a\e2e-frio\cold-container\LD_C0_R.BIN
+  cp C:\Proyectos\dev\contentreform-kit\build\t_db6b111a\e2e-frio\cold-container\.pkp-backup\20261221-015941\LI_C0_R.IDX C:\Proyectos\dev\contentreform-kit\build\t_db6b111a\e2e-frio\cold-container\LI_C0_R.IDX
+resultado: OK
+exit=0
+
+38edb84d4d1e0f767d2862594bf09cc4 *build/t_db6b111a/e2e-frio/cold-container/LD_C0_R.BIN
+b3e91269fd526bd234d95f9fcadb8192 *build/t_db6b111a/e2e-frio/cold-container/LI_C0_R.IDX
+
+dump real (debe seguir igual):
+13b92e73cb22de116762d9a838a7e4a3 *C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs/LD_C0_R.BIN
+4b20a3165d10e7eb672d527754a5e328 *C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs/LI_C0_R.IDX

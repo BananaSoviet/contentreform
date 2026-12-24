@@ -1,0 +1,26 @@
+# 00_antes_shas (ronda 3, t_a8f6fa17)
+$ sha256sum <fuentes, compuesto r2, pkmod r2>
+3636ace3976f2c52dcf3b8dbe99c6c99b16b4201dff3cbeba8ab5ba0d7d05942 *ejemplos/banco-lote-3.0.0/mod.toml
+34895e31e427a066d14f654d8b07ecbe746e09bfa432cccde7800e019087c5f4 *build/guion-h0-disco-3.0.0/mod.toml
+dd3612f2428da8539be0b895f7778b9b07a33b5ddf61c6b2e6651892fe90acf9 *build/shinydex-gyarados/mod.toml
+7b4c16e39d0944fa137484df3141467eb1125a960758fc6749b7044e66b2cd89 *build/banco-unico-3.0.0/mod.toml
+60a4994bb4ac7f4c688d135a93400b68f6c9efac34d8a8ee8495611172d8cd08 *build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+
+$ stat -c '%s %y %n' ...
+7015 2026-12-19 23:42:24.217817200 +0100 ejemplos/banco-lote-3.0.0/mod.toml
+22710 2026-12-20 17:02:01.998675700 +0100 build/guion-h0-disco-3.0.0/mod.toml
+3966 2026-12-20 17:01:13.845910000 +0100 build/shinydex-gyarados/mod.toml
+21830 2026-12-20 05:14:46.107629600 +0100 build/banco-unico-3.0.0/mod.toml
+2864251727 2026-12-20 05:12:34.493551700 +0100 build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+
+# dump (solo lectura, srst y banco)
+75ebdc878780f0cccffb30f3ae966594860e9b955fac2cee5849a13315934df5 *C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file
+dc57a18966c7463569e9a1a2fede0e324e7b05da652b2059c58be790eb56f8c7 *C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata
+5001a50d6c5eb8275a2a131e97d787898087badadce2df2c7bb277625d05a960 *C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb
+d7103a512d173309ffd9af157741398b3ecffb284c498f38caca851e9d452cba *C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata
+7f2dc33958b035eb975fc1bd7028fa1a38086a36ed38e9aa80b0ad4788bfd223 *C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs/motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata
+
+# H0 r2 conservado en build/banco-unico-3.0.0/audio (sha igual al informe r2)
+60dca3389427de10689e37dd4fb1ac668b4c0e8d03a6a1f7692620569755c7e4 *build/banco-unico-3.0.0/audio/0x05d525ae.fdata
+74719646cebf07756baaf8329a06ac488fb3f3e8d3cc468f4a6805bb9513e5be *build/banco-unico-3.0.0/audio/0x272c6efb.file
+8431a50a850779e80253da16d68e2a6ec596e851954e59f64155c3a9edc0dbd3 *build/banco-unico-3.0.0/audio/root.rdb

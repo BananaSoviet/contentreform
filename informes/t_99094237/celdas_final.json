@@ -1,0 +1,735 @@
+{
+ "edits": [
+  {
+   "table": 1097,
+   "row": 63,
+   "offset": 34,
+   "type": "u16",
+   "expect": "2281",
+   "value": "2963"
+  },
+  {
+   "table": 1097,
+   "row": 64,
+   "offset": 34,
+   "type": "u16",
+   "expect": "2282",
+   "value": "2962"
+  },
+  {
+   "table": 1097,
+   "row": 54,
+   "offset": 0,
+   "type": "bytes",
+   "expect": "000000000000000000000000000000000f2700000000000000000000000000000f2700000000000000000000000000000000000000000000",
+   "value": "0000000000000000f401000000000000ec080000300000000000443a000000000e1e9e000000064b00000a00230308000100000000000400"
+  },
+  {
+   "table": 537,
+   "row": 75,
+   "offset": 0,
+   "type": "bytes",
+   "expect": "000000000000000000000000000000000000000000000000",
+   "value": "6b026c0200006b026c0200006b026c020000020000000000"
+  },
+  {
+   "table": 23,
+   "row": 619,
+   "offset": 0,
+   "type": "bytes",
+   "expect": "000000000000000000010000",
+   "value": "01eeffc0d500000000010000"
+  },
+  {
+   "table": 23,
+   "row": 620,
+   "offset": 0,
+   "type": "bytes",
+   "expect": "000000000000000000010000",
+   "value": "02eeffc0da00000000010000"
+  }
+ ],
+ "texts": [
+  {
+   "table": 4919,
+   "id": 2966,
+   "slot": 0,
+   "value": "Baya de prueba",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 2966,
+   "slot": 2,
+   "value": "Bayas de prueba",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 2966,
+   "slot": 3,
+   "value": "Baya de prueba",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 2966,
+   "slot": 5,
+   "value": "Bayas de prueba",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 2965,
+   "slot": 0,
+   "value": "Baya de prueba 2",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 2965,
+   "slot": 2,
+   "value": "Bayas de prueba 2",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 2965,
+   "slot": 3,
+   "value": "Baya de prueba 2",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 2965,
+   "slot": 5,
+   "value": "Bayas de prueba 2",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4914,
+   "id": 161,
+   "slot": 0,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4915,
+   "id": 161,
+   "slot": 0,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4915,
+   "id": 161,
+   "slot": 2,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4915,
+   "id": 161,
+   "slot": 3,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4915,
+   "id": 161,
+   "slot": 5,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4916,
+   "id": 161,
+   "slot": 0,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4916,
+   "id": 161,
+   "slot": 2,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4916,
+   "id": 161,
+   "slot": 3,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4916,
+   "id": 161,
+   "slot": 5,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4917,
+   "id": 161,
+   "slot": 0,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4917,
+   "id": 161,
+   "slot": 2,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4917,
+   "id": 161,
+   "slot": 3,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4917,
+   "id": 161,
+   "slot": 5,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4918,
+   "id": 161,
+   "slot": 0,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4918,
+   "id": 161,
+   "slot": 1,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4918,
+   "id": 161,
+   "slot": 2,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4918,
+   "id": 161,
+   "slot": 3,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4918,
+   "id": 161,
+   "slot": 4,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4918,
+   "id": 161,
+   "slot": 5,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 161,
+   "slot": 0,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 161,
+   "slot": 2,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 161,
+   "slot": 3,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 161,
+   "slot": 5,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4920,
+   "id": 161,
+   "slot": 0,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4920,
+   "id": 161,
+   "slot": 2,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4920,
+   "id": 161,
+   "slot": 3,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4920,
+   "id": 161,
+   "slot": 5,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4921,
+   "id": 161,
+   "slot": 0,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4921,
+   "id": 161,
+   "slot": 2,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4921,
+   "id": 161,
+   "slot": 3,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4921,
+   "id": 161,
+   "slot": 5,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4922,
+   "id": 161,
+   "slot": 0,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4922,
+   "id": 161,
+   "slot": 2,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4922,
+   "id": 161,
+   "slot": 3,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4922,
+   "id": 161,
+   "slot": 5,
+   "value": "♪H0-NUEVO♪",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4905,
+   "id": 158,
+   "slot": 0,
+   "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4906,
+   "id": 158,
+   "slot": 0,
+   "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4907,
+   "id": 158,
+   "slot": 0,
+   "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4908,
+   "id": 158,
+   "slot": 0,
+   "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4909,
+   "id": 158,
+   "slot": 0,
+   "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4911,
+   "id": 158,
+   "slot": 0,
+   "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4912,
+   "id": 158,
+   "slot": 0,
+   "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4913,
+   "id": 158,
+   "slot": 0,
+   "value": "H0 PRUEBA D - DISCO NUEVO CON ATRIBUTOS PROPIOS",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 1568,
+   "slot": 0,
+   "value": "When A: fichas=6000 y version=3 (hueco 34)",
+   "when": {
+    "fichas": [
+     "6000"
+    ],
+    "version": [
+     "3"
+    ]
+   },
+   "expect_sha256": "7db62c14bd36cd8ce75b52e413d4850a44bb5781a70ee13257eb9b438b3d7e9a"
+  },
+  {
+   "table": 4919,
+   "id": 2382,
+   "slot": 0,
+   "value": "When B: rama si no (no debe verse; hueco 35)",
+   "when": {
+    "query: {{fichas}} <> 6000": [
+     "true"
+    ]
+   },
+   "expect_sha256": "a0d9c5dc8416605d9b5a329fd864b6af705c847edd87f997fedb28d3984c6cd8"
+  },
+  {
+   "table": 4919,
+   "id": 1100,
+   "slot": 0,
+   "value": "When A2: fichas=9999 (no debe verse; hueco 36)",
+   "when": {
+    "fichas": [
+     "9999"
+    ]
+   },
+   "expect_sha256": "93633c7c6bbabd5303843db4ad86cb77da560acb78670388cbe0892da51da05e"
+  },
+  {
+   "table": 4919,
+   "id": 1661,
+   "slot": 0,
+   "value": "When B2: rama si no de una condicion falsa (hueco 37)",
+   "when": {
+    "query: {{fichas}} <> 9999": [
+     "true"
+    ]
+   },
+   "expect_sha256": "fdba44470a8f0656f6186a8323f80e1b25dd6e131169bf9cb642707ade95da6f"
+  },
+  {
+   "table": 4906,
+   "id": 3998,
+   "slot": 0,
+   "value": "An invented turf for the test bench: it does not exist in the game.",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4905,
+   "id": 3998,
+   "slot": 0,
+   "value": "An invented turf for the test bench: it does not exist in the game.",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 4001,
+   "slot": 3,
+   "value": "Césped de Prueba",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 4001,
+   "slot": 5,
+   "value": "Céspedes de Prueba",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4915,
+   "id": 4001,
+   "slot": 3,
+   "value": "Césped de Prueba",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4915,
+   "id": 4001,
+   "slot": 5,
+   "value": "Céspedes de Prueba",
+   "when": null,
+   "expect_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "table": 4919,
+   "id": 2351,
+   "slot": 0,
+   "value": "Include anidado: hueco 33",
+   "when": {
+    "version": [
+     "3"
+    ]
+   },
+   "expect_sha256": "c8ff6a690def1fb4d056d993ab8909a30564dbbfecccfe6737d9aa54d2d92b44"
+  }
+ ],
+ "high_texts": [
+  {
+   "id": 2281,
+   "langs": [
+    "es"
+   ],
+   "singular": "Objeto config: {{config:modo_demo}} (hueco 38)",
+   "plural": ""
+  },
+  {
+   "id": 1892,
+   "langs": [
+    "jp",
+    "en",
+    "fr",
+    "it",
+    "de",
+    "es",
+    "zh-TW",
+    "kr",
+    "zh-CN"
+   ],
+   "singular": "{{i18n:demo_i18n}}",
+   "plural": ""
+  }
+ ],
+ "text_ops": [
+  {
+   "table": 4919,
+   "id": 2282,
+   "slot": 0,
+   "operation": "Append",
+   "value": "♪"
+  },
+  {
+   "table": 4919,
+   "id": 2282,
+   "slot": 2,
+   "operation": "Append",
+   "value": "♪"
+  },
+  {
+   "table": 4919,
+   "id": 2282,
+   "slot": 3,
+   "operation": "Append",
+   "value": "♪"
+  },
+  {
+   "table": 4919,
+   "id": 2282,
+   "slot": 5,
+   "operation": "Append",
+   "value": "♪"
+  }
+ ],
+ "loads": [
+  {
+   "target": 4910,
+   "from_file": "assets/load_4910_es.bin",
+   "target_locale": "es",
+   "log_name": "carga-4910"
+  }
+ ],
+ "adds": [
+  {
+   "table": 1097,
+   "row": 6000,
+   "copy_from": 4001
+  }
+ ],
+ "copies": [
+  {
+   "table": 1097,
+   "row": 6000,
+   "source_id": 4,
+   "new_id": 4001,
+   "langs": [
+    "jp",
+    "en",
+    "es"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "target": 6187,
+   "fdata": "",
+   "entry": null,
+   "texture": 43,
+   "from_file": "assets/cesped-1024x512.png"
+  },
+  {
+   "target": 6187,
+   "fdata": "",
+   "entry": null,
+   "texture": 44,
+   "from_file": "assets/cesped-1024x512.png"
+  },
+  {
+   "target": null,
+   "fdata": "motor_asset_re/KIDS_PLATFORM_OUNCE/MountPoint_2/0xc884bce7.fdata",
+   "entry": 1496781504,
+   "texture": 0,
+   "from_file": "assets/bc6h-32.png"
+  }
+ ],
+ "romfs": [
+  {
+   "path": "motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file",
+   "file": "audio/0x272c6efb.file",
+   "original_sha256": null
+  },
+  {
+   "path": "motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata",
+   "file": "audio/0x05d525ae.fdata",
+   "original_sha256": null
+  },
+  {
+   "path": "motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb",
+   "file": "audio/root.rdb",
+   "original_sha256": null
+  },
+  {
+   "path": "motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata",
+   "file": "texturas/0x00011c54.fdata",
+   "original_sha256": "7f2dc33958b035eb975fc1bd7028fa1a38086a36ed38e9aa80b0ad4788bfd223"
+  }
+ ],
+ "includes": [
+  {
+   "from_file": "parches/padre.json",
+   "log_name": "g-include",
+   "when": {
+    "version": [
+     "3"
+    ]
+   }
+  },
+  {
+   "from_file": "parches/hijos/nieto.json",
+   "log_name": "",
+   "when": {}
+  }
+ ],
+ "tokens": [
+  {
+   "name": "fichas",
+   "table": 1097,
+   "row": 0,
+   "offset": 0,
+   "type": "u32"
+  },
+  {
+   "name": "version",
+   "table": 1097,
+   "row": 0,
+   "offset": 4,
+   "type": "u32"
+  }
+ ],
+ "config_schema": "{'modo_demo': ConfigOption(name='modo_demo', default='DEMO-APAGADO', allow_values=('DEMO-APAGADO', 'DEMO-ENCENDIDO'), allow_multiple=False, allow_blank=False, description='Interruptor visible del demo de config: el nombre del hueco 38 muestra el valor.', section='')}"
+}

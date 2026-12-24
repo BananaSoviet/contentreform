@@ -1,0 +1,8 @@
+copia-save STGDAT02 md5 6397983107e5b4379576197924f6cd48 grid 86ad0271e670289b34e213dac830e32f chunks 178 parts 7004
+copia-demo STGDAT02 md5 86e007e30028e13d5c012d7180fd203c grid 42c66812ba8a212f3e0da8f41eee1f6d chunks 178 parts 7004
+celdas distintas en toda la rejilla: 19
+copy 4x4 (916..919, y=31, z=858..861): bloques = [146, 146, 146, 146, 146, 146, 146, 146, 146, 146, 146, 146, 146, 146, 146, 146]
+set 3 (934..936, y=31, z=856): bloques = [146, 146, 146]
+origen (924..927, y=31, z=854..857) sigue = [146]
+vecinas intactas: (915,31,858)=349 (920,31,861)=349 (933,31,856)=146 (937,31,856)=349
+ordenes de celdas distintas: []

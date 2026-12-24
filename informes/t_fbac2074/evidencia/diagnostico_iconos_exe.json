@@ -1,0 +1,68 @@
+{
+  "frozen": true,
+  "python": "3.11.15",
+  "executable": "C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-exe\\GBSoundMixtapes\\GBSoundMixtapes.exe",
+  "numpy": "2.4.6",
+  "imagecodecs": "2026.3.6",
+  "PIL": "13.0.0",
+  "ffmpeg": "C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-exe\\GBSoundMixtapes\\_internal\\ffmpeg.exe",
+  "ffmpeg_version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "bcn_decode": 4,
+  "iconos": {
+    "romfs": "C:/Games/switch2/Recompia-0.25.5",
+    "backend": {
+      "numpy": true,
+      "imagecodecs": true,
+      "PIL": true,
+      "ffmpeg": "C:\\Proyectos\\dev\\contentreform-kit\\build\\builder-exe\\GBSoundMixtapes\\_internal\\ffmpeg.exe",
+      "frozen": true
+    },
+    "apariencias": 11,
+    "apariencia": 3674,
+    "sprite_info": {
+      "tabla": "0xb4b1fe49",
+      "idx": 374,
+      "page": 1,
+      "uv": [
+        0.9648,
+        0.668,
+        1.0,
+        0.668,
+        0.9648,
+        0.7031,
+        1.0,
+        0.7031
+      ],
+      "fdata": "motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata",
+      "g1t": {
+        "name_hash": "0xa0ce9914",
+        "bytes": 8388684,
+        "texturas": [
+          {
+            "width": 2048,
+            "height": 2048,
+            "formato": "bc7",
+            "mips": 1
+          },
+          {
+            "width": 2048,
+            "height": 2048,
+            "formato": "bc7",
+            "mips": 1
+          }
+        ]
+      }
+    },
+    "pagina": {
+      "ok": true,
+      "tam": [
+        2048,
+        2048
+      ]
+    },
+    "miniatura": [
+      96,
+      96
+    ]
+  }
+}

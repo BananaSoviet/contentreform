@@ -1,0 +1,10 @@
+# 17_shas_docs (cierre de entrega ronda 3)
+c8bdc17c1b5a91e9bef7ceeed3f12632822b638a7901e6fbe905c95d2e915c17 *docs/GUION-BANCO-UNICO-3.0.0.md
+9593b8a8a9d2a22c9b116bb9e17a2601e119bc5eca497c2a6967f3bdca6d2199 *informes/t_a8f6fa17/INFORME.md
+02821b42c0972990139db11cc46da354ec79cf97a1d142045a400c4a6a6d7a21 *build/banco-unico-3.0.0/mod.toml
+4b9ef3c4c1c5cc069f6fedf70c811fb8063809e1dd8b81c98597bc322bc01aa8 *build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+29068 2026-12-20 17:41:54.694410300 +0100 docs/GUION-BANCO-UNICO-3.0.0.md
+7610 2026-12-20 17:42:32.523764300 +0100 informes/t_a8f6fa17/INFORME.md
+21943 2026-12-20 17:39:42.967397500 +0100 build/banco-unico-3.0.0/mod.toml
+2864031730 2026-12-20 17:38:47.377421900 +0100 build/pkmod/banco-unico-3-0-0-0.1.0.pkmod
+delta vs r2b: -219997

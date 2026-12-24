@@ -1,0 +1,5 @@
+antes: {"numpy": true, "imagecodecs": false, "PIL": true, "ffmpeg": "C:\\Users\\eduar\\scoop\\shims\\ffmpeg.EXE", "frozen": false}
+instalar: ok=True seg=0.8 destino=C:/Proyectos/dev/contentreform-kit/build/t_fbac2074/localappdata_prueba\GBSoundMixtapes\libs bytes=46661604
+salida: Using CPython 3.11.15 interpreter at: C:\Users\eduar\AppData\Roaming\uv\python\cpython-3.11.15-windows-x86_64-none\python.exe | Resolved 1 package in 84ms | Downloading imagecodecs (18.3MiB) |  Downloaded imagecodecs | Prepared 1 package in 470ms | Installed 1 package in 54ms |  + imagecodecs==2026.3.6
+despues: {"numpy": true, "imagecodecs": true, "PIL": true, "ffmpeg": "C:\\Users\\eduar\\scoop\\shims\\ffmpeg.EXE", "frozen": false}
+backend_iconos_ok: True

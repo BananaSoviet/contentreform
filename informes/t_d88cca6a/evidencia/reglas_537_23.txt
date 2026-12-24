@@ -1,0 +1,8 @@
+nonempty ord rows 60
+lists with 0 then nonzero (violac. prefijo): 0 []
+list length counts (nonzero prefix): Counter({1: 84, 3: 48, 2: 48})
+ord row 0 raw: 000000000000000000000000000000000000000000000000 allzero? True
+cue rows used count 320 min 126 0 in used: False
+cue row 0 raw: 000000000000000000010000 allzero? False
+zero cue rows 0 first 12 []
+disc +39 min 262 count 0: 0 sorted [262, 518, 774, 1030, 1286, 1542, 1798, 2054]

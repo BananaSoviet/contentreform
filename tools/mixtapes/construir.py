@@ -1,18 +1,28 @@
 """GBSound Mixtapes 1.0 — núcleo del builder: elegir, armar y medir el `.pkmod`.
 
 Reutiliza el mecanismo medido del H0 3.0.0 (`tools/h0/construir_guion_h0.py`,
-`informes/t_fb09fd5c`): disco nuevo = fila plantilla de `#1097` clonada de un
-disco donante, ordinal libre en `#537`, filas de cue libres en `#23` (una por
-versión), nombre y Detalle en los textpool de 9 idiomas, y pistas propias
-añadidas al final del `.srst 0x272c6efb` + par config/sonido en el banco
-`0x3a160928` (`fdata.inject(route="slot")`) + `root.rdb` con los dos tamaños
-que crecen.
+`informes/t_fb09fd5c`, `informes/t_f44e3fe5`): disco nuevo = fila plantilla de
+`#1097` con la forma común de las 58 filas de disco y campos propios (+16 y
++32 en huecos libres, +26 a una cabeza cd_visual sin discos = icono propio
+`item_<cabeza>`, grupo +42/+45/+48 = 1/1/0), ordinal libre en `#537` con 3
+listas A/B/C de filas de `#23` propias (3 filas por versión, mismo cue_id) y
+cola k=moda por nº de versiones, nombre y Detalle en los textpool de 9
+idiomas con las formas medidas (slots 3/5 con prefijo `CD `, `CD con `,
+`CD mit `, `copy of ...`), y pistas propias en modo KA1A +5 añadidas al final
+del `.srst 0x272c6efb` + par config/sonido en el banco `0x3a160928`
+(`fdata.inject(route="slot")`, o `route="grow"` si el payload comprimido ya no
+cabe en la ranura: entonces la ranura se amplia y las 29 entradas que van
+detras en el `.fdata` se desplazan, con sus `fdata_offset` de `root.rdb` al
+dia) + `root.rdb` con los dos tamanos que crecen.
 
-Generaliza el H0 de 1 disco × 2 versiones a N discos × 1..3 versiones cada
-uno, con el mismo número total de streams nuevos; el límite real es el hueco
-medido del banco (25 streams) y la duración u16 de `#23` (65535 s). No crea
-modelos ni iconos: la apariencia se hereda del disco donante elegido
-(`+26` = su fila cabeza de familia). No toca los 58 discos vanilla.
+Generaliza el H0 de 1 disco × 2 versiones a N discos × 1..3 versiones cada uno,
+sin tope por el banco: el banco crece lo que haga falta. El tope real es lo que
+mide `inventario.capacidad()`: filas libres de `#23` (3 por versión: A, B y C)
+y la duracion u16 de `#23` (65535 s). No crea modelos ni iconos pintados: el
+icono es un sprite de disco ya existente que ningun disco usa (cabeza
+cd_visual sin discos con icono de disco medido: 3684..3693; 3694 y 3700
+son otra cosa y quedan fuera, t_db6b111a) y el modelo no se cambia (no hay
+cadena de modelo por fila medida [NP]). No toca los 58 discos vanilla.
 
 Todo escribe SOLO en `out_dir` (y en el directorio de trabajo de audio);
 el dump se lee en solo lectura.
@@ -35,18 +45,45 @@ KIT = os.path.dirname(os.path.dirname(AQUI))
 if KIT not in sys.path:
     sys.path.insert(0, KIT)
 
-from pokopia import audio, fdata, snd, srst  # noqa: E402
+from pokopia import audio, fdata, rdb, snd, srst  # noqa: E402
+from pokopia import discos as disco  # noqa: E402  (constantes medidas de discos)
 from pokopia.tables import registry, textpool  # noqa: E402
 from tools import rdb_names  # noqa: E402
 
+from . import dependencias as deps  # noqa: E402
 from . import inventario as inv  # noqa: E402
+from . import reparto_pack  # noqa: E402
 
 SR = 48000
-BITRATE = -5
+BITRATE = 5                   # modo KA1A de las 145 pistas del srst y de los discos vanilla
 MOD_ID_RE = re.compile(r"^[a-z][a-z0-9_-]{1,63}$")
+#: Semver x.y.z (con -pre y +meta opcionales). Modtopia rechaza versiones
+#: como "0.1" al cargar el mod: el builder normaliza "0.1" -> "0.1.0".
+SEMVER_RE = re.compile(
+    r"^(\d+)(?:\.(\d+))?(?:\.(\d+))?(?:-([0-9A-Za-z][0-9A-Za-z.-]*))?(?:\+([0-9A-Za-z][0-9A-Za-z.-]*))?$")
+
+
+def normalizar_version(v):
+    """Devuelve la versión en semver x.y.z ('0.1' -> '0.1.0', '1' -> '1.0.0').
+
+    Lanza BuilderError con un mensaje de usuario si no se puede normalizar.
+    """
+    txt = (v or "").strip()
+    if txt[:1] in ("v", "V"):
+        txt = txt[1:]
+    m = SEMVER_RE.match(txt)
+    if not m:
+        raise BuilderError("la versión %r no vale: escribe tres números como 0.1.0" % (v,))
+    major, minor, patch, pre, meta = m.groups()
+    out = "%s.%s.%s" % (major, minor or "0", patch or "0")
+    if pre:
+        out += "-" + pre
+    if meta:
+        out += "+" + meta
+    return out
+
+
 LANGS = inv.LANGS
-SLOTS_POR_IDIOMA = {"jp": (0,), "de": (0, 1, 2, 3, 4, 5)}
-SLOTS_RESTO = (0, 2, 3, 5)
 VACIO_SHA = hashlib.sha256(b"").hexdigest()
 
 
@@ -112,10 +149,10 @@ def preparar_wav(ruta, workdir):
                 return ruta, sha, info
         except Exception:  # noqa: BLE001 — WAV no PCM16/48k/estéreo: se convierte
             pass
-    ffmpeg = shutil.which("ffmpeg")
+    ffmpeg = deps.ffmpeg_exe()
     if not ffmpeg:
         raise BuilderError(
-            "el archivo %s no es WAV PCM16 48 kHz estéreo y no hay ffmpeg en PATH "
+            "el archivo %s no es WAV PCM16 48 kHz estéreo y no hay ffmpeg "
             "para convertirlo (formatos admitidos sin ffmpeg: solo WAV PCM16 48 kHz estéreo)"
             % os.path.basename(ruta))
     os.makedirs(workdir, exist_ok=True)
@@ -180,13 +217,83 @@ def _texto_mod(*, mod_id, mod_name, version, authors, descripcion, license,
     return "\n".join(L)
 
 
+def validar_asignacion(plan):
+    """Comprueba que el reparto de los discos nuevos es utilizable en el guardado.
+
+    - `fila` es el id del objeto en la bolsa (fila de `#1097`; 13 bits) y no
+      puede ser 0: en el guardado 0 = hueco vacío (`pokopia/save/items.py:5`)
+      y en `#69` item=0 es la casilla vacía.
+    - `ordinal` no puede ser 0 (fila 0 de `#537` = sin disco: el catálogo
+      `inventario.py` no lista un ítem con ordinal sin fila de `#537`) y las
+      filas de `#23` tampoco: en las listas A/B/C de `#537` el 0 es «sin
+      fila» (relleno tras las versiones que existen).
+    - Ni la fila, ni el ordinal de `#537`, ni las filas de `#23`, ni el
+      nameIndex/text id ni los cue_id pueden ser los del disco H0 del banco
+      único firmado (`pokopia.discos.BANCO_H0_*`): así un pack del builder
+      convive con él en el mismo `.pkmod`.
+    - Las celdas de todos los discos del plan son distintas entre sí.
+
+    Devuelve `True` o lanza `BuilderError` con el disco y la celda que choca.
+    """
+    h0_fila = disco.BANCO_H0_FILA
+    h0_ord = disco.BANCO_H0_ORDINAL
+    h0_ni = disco.BANCO_H0_NAME_INDEX
+    h0_text = disco.BANCO_H0_TEXT_ID
+    h0_cues = disco.BANCO_H0_CUE_ROWS
+    h0_cids = disco.BANCO_H0_CUE_IDS
+    filas, ors, nis, crows, cids = set(), set(), set(), set(), set()
+    for p in plan:
+        quien = "disco %d (%s)" % (p.get("i", 0) + 1, p.get("nombre", "?"))
+        if p["fila"] < 1:
+            raise BuilderError("%s: fila %d de #1097 no puede ser id de objeto: el id 0 es hueco vacío"
+                               % (quien, p["fila"]))
+        if p["fila"] == h0_fila:
+            raise BuilderError("%s: fila %d de #1097 es del disco H0 del banco único firmado"
+                               % (quien, p["fila"]))
+        if p["ordinal"] < 1:
+            raise BuilderError("%s: ordinal %d de #537 es «sin disco»: el 0 no vale como ordinal"
+                               % (quien, p["ordinal"]))
+        if p["ordinal"] == h0_ord:
+            raise BuilderError("%s: ordinal %d de #537 es del disco H0 del banco único firmado"
+                               % (quien, p["ordinal"]))
+        if p["name_index"] == h0_ni or p["name_index"] + 3 == h0_text:
+            raise BuilderError("%s: nameIndex %d (texto %d) es del disco H0 del banco único firmado"
+                               % (quien, p["name_index"], p["name_index"] + 3))
+        for v in p["versiones"]:
+            for lista in ("A", "B", "C"):
+                cr = v["cue_rows"][lista]
+                if cr < 1:
+                    raise BuilderError("%s: fila %d de #23 es «sin fila»: en las listas de #537 el 0 no vale"
+                                       % (quien, cr))
+                if cr in h0_cues:
+                    raise BuilderError("%s: fila %d de #23 es del disco H0 del banco único firmado"
+                                       % (quien, cr))
+                crows.add(cr)
+            if v["cue_id"] in h0_cids:
+                raise BuilderError("%s: cue_id 0x%08X es del disco H0 del banco único firmado"
+                                   % (quien, v["cue_id"]))
+            cids.add(v["cue_id"])
+        for clave, valor, vistos, etiqueta in (
+                ("fila", p["fila"], filas, "#1097"),
+                ("ordinal", p["ordinal"], ors, "#537"),
+                ("nameIndex", p["name_index"], nis, "nameIndex")):
+            if valor in vistos:
+                raise BuilderError("%s: %s %d repetido en %s" % (quien, clave, valor, etiqueta))
+            vistos.add(valor)
+    if len(crows) != sum(3 * len(p["versiones"]) for p in plan):
+        raise BuilderError("filas de #23 repetidas entre versiones")
+    if len(cids) != sum(len(p["versiones"]) for p in plan):
+        raise BuilderError("cue_id repetidos entre versiones")
+    return True
+
+
 # ---------------------------------------------------------------------------
 # Construcción
 # ---------------------------------------------------------------------------
 def construir(romfs, discos, out_dir, *, mod_id="gbsound-mixtapes-pack",
               mod_name="GBSound Mixtapes 1.0 — pack propio", version="0.1.0",
               authors=("Edu",), descripcion="", license="GPL-3.0-or-later",
-              log=print, work_dir=None, saltar_audio=False):
+              log=print, work_dir=None, saltar_audio=False, retirar=()):
     """Construye la carpeta de mod (mod.toml + audio/ + construccion.json).
 
     `discos`: lista de {nombre, descripcion, apariencia (fila cabeza), versiones:
@@ -197,6 +304,7 @@ def construir(romfs, discos, out_dir, *, mod_id="gbsound-mixtapes-pack",
     if not MOD_ID_RE.match(mod_id or ""):
         raise BuilderError("id de mod inválido (%r): 2-64 caracteres, empieza por "
                            "letra minúscula, solo a-z 0-9 _ -" % (mod_id,))
+    version = normalizar_version(version)
     if not discos:
         raise BuilderError("hace falta al menos un disco nuevo")
     romfs = os.path.abspath(romfs)
@@ -208,8 +316,13 @@ def construir(romfs, discos, out_dir, *, mod_id="gbsound-mixtapes-pack",
     log("salida: %s" % out_dir)
 
     t = inv.cargar(romfs)
+    if t.base_name != "3.0.0":
+        raise BuilderError(
+            "Este builder solo construye mods con la versión 3.0.0 del juego "
+            "(tu dump es la %s). Con tu dump puedes ver el catálogo y los "
+            "iconos, pero para construir hace falta un dump 3.0.0." % t.base_name)
     md5_bin, md5_idx = t.md5["LD_C0_R.BIN"], t.md5["LI_C0_R.IDX"]
-    log("contenedor: LD %s  LI %s  (%d discos vanilla)" % (md5_bin, md5_idx, len(t.discs)))
+    log("contenedor: LD %s  LI %s  (%d discos vanilla)" % (md5_bin, md5_idx, len(t.discos)))
 
     items, ords, cues = t.blobs[inv.ITEMS], t.blobs[inv.ORDS], t.blobs[inv.CUES]
     cap = t.capacidad()
@@ -232,13 +345,16 @@ def construir(romfs, discos, out_dir, *, mod_id="gbsound-mixtapes-pack",
             raise BuilderError("nombre de disco repetido: %r" % nom)
         nombres_vistos.add(nom)
         ap = d.get("apariencia")
-        if ap is None:
-            raise BuilderError("disco %d (%s): falta la apariencia (fila de icono/modelo)" % (i + 1, nom))
-        ap = int(ap)
-        if ap not in t.apariencias or not t.apariencias[ap].discos:
-            raise BuilderError("disco %d: apariencia %r no es una de las usadas por los "
-                               "discos vanilla (disponibles: %s)"
-                               % (i + 1, ap, sorted(a.head_row for a in t.apariencias_usadas())))
+        if ap is not None:
+            ap = int(ap)
+            validas = ({a.head_row for a in t.apariencias_usadas()}
+                       | {a.head_row for a in t.apariencias_propias()})
+            if ap not in validas:
+                raise BuilderError("disco %d: apariencia %r desconocida (solo cabezas de "
+                                   "discos del juego %s o iconos propios de disco %s)"
+                                   % (i + 1, ap,
+                                      sorted(a.head_row for a in t.apariencias_usadas()),
+                                      sorted(a.head_row for a in t.apariencias_propias())))
         vs = d.get("versiones") or []
         if not (1 <= len(vs) <= 3):
             raise BuilderError("disco %d (%s): 1..3 versiones/canciones por disco (diste %d). "
@@ -250,25 +366,47 @@ def construir(romfs, discos, out_dir, *, mod_id="gbsound-mixtapes-pack",
                                    % (i + 1, nom, j + 1))
         total_versiones += len(vs)
     if total_versiones > inv.MAX_VERSIONES:
-        raise BuilderError(
-            "demasiadas pistas nuevas: %d. El hueco medido del banco 0x%08X (ranura de "
-            "%d B comprimidos en 0x05d525ae.fdata) solo admite %d streams nuevos; "
-            "hacen falta %d. Sube menos canciones o reparte en otro pack (deuda del kit: "
-            "ampliar el banco exigiría mover entradas del .fdata, que invalida root.rdb)."
-            % (total_versiones, inv.BANCO, 19180, inv.MAX_VERSIONES,
-               total_versiones - inv.MAX_VERSIONES))
+        log("pistas nuevas: %d (> %d, lo que cabia en la ranura del banco 0x%08X sin ampliarla). "
+            "El banco se amplia con fdata.inject(route=\"grow\"): su ranura crece y las "
+            "entradas que tiene detras en el .fdata se desplazan con sus fdata_offset de "
+            "root.rdb al dia." % (total_versiones, inv.MAX_VERSIONES, inv.BANCO))
+    retirar = tuple(int(r) for r in (retirar or ()))
+    errs_ret = reparto_pack.validar_retirada(t, retirar, total_versiones)
+    if errs_ret:
+        raise BuilderError("; ".join(errs_ret))
     if len(discos) > 10:
-        log("AVISO: %d discos nuevos (>10). El criterio 1 de P2 pide ofrecer la lista de "
-            "discos del juego para quitar (sin los estáticos de la balda). Esa retirada es "
-            "H3 y no está implementada en el builder 1.0: este paquete solo AÑADE discos."
-            % len(discos))
+        if retirar:
+            log("reparto: %d discos nuevos (>10); %d disco(s) del juego retirados en #69 "
+                "(P2 criterio 1; nunca los estáticos; tope = %d canciones insertadas)"
+                % (len(discos), len(retirar), total_versiones))
+        else:
+            log("AVISO: %d discos nuevos (>10) y no se retira ninguno del juego: el reparto de "
+                "tesoros crece. P2 criterio 1 permite retirar hasta %d disco(s) de la lista de "
+                "retirables (nunca los 10 estáticos) con `retirar=[...]`."
+                % (len(discos), min(total_versiones, len(t.retirables()))))
 
     # --- asignación de recursos libres -------------------------------------
-    filas = [r for r in range(6000)
-             if items[64 + 56 * r:64 + 56 * (r + 1)] == inv.PLANTILLA]
-    ords_libres = [r for r in range(201) if r not in t.ord_rows]
-    cue_libres = [r for r in range(1001)
-                  if cues[64 + 12 * r:64 + 12 * (r + 1)] == inv.FILA_CUE_VACIA]
+    # El id del objeto en el guardado ocupa 13 bits y 0 es «hueco vacío»
+    # (pokopia/save/items.py:5); además en #69 item=0 es la casilla vacía y en
+    # el resto de tablas 0 es «ninguno»: el ordinal 0 de #537 (sin disco) y la
+    # fila 0 de #23 (en las listas A/B/C de #537 el 0 es «sin fila»). El id
+    # del disco nuevo es su fila de #1097 y los ordinales/filas #23 se
+    # asignan desde 1 (nunca 0), saltando las celdas del disco H0 del banco
+    # único firmado (`disco.BANCO_H0_*`: fila 54, ordinal 75, #23 619/620,
+    # nameIndex 158, cue_id 0xC0FFEE01/02) para que un pack del builder pueda
+    # convivir con el banco en el mismo .pkmod.
+    h0_fila = disco.BANCO_H0_FILA
+    h0_ord = disco.BANCO_H0_ORDINAL
+    h0_ni = disco.BANCO_H0_NAME_INDEX
+    h0_cues = disco.BANCO_H0_CUE_ROWS
+    filas = [r for r in range(1, 6000)
+             if items[64 + 56 * r:64 + 56 * (r + 1)] == inv.PLANTILLA
+             and r != h0_fila]
+    ords_libres = [r for r in range(1, 201)
+                   if r not in t.ord_rows and r != h0_ord]
+    cue_libres = [r for r in range(1, 1001)
+                  if cues[64 + 12 * r:64 + 12 * (r + 1)] == inv.FILA_CUE_VACIA
+                  and r not in h0_cues]
     usados_ni = {_u16(items, 64 + 56 * r + 34) for r in range(6000)}
     slots_nombre = []
     desc_slots = []
@@ -279,7 +417,7 @@ def construir(romfs, discos, out_dir, *, mod_id="gbsound-mixtapes-pack",
             t.blobs[inv.DESC0 + i]))
     ni_libres = []
     for ni in range(4000):
-        if ni in usados_ni:
+        if ni in usados_ni or ni == h0_ni:
             continue
         k = 6 * ((ni + 3) - 4)
         if any(k + j >= len(s) or s[k + j] != b"" for s in slots_nombre for j in range(6)):
@@ -289,15 +427,31 @@ def construir(romfs, discos, out_dir, *, mod_id="gbsound-mixtapes-pack",
         ni_libres.append(ni)
     if len(filas) < len(discos) or len(ords_libres) < len(discos):
         raise BuilderError("no hay filas/ordinales libres suficientes para %d discos" % len(discos))
-    if len(cue_libres) < total_versiones:
-        raise BuilderError("no hay filas de #23 libres suficientes: %d para %d pistas"
-                           % (len(cue_libres), total_versiones))
+    if len(cue_libres) < 3 * total_versiones:
+        raise BuilderError("no hay filas de #23 libres suficientes: %d para %d filas (3 listas A/B/C × %d pistas)"
+                           % (len(cue_libres), 3 * total_versiones, total_versiones))
     if len(ni_libres) < len(discos):
         raise BuilderError("no hay nameIndex libres suficientes: %d para %d discos"
                            % (len(ni_libres), len(discos)))
+    huecos16 = disco.huecos_campo(items, 16, disco.MAS16_DESDE)
+    huecos32 = disco.huecos_campo(items, 32, disco.MAS32_DESDE)
+    if len(huecos16) < len(discos) or len(huecos32) < len(discos):
+        raise BuilderError("no hay huecos de +16/+32 suficientes: %d/%d para %d discos"
+                           % (len(huecos16), len(huecos32), len(discos)))
+    try:
+        grupos_69, celdas_69_por_disco = reparto_pack.planificar_entrada(t, len(discos))
+    except ValueError as e:
+        raise BuilderError(str(e))
+    propias = t.apariencias_propias()
+    usadas_ap = sorted(a.head_row for a in t.apariencias_usadas())
+    propia_i = 0
+    base_row = next(x.row for x in t.discos
+                    if (items[64 + 56 * x.row + 42], items[64 + 56 * x.row + 45],
+                        items[64 + 56 * x.row + 48]) == disco.GRUPO)
 
     cids_usados = {_u32(cues, 64 + 12 * r) for r in range(1001)}
     cids_usados.discard(0)
+    cids_usados.update(disco.BANCO_H0_CUE_IDS)   # el banco único firmado ya usa C0FFEE01/02
     siguiente_cid = 0xC0FFEE00
 
     def nuevo_cue_id():
@@ -323,7 +477,9 @@ def construir(romfs, discos, out_dir, *, mod_id="gbsound-mixtapes-pack",
             if saltar_audio and prep:
                 lista.append(prep)
                 continue
-            wav_ruta, sha, info = preparar_wav(v["ruta"], work)
+            src = v.get("wav") if (v.get("wav") and os.path.exists(v["wav"])) else v["ruta"]
+            wav_ruta, sha, info = preparar_wav(src, work)
+            info["original"] = v["ruta"]
             if sha in shas_vistos:
                 raise BuilderError("canción repetida: %s ya está en %s"
                                    % (os.path.basename(v["ruta"]), shas_vistos[sha]))
@@ -349,35 +505,56 @@ def construir(romfs, discos, out_dir, *, mod_id="gbsound-mixtapes-pack",
     # --- planes por disco ----------------------------------------------------
     plan = []
     for i, d in enumerate(discos):
-        ap = int(d["apariencia"])
-        donor = next(x for x in t.discs if x.head_row == ap)
+        ap = d.get("apariencia")
+        if ap is None:
+            if propias:
+                ap = propias[propia_i % len(propias)].head_row
+            else:
+                ap = usadas_ap[0]
+                log("AVISO: disco %d sin apariencia y sin iconos propios libres: usa %d (igual "
+                    "al de otro disco)" % (i + 1, ap))
+            propia_i += 1
+            log("  disco %d: icono propio por defecto = cabeza %d (item_%d)"
+                % (i + 1, ap, ap))
+        ap = int(ap)
+        icono_propio = not t.apariencias[ap].discos
+        if not icono_propio:
+            log("AVISO: disco %d usa la apariencia %d, igual al icono de otros discos "
+                "(el usuario la eligio)" % (i + 1, ap))
         fila = filas[i]
         ordinal = ords_libres[i]
         ni = ni_libres[i]
         plan.append({"i": i, "nombre": d["nombre"].strip(), "descripcion": d["descripcion"].strip(),
-                     "apariencia": ap, "donante_fila": donor.row, "donante_ord": donor.ordinal,
+                     "apariencia": ap, "icono_propio": icono_propio,
+                     "fila_plantilla": base_row, "grupo": list(disco.GRUPO),
+                     "mas16": huecos16[i], "mas32": huecos32[i],
                      "fila": fila, "ordinal": ordinal, "name_index": ni, "text_id": ni + 3,
-                     "donor_tail": donor.tail, "versiones": []})
+                     "cola": list(disco.cola_ordinario(len(audios[i]))),
+                     "reparto_69": [{"row": r, "grupo": g}
+                                    for r, g in zip(celdas_69_por_disco[i], grupos_69)],
+                     "versiones": []})
 
-    # --- pistas: cue_id, cue_row, plano del srst ----------------------------
+    # --- pistas: cue_id, filas de #23 (A, B y C por version), plano del srst -
     protegidos = frozenset(c for c in
                            (_u32(cues, 64 + 12 * r) for r in range(1001)) if c)
-    orden_pistas = []  # (plan, version_idx, audio, cue_row, cue_id)
+    orden_pistas = []  # (plan, version_idx, audio, cue_row_A, cue_id)
     cue_iter = iter(cue_libres)
     for p in plan:
         for j, a in enumerate(audios[p["i"]]):
             cid = nuevo_cue_id()
-            cr = next(cue_iter)
+            crows = {"A": next(cue_iter), "B": next(cue_iter), "C": next(cue_iter)}
             p["versiones"].append({"n": j + 1, "titulo": a["titulo"], "cuando": a, "cue_id": cid,
-                                   "cue_row": cr, "dur_s": a["dur_s"], "loop_s": 0,
-                                   "flags": 0x100})
-            orden_pistas.append((p, j, a, cr, cid))
+                                   "cue_rows": crows, "dur_s": a["dur_s"], "loop_s": 0,
+                                   "flags_lista": dict(disco.FLAGS_LISTA)})
+            orden_pistas.append((p, j, a, crows["A"], cid))
     pos_pista = 0
     for p in plan:
         for v in p["versiones"]:
             v["banco_nombre"] = _nombre_banco(p["i"], v["n"], pos_pista)
             pos_pista += 1
-    log("— plan: %d disco(s), %d pista(s)" % (len(plan), len(orden_pistas)))
+    log("— plan: %d disco(s), %d pista(s) (filas de #23: %d = 3 por pista)"
+        % (len(plan), len(orden_pistas), 3 * len(orden_pistas)))
+    validar_asignacion(plan)
 
     # --- 1. srst: añadir todas las pistas al final ---------------------------
     resumen = {"romfs": romfs, "container_md5": {"LD_C0_R.BIN": md5_bin, "LI_C0_R.IDX": md5_idx},
@@ -441,25 +618,42 @@ def construir(romfs, discos, out_dir, *, mod_id="gbsound-mixtapes-pack",
     fd_out = os.path.join(out_dir, "audio", os.path.basename(inv.FDATA_REL))
     if not saltar_audio:
         banco_nuevo, info_b = _banco_con_streams(fd_path, inv.BANCO, plan, orden_pistas, log)
-        res_inj = fdata.inject(fd_path, fd_out + ".tmp", inv.BANCO, banco_nuevo, route="slot")
+        ent_banco = fdata.find_entry(fd_path, inv.BANCO)
+        _, blob_min, _ = fdata.blob_minimo(banco_nuevo)
+        cabe = (ent_banco.is_compressed and not (ent_banco.flags & fdata.FETH_FLAG)
+                and len(blob_min) <= ent_banco.compressed_size)
+        ruta = "slot" if cabe else "grow"
+        res_inj = fdata.inject(fd_path, fd_out + ".tmp", inv.BANCO, banco_nuevo, route=ruta)
         os.replace(fd_out + ".tmp", fd_out)
         leido = fdata.read_entry_from(fd_out, fdata.find_entry(fd_out, inv.BANCO))
         if leido != banco_nuevo:
             raise BuilderError("el banco 0x%08X leído del fdata derivado no coincide" % inv.BANCO)
         resumen["banco"] = info_b
+        iny = {"route": res_inj.route, "entry_size": res_inj.entry_size,
+               "compressed_size": res_inj.compressed_size}
+        if isinstance(res_inj, fdata.GrowResult):
+            iny["desplazamiento"] = res_inj.desplazamiento
+            iny["entradas_desplazadas"] = len(res_inj.desplazadas)
         resumen["fdata"] = {"ruta": inv.FDATA_REL, "bytes": os.path.getsize(fd_out),
-                            "sha256": sha256_archivo(fd_out),
-                            "inyeccion": {"route": res_inj.route,
-                                          "entry_size": res_inj.entry_size,
-                                          "compressed_size": res_inj.compressed_size}}
-        log("fdata %s: %d B, banco 0x%08X %d -> %d B (streams %d -> %d, chunks %d -> %d)"
+                            "sha256": sha256_archivo(fd_out), "inyeccion": iny}
+        log("fdata %s: %d B, banco 0x%08X %d -> %d B (streams %d -> %d, chunks %d -> %d), "
+            "route %s"
             % (os.path.basename(inv.FDATA_REL), os.path.getsize(fd_out), inv.BANCO,
                info_b["bytes_antes"], info_b["bytes_despues"], info_b["streams_antes"],
-               info_b["streams_despues"], info_b["chunks_antes"], info_b["chunks_despues"]))
+               info_b["streams_despues"], info_b["chunks_antes"], info_b["chunks_despues"],
+               res_inj.route))
+        if isinstance(res_inj, fdata.GrowResult):
+            log("banco 0x%08X: ranura +%d B, %d entradas del .fdata desplazadas +%d B"
+                % (inv.BANCO, res_inj.compressed_size - ent_banco.compressed_size,
+                   len(res_inj.desplazadas), res_inj.desplazamiento))
 
     # --- 3. root.rdb ---------------------------------------------------------
     if not saltar_audio:
         tr_srst = os.path.getsize(destino_srst)
+        if tr_srst > 0xFFFFFFFF:
+            raise BuilderError(
+                "el srst derivado mide %d B y el `size_in_container` de root.rdb es u32 "
+                "(tope 4 GiB): no se puede pasar de ahi" % tr_srst)
         cab = open(destino_srst, "rb").read(32)
         if cab[:8] != b"IDRK0000":
             raise BuilderError("el srst derivado no empieza por IDRK0000")
@@ -467,63 +661,111 @@ def construir(romfs, discos, out_dir, *, mod_id="gbsound-mixtapes-pack",
         if tr_payload != tr_srst - 56:
             raise BuilderError("tamaño del payload del srst: %d vs %d" % (tr_payload, tr_srst - 56))
         ori = os.path.getsize(origen_srst)
-        res_rdb = root_rdb_derivado(
-            romfs, os.path.join(out_dir, "audio", "root.rdb"),
-            bancos={inv.BANCO: (resumen["banco"]["bytes_antes"], resumen["banco"]["bytes_despues"])},
-            srsts={inv.SRST: (ori - 56, tr_payload, ori, tr_srst)})
+        info_b = resumen["banco"]
+        bancos_rdb = {inv.BANCO: {"file_size": (info_b["bytes_antes"], info_b["bytes_despues"])}}
+        despl = {}
+        if isinstance(res_inj, fdata.GrowResult):
+            bancos_rdb[inv.BANCO]["entry_off"] = (ent_banco.entry_size, res_inj.entry_size)
+            despl = {h: (a, b) for h, a, b in res_inj.desplazadas}
+        res_rdb = rdb.derivar_root_rdb(
+            os.path.join(romfs, inv.RDB_REL), os.path.join(out_dir, "audio", "root.rdb"),
+            bancos=bancos_rdb,
+            srsts={inv.SRST: {"file_size": (ori - 56, tr_payload),
+                              "size_in_container": (ori, tr_srst)}},
+            desplazamientos=despl)
+        res_rdb["ruta"] = inv.RDB_REL
         resumen["root_rdb"] = res_rdb
-        log("root.rdb: %d B (%d entradas al día)"
+        log("root.rdb: %d B (%d campos al día)"
             % (res_rdb["bytes"], len(res_rdb["cambios"])))
 
     # --- 4. ediciones del contenedor + textos --------------------------------
     bloques = []
+    eds_entrada = []
     for p in plan:
-        donor_fila = t.blobs[inv.ITEMS][64 + 56 * p["donante_fila"]:64 + 56 * (p["donante_fila"] + 1)]
-        nueva = bytearray(donor_fila)
-        struct.pack_into("<H", nueva, 34, p["name_index"])
-        struct.pack_into("<H", nueva, 38, 256 * p["ordinal"] + 6)
-        nueva[39] = p["ordinal"]
+        eds = reparto_pack.ediciones_entrada(
+            t, p["fila"], [e["row"] for e in p["reparto_69"]],
+            [e["grupo"] for e in p["reparto_69"]])
+        p["reparto_69"] = [{"row": e["row"], "grupo": e["grupo"]} for e in eds]
+        eds_entrada += eds
+    eds_retirada = reparto_pack.ediciones_retirada(t, retirar)
+    resumen["reparto"] = {
+        "grupos_69": list(grupos_69), "celdas_por_disco": len(grupos_69),
+        "entrada_filas_69": [e["row"] for e in eds_entrada],
+        "retirados_filas_1097": list(retirar),
+        "retirada_filas_69": [e["row"] for e in eds_retirada],
+        "estaticos_protegidos": list(t.estaticos_filas),
+        "tope_canciones": total_versiones,
+        "tabla": reparto_pack.tabla_antes_despues(t, eds_entrada, eds_retirada),
+    }
+    log("reparto #69: %d disco(s) nuevo(s) × %d grupo(s) = %d fila(s) de entrada; %d fila(s) "
+        "de retirada; estáticos intactos: %d"
+        % (len(plan), len(grupos_69), len(eds_entrada), len(eds_retirada),
+           len(t.estaticos_filas)))
+    for p in plan:
+        plantilla = t.blobs[inv.ITEMS][64 + 56 * p["fila_plantilla"]:
+                                      64 + 56 * (p["fila_plantilla"] + 1)]
+        nueva = disco.fila_disco_nueva(
+            plantilla, mas16=p["mas16"], mas32=p["mas32"], head=p["apariencia"],
+            name_index=p["name_index"], ordinal=p["ordinal"])
         _editar_bytes(
             bloques, tabla=inv.ITEMS, row=p["fila"], expect=inv.PLANTILLA.hex(),
-            value=bytes(nueva).hex(),
-            why=("fila %d de #1097 (plantilla vacía) = clon de la fila %d (donante de la "
-                 "apariencia %d: mismo icono/modelo) con +34 nameIndex=%d, +38=%d (=256*%d+6), "
-                 "+39=%d" % (p["fila"], p["donante_fila"], p["apariencia"], p["name_index"],
-                             256 * p["ordinal"] + 6, p["ordinal"], p["ordinal"])))
-        grupos = []
-        for _ in range(3):
-            crows = [v["cue_row"] for v in p["versiones"]] + [0] * (3 - len(p["versiones"]))
-            grupos += crows
-        fila_ord = struct.pack("<12H", *grupos, *p["donor_tail"])
+            value=nueva.hex(),
+            why=("fila %d de #1097 (plantilla vacía) = forma común de fila de disco (clon de la "
+                 "fila %d, grupo %s) con campos propios: +16=%d y +32=%d (huecos libres), "
+                 "+26=%d (cabeza %d%s), +34=%d (nameIndex), +38=%d (=256*%d+6), +39=%d"
+                 % (p["fila"], p["fila_plantilla"], tuple(p["grupo"]), p["mas16"], p["mas32"],
+                    disco.FAMILIA_BASE + p["apariencia"], p["apariencia"],
+                    "" if p["icono_propio"] else ", igual al icono de otro disco",
+                    p["name_index"], 256 * p["ordinal"] + 6, p["ordinal"], p["ordinal"])))
+        for ed in eds_entrada:
+            if ed["why"].find("(fila %d de #1097)" % p["fila"]) < 0:
+                continue
+            _editar_bytes(bloques, tabla=ed["tabla"], row=ed["row"], expect=ed["expect"],
+                          value=ed["value"], why=ed["why"], confidence=ed["confidence"])
+        fila_ord = disco.fila_ord_nueva([v["cue_rows"] for v in p["versiones"]])
         _editar_bytes(
             bloques, tabla=inv.ORDS, row=p["ordinal"], expect=bytes(24).hex(),
             value=fila_ord.hex(),
-            why=("fila %d de #537 (ordinal): 3 listas de 3 u16 con las filas de #23 de las "
-                 "versiones (huecos a 0) y cola %s copiada del donante (fila %d); las listas "
-                 "1 y 3 repiten el mismo número de fila que la 2, como el H0"
-                 % (p["ordinal"], list(p["donor_tail"]), p["donante_ord"])),
+            why=("fila %d de #537 (ordinal): listas A=%s B=%s C=%s (filas de #23 propias por "
+                 "lista; la B es la de filas de #23, medido) y cola %s = k por versión (moda de "
+                 "los discos vanilla con ese nº de versiones; semántica de k [NP])"
+                 % (p["ordinal"], [v["cue_rows"]["A"] for v in p["versiones"]],
+                    [v["cue_rows"]["B"] for v in p["versiones"]],
+                    [v["cue_rows"]["C"] for v in p["versiones"]], p["cola"])),
             confidence="inference")
         for v in p["versiones"]:
-            fila_cue = struct.pack("<IHHI", v["cue_id"], v["dur_s"], v["loop_s"], v["flags"])
-            _editar_bytes(
-                bloques, tabla=inv.CUES, row=v["cue_row"], expect=inv.FILA_CUE_VACIA.hex(),
-                value=fila_cue.hex(),
-                why=("fila %d de #23 (plantilla vacía 0,0,0,256): cue_id 0x%08X (%d), duración "
-                     "%d s (ceil de la pista), bucle 0, flags 0x%03X (%s)"
-                     % (v["cue_row"], v["cue_id"], v["cue_id"], v["dur_s"], v["flags"],
-                        v["titulo"])))
-        # nombres: #4914..#4922 id nameIndex+3, slots del bloque de 6
+            for lista in ("A", "B", "C"):
+                cr = v["cue_rows"][lista]
+                fl = v["flags_lista"][lista]
+                fila_cue = struct.pack("<IHHI", v["cue_id"], v["dur_s"], v["loop_s"], fl)
+                _editar_bytes(
+                    bloques, tabla=inv.CUES, row=cr, expect=inv.FILA_CUE_VACIA.hex(),
+                    value=fila_cue.hex(),
+                    why=("fila %d de #23 (plantilla vacía 0,0,0,256): cue_id 0x%08X (%d), duración "
+                         "%d s (ceil de la pista), bucle 0, flags 0x%03X (lista %s; vanilla A y C "
+                         "0xB00, B 0x100 en los discos con srst externo); mismo cue_id en las 3 "
+                         "listas: una pista en el srst y un stream en el banco"
+                         % (cr, v["cue_id"], v["cue_id"], v["dur_s"], fl, lista)),
+                    confidence="inference")
+        # nombres: #4914..#4922 id nameIndex+3, slots con las formas medidas en vanilla
+        nombres = {}
+        for lg, sl, val in disco.nombres_por_slot(p["nombre"]):
+            nombres.setdefault(lg, []).append((sl, val))
         for li, lang in enumerate(LANGS):
             tabla = inv.NOMBRES0 + li
-            for sl in SLOTS_POR_IDIOMA.get(lang, SLOTS_RESTO):
-                _editar_texto(bloques, tabla=tabla, tid=p["text_id"], slot=sl, value=p["nombre"],
-                              why=("nombre %s: #%d id %d (= nameIndex %d + 3), slot %d"
+            for sl, val in nombres[lang]:
+                _editar_texto(bloques, tabla=tabla, tid=p["text_id"], slot=sl, value=val,
+                              why=("nombre %s: #%d id %d (= nameIndex %d + 3), slot %d con la "
+                                   "forma medida en los discos vanilla"
                                    % (lang, tabla, p["text_id"], p["name_index"], sl)))
         for li, lang in enumerate(LANGS):
             tabla = inv.DESC0 + li
             _editar_texto(bloques, tabla=tabla, tid=p["name_index"], slot=0, value=p["descripcion"],
                           why=("descripción %s: #%d fila %d (= nameIndex)"
                                % (lang, tabla, p["name_index"])))
+    for ed in eds_retirada:
+        _editar_bytes(bloques, tabla=ed["tabla"], row=ed["row"], expect=ed["expect"],
+                      value=ed["value"], why=ed["why"], confidence=ed["confidence"])
     if not saltar_audio:
         bloques += ["", "# --- overlays de audio derivados (se generan desde el dump; no van al repo)",
                     "", "[[romfs]]", 'path = "%s"' % srst_rel,
@@ -533,14 +775,19 @@ def construir(romfs, discos, out_dir, *, mod_id="gbsound-mixtapes-pack",
                                               resumen["srst"]["pistas_antes"])),
                     "", "[[romfs]]", 'path = "%s"' % inv.FDATA_REL,
                     'file = "audio/%s"' % os.path.basename(inv.FDATA_REL),
-                    "why = %s" % _toml_str("fdata 0x05d525ae con el banco 0x%08x reescrito en su ranura (route slot): "
-                                           "sus %d streams + %d nuevos" % (inv.BANCO,
+                    "why = %s" % _toml_str("fdata 0x05d525ae con el banco 0x%08x reescrito en su ranura (route %s): "
+                                           "sus %d streams + %d nuevos" % (inv.BANCO, res_inj.route,
                                                                            resumen["banco"]["streams_antes"],
                                                                            len(orden_pistas))),
                     "", "[[romfs]]", 'path = "%s"' % inv.RDB_REL,
                     'file = "audio/root.rdb"',
-                    "why = %s" % _toml_str("root.rdb del dump con file_size del banco 0x%08x y "
-                                           "file_size+size_in_container del srst 0x%08x" % (inv.BANCO, inv.SRST))]
+                    "why = %s" % _toml_str("root.rdb del dump con file_size%s del banco 0x%08x, "
+                                           "file_size+size_in_container del srst 0x%08x%s"
+                                           % ("+entry_off+n fdata_offset" if isinstance(res_inj, fdata.GrowResult) else "",
+                                              inv.BANCO, inv.SRST,
+                                              " y los fdata_offset de las %d entradas desplazadas"
+                                              % len(res_inj.desplazadas)
+                                              if isinstance(res_inj, fdata.GrowResult) else ""))]
 
     if not descripcion:
         descripcion = ("Pack de %d disco(s) nuevo(s) creado con GBSound Mixtapes 1.0: %s"
@@ -561,58 +808,23 @@ def construir(romfs, discos, out_dir, *, mod_id="gbsound-mixtapes-pack",
     return resumen
 
 
-def root_rdb_derivado(romfs, destino, *, bancos, srsts):
-    """`root.rdb` del dump con los tamanos de los ficheros que crecen.
+def root_rdb_derivado(romfs, destino, *, bancos, srsts, desplazamientos=None):
+    """Compatibilidad: `root.rdb` derivado con la firma vieja (tuplas).
 
-    Copia de la receta de `tools/h0/construir_guion_h0.py` (misma logica):
-    `bancos`: {hash: (file_size_antes, file_size_despues)} (entradas srsa:
-    solo cambia `file_size`; route slot no mueve el layout del .fdata).
-    `srsts`: {hash: (payload_antes, payload_despues, full_antes, full_despues)}
-    (entradas srst con cola External 0x0c01: `file_size` y `size_in_container`).
+    La logica vive en `pokopia.rdb.derivar_root_rdb` (comprobada con tests y
+    reutilizada por `tools/h0`). Aqui solo se traduce la forma de la entrada:
+    `bancos`: {hash: (file_size_antes, file_size_despues)}; `srsts`:
+    {hash: (payload_antes, payload_despues, full_antes, full_despues)};
+    `desplazamientos`: {hash: (fdata_offset_antes, fdata_offset_despues)}.
     """
-    origen = os.path.join(romfs, inv.RDB_REL)
-    datos = bytearray(open(origen, "rb").read())
-    cambios = []
-    vistos = set()
-    for e in rdb_names.iter_entries(origen):
-        h = e.name_hash
-        if h in bancos:
-            antes, despues = bancos[h]
-            if e.file_size != antes:
-                raise BuilderError("file_size del banco 0x%08X en rdb: %d (esperaba %d)"
-                                   % (h, e.file_size, antes))
-            struct.pack_into("<Q", datos, e.offset + 24, despues)
-            cambios.append({"name_hash": "0x%08X" % h, "campo": "file_size",
-                            "antes": antes, "despues": despues, "entry_offset": e.offset})
-            vistos.add(h)
-        elif h in srsts:
-            payload_antes, payload_despues, full_antes, full_despues = srsts[h]
-            base = e.offset + e.entry_size - 13
-            magia = struct.unpack_from("<H", datos, base)[0]
-            off_cola, size_cola = struct.unpack_from("<II", datos, base + 2)
-            if magia != 0x0C01:
-                raise BuilderError("cola del srst 0x%08X en rdb no es External: 0x%04x" % (h, magia))
-            if (e.file_size, size_cola) != (payload_antes, full_antes):
-                raise BuilderError("tamanos del srst 0x%08X en rdb inesperados: %d / %d"
-                                   % (h, e.file_size, size_cola))
-            struct.pack_into("<Q", datos, e.offset + 24, payload_despues)
-            struct.pack_into("<I", datos, base + 6, full_despues)
-            cambios.append({"name_hash": "0x%08X" % h, "campo": "file_size+size_in_container",
-                            "antes": [payload_antes, full_antes],
-                            "despues": [payload_despues, full_despues],
-                            "entry_offset": e.offset, "cola_offset": off_cola,
-                            "cola_magia": "0x%04X" % magia})
-            vistos.add(h)
-    esperados = set(bancos) | set(srsts)
-    if vistos != esperados:
-        raise BuilderError("entradas de root.rdb no encontradas: %s"
-                           % ["0x%08X" % h for h in sorted(esperados - vistos)])
-    tmp = destino + ".tmp"
-    with open(tmp, "wb") as fh:
-        fh.write(datos)
-    os.replace(tmp, destino)
-    return {"ruta": inv.RDB_REL, "bytes": len(datos), "sha256": hashlib.sha256(datos).hexdigest(),
-            "cambios": cambios}
+    bancos_n = {h: {"file_size": par} for h, par in bancos.items()}
+    srsts_n = {h: {"file_size": (p0, p1), "size_in_container": (f0, f1)}
+               for h, (p0, p1, f0, f1) in srsts.items()}
+    res = rdb.derivar_root_rdb(os.path.join(romfs, inv.RDB_REL), destino,
+                               bancos=bancos_n, srsts=srsts_n,
+                               desplazamientos=desplazamientos or {})
+    res["ruta"] = inv.RDB_REL
+    return res
 
 
 def _fmt_dur(seg):
@@ -725,11 +937,13 @@ if __name__ == "__main__":  # CLI mínima para pruebas
     ap.add_argument("--saltar-audio", action="store_true")
     a = ap.parse_args()
     proy = json.load(open(a.proyecto, encoding="utf-8"))
+    m = proy.get("mod") if isinstance(proy.get("mod"), dict) else {}
     r = construir(a.romfs, proy["discos"], a.out,
-                  mod_id=proy.get("mod_id", "gbsound-mixtapes-pack"),
-                  mod_name=proy.get("mod_name", "GBSound Mixtapes 1.0 — pack propio"),
-                  version=proy.get("version", "0.1.0"),
-                  authors=proy.get("authors", ["Edu"]),
-                  descripcion=proy.get("descripcion", ""),
+                  mod_id=m.get("id") or proy.get("mod_id", "gbsound-mixtapes-pack"),
+                  mod_name=m.get("name") or proy.get("mod_name", "GBSound Mixtapes 1.0 — pack propio"),
+                  version=m.get("version") or proy.get("version", "0.1.0"),
+                  authors=m.get("authors") or proy.get("authors", ["Edu"]),
+                  descripcion=m.get("descripcion") or proy.get("descripcion", ""),
+                  retirar=tuple(proy.get("retirar") or ()),
                   saltar_audio=a.saltar_audio)
     print("OK:", r["mod_toml"]["bytes"], "B de mod.toml")

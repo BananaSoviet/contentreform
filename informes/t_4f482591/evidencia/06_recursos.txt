@@ -1,0 +1,31 @@
+recursos asignados por el builder a cada pack construido por separado vs en biblioteca
+
+Pack A suelto:
+  filas_1097     [1]
+  ordinales_537  [0]
+  name_index     [158]
+  apariencias    [3684]
+  cue_id         ['0xC0FFEE01', '0xC0FFEE02']
+  cue_rows       [0, 2, 4, 6, 8, 10]
+  srst_index     [146, 147]
+  banco_nombres  ['GBS_MIX_D01V1_000xxxxx', 'GBS_MIX_D01V2_001xxxxx']
+Pack B suelto:
+  filas_1097     [1]
+  ordinales_537  [0]
+  name_index     [158]
+  apariencias    [3684]
+  cue_id         ['0xC0FFEE01']
+  cue_rows       [0, 2, 4]
+  srst_index     [146]
+  banco_nombres  ['GBS_MIX_D01V1_000xxxxx']
+Biblioteca A+B (un .pkmod):
+  filas_1097     [1, 2]
+  ordinales_537  [0, 44]
+  name_index     [158, 252]
+  apariencias    [3684, 3685]
+  cue_id         ['0xC0FFEE01', '0xC0FFEE02', '0xC0FFEE03']
+  cue_rows       [0, 2, 4, 6, 8, 10, 12, 14, 16]
+  srst_index     [146, 147, 148]
+  banco_nombres  ['GBS_MIX_D01V1_000xxxxx', 'GBS_MIX_D01V2_001xxxxx', 'GBS_MIX_D02V1_002xxxxx']
+
+choques A(suelto) x B(suelto): {"filas_1097": ["1"], "ordinales_537": ["0"], "name_index": ["158"], "apariencias": ["3684"], "cue_id": ["0xC0FFEE01"], "cue_rows": ["0", "2", "4"], "srst_index": ["146"]}

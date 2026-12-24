@@ -1,0 +1,64 @@
+# pieza-nombre-hueco1 — pieza 1 de la demo de composicion (fila 14).
+#
+# Cambia el nombre del objeto del hueco 1 de la bolsa (id 64): #1097 fila 64
+# nameIndex 2282 -> 2962 y escribe sus 4 slots de nombre en #4919 id 2965
+# (2962 + 3). Mods kit-nativos (sin `contract`): es lo que `pkp mod merge`
+# compone hoy (con `contract`/text_ops/load/... para con `merge.<seccion>`).
+# Se compone con `pieza-desc-hueco1`; ver LEEME.md de esta carpeta.
+# Los valores son propios; ningun texto del juego va aqui (D-020).
+id = "pieza-nombre-hueco1"
+version = "0.1.0"
+name = "pieza-nombre-hueco1"
+authors = ["ContentReForm"]
+description = "Pieza 1 de la demo de merge: nombre del objeto del hueco 1 (id 64) en »Baya de prueba 2« / »Bayas de prueba 2«."
+license = "GPL-3.0-or-later"
+game = ["3.0.0"]
+mod_format = 1
+title = "pokopia"
+container_md5 = { "LD_C0_R.BIN" = "13b92e73cb22de116762d9a838a7e4a3", "LI_C0_R.IDX" = "4b20a3165d10e7eb672d527754a5e328" }
+
+[[edits]]
+table = 1097
+row = 64
+offset = 34
+type = "u16"
+expect = "2282"
+value = 2962
+why = "nameIndex de la fila 64 (objeto del hueco 1 de la bolsa): 2282 -> 2962; 2962 es libre en la base 3.0.0 (su bloque de nombre 2965 y su fila de descripcion 2962 estan vacios)"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2965
+slot = 0
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Baya de prueba 2"
+why = "slot +0 (singular) del bloque 6*(2965-4)=17766..17771 de #4919 (nombres es, 3.0.0); bloque vacio en esta base"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2965
+slot = 2
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Bayas de prueba 2"
+why = "slot +2 (plural) del mismo bloque de #4919"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2965
+slot = 3
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Baya de prueba 2"
+why = "slot +3 (singular del segundo grupo) del mismo bloque de #4919"
+confidence = "verified"
+
+[[text]]
+table = 4919
+id = 2965
+slot = 5
+expect_sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+value = "Bayas de prueba 2"
+why = "slot +5 (plural del segundo grupo) del mismo bloque de #4919"
+confidence = "verified"

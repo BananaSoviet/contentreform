@@ -1,0 +1,12 @@
+{
+  "loader": "0.12.3",
+  "game": "3.0.0",
+  "hash": "",
+  "points": 0,
+  "mods": [
+    {"id": "gbsound-demo-biblioteca", "name": "Biblioteca — Pack A + Pack B", "version": "0.1.0", "authors": "Edu", "source": "gbsound-demo-biblioteca-0.1.0.pkmod", "state": "ok", "enabled": true, "order": 0, "kind_guessed": false, "scope": "all", "tags": ["gameplay"], "conflicts": [], "blocked_by": null, "code": false, "data": true, "layeredfs": false, "gameplay": true, "host_only": false, "local": false, "new_code": false, "held": false, "hook_points": 0, "sha256": "49049b329b27bdea73424372da814fe89aebd5b7df73f238fd230f3cb463ae29", "message": ""}
+  ],
+  "overlay": ["C:\\Proyectos\\dev\\contentreform-kit\\build\\t_4f482591-demo\\mt-bib\\mods\\.modtopia\\gbsound-demo-biblioteca-0.1.0-49049b329b27\\payload"],
+  "gameplay": ["gbsound-demo-biblioteca@0.1.0"],
+  "host_only": []
+}

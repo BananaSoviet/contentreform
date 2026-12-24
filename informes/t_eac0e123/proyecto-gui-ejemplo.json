@@ -1,0 +1,44 @@
+{
+  "format": "gbsound-mixtapes-proyecto-1",
+  "romfs": "C:/games/switch2/Recompia-0.25.5/nup_dump/base/romfs",
+  "mod": {
+    "id": "gbsound-mixtapes-pack",
+    "name": "GBSound Mixtapes 1.0 — Mixtape del canutito",
+    "version": "0.1.0",
+    "authors": [
+      "Edu"
+    ],
+    "descripcion": "Disco nuevo de ejemplo con las dos versiones del canutito"
+  },
+  "discos": [
+    {
+      "nombre": "♪Mixtape del canutito♪",
+      "descripcion": "CD de música propio: Pasa el canutito (completa) y telemist - EL TURBOCANUTO (completo). Hecho con el builder GBSound Mixtapes 1.0.",
+      "apariencia": 3674,
+      "versiones": [
+        {
+          "titulo": "Pasa el canutito (completa)",
+          "ruta": "C:\\Proyectos\\dev\\contentreform-kit\\build/guion-h0-disco-3.0.0/entrada/pasa-canutito-completa.wav",
+          "wav": "C:\\Proyectos\\dev\\contentreform-kit\\build/guion-h0-disco-3.0.0/entrada/pasa-canutito-completa.wav",
+          "sha256": "0d33dbba890cf6469be9fb382393a0ee919ad93ce3a3f73c604f90751cedf8d1",
+          "dur_s": 213,
+          "bytes": 40875340,
+          "sample_rate": 48000,
+          "channels": 2,
+          "num_samples": 10218824
+        },
+        {
+          "titulo": "telemist - EL TURBOCANUTO (completo)",
+          "ruta": "C:\\Proyectos\\dev\\contentreform-kit\\build/guion-h0-disco-3.0.0/entrada/turbocanuto-canal2.wav",
+          "wav": "C:\\Proyectos\\dev\\contentreform-kit\\build/guion-h0-disco-3.0.0/entrada/turbocanuto-canal2.wav",
+          "sha256": "eb23e3f6d7d27f8562361abaf524b416b750a0cd82c2409125145748fa48bbb9",
+          "dur_s": 218,
+          "bytes": 41779244,
+          "sample_rate": 48000,
+          "channels": 2,
+          "num_samples": 10444800
+        }
+      ]
+    }
+  ]
+}

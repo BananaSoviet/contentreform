@@ -1,0 +1,661 @@
+{
+ "frente": {
+  "cuerpo": {
+   "px": 75569,
+   "albedo": {
+    "rojo_cuerpo": 4402,
+    "crema": 71167
+   },
+   "clases_con_luz": {
+    "boca": 1394,
+    "rojo_cuerpo": 3008,
+    "crema": 41534,
+    "otro": 29473,
+    "lengua": 160
+   },
+   "albedo_medio": [
+    230.5,
+    205.6,
+    119.2
+   ]
+  },
+  "aleta_mejilla": {
+   "px": 15243,
+   "albedo": {
+    "blanco": 15243
+   },
+   "clases_con_luz": {
+    "gris": 7703,
+    "blanco": 7540
+   },
+   "albedo_medio": [
+    255.0,
+    255.0,
+    255.0
+   ]
+  },
+  "corona": {
+   "px": 15091,
+   "albedo": {
+    "rojo_cuerpo": 15091
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 13332,
+    "boca": 1759
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "frillo": {
+   "px": 13632,
+   "albedo": {
+    "rojo_cuerpo": 13632
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 11934,
+    "boca": 1698
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "boca_fondo": {
+   "px": 13357,
+   "albedo": {
+    "rojo_cuerpo": 2721,
+    "lengua": 10636
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 2532,
+    "boca": 189,
+    "lengua": 10293,
+    "otro": 343
+   },
+   "albedo_medio": [
+    231.8,
+    107.1,
+    103.4
+   ]
+  },
+  "espigas": {
+   "px": 12828,
+   "albedo": {
+    "rojo_cuerpo": 12828
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 12665,
+    "boca": 163
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "boca_dientes": {
+   "px": 9754,
+   "albedo": {
+    "crema": 8611,
+    "blanco": 1143
+   },
+   "clases_con_luz": {
+    "crema": 6256,
+    "otro": 2355,
+    "blanco": 550,
+    "gris": 593
+   },
+   "albedo_medio": [
+    232.9,
+    219.7,
+    138.5
+   ]
+  },
+  "bigotes": {
+   "px": 9754,
+   "albedo": {
+    "rojo_cuerpo": 9754
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 7873,
+    "boca": 1881
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "cabeza": {
+   "px": 6630,
+   "albedo": {
+    "rojo_cuerpo": 6630
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 4401,
+    "boca": 2229
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "mandibulas": {
+   "px": 5953,
+   "albedo": {
+    "boca": 5953
+   },
+   "clases_con_luz": {
+    "boca": 5953
+   },
+   "albedo_medio": [
+    132.0,
+    49.0,
+    49.0
+   ]
+  },
+  "aleta_cola": {
+   "px": 2229,
+   "albedo": {
+    "rojo_cuerpo": 1115,
+    "blanco": 1114
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 1011,
+    "blanco": 1114,
+    "boca": 104
+   },
+   "albedo_medio": [
+    247.0,
+    154.0,
+    156.5
+   ]
+  },
+  "aleta_dorsal": {
+   "px": 1990,
+   "albedo": {
+    "blanco": 1990
+   },
+   "clases_con_luz": {
+    "blanco": 1406,
+    "gris": 584
+   },
+   "albedo_medio": [
+    255.0,
+    255.0,
+    255.0
+   ]
+  },
+  "SM4_root9": {
+   "px": 995,
+   "albedo": {
+    "gris": 54,
+    "blanco": 681,
+    "otro": 104,
+    "boca": 156
+   },
+   "clases_con_luz": {
+    "gris": 591,
+    "blanco": 138,
+    "otro": 109,
+    "boca": 157
+   },
+   "albedo_medio": [
+    203.2,
+    178.7,
+    186.8
+   ]
+  },
+  "SM3_root11": {
+   "px": 994,
+   "albedo": {
+    "gris": 58,
+    "blanco": 672,
+    "otro": 117,
+    "boca": 147
+   },
+   "clases_con_luz": {
+    "gris": 73,
+    "blanco": 657,
+    "otro": 117,
+    "boca": 147
+   },
+   "albedo_medio": [
+    202.0,
+    178.6,
+    186.4
+   ]
+  }
+ },
+ "lado": {
+  "cuerpo": {
+   "px": 69260,
+   "albedo": {
+    "rojo_cuerpo": 40768,
+    "crema": 28492
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 33246,
+    "boca": 7522,
+    "crema": 15425,
+    "lengua": 835,
+    "otro": 12232
+   },
+   "albedo_medio": [
+    235.3,
+    119.6,
+    84.7
+   ]
+  },
+  "aleta_dorsal": {
+   "px": 15021,
+   "albedo": {
+    "blanco": 15021
+   },
+   "clases_con_luz": {
+    "blanco": 7962,
+    "gris": 7059
+   },
+   "albedo_medio": [
+    255.0,
+    255.0,
+    255.0
+   ]
+  },
+  "cabeza": {
+   "px": 5280,
+   "albedo": {
+    "rojo_cuerpo": 5280
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 4561,
+    "boca": 719
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "frillo": {
+   "px": 3819,
+   "albedo": {
+    "rojo_cuerpo": 3819
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 3480,
+    "boca": 339
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "aleta_mejilla": {
+   "px": 2970,
+   "albedo": {
+    "blanco": 2970
+   },
+   "clases_con_luz": {
+    "blanco": 2940,
+    "gris": 30
+   },
+   "albedo_medio": [
+    255.0,
+    255.0,
+    255.0
+   ]
+  },
+  "corona": {
+   "px": 2486,
+   "albedo": {
+    "rojo_cuerpo": 2486
+   },
+   "clases_con_luz": {
+    "boca": 350,
+    "rojo_cuerpo": 2136
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "espigas": {
+   "px": 2095,
+   "albedo": {
+    "rojo_cuerpo": 2095
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 1911,
+    "boca": 184
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "aleta_cola": {
+   "px": 1532,
+   "albedo": {
+    "rojo_cuerpo": 1532
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 1319,
+    "boca": 213
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "boca_dientes": {
+   "px": 1095,
+   "albedo": {
+    "crema": 1009,
+    "blanco": 86
+   },
+   "clases_con_luz": {
+    "crema": 548,
+    "otro": 461,
+    "blanco": 54,
+    "gris": 32
+   },
+   "albedo_medio": [
+    232.0,
+    218.1,
+    133.4
+   ]
+  },
+  "bigotes": {
+   "px": 945,
+   "albedo": {
+    "rojo_cuerpo": 945
+   },
+   "clases_con_luz": {
+    "boca": 166,
+    "rojo_cuerpo": 779
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "boca_fondo": {
+   "px": 599,
+   "albedo": {
+    "rojo_cuerpo": 595,
+    "lengua": 4
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 541,
+    "boca": 54,
+    "lengua": 4
+   },
+   "albedo_medio": [
+    238.9,
+    53.5,
+    58.4
+   ]
+  },
+  "SM3_root11": {
+   "px": 257,
+   "albedo": {
+    "gris": 25,
+    "blanco": 178,
+    "otro": 21,
+    "boca": 33
+   },
+   "clases_con_luz": {
+    "gris": 28,
+    "blanco": 175,
+    "otro": 21,
+    "boca": 33
+   },
+   "albedo_medio": [
+    208.7,
+    188.1,
+    195.1
+   ]
+  }
+ },
+ "trescuartos": {
+  "cuerpo": {
+   "px": 80691,
+   "albedo": {
+    "rojo_cuerpo": 29678,
+    "crema": 51013
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 28524,
+    "boca": 1154,
+    "crema": 31623,
+    "lengua": 165,
+    "otro": 19225
+   },
+   "albedo_medio": [
+    233.3,
+    155.4,
+    99.1
+   ]
+  },
+  "aleta_dorsal": {
+   "px": 13096,
+   "albedo": {
+    "blanco": 13096
+   },
+   "clases_con_luz": {
+    "blanco": 12470,
+    "gris": 626
+   },
+   "albedo_medio": [
+    255.0,
+    255.0,
+    255.0
+   ]
+  },
+  "frillo": {
+   "px": 6585,
+   "albedo": {
+    "rojo_cuerpo": 6585
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 6512,
+    "boca": 73
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "corona": {
+   "px": 6534,
+   "albedo": {
+    "rojo_cuerpo": 6534
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 5982,
+    "boca": 552
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "aleta_mejilla": {
+   "px": 6170,
+   "albedo": {
+    "blanco": 6170
+   },
+   "clases_con_luz": {
+    "blanco": 6170
+   },
+   "albedo_medio": [
+    255.0,
+    255.0,
+    255.0
+   ]
+  },
+  "espigas": {
+   "px": 5280,
+   "albedo": {
+    "rojo_cuerpo": 5280
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 4789,
+    "boca": 491
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "cabeza": {
+   "px": 5275,
+   "albedo": {
+    "rojo_cuerpo": 5275
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 5143,
+    "boca": 132
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "boca_fondo": {
+   "px": 4602,
+   "albedo": {
+    "rojo_cuerpo": 957,
+    "lengua": 3645
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 851,
+    "boca": 106,
+    "lengua": 3555,
+    "otro": 90
+   },
+   "albedo_medio": [
+    231.9,
+    106.9,
+    103.1
+   ]
+  },
+  "boca_dientes": {
+   "px": 4391,
+   "albedo": {
+    "crema": 3934,
+    "blanco": 457
+   },
+   "clases_con_luz": {
+    "crema": 2522,
+    "otro": 1412,
+    "blanco": 400,
+    "gris": 57
+   },
+   "albedo_medio": [
+    232.6,
+    219.2,
+    136.7
+   ]
+  },
+  "aleta_cola": {
+   "px": 4175,
+   "albedo": {
+    "rojo_cuerpo": 2322,
+    "blanco": 1853
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 2322,
+    "blanco": 1853
+   },
+   "albedo_medio": [
+    246.1,
+    142.7,
+    145.4
+   ]
+  },
+  "bigotes": {
+   "px": 3633,
+   "albedo": {
+    "rojo_cuerpo": 3633
+   },
+   "clases_con_luz": {
+    "rojo_cuerpo": 3086,
+    "boca": 547
+   },
+   "albedo_medio": [
+    239.0,
+    53.0,
+    58.0
+   ]
+  },
+  "mandibulas": {
+   "px": 2914,
+   "albedo": {
+    "boca": 2914
+   },
+   "clases_con_luz": {
+    "boca": 2914
+   },
+   "albedo_medio": [
+    132.0,
+    49.0,
+    49.0
+   ]
+  },
+  "SM3_root11": {
+   "px": 722,
+   "albedo": {
+    "blanco": 483,
+    "gris": 53,
+    "otro": 71,
+    "boca": 115
+   },
+   "clases_con_luz": {
+    "blanco": 471,
+    "gris": 65,
+    "otro": 70,
+    "boca": 116
+   },
+   "albedo_medio": [
+    203.7,
+    178.9,
+    187.2
+   ]
+  },
+  "SM4_root9": {
+   "px": 38,
+   "albedo": {
+    "blanco": 33,
+    "gris": 1,
+    "otro": 3,
+    "boca": 1
+   },
+   "clases_con_luz": {
+    "gris": 34,
+    "otro": 3,
+    "boca": 1
+   },
+   "albedo_medio": [
+    223.7,
+    218.7,
+    221.6
+   ]
+  }
+ }
+}

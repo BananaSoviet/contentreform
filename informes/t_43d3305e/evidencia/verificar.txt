@@ -1,0 +1,58 @@
+OK   zonas #5369 count=32                                       count=32
+OK   zonas #5369 filas con nombre = 9                           [1, 2, 3, 4, 5, 11, 12, 13, 17]
+OK   zonas #5369 r5 = Cuenca Coralina                           
+OK   zonas #5369 r11 = Isla Ensueño                             
+OK   zonas #5369 r12 == r13 (Pradera Paleta)                    
+OK   zonas #5369 r17 = Isla Nube                                
+OK   zonas #5369 filas libres = 23                              
+OK   Cuenca en #4793 (ayuda) r46,51,56,64                       [46, 51, 56, 64]
+OK   Cuenca en #3488 r89                                        [89]
+OK   habitat desc ES #4811 count=501                            
+OK   habitat desc ES #4811 no vacias=277                        n=277
+OK   tutorial cuerpo #5459 count=501                            
+OK   tutorial titulos #5468 count=501                           
+OK   tutorial titulos #5468 no vacias=245                       
+OK   #5468 r210 y r211 hablan de la Isla Ensueño                
+OK   #5459 r210 menciona peluche y Drifloon                     
+OK   especies #5211..#5219 count=1024 y 402 con nombre          [(5211, 402), (5212, 402), (5213, 402), (5214, 402), (5215, 402), (5216, 402), (5217, 402), (5218, 402), (5219, 402)]
+OK   especies ES #5216 r466 = Starmie                           
+OK   peluches en #4919 = 9                                      9
+OK   filas #1097 de los 9 peluches                              [540, 1270, 1506, 1508, 1564, 1565, 1682, 1689, 2497]
+OK   main rodata 0x295aa84 = 9 u16 de los peluches              (1565, 1564, 1270, 1689, 1682, 1508, 1506, 540, 2497)
+OK   rodata main: m_storyQuestDLC1History                       1
+OK   rodata main: m_storyQuestDLC2History                       1
+OK   rodata main: m_storyQuestDLC3History                       1
+OK   items #1097 count=6000                                     6000
+OK   items #1097 nameIndex != 0 = 4011                          4011
+OK   items #1097 con nombre ES resuelto = 3919                  3919
+OK   #1654 count=1024 ver=3 stride=20                           (1024, 3, 20)
+OK   #1654 grupo 10 = 61 filas con nombre                       
+OK   #1654 grupo 11 = 23 filas con nombre                       
+OK   #1654 grupo 0 = 599 filas / 5 con nombre                   
+OK   #1654 grupo 9 = [402]                                      [402]
+OK   #1147 count=1001 ver=3 stride=296                          (1001, 3, 296)
+OK   #1147 grupo 10 = 61 formas, grupo 11 = 25                  (61, 25)
+OK   #1147 forma 376 -> pkg 436                                 436
+OK   #1147 formas 421/423 -> pkg 500/502                        (500, 502)
+OK   #521 paquetes count=1024 ver=3                             (1024, 3)
+OK   #521 r436 = PM00121_SUTAMI_00_00                           PM00121_SUTAMI_00_00
+OK   #521 r422 = PM00349_HIMBASU_00_00                          PM00349_HIMBASU_00_00
+OK   #521 r502 = PM00012_BATAFURI_01_00                         PM00012_BATAFURI_01_00
+OK   icono Starmie: icon_poke_0121 -> g1t 256x256 bc7           ('0x0017d6e2.fdata', 3756744717, 256, 256, 'bc7')
+OK   peticiones #70 count=1201 ver=3 stride=56                  (1201, 3, 56)
+OK   peticiones #70: 686 con id, 614 raices, 72 hijos           (686, 614, 72)
+OK   peticiones #70 u16+6 = 0:515 466:264 467:83 468:7 470:332  [(0, 515), (466, 264), (467, 83), (468, 7), (470, 332)]
+OK   peticiones texto #2412..#2429: 1201/ver2, 9x614 y 9x686    
+OK   peticiones titulos ES #2426 = 686                          686
+OK   peticiones desc ES #2417 = 614                             614
+OK   desc ES #2417: filas DLC candidatas [720,741,742,743]      [720, 741, 742, 743]
+OK   18 tablas de peticiones: 0 filas con Cuenca/Coralina/coral/buce 
+OK   contenedor: Cuenca Coralina = 3 tablas / 6                 [(3488, 1), (4793, 4), (5369, 1)]
+OK   contenedor: limpiar perlas = solo #2417                    [(2417, 1)]
+OK   kidstask: 33 nodos, 58 aristas                             (33, 58)
+OK   save: STGDAT05.BIN existe                                  
+OK   save: STGDAT05 cabecera 31227687/0300018b                  31227687/0300018b
+OK   save: no hay STGDAT11 (isla ensueño no se guarda)          
+OK   save: 01,04,12 con version 0300025d                        [('STGDAT01.BIN', '0300025d'), ('STGDAT04.BIN', '0300025d'), ('STGDAT12.BIN', '0300025d')]
+
+RESUMEN: 56 OK, 0 FALLO

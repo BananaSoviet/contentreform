@@ -1,0 +1,10 @@
+== fuente Modtopia v0.12.4 (descargada de raw.githubusercontent.com/Dittobyte/Modtopia/v0.12.4/core/src/mt_loader.c)
+lineas clave:
+501:        dirname = mt_fmt("%s-%s-%.12s", m->m.id, m->m.version, m->sha);
+514:    mark_used(used_cache, dirname);
+541:static int disc_entry(void *u, const char *name, int is_dir) {
+546:    else if (mt_ends_with(name, ".pkmod") || mt_ends_with(name, ".zip")) from_zip(d->L, name, p, &d->used);
+551:static int clean_entry(void *u, const char *name, int is_dir) {
+555:    mt_remove_tree(p);   /* an older unpacked copy */
+1021:    mt_list_dir(L->mods_dir, disc_entry, &d);
+1026:    if (mt_is_dir(L->cache_dir)) mt_list_dir(L->cache_dir, clean_entry, &c);

@@ -1,0 +1,56 @@
+### merge pieza-nombre + pieza-desc
+merge OK: compuesto-merge-3-0-0 (1 ediciones, 5 textos) -> build/t_c8258cdd/compuesto\mod.toml
+rc=0
+
+### sha256 mod.toml compuesto
+b73e104cdd2cb5ff5383855460bac514dcf02a7a1b337ecd3ea72f8296c580e4 *build/t_c8258cdd/compuesto/mod.toml
+
+### validate compuesto
+mod: compuesto-merge-3-0-0@0.1.0  (1 ediciones de bytes, 5 de texto, 0 fichero(s) de overlay)
+  contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+resultado: OK (0 errores, 0 avisos)
+rc=0
+
+### apply --dry-run compuesto
+mod: compuesto-merge-3-0-0@0.1.0
+contenedor: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs   [dry-run]
+md5 antes : BIN 13b92e73cb22de116762d9a838a7e4a3  IDX 4b20a3165d10e7eb672d527754a5e328
+tabla #1097: 336064 -> 336064 B  flag=1 blockSize=0x10000
+  diff: 1 tramo(s), 2 byte(s)
+    +3682   0xea -> 0x92
+    +3683   0x08 -> 0x0b
+  reempaquetado: ok  prefijo de texto identico: n/a
+tabla #4910: 193248 -> 193272 B  flag=1 blockSize=0x10000
+  slots totales: 4000 -> 4000; cambios:
+    slot 2962  0 B -> 24 B  nuevo='Descripción de prueba 2'
+  reempaquetado: ok  prefijo de texto identico: True
+tabla #4919: 356232 -> 356298 B  flag=1 blockSize=0x10000
+  slots totales: 23995 -> 23995; cambios:
+    slot 17766  0 B -> 16 B  nuevo='Baya de prueba 2'
+    slot 17768  0 B -> 17 B  nuevo='Bayas de prueba 2'
+    slot 17769  0 B -> 16 B  nuevo='Baya de prueba 2'
+    slot 17771  0 B -> 17 B  nuevo='Bayas de prueba 2'
+  reempaquetado: ok  registros de texto: ok
+  dry-run: no se ha escrito nada
+resultado: OK
+rc=0
+
+### try --seco compuesto (carpeta)
+[seco] validado: compuesto-merge-3-0-0@0.1.0 base 3.0.0 contra C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+[seco] celdas: #1097 fila 64 +34 u16 2282 -> 2962; #4910 id 2962 slots 0 -> "Descripción de prueba 2"; #4919 id 2965 slots 0,2,3,5 -> "Baya de prueba 2" / "Bayas de prueba 2"
+[seco] compilaria: C:\Proyectos\dev\contentreform-kit\build\pkmod\compuesto-merge-3-0-0-0.1.0.pkmod
+[seco] instalaria: C:\games\switch2\Recompia-0.25.5\mods\compuesto-merge-3-0-0-0.1.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "compuesto-merge-3-0-0"; disabled -= "compuesto-merge-3-0-0"  (no se escribe nada)
+[seco] mira en pantalla: composicion de pieza-nombre-hueco1@0.1.0 y pieza-desc-hueco1@0.1.0
+rc=0
+
+### compile compuesto
+mod: compuesto-merge-3-0-0@0.1.0
+origen: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs (solo lectura)
+ediciones: 6  tablas: #1097, #4910, #4919
+game: 3.0.0
+   281570048 B  sha256 323c32d0b1b0…  ruta LD_C0_R.BIN
+      412704 B  sha256 3616990d0616…  ruta LI_C0_R.IDX
+paquete: C:\Proyectos\dev\contentreform-kit\build\t_c8258cdd\pkmod\compuesto-merge-3-0-0-0.1.0.pkmod
+sha256 : efdebdf031bd0e524b44ab786c6dea26e9e1afde6e1f04fb9ec41e84f569ca8f
+rc=0

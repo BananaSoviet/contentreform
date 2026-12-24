@@ -1,0 +1,61 @@
+== mods top-level (+ timestamps)
+total 4799554
+drwxr-xr-x 1 eduar 197609          0 2026-12-21 15:56:39.876242500 +0100 .
+drwxr-xr-x 1 eduar 197609          0 2026-12-21 15:18:24.835499200 +0100 ..
+drwxr-xr-x 1 eduar 197609          0 2026-12-21 15:38:06.643853100 +0100 .modtopia
+drwxr-xr-x 1 eduar 197609          0 2026-12-21 15:56:39.876242500 +0100 _retirados
+-rw-r--r-- 1 eduar 197609 2864031730 2026-12-21 00:40:04.950744600 +0100 banco-unico-3-0-0-0.1.0.pkmod
+-rw-r--r-- 1 eduar 197609     271839 2026-12-19 07:17:37.334935100 +0100 community_achievements-0.4.3.pkmod
+-rw-r--r-- 1 eduar 197609        329 2026-12-21 02:54:54.315879000 +0100 modtopia.toml
+-rw-r--r-- 1 eduar 197609        370 2026-12-19 07:17:36.732645200 +0100 README.txt
+-rw-r--r-- 1 eduar 197609 2050401569 2026-12-21 15:36:21.152362800 +0100 sh2hits-0.2.0.pkmod
+
+== mods/_retirados
+total 16348040
+drwxr-xr-x 1 eduar 197609          0 2026-12-21 15:56:39.876242500 +0100 .
+drwxr-xr-x 1 eduar 197609          0 2026-12-21 15:56:39.876242500 +0100 ..
+-rw-r--r-- 1 eduar 197609  150271971 2026-12-19 18:32:03.053487200 +0100 banco-lote-3-0-0-0.1.0.pkmod
+-rw-r--r-- 1 eduar 197609 1828947324 2026-12-19 21:26:10.394404500 +0100 banco-unico-3-0-0-0.1.0.pkmod
+-rw-r--r-- 1 eduar 197609 2864251727 2026-12-20 05:21:01.012357200 +0100 banco-unico-3-0-0-0.1.0-2.pkmod
+-rw-r--r-- 1 eduar 197609 1115535789 2026-12-19 20:15:31.376371400 +0100 guion-h0-disco-0.1.0.pkmod
+-rw-r--r-- 1 eduar 197609 1115535953 2026-12-19 20:39:01.470267300 +0100 guion-h0-disco-0.1.0-2.pkmod
+-rw-r--r-- 1 eduar 197609 1116771106 2026-12-19 21:06:24.573299600 +0100 guion-h0-disco-0.1.0-3.pkmod
+-rw-r--r-- 1 eduar 197609  150325649 2026-12-20 16:41:41.437800600 +0100 paridad-lote-datos-3-0-0-0.1.0.pkmod
+-rw-r--r-- 1 eduar 197609 2050401777 2026-12-21 02:33:02.717541200 +0100 sh2hits-0.1.0-id0.pkmod
+-rw-r--r-- 1 eduar 197609 2050401603 2026-12-21 15:04:54.854283700 +0100 sh2hits-0.1.0-r5.pkmod
+drwxr-xr-x 1 eduar 197609          0 2026-12-20 16:57:02.255930100 +0100 sh2hits-0.1.pack
+-rw-r--r-- 1 eduar 197609 2022771133 2026-12-20 16:59:04.342647400 +0100 sh2hits-0.1.pkmod
+-rw-r--r-- 1 eduar 197609  712286077 2026-12-19 18:23:58.530226100 +0100 shinydex-gyarados-0.1.0.pkmod
+-rw-r--r-- 1 eduar 197609  712319075 2026-12-19 20:29:00.164094100 +0100 shinydex-gyarados-0.1.0-2.pkmod
+-rw-r--r-- 1 eduar 197609  850530797 2026-12-19 21:51:47.962888000 +0100 shinydex-gyarados-0.1.0-3.pkmod
+
+== mods/.modtopia
+total 25
+drwxr-xr-x 1 eduar 197609   0 2026-12-21 15:38:06.643853100 +0100 .
+drwxr-xr-x 1 eduar 197609   0 2026-12-21 15:56:39.876242500 +0100 ..
+drwxr-xr-x 1 eduar 197609   0 2026-12-21 00:41:01.890060000 +0100 banco-unico-3-0-0-0.1.0-4b9ef3c4c1c5
+drwxr-xr-x 1 eduar 197609   0 2026-12-19 07:17:37.454062500 +0100 community_achievements-0.4.3-ade35a58ae21
+-rw-r--r-- 1 eduar 197609 208 2026-12-19 07:17:38.034344800 +0100 known-code.toml
+drwxr-xr-x 1 eduar 197609   0 2026-12-21 15:10:07.646468800 +0100 sh2hits-0.1.0-7fc7d3c712eb
+drwxr-xr-x 1 eduar 197609   0 2026-12-21 15:38:20.384328300 +0100 sh2hits-0.2.0-a25a83f016db
+
+== pkp.log (15:18, antes de retirar 0.1.0) lineas mods/fs
+53:[  0.003755 I t15236 -] fs: RomFS image from nup_dump/base/romfs: 45 files, 9 directories, 8209708666 bytes of data, image size 8209712096
+141:[  1.311283 I t15236 -] mods: mods: using downloaded Modtopia 0.12.4 (versions/v0.12.4/modtopia.dll)
+170:[ 19.008774 I t15236 -] mods: mods: on    fs-retirados 0.0.0 [data] [LayeredFS] [gameplay]: none of its files is one of the game's (the wrong folder level?)
+171:[ 19.008776 I t15236 -] mods: mods: on    sh2hits 0.1.0 [data] [gameplay] [gameplay]: LD_C0_R.BIN holds shaders: the ones this mod changes are translated after the game closes, so its first run may miss some graphics
+172:[ 19.008777 I t15236 -] mods: mods: off   banco-unico-3-0-0 0.1.0 [data] [gameplay] [gameplay]: switched off
+173:[ 19.008779 I t15236 -] mods: mods: off   community_achievements 0.4.3 [code] [visual]: made for game version 2.0.1, not 3.0.0
+174:[ 19.008782 I t15236 -] mods: mods: Link Play: every player in a session needs these gameplay mods: fs-retirados@0.0.0, sh2hits@0.1.0
+175:[ 19.008791 I t15236 -] mods: mods: 4 found, 2 on, 0 code; hooks built: 0
+204:[ 19.418597 I t15236 main] fs: RomFS image from nup_dump/base/romfs: 62 files, 12 directories, 24832022460 bytes of data, image size 24832027180
+205:[ 19.418603 I t15236 main] fs: RomFS: 5 of the 62 files come from the mods' folder C:\Games\switch2\Recompia-0.25.5\mods\.modtopia\sh2hits-0.1.0-7fc7d3c712eb\payload, 5 of them replace a game file
+206:[ 19.418605 I t15236 main] fs: RomFS: 17 of the 62 files come from the mods' folder C:\Games\switch2\Recompia-0.25.5\mods\_retirados, 0 of them replace a game file
+
+== modtopia/runtime.json
+{
+  "tag": "v0.12.4",
+  "core_version": "0.12.4",
+  "host_abi": 1,
+  "library": "versions/v0.12.4/modtopia.dll"
+}

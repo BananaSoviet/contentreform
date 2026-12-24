@@ -5,15 +5,18 @@ Dos capas:
 
 * **Sin dump** (datos sinteticos, sin ningun byte del juego): la receta
   `tools/modelos/recetas/gyarados.json` pasa la validacion de esquema; las reglas
-  de color mapean por proyeccion total sobre rectas RGB (cabeza azul->blanco,
-  cuerpo azul->crema con palidos, sombra solida blanca, icono por banda) y
-  **se niegan** si dos regiones reclaman el mismo pixel.
+  de color son la plantilla de serie (ronda 4, `t_38d2d865`): **color del normal
+  -> color del shiny** sin piezas anatomicas (cabeza: azul claro/oscuro y
+  blanco/gris -> rojo vivo (233,52,58), boca y lengua originales conservadas;
+  cuerpo: azul -> rojo vivo, crema intacta, blancos -> blanco neutro; sombra
+  solida blanca = identidad) y **se niegan** si dos reglas reclaman el mismo
+  pixel sin declarar `pisa`.
 * **Con dump** (`PKP_ROMFS=<romfs 3.0.0>`): el motor reproduce **byte a byte** el
-  piloto Gyarados v3 de `t_130cbd5b` desde el JSON: los sha256 de los 7 g1t
-  (5 DXT1 1024x1024 + 2 iconos BC7), los de los dos `.fdata` (719.767.549 B y
-  142.246.378 B) y los conteos de pixeles repintados. Si falta `PKP_ROMFS`, faltan
-  los backends (numpy/imagecodecs/etcpak) o la zlib no es 1.3.2, se salta con
-  motivo en vez de mentir (misma regla que `run-tests.py`).
+  piloto Gyarados v7 (ronda 4) desde el JSON: los sha256 de los 5 g1t DXT1
+  1024x1024 y el del `.fdata` de mundo (719.767.549 B), y los conteos de pixeles
+  repintados. Los iconos (0x00011c54.fdata, G3 firmado) no entran en la receta.
+  Si falta `PKP_ROMFS`, faltan los backends (numpy/imagecodecs/etcpak) o la zlib
+  no es 1.3.2, se salta con motivo en vez de mentir (misma regla que `run-tests.py`).
 
 El caso real no vive en el repo: la receta son datos y el binario se genera en
 `build/` a partir del dump.
@@ -44,6 +47,7 @@ if MODELOS not in sys.path:
     sys.path.insert(0, MODELOS)
 
 import shinificar  # noqa: E402
+import piezas  # noqa: E402
 
 RECETA = os.path.join(MODELOS, "recetas", "gyarados.json")
 DUMP = os.environ.get("PKP_ROMFS", "")
@@ -63,18 +67,26 @@ def test_receta_gyarados_es_valida_y_cubre_la_seleccion():
     roles = shinificar.roles_de_receta(rec)
     assert len(roles) == 5
     assert [r["nombre"] for r in rec["regiones"]] == ["cabeza", "cuerpo", "sombra"]
-    assert rec["iconos"]["numeros"] == ["0130"]
+    # ronda 4: plantilla de serie por color; sin mapa anatomico y sin iconos
+    # (los iconos son el G3 firmado de 0x00011c54.fdata y no se tocan)
+    assert "piezas" not in rec
+    assert "iconos" not in rec
+    for region in rec["regiones"]:
+        for regla in region["reglas"]:
+            assert "piezas" not in regla and "resto" not in regla
     # la receta guarda el resultado medido: sin el, no hay regresion que firmar
     reg = rec["regresion"]
-    assert len(reg["g1t"]) == 7
+    assert len(reg["g1t"]) == 5
     assert set(reg["g1t"]) == {
         "0x68f55f96", "0x255da9c0", "0xb25fcecf", "0xfd33cf35", "0xb99c195f",
-        "0x1969d79c", "0x41a54d0b",
     }
-    assert len(reg["fdata_sha256"]) == 2
+    assert len(reg["fdata_sha256"]) == 1
     assert set(reg["fdata_original_sha256"]) == set(reg["fdata_sha256"])
     for rel in reg["fdata_sha256"]:
         assert reg["fdata_original_sha256"][rel] != reg["fdata_sha256"][rel]
+    for h, g in reg["g1t"].items():
+        assert g["sha256_antes"] != g["sha256_despues"], h
+        assert g["repintados"] == 1048576, h
 
 
 def test_receta_sin_regiones_se_rechaza(tmp_path):
@@ -117,43 +129,66 @@ def _tono_de(pixel_rgba):
     return float(h[0, 0]), float(s[0, 0]), float(v[0, 0])
 
 
-def test_proyeccion_cabeza_pinta_azul_a_rojo_y_blanco_a_blanco():
+def test_cabeza_azul_y_blanco_a_rojo_del_cuerpo_y_boca_intacta():
+    """Region cabeza (mat0): todo lo opaco que no es boca (azul claro, azul oscuro
+    = corona/cuernos, blanco y gris = aletas de cabeza, dorsales y cola) al MISMO
+    rojo del cuerpo; boca y lengua originales."""
     rec = shinificar.cargar_receta(RECETA)
-    reglas = rec["regiones"][0]["reglas"]          # cabeza: proyeccion azul->blanco a rojo->blanco
+    reglas = rec["regiones"][0]["reglas"]          # cabeza: proyeccion + conservar
     azul = (52, 181, 233, 255)
-    blanco = (214, 216, 214, 255)
-    img = _px(azul, blanco)
-    nuevo, info = shinificar.aplicar_reglas(img, reglas)
-    assert info["solapes"] == 0
-    assert info["mascara"].tolist() == [[True, True]]
-    # el azul llega al destino rojo de la receta conservando S y V del ancla
-    h, s, v = _tono_de(nuevo[0, 0])
-    assert h == pytest.approx(357.24, abs=1.5)
-    assert 233 - 1 <= int(nuevo[0, 0][0]) and int(nuevo[0, 0][2]) <= 59
-    assert s == pytest.approx(0.777, abs=0.03) and v == pytest.approx(0.914, abs=0.03)
-    # el blanco de aleta pasa al blanco destino (252), no queda en 214 gris
-    assert all(int(x) >= 250 for x in nuevo[0, 1, :3])
-    # reserva: boca y lengua quedan intactas
+    blanco = (214, 217, 214, 255)
+    azul_osc = (25, 97, 148, 255)                  # corona/cresta del normal
+    gris = (173, 174, 173, 255)
     boca = (129, 50, 55, 255)
     lengua = (225, 123, 118, 255)
-    nuevo2, info2 = shinificar.aplicar_reglas(_px(boca, lengua), reglas)
-    assert info2["mascara"].tolist() == [[False, False]]
-    assert nuevo2.tolist() == [[list(boca), list(lengua)]]
+    img = _px(azul, blanco, azul_osc, gris, boca, lengua)
+    nuevo, info = shinificar.aplicar_reglas(img, reglas)
+    assert info["solapes"] == 0
+    assert info["mascara"].tolist() == [[True, True, True, True, True, True]]
+    rojo = [233, 52, 58]
+    assert nuevo[0, 0].tolist()[:3] == rojo, "azul claro -> rojo vivo"
+    assert nuevo[0, 1].tolist()[:3] == rojo, "blanco (aletas) -> mismo rojo"
+    assert nuevo[0, 2].tolist()[:3] == rojo, "azul oscuro (corona) -> mismo rojo"
+    assert nuevo[0, 3].tolist()[:3] == rojo, "gris (aletas) -> mismo rojo"
+    # reserva: boca y lengua quedan intactas
+    assert nuevo[0, 4].tolist() == list(boca)
+    assert nuevo[0, 5].tolist() == list(lengua)
 
 
-def test_mezcla_azul_blanco_se_recolorea_por_la_recta_y_no_por_el_tono():
+def test_todos_los_azules_y_blancos_de_cabeza_van_al_mismo_rojo_del_cuerpo():
+    rec = shinificar.cargar_receta(RECETA)
+    reglas_cab = rec["regiones"][0]["reglas"]
+    reglas_cuer = rec["regiones"][1]["reglas"]
+    azules = [(52, 181, 233), (25, 97, 148), (76, 144, 184), (8, 80, 155)]
+    img = _px(*[a + (255,) for a in azules])
+    cab, _ = shinificar.aplicar_reglas(img, reglas_cab)
+    cuer, _ = shinificar.aplicar_reglas(img, reglas_cuer)
+    rojos = {tuple(cab[0, i, :3].tolist()) for i in range(len(azules))}
+    assert rojos == {(233, 52, 58)}, "todos los azules -> un solo rojo"
+    for i in range(len(azules)):
+        assert cab[0, i, :3].tolist() == cuer[0, i, :3].tolist(), (
+            "cabeza y cuerpo usan el MISMO rojo")
+    # v7: el blanco/gris del atlas de cabeza (aletas de cabeza, dorsales y cola)
+    # tambien va al mismo rojo; antes (v6) se quedaba blanco y se leia gris
+    claros = [(214, 217, 214), (173, 174, 173), (255, 253, 254), (190, 190, 190)]
+    imgc = _px(*[a + (255,) for a in claros])
+    cabc, _ = shinificar.aplicar_reglas(imgc, reglas_cab)
+    assert {tuple(cabc[0, i, :3].tolist()) for i in range(len(claros))} == {(233, 52, 58)}
+
+
+def test_proyeccion_cuantizada_manda_toda_la_mezcla_al_rojo():
     rec = shinificar.cargar_receta(RECETA)
     reglas = rec["regiones"][0]["reglas"]
-    azul = (52, 181, 233, 255)
-    blanco = (214, 216, 214, 255)
-    medio = tuple(int(round((a + b) / 2)) for a, b in zip(azul[:3], blanco[:3])) + (255,)
-    img = _px(medio)
+    azul = (52, 181, 233)
+    blanco = (214, 217, 214)
+    cerca_azul = tuple(int(round(0.75 * a + 0.25 * b)) for a, b in zip(azul, blanco)) + (255,)
+    cerca_blanco = tuple(int(round(0.25 * a + 0.75 * b)) for a, b in zip(azul, blanco)) + (255,)
+    img = _px(cerca_azul, cerca_blanco)
     nuevo, info = shinificar.aplicar_reglas(img, reglas)
-    assert info["mascara"].tolist() == [[True]]
-    # la mezcla se proyecta sobre la recta rojo<->blanco destino
-    assert nuevo[0, 0].tolist() != list(medio)
-    r, g, b = [int(x) for x in nuevo[0, 0, :3]]
-    assert r > 200 and r >= g and r >= b, "la mezcla cae entre rojo y blanco"
+    assert info["mascara"].tolist() == [[True, True]]
+    # extremos del destino iguales: cualquier t (mezcla/antialias) cae en el rojo
+    assert nuevo[0, 0].tolist()[:3] == [233, 52, 58]
+    assert nuevo[0, 1].tolist()[:3] == [233, 52, 58]
 
 
 def test_solido_neutraliza_el_mapa_de_sombra():
@@ -167,9 +202,9 @@ def test_solido_neutraliza_el_mapa_de_sombra():
     assert nuevo[0, 1].tolist() == [10, 10, 10, 0], "el transparente no se toca"
 
 
-def test_cuerpo_proyecta_mezclas_y_palidos_a_la_familia_roja():
+def test_cuerpo_proyecta_azul_a_rojo_crema_intacta_y_blancos_neutros():
     rec = shinificar.cargar_receta(RECETA)
-    reglas = rec["regiones"][1]["reglas"]          # cuerpo: azul->crema a rojo->crema + palidos
+    reglas = rec["regiones"][1]["reglas"]          # cuerpo: azul<->crema + escala blancos
     azul = (52, 181, 233, 255)
     crema = (228, 215, 126, 255)
     blanco = (214, 216, 214, 255)
@@ -177,24 +212,56 @@ def test_cuerpo_proyecta_mezclas_y_palidos_a_la_familia_roja():
     img = _px(azul, crema, blanco, gris)
     nuevo, info = shinificar.aplicar_reglas(img, reglas)
     assert info["mascara"].tolist() == [[True, True, True, True]]
+    assert nuevo[0, 0].tolist()[:3] == [233, 52, 58], "azul -> rojo vivo"
     assert nuevo[0, 1].tolist() == list(crema), "la crema no se toca"
+    # blancos y grises (poca saturacion) -> blanco neutro, no crema ni rosa
+    assert nuevo[0, 2].tolist()[:3] == [252, 252, 252]
+    assert nuevo[0, 3].tolist()[:3] == [252, 252, 252]
     for i in range(4):
         r, g, b = [int(x) for x in nuevo[0, i, :3]]
-        assert r > b + 10, "ningun pixel del cuerpo queda frio/azulado"
+        assert r >= b, "ningun pixel del cuerpo queda frio/azulado"
+    r, g, b = [int(x) for x in nuevo[0, 0, :3]]
+    assert r > b + 10, "el azul del cuerpo va a rojo, no a blanco"
 
 
-def test_dos_regiones_que_reclaman_el_mismo_pixel_se_niegan():
+def test_dos_reglas_sin_pisa_que_reclaman_el_mismo_pixel_se_niegan():
     rec = shinificar.cargar_receta(RECETA)
-    regla = next(r for r in rec["regiones"][1]["reglas"])   # cuerpo: azul<->crema
+    regla = dict(rec["regiones"][0]["reglas"][0])
+    regla.pop("pisa", None)
     doble = [dict(regla), dict(regla)]
     img = _px((52, 181, 233, 255))
     with pytest.raises(SystemExit, match="solapad"):
         shinificar.aplicar_reglas(img, doble)
 
 
-def test_regla_de_icono_gira_solo_la_banda_con_saturacion_minima():
+def test_dilatar_mascara_da_margen_uv():
+    np = pytest.importorskip("numpy")
+    m = np.zeros((7, 7), bool)
+    m[3, 3] = True
+    d = piezas.dilatar_mascara(m, 2)
+    assert int(d.sum()) == 25, "dilatar 2 texeles en 8 vecinos = cuadrado 5x5"
+    assert bool(d[1:6, 1:6].all()) and not bool(d[0, 0])
+
+
+def test_gate_sin_clasificar_falla_si_queda_una_pieza_sin_regla():
     rec = shinificar.cargar_receta(RECETA)
-    reglas = rec["iconos"]["reglas"]
+    assert shinificar.umbrales(rec)["sin_clasificar_max"] == 0
+    mip = {"w": 4, "h": 4, "alfa_transparentes_pintados": 0, "solapes": 0,
+           "diff_fuera_visible_max": 0.0, "diff_medio_fuera": 0.0,
+           "diff_fuera_bloques_max": 0, "alfa_fuera_bloques_max": 0,
+           "familia_restante": 0, "verifica_residuo": False, "exige_color": True,
+           "azules_restantes": 0, "palidos_frios_restantes": 0,
+           "sin_clasificar": 17, "sin_clasificar_piezas": {"corona": 17},
+           "repintados": 10}
+    fallos = shinificar.comprobar_gates({"mips": [mip]}, rec, "0xtest")
+    assert any("sin clasificar" in f and "corona=17" in f for f in fallos)
+
+
+def test_regla_de_icono_gira_solo_la_banda_con_saturacion_minima():
+    """Regla de iconos del metodo de serie (no va en la receta de la ronda 4:
+    los iconos son el G3 firmado de 0x00011c54.fdata y no se tocan)."""
+    reglas = [{"tipo": "giro_banda", "nombre": "icono", "hue_min": 170.0,
+               "hue_max": 230.0, "shift": 160.0, "min_sat": 0.2}]
     azul = (52, 181, 233, 255)
     gris = (120, 120, 120, 255)
     rgba = _px(azul, gris, (52, 181, 233, 0))
@@ -252,25 +319,17 @@ def test_dump_base_coincide_con_la_regresion_declarada():
         datos = shinificar.fdata.read_entry_from(src, e)
         esperado = rec["regresion"]["g1t"]["0x%08x" % g["g1t"]]
         assert hashlib.sha256(datos).hexdigest() == esperado["sha256_antes"]
-    iconos = shinificar.descubrir_iconos(DUMP, rec)
-    assert [i["nombre"] for i in iconos] == [
-        "icon_poke_0130_00_00_00", "icon_poke_uni_0130_00_00_00"]
-    for it in iconos:
-        p = os.path.join(DUMP, *it["fdata"].split("/"))
-        e = shinificar.fdata.find_entry(p, it["g1t"])
-        datos = shinificar.fdata.read_entry_from(p, e)
-        esperado = rec["regresion"]["g1t"]["0x%08x" % it["g1t"]]
-        assert hashlib.sha256(datos).hexdigest() == esperado["sha256_antes"]
 
 
 @pytest.mark.skipif(not DUMP, reason="sin PKP_ROMFS (dump 3.0.0) para la regresion")
-def test_regresion_gyarados_v3_byte_a_byte(tmp_path):
-    """`shinificar construir --comprobar-regresion` reproduce el piloto v3 desde el JSON.
+def test_regresion_gyarados_v7_byte_a_byte(tmp_path):
+    """`shinificar construir --comprobar-regresion` reproduce la ronda 4 (v7) desde el JSON.
 
-    Se exige identico el sha256 de cada g1t repintado (y el de antes), el de los
-    dos `.fdata` y el conteo de pixeles repintados; la validacion en frio del mod
-    escrito (cabeceras identicas al dump, bytes fuera de ranura iguales) corre
-    dentro del propio comando y su resultado tiene que ser OK.
+    Se exige identico el sha256 de cada g1t repintado (y el de antes), el del
+    `.fdata` de mundo y el conteo de pixeles repintados; la validacion en frio del
+    mod escrito (cabeceras identicas al dump, bytes fuera de ranura iguales) corre
+    dentro del propio comando y su resultado tiene que ser OK. Los iconos
+    (0x00011c54.fdata, G3 firmado) quedan fuera: el mod solo trae 1 bundle.
     """
     motivo = _por_que_no_corre_la_regresion()
     if motivo:
@@ -291,12 +350,9 @@ def test_regresion_gyarados_v3_byte_a_byte(tmp_path):
         assert datos["fdata"]["rel"] == rel_mundo
         assert datos["fdata"]["sha256"] == esperado["fdata_sha256"][rel_mundo]
         assert datos["fdata"]["size"] == 719767549
-        assert len(datos["fdata_iconos"]) == 1
-        b = datos["fdata_iconos"][0]
-        assert b["sha256"] == esperado["fdata_sha256"][b["rel"]]
-        assert b["size"] == 142246378
-        g1t = list(datos["grupos"]) + list(datos["iconos"])
-        assert len(g1t) == 7
+        assert len(datos["fdata_iconos"]) == 0
+        g1t = list(datos["grupos"])
+        assert len(g1t) == 5
         for g in g1t:
             k = "0x%08x" % g["g1t"]
             e = esperado["g1t"][k]
@@ -307,6 +363,6 @@ def test_regresion_gyarados_v3_byte_a_byte(tmp_path):
         assert datos["validacion_construido"]["errores"] == []
         toml = tomllib.loads((moddir / "mod.toml").read_text(encoding="utf-8"))
         assert toml["id"] == rec["mod"]["id"]
-        assert len(toml["romfs"]) == 2
+        assert len(toml["romfs"]) == 1
     finally:
         shutil.rmtree(str(tmp_path), ignore_errors=True)

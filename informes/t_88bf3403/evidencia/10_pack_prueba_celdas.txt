@@ -1,0 +1,6 @@
+mod: {'id': 'prueba-id-disco', 'name': 'Prueba id de disco', 'version': '0.1.0'}
+{"i": 0, "nombre": "Disco de prueba uno", "fila_plantilla": 3751, "fila": 1, "ordinal": 0, "name_index": 252, "text_id": 255, "apariencia": 3674, "icono_propio": false, "grupo": [1, 1, 0], "mas16": 2600, "mas32": 7779}
+   version: {"titulo": "Tema uno A", "cue_id": 3237998083, "cue_rows": {"A": 0, "B": 2, "C": 4}, "dur_s": 3}
+   version: {"titulo": "Tema uno B", "cue_id": 3237998084, "cue_rows": {"A": 6, "B": 8, "C": 10}, "dur_s": 4}
+{"i": 1, "nombre": "Disco de prueba dos", "fila_plantilla": 3751, "fila": 2, "ordinal": 44, "name_index": 284, "text_id": 287, "apariencia": 3675, "icono_propio": false, "grupo": [1, 1, 0], "mas16": 2601, "mas32": 7780}
+   version: {"titulo": "Tema dos A", "cue_id": 3237998085, "cue_rows": {"A": 12, "B": 14, "C": 16}, "dur_s": 5}

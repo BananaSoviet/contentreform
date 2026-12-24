@@ -741,7 +741,7 @@ def _eval_node(node) -> object:
                 a, b = ((left.casefold(), right.casefold())
                         if isinstance(left, str) and isinstance(right, str)
                         else (left, right))
-                ok = a == b
+                ok = (a != b) if kind == "neq" else (a == b)
             elif kind in ("in", "notin"):
                 items = right if isinstance(right, list) else [right]
                 ok = any(str(x).casefold() == str(left).casefold()

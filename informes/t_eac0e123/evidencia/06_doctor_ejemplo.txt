@@ -1,0 +1,6 @@
+ok    doctor.dump                                    C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+ok    doctor.paquete.gbsound-mixtapes-pack           build/pkmod/gbsound-mixtapes-pack-0.1.0.pkmod
+ok    tabla.#23                                      mod 'gbsound-mixtapes-pack': tabla #23 count 1001, version 2, stride 12 B, payload 12080 B
+ok    tabla.#537                                     mod 'gbsound-mixtapes-pack': tabla #537 count 201, version 0, stride 24 B, payload 4888 B
+ok    tabla.#1097                                    mod 'gbsound-mixtapes-pack': tabla #1097 count 6000, version 3, stride 56 B, payload 336064 B
+resultado: sano (0 fallo(s), 0 aviso(s))

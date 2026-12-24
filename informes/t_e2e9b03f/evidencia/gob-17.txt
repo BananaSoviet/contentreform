@@ -1,0 +1,23 @@
+fichero: motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata
+texturas totales: 4147, no-GOB-exactas: 17
+formatos: bc7 1186, dxt5 2961
+gob exacto (mip0_store_size == tiled_size == mip0_size): 4130
+relleno GOB (mip0_store_size == tiled_size > mip0_size): 17
+  g1t 0xbc2c37f5 tex 10 bc7 4x128 util 512 almacen 2048 identidad False
+  g1t 0xbc2c37f5 tex 11 bc7 4x4 util 16 almacen 512 identidad False
+  g1t 0xbc2c37f5 tex 13 bc7 4x128 util 512 almacen 2048 identidad False
+  g1t 0xbc2c37f5 tex 14 bc7 256x4 util 1024 almacen 8192 identidad False
+  g1t 0xbc2c37f5 tex 17 bc7 4x16 util 64 almacen 512 identidad False
+  g1t 0xbc2c37f5 tex 19 bc7 4x16 util 64 almacen 512 identidad False
+  g1t 0xbc2c37f5 tex 20 bc7 256x16 util 4096 almacen 8192 identidad False
+  g1t 0xbc2c37f5 tex 26 bc7 4x256 util 1024 almacen 4096 identidad False
+  g1t 0xbc2c37f5 tex 28 bc7 4x4 util 16 almacen 512 identidad False
+  g1t 0xbc2c37f5 tex 31 bc7 4x4 util 16 almacen 512 identidad False
+  g1t 0xbc2c37f5 tex 51 bc7 4x4 util 16 almacen 512 identidad False
+  g1t 0xbc2c37f5 tex 58 bc7 4x4 util 16 almacen 512 identidad False
+  g1t 0xbc2c37f5 tex 61 bc7 4x4 util 16 almacen 512 identidad False
+  g1t 0x0365923d tex 8 bc7 8x128 util 1024 almacen 2048 identidad False
+  g1t 0xf08014c2 tex 14 bc7 4x4 util 16 almacen 512 identidad False
+  g1t 0xf08014c2 tex 20 bc7 4x64 util 256 almacen 1024 identidad False
+  g1t 0x28a53f91 tex 5 bc7 4x128 util 512 almacen 2048 identidad False
+no-GOB-exactas con tile_map identidad (deberian ser 0): 0

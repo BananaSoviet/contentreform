@@ -1,0 +1,109 @@
+### paridad-lote <> objeto-nuevo
+   - A->B load #4910 conflictúa con 1 celdas de la otra (ej [(4910, 3998, 0)])
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### paridad-lote <> texturas
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### paridad-lote <> update-zona
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### paridad-lote <> comp-nombre
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### paridad-lote <> comp-desc
+   - A->B load #4910 conflictúa con 1 celdas de la otra (ej [(4910, 2962, 0)])
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### paridad-lote <> banco-unico-r3
+   - A->B load #4910 conflictúa con 3 celdas de la otra (ej [(4910, 2963, 0), (4910, 2962, 0), (4910, 158, 0)])
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### paridad-lote <> criterio5-grow
+   - A->B load #4910 conflictúa con 10 celdas de la otra (ej [(4910, 158, 0), (4910, 252, 0), (4910, 284, 0), (4910, 285, 0)])
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### paridad-lote <> h3-pack12
+   - A->B load #4910 conflictúa con 12 celdas de la otra (ej [(4910, 158, 0), (4910, 252, 0), (4910, 284, 0), (4910, 285, 0)])
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### objeto-nuevo <> texturas
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### objeto-nuevo <> update-zona
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### objeto-nuevo <> comp-nombre
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### objeto-nuevo <> comp-desc
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### objeto-nuevo <> banco-unico-r3
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### objeto-nuevo <> criterio5-grow
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### objeto-nuevo <> h3-pack12
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### texturas <> update-zona
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### texturas <> comp-nombre
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### texturas <> comp-desc
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### texturas <> banco-unico-r3
+   - overlay fdata/romfs mismo path: ['motor_asset_re/KIDS_PLATFORM_OUNCE/0x00011c54.fdata']
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### texturas <> criterio5-grow
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### texturas <> h3-pack12
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### update-zona <> comp-nombre
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### update-zona <> comp-desc
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### update-zona <> banco-unico-r3
+   - text slots iguales: [(4919, 2966, 0), (4919, 2966, 2), (4919, 2966, 3), (4919, 2966, 5)] (n=4)
+   - text mismo id bloque: [(4919, 2966)] (n=1)
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### update-zona <> criterio5-grow
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### update-zona <> h3-pack12
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### comp-nombre <> comp-desc
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### comp-nombre <> banco-unico-r3
+   - text slots iguales: [(4919, 2965, 0), (4919, 2965, 2), (4919, 2965, 3), (4919, 2965, 5)] (n=4)
+   - text mismo id bloque: [(4919, 2965)] (n=1)
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### comp-nombre <> criterio5-grow
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### comp-nombre <> h3-pack12
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### comp-desc <> banco-unico-r3
+   - text slots iguales: [(4910, 2962, 0)] (n=1)
+   - text mismo id bloque: [(4910, 2962)] (n=1)
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### comp-desc <> criterio5-grow
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### comp-desc <> h3-pack12
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### banco-unico-r3 <> criterio5-grow
+   - text slots iguales: [(4905, 158, 0), (4906, 158, 0), (4907, 158, 0), (4908, 158, 0), (4909, 158, 0), (4910, 158, 0), (4911, 158, 0), (4912, 158, 0), (4913, 158, 0), (4914, 161, 0), (4915, 161, 0), (4915, 161, 2)] (n=44)
+   - text mismo id bloque: [(4905, 158), (4906, 158), (4907, 158), (4908, 158), (4909, 158), (4910, 158), (4911, 158), (4912, 158), (4913, 158), (4914, 161), (4915, 161), (4916, 161)] (n=18)
+   - overlay fdata/romfs mismo path: ['motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata']
+   - romfs mismo path: ['motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata', 'motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file', 'motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb']
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### banco-unico-r3 <> h3-pack12
+   - text slots iguales: [(4905, 158, 0), (4906, 158, 0), (4907, 158, 0), (4908, 158, 0), (4909, 158, 0), (4910, 158, 0), (4911, 158, 0), (4912, 158, 0), (4913, 158, 0), (4914, 161, 0), (4915, 161, 0), (4915, 161, 2)] (n=44)
+   - text mismo id bloque: [(4905, 158), (4906, 158), (4907, 158), (4908, 158), (4909, 158), (4910, 158), (4911, 158), (4912, 158), (4913, 158), (4914, 161), (4915, 161), (4916, 161)] (n=18)
+   - contenedor: ambos reescriben LD_C0_R.BIN/LI_C0_R.IDX (mismo payload)
+### criterio5-grow <> h3-pack12
+   - edit #23 fila 4 [off 0+12 vs 0+12]
+   - edit #1097 fila 1 [off 0+56 vs 0+56]
+   - edit #1097 fila 4 [off 0+56 vs 0+56]
+   - edit #1097 fila 10 [off 0+56 vs 0+56]
+   - edit #537 fila 45 [off 0+24 vs 0+24]
+   - edit #23 fila 10 [off 0+12 vs 0+12]
+   - edit #23 fila 16 [off 0+12 vs 0+12]
+   - edit #537 fila 48 [off 0+24 vs 0+24]
+   - edit #537 fila 54 [off 0+24 vs 0+24]
+   - edit #23 fila 22 [off 0+12 vs 0+12]
+   - edit #23 fila 28 [off 0+12 vs 0+12]
+   - edit #23 fila 34 [off 0+12 vs 0+12]
+   - edit #23 fila 40 [off 0+12 vs 0+12]
+   - edit #23 fila 46 [off 0+12 vs 0+12]
+   - edit #23 fila 52 [off 0+12 vs 0+12]
+   - edit #23 fila 0 [off 0+12 vs 0+12]
+   - edit #1097 fila 3 [off 0+56 vs 0+56]
+   - edit #1097 fila 9 [off 0+56 vs 0+56]
+   - edit #23 fila 58 [off 0+12 vs 0+12]
+   - edit #537 fila 47 [off 0+24 vs 0+24]

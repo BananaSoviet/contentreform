@@ -313,6 +313,56 @@ def test_el_tile_se_recorta_en_texturas_pequenas():
     assert sorted(mapa) == list(range(64))
 
 
+def test_orden_gob_pokohex_en_textura_exacta():
+    """GOB de 512 B como `GameTexture.Untile` de PokoHex (launcher.patch).
+
+    BC3 16x64: 4x16 bloques de 16 B = 1024 B = 2 GOB apilados en alto. El
+    bloque (x=0, y=0) va al 0; (x=16 B, y=0) al 4; (x=32 B, y=0) al 16;
+    (x=48 B, y=0) al 20; la fila y=8 empieza el segundo GOB (indice 32).
+    """
+    fmt = g1t.format_of(0x62)
+    assert g1t.tiled_size(16, 64, fmt) == 1024
+    mapa = g1t.tile_map(16, 64, fmt)
+    assert mapa[0:4] == [0, 4, 16, 20]
+    assert mapa[32:36] == [32, 36, 48, 52]
+    assert sorted(mapa) == list(range(64))
+
+
+def test_tiled_size_con_relleno_y_sin_el():
+    """Un BC7 4x4 no llena un GOB: 16 B utiles, 512 guardados; sin relleno, filas."""
+    fmt = g1t.format_of(0x66)
+    assert g1t.tiled_size(4, 4, fmt) == 512
+    assert g1t.tiled_size(512, 256, fmt) == 131072
+    assert g1t.tile_map(4, 4, fmt) == [0]
+    # formatos no swizzled: tamano exacto
+    assert g1t.tiled_size(64, 64, g1t.format_of(0x59)) == 2048
+
+
+def test_tile_map_gob_decide_por_el_relleno_del_payload():
+    """BC7 4x128 real: 1x32 bloques utiles (512 B) en 4 GOB de 512 B (2048 B).
+
+    Con el payload que trae el relleno (`almacen=2048`) el mapa es GOB (como
+    PokoHex); con un payload de solo los 512 B utiles, orden de filas.
+    """
+    fmt = g1t.format_of(0x66)
+    assert g1t.tiled_size(4, 128, fmt) == 2048
+    assert g1t.store_size(4, 128, fmt) == 2048
+    gob = g1t.tile_map(4, 128, fmt, almacen=2048)
+    assert len(gob) == 32 and len(set(gob)) == 32
+    assert max(gob) < 2048 // 16
+    assert gob[:8] == [0, 1, 2, 3, 8, 9, 10, 11]
+    assert gob[8:16] == [32, 33, 34, 35, 40, 41, 42, 43]
+    assert g1t.tile_map(4, 128, fmt, almacen=512) == list(range(32))
+    # ida y vuelta con el relleno real de 2048 B
+    filas = bytes((i * 13) & 0xFF for i in range(512))
+    guardado = g1t.retile(filas, 4, 128, fmt, almacen=2048)
+    assert len(guardado) == 2048
+    assert guardado[34 * 16:35 * 16] == filas[10 * 16:11 * 16]
+    assert g1t.untile(guardado, 4, 128, fmt) == filas
+    # un payload de solo los 512 B utiles no tiene hueco GOB: orden de filas
+    assert g1t.untile(filas, 4, 128, fmt) == filas
+
+
 # ---------------------------------------------------------------------------
 # CLI: list, extract e inject
 # ---------------------------------------------------------------------------

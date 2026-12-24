@@ -1,0 +1,12 @@
+desinstalar gbsound-demo-pack-a -> ['C:/games/switch2/Recompia-0.25.5\\mods\\_retirados\\gbsound-demo-pack-a-0.1.0.pkmod']
+desinstalar gbsound-demo-pack-b -> ['C:/games/switch2/Recompia-0.25.5\\mods\\_retirados\\gbsound-demo-pack-b-0.1.0.pkmod']
+desinstalar gbsound-demo-biblioteca -> no hay ningun .pkmod de gbsound-demo-biblioteca en C:/games/switch2/Recompia-0.25.5\mods
+paridad restaurado desde C:/games/switch2/Recompia-0.25.5\mods\_retirados\paridad-lote-datos-3-0-0-0.1.0.pkmod
+borrado _retirados/ gbsound-demo-biblioteca-0.1.0.pkmod
+borrado _retirados/ gbsound-demo-pack-a-0.1.0.pkmod
+borrado _retirados/ gbsound-demo-pack-b-0.1.0.pkmod
+cache borrada gbsound-demo-pack-a-0.1.0-f67c0d0a78e1
+cache borrada gbsound-demo-pack-b-0.1.0-40bd4980830e
+modtopia.toml restaurado
+mods == antes: True
+md5 save real: 90d86e8bfbeb4f0c8cc5d7069772cc1f intacto: True

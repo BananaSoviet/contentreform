@@ -71,6 +71,7 @@ if _AQUI not in sys.path:
     sys.path.insert(0, _AQUI)
 
 import personajes as PJ  # noqa: E402  (herramienta hermana, mismo directorio)
+import piezas as PZ  # noqa: E402  (mascaras UV por pieza anatomica del g1m)
 from pokopia import fdata, g1t, textures  # noqa: E402
 
 #: Recetas versionadas (una por especie; la tabla es dato, no codigo).
@@ -100,13 +101,15 @@ CONTAINER_MD5 = {
     "LI_C0_R.IDX": "4b20a3165d10e7eb672d527754a5e328",
 }
 
-_TIPOS_REGLA = ("color_a_tono", "giro_tono", "giro_banda", "proyeccion", "solido")
+_TIPOS_REGLA = ("color_a_tono", "giro_tono", "giro_banda", "proyeccion", "solido", "escala",
+                "conservar")
 _VALIDACION_DEFECTO = {
     "diff_fuera_visible_max": 48.0,   # ruido de recompresion BC en bloques tocados
     "diff_fuera_medio_max": 1.0,      # media de |delta| RGB fuera de la mascara
     "familia_restante_max": 0,        # pixeles que siguen en la familia de origen
     "azules_restantes_max": 0,        # pixeles azules que quedan tras la regla
     "palidos_frios_max": 0,           # blancos/azulados frios sin colorear
+    "sin_clasificar_max": 0,          # texeles de pieza que ninguna regla reclama
     "alfa_transparentes_pintados_max": 0,
     "solapes_max": 0,
     "pixeles_repintados_min": 1,
@@ -245,6 +248,50 @@ def validar_receta(rec: dict) -> None:
     if not isinstance(fdata_mundo, str) or ".." in fdata_mundo or fdata_mundo.startswith("/"):
         errores.append("fdata_mundo: ruta relativa invalida")
 
+    piezas_rec = rec.get("piezas")
+    nombres_piezas: set[str] = set()
+    if piezas_rec is not None:
+        if not isinstance(piezas_rec, dict):
+            errores.append("piezas: no es un objeto")
+            piezas_rec = None
+        else:
+            if "g1m" in piezas_rec:
+                _num_hex(piezas_rec["g1m"], "piezas.g1m", errores)
+            if "dilatar" in piezas_rec:
+                _num(piezas_rec["dilatar"], "piezas.dilatar", errores, 0.0, 16.0)
+            defs = piezas_rec.get("definiciones")
+            if not isinstance(defs, dict) or not defs:
+                errores.append("piezas.definiciones: falta el objeto de piezas")
+                defs = {}
+            for nom, d in defs.items():
+                pp = "piezas.definiciones.%s" % nom
+                if not isinstance(nom, str) or not nom or nom == "resto":
+                    errores.append("%s: nombre de pieza invalido" % pp)
+                    continue
+                if not isinstance(d, dict):
+                    errores.append("%s: no es un objeto" % pp)
+                    continue
+                if not isinstance(d.get("submalla"), int) or d["submalla"] < 0:
+                    errores.append("%s.submalla: falta o no es entero >= 0" % pp)
+                raices = d.get("raices")
+                if (not isinstance(raices, list) or not raices
+                        or not all(isinstance(x, int) and x >= 0 for x in raices)):
+                    errores.append("%s.raices: se esperaba lista de enteros >= 0" % pp)
+                elif len(set(raices)) != len(raices):
+                    errores.append("%s.raices: hay raices repetidas" % pp)
+                nombres_piezas.add(nom)
+            if not defs:
+                piezas_rec = None
+
+    def _lista_piezas(valor, campo):
+        if not isinstance(valor, list) or not all(isinstance(x, str) for x in valor):
+            errores.append("%s: se esperaba lista de nombres de pieza" % campo)
+            return []
+        for x in valor:
+            if x not in nombres_piezas:
+                errores.append("%s: pieza %r no declarada en piezas.definiciones" % (campo, x))
+        return valor
+
     regiones = rec.get("regiones")
     vistos: set[int] = set()
     if not isinstance(regiones, list) or not regiones:
@@ -266,6 +313,20 @@ def validar_receta(rec: dict) -> None:
             if h in vistos:
                 errores.append("%s.g1t[%d]: 0x%08x repetido en dos regiones" % (pre, j, h))
             vistos.add(h)
+        if reg.get("mascaras") is not None:
+            _lista_piezas(reg["mascaras"], pre + ".mascaras")
+        if reg.get("exenciones") is not None:
+            _lista_piezas(reg["exenciones"], pre + ".exenciones")
+        mats = reg.get("materiales")
+        if mats is not None:
+            if not isinstance(mats, dict) or not mats:
+                errores.append("%s.materiales: falta el objeto material->g1t" % pre)
+            else:
+                for k, v in mats.items():
+                    if not str(k).isdigit():
+                        errores.append("%s.materiales: %r no es indice de material" % (pre, k))
+                    for j, g in enumerate(v if isinstance(v, list) else [v]):
+                        _num_hex(g, "%s.materiales.%s[%d]" % (pre, k, j), errores)
         reglas = reg.get("reglas")
         if not isinstance(reglas, list) or not reglas:
             errores.append("%s.reglas: falta la lista (al menos una regla)" % pre)
@@ -279,7 +340,58 @@ def validar_receta(rec: dict) -> None:
             if tipo not in _TIPOS_REGLA:
                 errores.append("%s.tipo: %r no es uno de %s" % (p, tipo, _TIPOS_REGLA))
                 continue
-            if tipo == "color_a_tono":
+            if rl.get("piezas") is not None:
+                _lista_piezas(rl["piezas"], p + ".piezas")
+                if not reg.get("mascaras"):
+                    errores.append("%s.piezas: la region no declara 'mascaras'" % p)
+            if "pisa" in rl and not isinstance(rl["pisa"], bool):
+                errores.append("%s.pisa: se esperaba booleano" % p)
+            if "resto" in rl:
+                if not isinstance(rl["resto"], bool):
+                    errores.append("%s.resto: se esperaba booleano" % p)
+                elif rl["resto"] and not reg.get("mascaras"):
+                    errores.append("%s.resto: la region no declara 'mascaras'" % p)
+            if tipo == "escala":
+                par = rl.get("par")
+                if not isinstance(par, list) or len(par) != 2:
+                    errores.append("%s.par: se esperaban dos RGB [oscuro, claro]" % p)
+                else:
+                    _rgb3(par[0], p + ".par[0]", errores)
+                    _rgb3(par[1], p + ".par[1]", errores)
+                v0 = _num(rl.get("v_min"), p + ".v_min", errores, 0.0, 1.0)
+                v1 = _num(rl.get("v_max"), p + ".v_max", errores, 0.0, 1.0)
+                if v0 is not None and v1 is not None and v0 >= v1:
+                    errores.append("%s: v_min >= v_max" % p)
+                filtro = rl.get("filtro")
+                if filtro is not None:
+                    if not isinstance(filtro, dict):
+                        errores.append("%s.filtro: no es un objeto" % p)
+                    else:
+                        for k in filtro:
+                            if k not in ("s_min", "s_max", "h_min", "h_max", "v_min", "v_max"):
+                                errores.append("%s.filtro.%s: umbral desconocido" % (p, k))
+                        for k in ("s_min", "s_max", "v_min", "v_max"):
+                            if k in filtro:
+                                _num(filtro[k], "%s.filtro.%s" % (p, k), errores, 0.0, 1.0)
+                        for k in ("h_min", "h_max"):
+                            if k in filtro:
+                                _num(filtro[k], "%s.filtro.%s" % (p, k), errores, 0.0, 360.0)
+            elif tipo == "conservar":
+                filtro = rl.get("filtro")
+                if filtro is not None:
+                    if not isinstance(filtro, dict):
+                        errores.append("%s.filtro: no es un objeto" % p)
+                    else:
+                        for k in filtro:
+                            if k not in ("s_min", "s_max", "h_min", "h_max", "v_min", "v_max"):
+                                errores.append("%s.filtro.%s: umbral desconocido" % (p, k))
+                        for k in ("s_min", "s_max", "v_min", "v_max"):
+                            if k in filtro:
+                                _num(filtro[k], "%s.filtro.%s" % (p, k), errores, 0.0, 1.0)
+                        for k in ("h_min", "h_max"):
+                            if k in filtro:
+                                _num(filtro[k], "%s.filtro.%s" % (p, k), errores, 0.0, 360.0)
+            elif tipo == "color_a_tono":
                 _rgb3(rl.get("ancla"), p + ".ancla", errores)
                 vecinos = rl.get("vecinos", [])
                 if not isinstance(vecinos, list):
@@ -329,26 +441,30 @@ def validar_receta(rec: dict) -> None:
                     _rgb3(v, "%s.reservar[%d]" % (p, k), errores)
                 if "radio_reserva" in rl:
                     _num(rl["radio_reserva"], p + ".radio_reserva", errores, 0.0)
+                if "cuantizar" in rl and not isinstance(rl["cuantizar"], bool):
+                    errores.append("%s.cuantizar: se esperaba booleano" % p)
+                if "umbral" in rl:
+                    _num(rl["umbral"], p + ".umbral", errores, 0.0, 1.0)
                 pal = rl.get("palidos")
                 if pal is not None:
                     if not isinstance(pal, dict):
                         errores.append("%s.palidos: no es un objeto" % p)
                     else:
                         _num(pal.get("sat_max"), p + ".palidos.sat_max", errores, 0.0, 1.0)
-                        _num(pal.get("tono"), p + ".palidos.tono", errores, 0.0, 360.0)
-                        _num(pal.get("sat"), p + ".palidos.sat", errores, 0.0, 1.0)
-                for k, z in enumerate(rl.get("zonas", []) or []):
-                    pz = "%s.zonas[%d]" % (p, k)
-                    if not isinstance(z, dict):
-                        errores.append("%s: no es un objeto" % pz)
-                        continue
-                    caja = z.get("caja")
-                    if (not isinstance(caja, list) or len(caja) != 4
-                            or not all(isinstance(x, int) for x in caja)
-                            or caja[0] > caja[1] or caja[2] > caja[3]):
-                        errores.append("%s.caja: se esperaba [x0,x1,y0,y1] entero con x0<=x1, y0<=y1" % pz)
-                    _rgb3(z.get("base"), pz + ".base", errores)
-                    _num(z.get("v_ref", 0.85), pz + ".v_ref", errores, 0.01, 1.0)
+                        if "rampa" in pal:
+                            rampa = pal.get("rampa")
+                            if not isinstance(rampa, list) or len(rampa) != 2:
+                                errores.append("%s.palidos.rampa: se esperaban dos RGB" % p)
+                            else:
+                                _rgb3(rampa[0], p + ".palidos.rampa[0]", errores)
+                                _rgb3(rampa[1], p + ".palidos.rampa[1]", errores)
+                            pv0 = _num(pal.get("v_min"), p + ".palidos.v_min", errores, 0.0, 1.0)
+                            pv1 = _num(pal.get("v_max"), p + ".palidos.v_max", errores, 0.0, 1.0)
+                            if pv0 is not None and pv1 is not None and pv0 >= pv1:
+                                errores.append("%s: palidos.v_min >= palidos.v_max" % p)
+                        else:
+                            _num(pal.get("tono"), p + ".palidos.tono", errores, 0.0, 360.0)
+                            _num(pal.get("sat"), p + ".palidos.sat", errores, 0.0, 1.0)
             elif tipo == "solido":
                 _rgb3(rl.get("destino"), p + ".destino", errores)
             else:  # giro_banda
@@ -561,25 +677,26 @@ def _evaluar_proyeccion(regla, rgb, h, s, v, alfa):
         reserva |= (((rgb - cc) ** 2).sum(-1) <= rad)
     m = alfa & ~reserva
     t = np.clip(((rgb - a) @ dv) / den, 0.0, 1.0)
+    if regla.get("cuantizar"):
+        # dos tonos: el parametro t se lleva a 0 o 1 segun `umbral`. Evita miles de
+        # colores intermedios (antialias) que no caben en la ranura del dump.
+        umbral = float(regla.get("umbral", 0.5))
+        t = np.where(t >= umbral, 1.0, 0.0)
     nuevo = (da[None, None, :] + t[..., None] * (db - da)[None, None, :]) / 255.0
     pal = regla.get("palidos")
     if pal and m.any():
         ms = m & (s <= float(pal["sat_max"]))
         if ms.any():
-            n = int(ms.sum())
-            nuevo[ms] = _rgb_de_hsv(np.full(n, float(pal["tono"]), np.float32),
-                                    np.full(n, float(pal["sat"]), np.float32),
-                                    v[ms]).reshape(-1, 3)
-    for z in regla.get("zonas", []) or []:
-        x0, x1, y0, y1 = z["caja"]
-        mz = np.zeros(alfa.shape, bool)
-        mz[y0:y1 + 1, x0:x1 + 1] = True
-        mz &= m
-        if mz.any():
-            base = np.asarray(z["base"], np.float32) / 255.0
-            vref = float(z.get("v_ref", 0.85))
-            esc = np.clip(v[mz] / vref, 0.0, 1.3)
-            nuevo[mz] = np.clip(base[None, :] * esc[:, None], 0.0, 1.0)
+            if "rampa" in pal:
+                par = np.asarray(pal["rampa"], np.float32) / 255.0
+                vv0, vv1 = float(pal["v_min"]), float(pal["v_max"])
+                tt = np.clip((v[ms] - vv0) / (vv1 - vv0), 0.0, 1.0)
+                nuevo[ms] = par[0][None, :] + tt[:, None] * (par[1] - par[0])[None, :]
+            else:
+                n = int(ms.sum())
+                nuevo[ms] = _rgb_de_hsv(np.full(n, float(pal["tono"]), np.float32),
+                                        np.full(n, float(pal["sat"]), np.float32),
+                                        v[ms]).reshape(-1, 3)
     vals = rgb.copy()
     vals[m] = np.clip(np.rint(nuevo[m] * 255.0), 0, 255)
     ceros = np.zeros(alfa.shape, bool)
@@ -603,6 +720,70 @@ _EVALUADORES["proyeccion"] = _evaluar_proyeccion
 _EVALUADORES["solido"] = _evaluar_solido
 
 
+def _evaluar_escala(regla, rgb, h, s, v, alfa):
+    """Rampa de dos colores por valor V: sombreado -> tinte del destino.
+
+    `par` = [RGB en v_min, RGB en v_max]; t = clip((V - v_min)/(v_max - v_min)).
+    `filtro` opcional (todo AND): s_min/s_max, h_min/h_max (h_min > h_max = banda
+    que cruza 0), v_min/v_max. Es la regla de las piezas de un solo tono: corona
+    (rojo oscuro), aletas (blanco plateado), espigas/frillo/bigotes (rojo), y del
+    fondo no usado del atlas.
+    """
+    np = _np()
+    m = _aplica_filtro(alfa.copy(), regla.get("filtro"), h, s, v)
+    par = np.asarray(regla["par"], np.float32)
+    vmin, vmax = float(regla["v_min"]), float(regla["v_max"])
+    vals = rgb.copy()
+    if m.any():
+        tt = np.clip((v[m] - vmin) / (vmax - vmin), 0.0, 1.0)[:, None]
+        vals[m] = par[0][None, :] + tt * (par[1] - par[0])[None, :]
+    ceros = np.zeros(alfa.shape, bool)
+    return {"mascara": m, "vals": vals, "piezas": [m], "mezcla": ceros,
+            "familia": ceros}
+
+
+_EVALUADORES["escala"] = _evaluar_escala
+
+
+def _aplica_filtro(m, filtro, h, s, v):
+    """AND de umbrales opcionales de la receta: s_min/s_max, v_min/v_max, h_min/h_max.
+
+    Si h_min > h_max la banda cruza el 0 (p. ej. 330..360 y 0..50).
+    """
+    filtro = filtro or {}
+    if "s_min" in filtro:
+        m = m & (s >= float(filtro["s_min"]))
+    if "s_max" in filtro:
+        m = m & (s <= float(filtro["s_max"]))
+    if "v_min" in filtro:
+        m = m & (v >= float(filtro["v_min"]))
+    if "v_max" in filtro:
+        m = m & (v <= float(filtro["v_max"]))
+    if "h_min" in filtro or "h_max" in filtro:
+        lo = float(filtro.get("h_min", 0.0))
+        hi = float(filtro.get("h_max", 360.0))
+        if lo <= hi:
+            m = m & (h >= lo) & (h < hi)
+        else:
+            m = m & ((h >= lo) | (h < hi))
+    return m
+
+
+def _evaluar_conservar(regla, rgb, h, s, v, alfa):
+    """Texeles CLASIFICADOS Y CONSERVADOS: entran en la mascara repintada con su
+    color original (boca, lengua, dientes). Asi el gate `diff_fuera` no confunde
+    lo que se conserva a proposito con lo que la receta no supo clasificar; un
+    `filtro` opcional restringe (p. ej. solo la lengua de una pieza)."""
+    np = _np()
+    m = _aplica_filtro(alfa.copy(), regla.get("filtro"), h, s, v)
+    ceros = np.zeros(alfa.shape, bool)
+    return {"mascara": m, "vals": rgb.copy(), "piezas": [m], "mezcla": ceros,
+            "familia": ceros}
+
+
+_EVALUADORES["conservar"] = _evaluar_conservar
+
+
 def rgba_shape(rgb):
     return rgb.shape[:-1]
 
@@ -617,12 +798,27 @@ def _hist_tono(rgb_sel, bins: int = 12):
     return [int(x) for x in np.bincount(b, minlength=bins)]
 
 
-def aplicar_reglas(rgba, reglas: list[dict]):
+def _union_mascaras(mascaras: dict, nombres: list[str]):
+    np = _np()
+    u = None
+    for n in nombres:
+        if n not in mascaras:
+            raise SystemExit("la regla pide la pieza %r y no esta entre las mascaras "
+                             "de la region" % n)
+        u = mascaras[n].copy() if u is None else (u | mascaras[n])
+    return u
+
+
+def aplicar_reglas(rgba, reglas: list[dict], mascaras: dict | None = None):
     """Aplica las reglas de una textura. Devuelve (nuevo, info).
 
-    Reglas disjuntas por construccion de la receta: si dos reglas (o dos vecinos
-    de mezcla) reclaman el mismo pixel -> `SystemExit` con el detalle; ningun
-    pixel puede quedar fuera de su region.
+    `mascaras` (opcional) = nombre de pieza -> mascara bool (h,w), calculada de la
+    geometria del g1m (ver `piezas.py`). Una regla puede declarar `piezas` (se
+    limita a la union de esas piezas) o `resto` (fuera de todas las piezas de la
+    region); las reglas se evaluan TODAS sobre la textura original y se pintan en
+    el orden de la receta. Una regla que pisa pixeles ya pintados por otra debe
+    declarar `pisa: true` (prioridad explicita); sin `pisa`, dos reglas que
+    reclaman el mismo pixel son un error de receta (`SystemExit`).
     """
     np = _np()
     rgb = rgba[..., :3].astype(np.float32)
@@ -631,67 +827,107 @@ def aplicar_reglas(rgba, reglas: list[dict]):
     evaluadas = []
     for regla in reglas:
         ev = _EVALUADORES[regla["tipo"]](regla, rgb, h, s, v, alfa)
+        if regla.get("piezas") or regla.get("resto"):
+            if not mascaras:
+                raise SystemExit("la regla %r usa piezas/resto y no hay mascaras"
+                                 % regla.get("nombre", regla["tipo"]))
+            base = None
+            if regla.get("resto"):
+                todas = None
+                for mm in mascaras.values():
+                    todas = mm.copy() if todas is None else (todas | mm)
+                base = np.ones(alfa.shape, bool) if todas is None else ~todas
+            if regla.get("piezas"):
+                u = _union_mascaras(mascaras, list(regla["piezas"]))
+                base = u if base is None else (base & u)
+            ev["mascara"] = ev["mascara"] & base & alfa
+            ev["mezcla"] = ev["mezcla"] & ev["mascara"]
+            ev["familia"] = ev["familia"] & ev["mascara"]
+            ev["piezas"] = [ev["mascara"]]
         ev["regla"] = regla
         evaluadas.append(ev)
-    # exclusion de regiones: ninguna pieza de mascara puede solapar a otra
-    piezas = []
-    for ev in evaluadas:
-        for k, m in enumerate(ev["piezas"]):
-            if m.any():
-                piezas.append((ev["regla"].get("nombre", ev["regla"]["tipo"]), k, m))
-    solapes = 0
-    detalle = []
-    for i in range(len(piezas)):
-        for j in range(i + 1, len(piezas)):
-            n = int(np.count_nonzero(piezas[i][2] & piezas[j][2]))
-            if n:
-                solapes += n
-                detalle.append("%s[%d] x %s[%d]: %d px" % (
-                    piezas[i][0], piezas[i][1], piezas[j][0], piezas[j][1], n))
-    if solapes:
-        raise SystemExit("regiones solapadas en la receta: ninguna pieza de mascara "
-                         "puede compartir pixel (%s)" % "; ".join(detalle[:6]))
 
     nuevo = rgba.copy()
     mask_total = np.zeros(alfa.shape, bool)
+    ya_pintado = np.zeros(alfa.shape, bool)
     reglas_stats = []
+    solapes = 0
+    pisados = 0
     for ev in evaluadas:
         regla = ev["regla"]
         m = ev["mascara"]
+        nombre = regla.get("nombre", regla["tipo"])
+        ov = int(np.count_nonzero(m & ya_pintado))
+        if ov:
+            if not regla.get("pisa"):
+                raise SystemExit("regiones solapadas en la receta: %r reclama %d px ya "
+                                 "pintados por otra regla; declara 'pisa': true si es "
+                                 "una prioridad deliberada" % (nombre, ov))
+            pisados += ov
+        ya_pintado |= m
         mask_total |= m
         if m.any():
             nuevo[..., :3][m] = np.clip(np.rint(ev["vals"][m]), 0, 255).astype(np.uint8)
         reglas_stats.append({
-            "nombre": regla.get("nombre", regla["tipo"]), "tipo": regla["tipo"],
-            "pixeles": int(m.sum()),
+            "nombre": nombre, "tipo": regla["tipo"],
+            "piezas": list(regla.get("piezas") or (["resto"] if regla.get("resto") else [])),
+            "pisa": bool(regla.get("pisa")),
+            "pixeles": int(m.sum()), "pisados": ov,
             "mezcla": int((ev["mascara"] & ~ev["familia"]).sum()) if regla["tipo"] == "color_a_tono" else 0,
             "familia": int(ev["familia"].sum()) if regla["tipo"] == "color_a_tono" else 0,
-            "antes_rgb": ([round(float(x), 1) for x in rgb[m].mean(0)]
+            "antes_rgb": ([round(float(x), 1) for x in rgb[m].mean(0, dtype=np.float64)]
                           if m.any() else None),
             "despues_rgb": ([round(float(x), 1) for x in
-                             nuevo[..., :3][m].astype(np.float32).mean(0)] if m.any() else None),
+                             nuevo[..., :3][m].mean(0, dtype=np.float64)] if m.any() else None),
             "h_antes": _hist_tono(rgb[m]),
             "h_despues": _hist_tono(nuevo[..., :3][m].astype(np.float32)),
             "familia_restante": None,
             "verifica_residuo": False,
         })
-    info = {"mascara": mask_total, "reglas": reglas_stats, "solapes": solapes}
+    info = {"mascara": mask_total, "reglas": reglas_stats, "solapes": solapes,
+            "pisados": pisados}
     return nuevo, info
 
 
 # --------------------------------------------------------------------------- mip / g1t
 def repintar_mip(mip: bytes, w: int, h: int, fmt, reglas: list[dict],
-                 exige_color: bool = False) -> tuple[bytes, dict]:
-    """Un nivel de mip BC: clasifica, repinta y recompila solo los bloques tocados."""
+                 exige_color: bool = False, mascaras=None,
+                 exenciones=()) -> tuple[bytes, dict]:
+    """Un nivel de mip BC: clasifica, repinta y recompila solo los bloques tocados.
+
+    `mascaras` (callable (w,h) -> dict o dict ya hecho) son las mascaras de pieza a
+    la resolucion de este mip; `exenciones` = piezas donde se permite que queden
+    claros frios (p. ej. dientes lavanda) y que los gates de residuo no cuentan.
+    """
     np = _np()
     antes = textures.decode_rgba(mip, w, h, fmt)
-    nuevo, info = aplicar_reglas(antes, reglas)
+    if callable(mascaras):
+        mascaras = mascaras(w, h)
+    nuevo, info = aplicar_reglas(antes, reglas, mascaras)
     mask = info["mascara"]
+    # "sin clasificar": texeles opacos que caen dentro de una pieza anatomica y que
+    # ninguna regla reclama (se quedarian con el color del dump). Se cuenta antes
+    # de recomprimir, por pieza, para que el gate diga cuales fallan.
+    sin_clas = 0
+    sin_clas_piezas: dict[str, int] = {}
+    if mascaras:
+        union = None
+        for mm in mascaras.values():
+            union = mm.copy() if union is None else (union | mm)
+        if union is not None:
+            sin_mask = union & ~mask & (antes[..., 3] > 0)
+            sin_clas = int(sin_mask.sum())
+            if sin_clas:
+                for nombre, mm in mascaras.items():
+                    n = int((mm & sin_mask).sum())
+                    if n:
+                        sin_clas_piezas[nombre] = n
     stats = {"w": w, "h": h, "pixeles": int(mask.size), "repintados": int(mask.sum()),
              "transparentes": int((antes[..., 3] == 0).sum()),
              "semiopacos": int(((antes[..., 3] > 0) & (antes[..., 3] < 128)).sum()),
-             "solapes": int(info["solapes"]), "reglas": info["reglas"],
-             "exige_color": bool(exige_color)}
+             "solapes": int(info["solapes"]), "pisados": int(info.get("pisados", 0)),
+             "reglas": info["reglas"], "exige_color": bool(exige_color),
+             "sin_clasificar": sin_clas, "sin_clasificar_piezas": sin_clas_piezas}
     if not mask.any():
         stats.update(bloques=0, bloques_reescritos=0, diff_medio_en_mascara=0.0,
                      diff_medio_fuera=0.0, diff_fuera_max=0.0,
@@ -707,7 +943,7 @@ def repintar_mip(mip: bytes, w: int, h: int, fmt, reglas: list[dict],
     bw, bh = (w + 3) // 4, (h + 3) // 4
     bm = mask.reshape(bh, 4, bw, 4).any(axis=(1, 3)).reshape(-1)
     if fmt.swizzled and w % 4 == 0 and h % 4 == 0:
-        tm = g1t.tile_map(w, h, fmt)      # orden lineal -> indice de bloque en fichero
+        tm = g1t.tile_map(w, h, fmt, almacen=len(mip))  # orden lineal -> indice de bloque en fichero
         salida = bytearray(mip)
         nbloques = 0
         bloque = int(fmt.block)           # 8 B en DXT1/BC4, 16 B en BC7/BC5
@@ -729,7 +965,7 @@ def repintar_mip(mip: bytes, w: int, h: int, fmt, reglas: list[dict],
     fuera = ~mask
     vis = fuera & (antes[..., 3] >= 128)
     no_tocado = ~mask & ~bm_pix
-    diff_fuera = float(da[fuera].mean()) if fuera.any() else 0.0
+    diff_fuera = float(da[fuera].mean(dtype=np.float64)) if fuera.any() else 0.0
     diff_fuera_max = float(da_max[fuera].max()) if fuera.any() else 0.0
     diff_fuera_vis_max = float(da_max[vis].max()) if vis.any() else 0.0
     diff_fuera_bloques_max = int(da_max[no_tocado].max()) if no_tocado.any() else 0
@@ -756,14 +992,21 @@ def repintar_mip(mip: bytes, w: int, h: int, fmt, reglas: list[dict],
         st["verifica_residuo"] = True
         restantes.append(n)
     # residuo de color tras releer: azules de familia y claros frios (lavanda/gris)
-    # que delatarian texeles "sin colorear" en cuerpo/cabeza/cola
+    # que delatarian texeles "sin colorear" en cuerpo/cabeza/cola. Las piezas
+    # declaradas en `exenciones` (dientes, ojos) quedan fuera del conteo.
+    exento = np.zeros(alfa2.shape, bool)
+    for nombre in exenciones or ():
+        if mascaras is None or nombre not in mascaras:
+            raise SystemExit("exencion %r: la region no calcula esa mascara" % nombre)
+        exento |= mascaras[nombre]
+    cuenta = alfa2 & ~exento
     azules = int(np.count_nonzero(
-        alfa2 & (s2 >= 0.12) & (h2 >= 150.0) & (h2 < 255.0) & (_v2 >= 0.10)))
+        cuenta & (s2 >= 0.12) & (h2 >= 150.0) & (h2 < 255.0) & (_v2 >= 0.10)))
     palidos_frios = int(np.count_nonzero(
-        alfa2 & (s2 < 0.12) & (_v2 > 0.35) & (rgb2[..., 2] > rgb2[..., 0] + 3.0)))
+        cuenta & (s2 < 0.12) & (_v2 > 0.35) & (rgb2[..., 2] > rgb2[..., 0] + 3.0)))
     stats.update(
         bloques=int(bm.sum()), bloques_reescritos=nbloques,
-        diff_medio_en_mascara=round(float(da[mask].mean()), 2),
+        diff_medio_en_mascara=round(float(da[mask].mean(dtype=np.float64)), 2),
         diff_medio_fuera=round(diff_fuera, 3),
         diff_fuera_max=round(diff_fuera_max, 1),
         diff_fuera_visible_max=round(diff_fuera_vis_max, 1),
@@ -785,7 +1028,8 @@ def repintar_mip(mip: bytes, w: int, h: int, fmt, reglas: list[dict],
 
 def repintar_g1t(datos: bytes, reglas: list[dict], *, formato: str | None = None,
                  ancho: int | None = None, alto: int | None = None,
-                 exige_color: bool = False) -> tuple[bytes, dict]:
+                 exige_color: bool = False, mascaras=None,
+                 exenciones=()) -> tuple[bytes, dict]:
     """Repinta todos los mips de un g1t BC. Devuelve (g1t, medidas)."""
     doc = g1t.parse(datos, source_name="g1t")
     if len(doc.textures) != 1:
@@ -800,11 +1044,11 @@ def repintar_g1t(datos: bytes, reglas: list[dict], *, formato: str | None = None
         raise SystemExit("alto inesperado: %d (se esperaba %d)" % (tex.height, int(alto)))
     payload = bytearray(doc.payload(tex))
     mips = []
-    for off, w, h, _occ in tex.mip_layout():
-        size = fmt.size(w, h)
-        mip, st = repintar_mip(bytes(payload[off:off + size]), w, h, fmt, reglas,
-                               exige_color=exige_color)
-        payload[off:off + size] = mip
+    for off, w, h, occ in tex.mip_layout():
+        mip, st = repintar_mip(bytes(payload[off:off + occ]), w, h, fmt, reglas,
+                               exige_color=exige_color, mascaras=mascaras,
+                               exenciones=exenciones)
+        payload[off:off + occ] = mip
         st["offset"] = off
         mips.append(st)
     salida = doc.with_payload(0, bytes(payload))
@@ -871,6 +1115,13 @@ def comprobar_gates(med: dict, receta: dict, etiqueta: str) -> list[str]:
             if mip.get("palidos_frios_restantes", 0) > v["palidos_frios_max"]:
                 fallos.append("%s: %d px claros frios sin colorear (max %s)"
                               % (pre, mip["palidos_frios_restantes"], v["palidos_frios_max"]))
+            if i == 0 and mip.get("sin_clasificar", 0) > v["sin_clasificar_max"]:
+                det = ", ".join("%s=%d" % (k, n) for k, n in
+                                sorted((mip.get("sin_clasificar_piezas") or {}).items(),
+                                       key=lambda kv: -kv[1]))
+                fallos.append("%s: %d texeles de pieza sin clasificar (max %s)%s"
+                              % (pre, mip["sin_clasificar"], v["sin_clasificar_max"],
+                                 (" [" + det + "]") if det else ""))
         if i == 0 and mip["repintados"] < v["pixeles_repintados_min"]:
             fallos.append("%s: %d px repintados < minimo %s"
                           % (pre, mip["repintados"], v["pixeles_repintados_min"]))
@@ -929,12 +1180,40 @@ def seleccionar(cad: dict, seleccion: dict):
 
 
 def roles_de_receta(receta: dict) -> dict[str, dict]:
-    """g1t -> {region, reglas} segun la receta (hashes enteros)."""
+    """g1t -> {region, reglas, mascaras, exenciones} segun la receta (hashes enteros)."""
     roles: dict[int, dict] = {}
     for reg in receta["regiones"]:
         for g in reg["g1t"]:
-            roles[_hex(g)] = {"region": reg["nombre"], "reglas": reg["reglas"]}
+            roles[_hex(g)] = {"region": reg["nombre"], "reglas": reg["reglas"],
+                              "mascaras": list(reg.get("mascaras") or []),
+                              "exenciones": list(reg.get("exenciones") or [])}
     return roles
+
+
+def preparar_mascaras(romfs: str, receta: dict, regla: dict):
+    """Callable (w,h) -> {pieza: mascara bool} para una region, con cache por tamano.
+
+    Las mascaras salen de la geometria del g1m declarado (`piezas.g1m` o la cadena
+    de la receta), leido del mismo bundle `fdata_mundo`, y NO de la textura: son
+    la huella UV de las componentes conexas del g1m (ver `piezas.py`).
+    """
+    nombres = list(regla.get("mascaras") or [])
+    if not nombres:
+        return None
+    pies = receta.get("piezas") or {}
+    g1m_hex = pies.get("g1m") or receta["cadena"]["g1m"]
+    rel = receta.get("fdata_mundo", REL_FDATA_MUNDO)
+    datos = PZ.leer_entrada(romfs, rel, _hex(g1m_hex))
+    defs = {n: pies["definiciones"][n] for n in nombres}
+    dilatar = int(pies.get("dilatar", 0) or 0)
+    cache: dict[tuple[int, int], dict] = {}
+
+    def fn(w: int, h: int) -> dict:
+        if (w, h) not in cache:
+            cache[(w, h)] = PZ.mascaras_por_pieza(datos, defs, w, h, dilatar=dilatar)
+        return cache[(w, h)]
+
+    return fn
 
 
 def reglas_de_receta(receta: dict, g1t_hash: int) -> dict | None:
@@ -1279,9 +1558,9 @@ def _clases_de_color(rgba, min_frac: float = 0.005):
         if c < max(30, int(n * min_frac)):
             continue
         m = alfa & (clave == k)
-        hm, sm, vm = float(np.mod(h[m] + 180, 360).mean() - 180) % 360, float(s[m].mean()), float(v[m].mean())
+        hm, sm, vm = float(np.mod(h[m] + 180, 360).mean(dtype=np.float64) - 180) % 360, float(s[m].mean(dtype=np.float64)), float(v[m].mean(dtype=np.float64))
         salida.append({"pixeles": int(c), "pct": round(100.0 * c / n, 2),
-                       "rgb": [round(float(x), 1) for x in a[m].mean(0)],
+                       "rgb": [round(float(x), 1) for x in a[m].mean(0, dtype=np.float64)],
                        "h": round(hm, 1), "s": round(sm, 2), "v": round(vm, 2)})
     salida.sort(key=lambda x: -x["pixeles"])
     return salida[:16]
@@ -1350,7 +1629,7 @@ def _orden_medir(romfs: str, form: int, informe_path: str) -> int:
             t = gf.textures[0]
             payload = gf.payload(t)
             offs = t.mip_layout()
-            w, h, size = offs[0][1], offs[0][2], t.format.size(offs[0][1], offs[0][2])
+            w, h, size = offs[0][1], offs[0][2], offs[0][3]
             rgba = textures.decode_rgba(bytes(payload[:size]), w, h, t.format)
             clases = _clases_de_color(rgba)
             resumen["clases"][g["g1t"]] = clases
@@ -1371,7 +1650,8 @@ def _resumen_receta(receta: dict) -> dict:
     return {"id": receta["id"], "ruta": receta.get("_ruta"), "sha256": receta.get("_sha256"),
             "esquema": receta["esquema"], "especie": receta["especie"],
             "forma": receta["forma"], "objetivo": receta["objetivo"],
-            "seleccion": receta["seleccion"], "regiones": receta["regiones"],
+            "seleccion": receta["seleccion"], "piezas": receta.get("piezas"),
+            "regiones": receta["regiones"],
             "iconos": receta.get("iconos"), "validacion": umbrales(receta)}
 
 
@@ -1453,6 +1733,11 @@ def main(argv=None) -> int:
     if not grupos:
         raise SystemExit("ningun g1t cumple la seleccion %r" % (receta["seleccion"],))
     _comprobar_cobertura(grupos, roles)
+    masc_region: dict[str, object] = {}
+    for g in grupos:
+        regla = roles[g["g1t"]]
+        if regla["mascaras"] and regla["region"] not in masc_region:
+            masc_region[regla["region"]] = preparar_mascaras(a.romfs, receta, regla)
 
     rel_mundo = receta.get("fdata_mundo", REL_FDATA_MUNDO)
     src = os.path.join(a.romfs, *rel_mundo.split("/"))
@@ -1494,7 +1779,9 @@ def main(argv=None) -> int:
             regla = roles[g["g1t"]]
             with open(src, "rb", buffering=0) as fh:
                 datos = fdata.read_entry(fh, e)
-            _, med = repintar_g1t(datos, regla["reglas"], exige_color=True)
+            _, med = repintar_g1t(datos, regla["reglas"], exige_color=True,
+                                  mascaras=masc_region.get(regla["region"]),
+                                  exenciones=regla["exenciones"])
             fallos = comprobar_gates(med, receta, "0x%08x" % g["g1t"])
             fallos_todos.extend(fallos)
             m0 = med["mips"][0]
@@ -1546,7 +1833,9 @@ def main(argv=None) -> int:
         regla = roles[g["g1t"]]
         with open(src, "rb", buffering=0) as fh:
             datos = fdata.read_entry(fh, e)
-        nuevo, med = repintar_g1t(datos, regla["reglas"], exige_color=True)
+        nuevo, med = repintar_g1t(datos, regla["reglas"], exige_color=True,
+                                  mascaras=masc_region.get(regla["region"]),
+                                  exenciones=regla["exenciones"])
         # GATE antes de empaquetar: si un pixel queda mal, no se escribe nada
         fallos = comprobar_gates(med, receta, "0x%08x" % g["g1t"])
         fallos_todos.extend(fallos)

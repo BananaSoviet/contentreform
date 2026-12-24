@@ -217,7 +217,7 @@ def test_pack_declarativo_se_aplica_a_copia_con_diff(tmp_path):
                                    os.path.join(copia, paths.BIN_NAME))
     doc = g1t.parse(unpack_entry(data, entries[7], index=7))
     tex = doc.textures[0]
-    pix = textures.decode_rgba(doc.payload(tex)[:tex.mip0_size],
+    pix = textures.decode_rgba(doc.payload(tex)[:tex.mip0_store_size],
                                tex.width, tex.height, tex.format)
     assert tuple(pix[3, 3]) == (105, 60, 40, 255)     # ToArea(2,2) <- FromArea(1,1)
     assert tuple(pix[2, 2]) == (200, 100, 50, 255)    # FromArea(0,0) es transparente
@@ -227,12 +227,138 @@ def test_pack_declarativo_se_aplica_a_copia_con_diff(tmp_path):
     origen.cerrar()
 
 
-def test_bc6h_queda_documentado_como_sin_codificador(tmp_path):
-    from pokopia.mod.area_edit import TextureEditError
+def test_bc6h_sin_helper_da_mensaje_claro(monkeypatch, tmp_path):
+    from pokopia import textures_bc6h as bc6h
+    from pokopia.mod.area_edit import TextureEditError, apply_image_patch
 
+    monkeypatch.setattr(bc6h, "ruta_por_defecto",
+                        lambda: os.path.join(str(tmp_path), "no-existe.exe"))
+    monkeypatch.delenv(bc6h.ENV, raising=False)
     doc = g1t.parse(_g1t(4, 4, 0x65, bytes(16)))
     assert doc.textures[0].format.name == "bc6h"
     with pytest.raises(TextureEditError, match="BC6H"):
-        from pokopia.mod.area_edit import apply_image_patch
-        apply_image_patch(_g1t(4, 4, 0x65, bytes(16)), 0, bytes(4 * 4 * 4),
+        apply_image_patch(_g1t(4, 4, 0x65, bytes(16)), 0, _png(_base_rgba()),
                           None, None, "Replace")
+
+
+def test_bc6h_con_helper_se_edita_y_relee(monkeypatch):
+    """BC6H (0x65) con el helper vendorizado: se sustituye el bloque y se relee."""
+    from pokopia import textures_bc6h as bc6h
+    from pokopia.mod import area_edit
+
+    if os.environ.get(bc6h.ENV):
+        pass
+    elif not bc6h.available():
+        pytest.skip("sin helper BC6H compilado (tools/bc6h_enc/compile.bat)")
+    fmt = g1t.format_of(0x65)
+    assert fmt.code == 0x65
+    # 8x8 con cuatro bloques planos a distintos grises, hechos con el helper.
+    bloques = []
+    for gris in (0, 60, 120, 240):
+        bloque = np.zeros((4, 4, 4), dtype=np.uint8)
+        bloque[..., :3] = gris
+        bloque[..., 3] = 255
+        bloques.append((bloque.astype(np.float32) / 255.0).tobytes())
+    payload = textures.encode_rgba(
+        np.zeros((8, 8, 4), dtype=np.uint8), 8, 8, fmt)  # 4 bloques utiles en GOB
+    assert len(payload) == 512 == g1t.store_size(8, 8, fmt)
+    doc = g1t.parse(_g1t(8, 8, 0x65, payload))
+    assert doc.textures[0].width == 8 and doc.textures[0].height == 8
+    parche = np.zeros((4, 4, 4), dtype=np.uint8)
+    parche[..., 0] = 250
+    parche[..., 1] = 20
+    parche[..., 2] = 20
+    parche[..., 3] = 255
+    nuevo = area_edit.apply_image_patch(_g1t(8, 8, 0x65, payload), 0,
+                                        _png(parche),
+                                        area_edit.Area(0, 0, 4, 4),
+                                        area_edit.Area(0, 0, 4, 4), "Replace")
+    doc2 = g1t.parse(nuevo)
+    tex = doc2.textures[0]
+    pix = textures.decode_rgba(doc2.payload(tex)[:tex.mip0_store_size], 8, 8, tex.format)
+    assert abs(int(pix[1, 1, 0]) - 250) <= 16
+    assert abs(int(pix[1, 1, 1]) - 20) <= 16
+    assert len(nuevo) == len(_g1t(8, 8, 0x65, payload))
+
+
+def test_bloque_comprimido_cambia_solo_su_bloque():
+    """BC7 (0x66): un parche 4x4 no toca los bytes de los demas bloques."""
+    ep = pytest.importorskip("etcpak")
+    from pokopia.mod import area_edit
+
+    fmt = g1t.format_of(0x66)
+    img = np.zeros((8, 8, 4), dtype=np.uint8)
+    img[..., :3] = 40
+    img[..., 3] = 255
+    img[:4, :4, :3] = (10, 20, 30)
+    payload = textures.encode_rgba(img, 8, 8, fmt)
+    base = _g1t(8, 8, 0x66, payload)
+    parche = np.zeros((4, 4, 4), dtype=np.uint8)
+    parche[..., :3] = (240, 230, 10)
+    parche[..., 3] = 255
+    nuevo = area_edit.apply_image_patch(base, 0, _png(parche),
+                                        area_edit.Area(0, 0, 4, 4),
+                                        area_edit.Area(4, 4, 4, 4), "Replace")
+    doc = g1t.parse(nuevo)
+    tex = doc.textures[0]
+    a = doc.payload(tex)[:tex.mip0_store_size]
+    original = g1t.parse(base)
+    b = original.payload(original.textures[0])[:original.textures[0].mip0_store_size]
+    # bloque (1,1) = indice lineal 3; su offset en fichero sale de tile_map
+    mapa = g1t.tile_map(8, 8, fmt, almacen=tex.mip0_store_size)
+    tocado = mapa[3]
+    for i, f in enumerate(mapa):
+        if f == tocado:
+            continue
+        assert a[f * 16:(f + 1) * 16] == b[f * 16:(f + 1) * 16], "bloque %d cambio" % i
+    assert a[tocado * 16:(tocado + 1) * 16] != b[tocado * 16:(tocado + 1) * 16]
+    pix = textures.decode_rgba(a, 8, 8, fmt)
+    assert pix[4, 4, 0] > 200 and pix[4, 4, 2] < 60
+
+
+def test_gob_con_relleno_bc7_4x128_edita_solo_sus_bloques():
+    """BC7 4x128 (1x32 bloques en 4 GOB de 512 B): el parche va al hueco GOB.
+
+    Regresion de `edit_image`: antes `tile_map` caia a orden de filas en estas
+    texturas y escribia los bloques y>=8 en el hueco equivocado en silencio.
+    """
+    ep = pytest.importorskip("etcpak")
+    from pokopia.mod import area_edit
+
+    fmt = g1t.format_of(0x66)
+    assert g1t.tiled_size(4, 128, fmt) == 2048
+    img = np.zeros((128, 4, 4), dtype=np.uint8)
+    img[..., :3] = (30, 40, 50)
+    img[..., 3] = 255
+    payload = textures.encode_rgba(img, 4, 128, fmt)
+    assert len(payload) == 2048
+    base = _g1t(4, 128, 0x66, payload)
+    parche = np.zeros((4, 4, 4), dtype=np.uint8)
+    parche[..., :3] = (240, 10, 90)
+    parche[..., 3] = 255
+    nuevo = area_edit.apply_image_patch(
+        base, 0, _png(parche),
+        area_edit.Area(0, 0, 4, 4),
+        area_edit.Area(0, 40, 4, 4), "Replace")
+    doc = g1t.parse(nuevo)
+    tex = doc.textures[0]
+    a = doc.payload(tex)[:tex.mip0_store_size]
+    b = g1t.parse(base).payload(g1t.parse(base).textures[0])[:2048]
+    mapa = g1t.tile_map(4, 128, fmt, almacen=2048)
+    tocados = {mapa[10]}
+    assert tocados == {34}
+    for i, f in enumerate(mapa):
+        chunk_a = a[f * 16:(f + 1) * 16]
+        chunk_b = b[f * 16:(f + 1) * 16]
+        if i == 10:
+            assert chunk_a != chunk_b, "bloque y=%d no cambio" % (i * 4)
+        else:
+            assert chunk_a == chunk_b, "bloque y=%d cambio de mas" % (i * 4)
+    # fuera de los bloques tocados el fichero queda byte a byte igual
+    for off in range(0, 2048, 16):
+        if off // 16 not in tocados:
+            assert a[off:off + 16] == b[off:off + 16]
+    pix = textures.decode_rgba(a, 4, 128, fmt)
+    assert pix[41, 1, 0] > 200 and pix[41, 1, 2] < 130
+    assert tuple(pix[21, 1, :3]) == (30, 40, 50)
+    assert tuple(pix[1, 1, :3]) == (30, 40, 50)

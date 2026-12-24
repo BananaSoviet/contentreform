@@ -1,0 +1,139 @@
+cadenas rodata con kid/table/dbdata/records: 1216 (muestra 40)
+  0x28b6a9e '_ZTSN2nn5async6detail10IAwaitableE'
+  0x28b6ac1 '_ZTIN2nn5async6detail10IAwaitableE'
+  0x28b85ff '_ZN2nn5async6detail17ExecuteTaskInlineEPNS0_10ExecutableEbRKNS0_17CancellationTokenE'
+  0x28b879b '_ZN2nn5async10ExecutableD2Ev'
+  0x28b885f '_ZN2nn5async10ExecutableC2Ev'
+  0x28b88f0 '_ZN2nn5async10Executable7ExecuteERKNS0_17CancellationTokenE'
+  0x28b8c02 '_ZTIN2nn5async10ExecutableE'
+  0x28b9b1d '_ZN2nn5async11IsAwaitableEv'
+  0x28bd41a 'm_CloudChallengeItemCategoryTableHistory'
+  0x28bd74c 'kids::automaton::RtRigFlw_Megaoasis_EyeUVAnim_ZENIGAME_Motion'
+  0x28bdc34 'SSAOStableThreshold'
+  0x28bdf5b 'OIDSQTBindTable'
+  0x28be40f 'GroundLinearRoughnessTable'
+  0x28be849 'kids::math::VectorScaleSubtractXYZ'
+  0x28be86c 'kids::math::MatrixRotateZ'
+  0x28be886 'kids::math::MatrixTransRotationDirUp'
+  0x28be8ab 'kids::math::MatrixLocalRotateXSinCos'
+  0x28be8d0 'kids::math::FloatGetElements'
+  0x28be8f9 'kids::placeable::model::FreezeAllSkinnedCloth'
+  0x28be927 'kids::placeable::sound::Stop2'
+  0x28be945 'kids::placeable::music::Stop'
+  0x28be96e 'kids::graph::GetAlphaBlendingMethod'
+  0x28be992 'kids::shader::SetParamFloatByName'
+  0x28bea23 'kids::animationgraph::impl::GetCenterOfMass'
+  0x28bec22 'kids::module::QueryCornerOnPrismOutputInfo'
+  0x28bec88 'kids::module::StartEvaluateLayerTileList'
+  0x28becb1 'kids::module::QueryGroundRoadElementOnPrismOverwriteIntParam'
+  0x28bed3b 'kids::module::StartEvaluateHeapTileList'
+  0x28bed63 'kids::module::EndEvaluateHeapTileList'
+  0x28bedc2 'kids::module::QueryStageScene'
+  0x28bee02 'kids::module::MapFloatSetIntAt'
+  0x28bee21 'kids::module::VariableFloatClearAll'
+  0x28bee45 'kids::module::SetFloatAt'
+  0x28bf5f0 'id-cct-PKIData'
+  0x28bfc18 'cert already in hash table'
+  0x28bfc44 'stable_get'
+  0x28c1295 'vKIDSReverseZ'
+  0x28c1c1b 'kids::automaton::CameraRigUnits'
+  0x28c2140 'HeightFogLayer2ColorTable'
+  0x28c23d5 'MO_EnvironmentEditor.kidssingletondb'
+
+== xrefs a la vtable de #1227 (0x340fd20) ==
+
+== vtable[0] compartida @ 0xb145c0 ==
+  00b145c0: pacibsp  
+  00b145c4: stp      x29, x30, [sp, #-0x40]!
+  00b145c8: str      x23, [sp, #0x10]
+  00b145cc: stp      x22, x21, [sp, #0x20]
+  00b145d0: stp      x20, x19, [sp, #0x30]
+  00b145d4: mov      x29, sp
+  00b145d8: ldr      x8, [x0]
+  00b145dc: mov      x19, x0
+  00b145e0: ldr      x8, [x8, #0x30]
+  00b145e4: blr      x8
+  00b145e8: cbz      x0, #0xb14684
+  00b145ec: adrp     x23, #0x35ff000
+  00b145f0: mov      x20, xzr
+  00b145f4: ldr      x23, [x23, #0x2a0]
+  00b145f8: mov      w22, #0x3260
+  00b145fc: b        #0xb14624
+  00b14600: mov      x0, xzr
+  00b14604: str      x0, [x21]
+  00b14608: ldr      x8, [x19]
+  00b1460c: mov      x0, x19
+  00b14610: add      x20, x20, #1
+  00b14614: ldr      x8, [x8, #0x30]
+  00b14618: blr      x8
+  00b1461c: cmp      x0, x20
+  00b14620: b.ls     #0xb14684
+  00b14624: ldr      x8, [x19]
+  00b14628: mov      x0, x19
+  00b1462c: mov      w1, w20
+  00b14630: ldr      x8, [x8, #0x60]
+  00b14634: blr      x8
+  00b14638: ldr      x8, [x19]
+  00b1463c: mov      x21, x0
+  00b14640: add      x1, x29, #0x18
+  00b14644: mov      x0, x19
+  00b14648: str      w20, [x29, #0x18]
+  00b1464c: ldr      x8, [x8, #0x48]
+  00b14650: blr      x8
+  00b14654: str      w0, [x29, #0x1c]
+  00b14658: cmp      w0, w22
+  00b1465c: b.hi     #0xb14608
+  00b14660: ldr      w8, [x19, #8]
+  00b14664: cmp      w8, #0x5c7
+  00b14668: b.hi     #0xb14600
+  00b1466c: lsl      x8, x8, #4
+  00b14670: ldr      x8, [x23, x8]
+  00b14674: cbz      x8, #0xb14600
+  00b14678: add      x0, x29, #0x1c
+  00b1467c: blr      x8
+  00b14680: b        #0xb14604
+  00b14684: ldp      x20, x19, [sp, #0x30]
+  00b14688: mov      w0, #1
+  00b1468c: ldp      x22, x21, [sp, #0x20]
+  00b14690: ldr      x23, [sp, #0x10]
+  00b14694: ldp      x29, x30, [sp], #0x40
+  00b14698: retab    
+  00b1469c: udf      #0
+  00b146a0: pacibsp  
+  00b146a4: stp      x29, x30, [sp, #-0x30]!
+  00b146a8: stp      x22, x21, [sp, #0x10]
+  00b146ac: stp      x20, x19, [sp, #0x20]
+  00b146b0: mov      x29, sp
+  00b146b4: ldr      x8, [x0]
+  00b146b8: mov      x19, x0
+  00b146bc: ldr      x8, [x8, #0x30]
+  00b146c0: blr      x8
+  00b146c4: cmp      w0, #1
+  00b146c8: b.lt     #0xb14744
+  00b146cc: adrp     x22, #0x35fa000
+  00b146d0: add      w21, w0, #1
+  00b146d4: ldr      x22, [x22, #0x780]
+  00b146d8: b        #0xb14700
+  00b146dc: nop      
+  00b146e0: ldr      x0, [x22]
+  00b146e4: mov      w1, #1
+  00b146e8: ldr      x2, [x20]
+  00b146ec: bl       #0x1267998
+  00b146f0: str      xzr, [x20]
+  00b146f4: sub      w21, w21, #1
+  00b146f8: cmp      w21, #1
+  00b146fc: b.ls     #0xb14744
+
+== stub id 1227 @ 0xbdd9bc ==
+  00bdd9bc: mov      w0, #0x4cb
+  00bdd9c0: ret      
+  00bdd9c4: ret      
+  00bdd9c8: b        #0x288bed0
+  00bdd9cc: ldr      w8, [x0, #0x18]
+  00bdd9d0: cmp      w8, w1
+  00bdd9d4: csel     w8, w1, wzr, hi
+  00bdd9d8: add      x8, x0, w8, uxtw #3
+  00bdd9dc: add      x0, x8, #0x10
+  00bdd9e0: ret      
+  00bdd9e4: udf      #0
+  00bdd9e8: udf      #0

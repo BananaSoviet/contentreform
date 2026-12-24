@@ -1,0 +1,4 @@
+mod: sh2hits@0.1.0  (19 ediciones de bytes, 44 de texto, 5 fichero(s) de overlay)
+  contenedor: C:\Games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)

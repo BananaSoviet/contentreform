@@ -1,0 +1,2167 @@
+{
+  "romfs": "C:\\games\\switch2\\Recompia-0.25.5\\nup_dump\\base\\romfs",
+  "container_md5": {
+    "LD_C0_R.BIN": "13b92e73cb22de116762d9a838a7e4a3",
+    "LI_C0_R.IDX": "4b20a3165d10e7eb672d527754a5e328"
+  },
+  "mod": {
+    "id": "gbsound-grow-demo",
+    "name": "GBSound Mixtapes — demo sin tope (30 pistas)",
+    "version": "0.1.0"
+  },
+  "discos": [
+    {
+      "i": 0,
+      "nombre": "♪Disco 01 sin tope♪",
+      "descripcion": "Disco 1 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+      "apariencia": 3674,
+      "donante_fila": 2279,
+      "donante_ord": 55,
+      "fila": 0,
+      "ordinal": 0,
+      "name_index": 158,
+      "text_id": 161,
+      "donor_tail": [
+        514,
+        2,
+        0
+      ],
+      "versiones": [
+        {
+          "n": 1,
+          "titulo": "Tono 330 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_000_330Hz.wav",
+            "sha256": "d39b4dc3cb3f154cfe46893e08403d65a1fb78313f3d87859d33bd8b6ee45602",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_000_330Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_000_330Hz.wav",
+            "titulo": "Tono 330 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998081,
+          "cue_row": 0,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D01V1_000xxxxx",
+          "srst": {
+            "index": 146,
+            "data_offset": 946606896,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Tono 350 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_001_350Hz.wav",
+            "sha256": "2af62162f056f4021f8600c94a8439af6db83fcaff66c986d2d1925413a846d3",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_001_350Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_001_350Hz.wav",
+            "titulo": "Tono 350 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998082,
+          "cue_row": 2,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D01V2_001xxxxx",
+          "srst": {
+            "index": 147,
+            "data_offset": 946643264,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Tono 370 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_002_370Hz.wav",
+            "sha256": "f03c2c57b0a2f26a407ff1bd4c135cd27cda8ae2a45df97b8bd875a25cf18497",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_002_370Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_002_370Hz.wav",
+            "titulo": "Tono 370 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998083,
+          "cue_row": 4,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D01V3_002xxxxx",
+          "srst": {
+            "index": 148,
+            "data_offset": 946679632,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "nombre": "♪Disco 02 sin tope♪",
+      "descripcion": "Disco 2 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+      "apariencia": 3675,
+      "donante_fila": 2280,
+      "donante_ord": 56,
+      "fila": 1,
+      "ordinal": 44,
+      "name_index": 252,
+      "text_id": 255,
+      "donor_tail": [
+        514,
+        0,
+        0
+      ],
+      "versiones": [
+        {
+          "n": 1,
+          "titulo": "Tono 390 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_003_390Hz.wav",
+            "sha256": "fea6886da0e9afa75a5ce3f7d964f5fd279d47fc5d368e5d662f019272083c4d",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_003_390Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_003_390Hz.wav",
+            "titulo": "Tono 390 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998084,
+          "cue_row": 6,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D02V1_003xxxxx",
+          "srst": {
+            "index": 149,
+            "data_offset": 946716000,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Tono 410 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_004_410Hz.wav",
+            "sha256": "06c1615ed701392c77b78faf783cbee58213dd19067a4d6250677584bfc96559",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_004_410Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_004_410Hz.wav",
+            "titulo": "Tono 410 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998085,
+          "cue_row": 8,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D02V2_004xxxxx",
+          "srst": {
+            "index": 150,
+            "data_offset": 946752368,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Tono 430 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_005_430Hz.wav",
+            "sha256": "d1c8a13654de898994620f17c05895780460e67844edd3434ef95ac989485af3",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_005_430Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_005_430Hz.wav",
+            "titulo": "Tono 430 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998086,
+          "cue_row": 10,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D02V3_005xxxxx",
+          "srst": {
+            "index": 151,
+            "data_offset": 946788736,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "nombre": "♪Disco 03 sin tope♪",
+      "descripcion": "Disco 3 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+      "apariencia": 3676,
+      "donante_fila": 2281,
+      "donante_ord": 57,
+      "fila": 2,
+      "ordinal": 45,
+      "name_index": 284,
+      "text_id": 287,
+      "donor_tail": [
+        257,
+        0,
+        0
+      ],
+      "versiones": [
+        {
+          "n": 1,
+          "titulo": "Tono 450 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_006_450Hz.wav",
+            "sha256": "02973bc2bb850fa6c6de840b59f367135988e68e1a4fcfd80782a21fa3aa3094",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_006_450Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_006_450Hz.wav",
+            "titulo": "Tono 450 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998087,
+          "cue_row": 12,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D03V1_006xxxxx",
+          "srst": {
+            "index": 152,
+            "data_offset": 946825104,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Tono 470 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_007_470Hz.wav",
+            "sha256": "03466c1b035edbf4b3d0d517e0dc0f2a862fda1642e6ece692dc0f8bc1209a48",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_007_470Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_007_470Hz.wav",
+            "titulo": "Tono 470 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998088,
+          "cue_row": 14,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D03V2_007xxxxx",
+          "srst": {
+            "index": 153,
+            "data_offset": 946861472,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Tono 490 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_008_490Hz.wav",
+            "sha256": "e702d53f4f58765bb820ea162dbf0034016712fc75a8be6b8a8b81f0412a68e4",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_008_490Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_008_490Hz.wav",
+            "titulo": "Tono 490 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998089,
+          "cue_row": 16,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D03V3_008xxxxx",
+          "srst": {
+            "index": 154,
+            "data_offset": 946897840,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        }
+      ]
+    },
+    {
+      "i": 3,
+      "nombre": "♪Disco 04 sin tope♪",
+      "descripcion": "Disco 4 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+      "apariencia": 3677,
+      "donante_fila": 2282,
+      "donante_ord": 58,
+      "fila": 3,
+      "ordinal": 46,
+      "name_index": 285,
+      "text_id": 288,
+      "donor_tail": [
+        257,
+        0,
+        0
+      ],
+      "versiones": [
+        {
+          "n": 1,
+          "titulo": "Tono 510 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_009_510Hz.wav",
+            "sha256": "feb8fc8d74377dc58bd74d99b7a97bfaf2691f80e0126877b7fa7226bbb9e812",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_009_510Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_009_510Hz.wav",
+            "titulo": "Tono 510 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998090,
+          "cue_row": 18,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D04V1_009xxxxx",
+          "srst": {
+            "index": 155,
+            "data_offset": 946934208,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Tono 530 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_010_530Hz.wav",
+            "sha256": "3e1ee63e15a225dbf8901473f49dc9e82dda21950bf8f24c99db6962ca1fd33a",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_010_530Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_010_530Hz.wav",
+            "titulo": "Tono 530 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998091,
+          "cue_row": 20,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D04V2_010xxxxx",
+          "srst": {
+            "index": 156,
+            "data_offset": 946970576,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Tono 550 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_011_550Hz.wav",
+            "sha256": "b2f0841c843d45f906e2ab9743ddd1df913cc3712da9ae70babca8160a91ccb5",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_011_550Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_011_550Hz.wav",
+            "titulo": "Tono 550 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998092,
+          "cue_row": 22,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D04V3_011xxxxx",
+          "srst": {
+            "index": 157,
+            "data_offset": 947006944,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        }
+      ]
+    },
+    {
+      "i": 4,
+      "nombre": "♪Disco 05 sin tope♪",
+      "descripcion": "Disco 5 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+      "apariencia": 3678,
+      "donante_fila": 2283,
+      "donante_ord": 59,
+      "fila": 4,
+      "ordinal": 47,
+      "name_index": 286,
+      "text_id": 289,
+      "donor_tail": [
+        3,
+        0,
+        0
+      ],
+      "versiones": [
+        {
+          "n": 1,
+          "titulo": "Tono 570 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_012_570Hz.wav",
+            "sha256": "a8c4e6d7bdc6cc1fbf299bc90d79953a96d365412d1807cc26bddb56fc97dc70",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_012_570Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_012_570Hz.wav",
+            "titulo": "Tono 570 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998093,
+          "cue_row": 24,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D05V1_012xxxxx",
+          "srst": {
+            "index": 158,
+            "data_offset": 947043312,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Tono 590 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_013_590Hz.wav",
+            "sha256": "8f8490fc92c16e0d408c062b4d4a6e77fc056713037951e1be0b9d27ae5b9f37",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_013_590Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_013_590Hz.wav",
+            "titulo": "Tono 590 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998094,
+          "cue_row": 26,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D05V2_013xxxxx",
+          "srst": {
+            "index": 159,
+            "data_offset": 947079680,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Tono 610 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_014_610Hz.wav",
+            "sha256": "f5e07db68a27938b18348b666b465ffd69ef96fb5373c41f6389b79ee09a33cc",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_014_610Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_014_610Hz.wav",
+            "titulo": "Tono 610 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998095,
+          "cue_row": 28,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D05V3_014xxxxx",
+          "srst": {
+            "index": 160,
+            "data_offset": 947116048,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        }
+      ]
+    },
+    {
+      "i": 5,
+      "nombre": "♪Disco 06 sin tope♪",
+      "descripcion": "Disco 6 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+      "apariencia": 3679,
+      "donante_fila": 2284,
+      "donante_ord": 60,
+      "fila": 5,
+      "ordinal": 48,
+      "name_index": 287,
+      "text_id": 290,
+      "donor_tail": [
+        3,
+        0,
+        0
+      ],
+      "versiones": [
+        {
+          "n": 1,
+          "titulo": "Tono 630 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_015_630Hz.wav",
+            "sha256": "8716248fa7612dcffc1b5728b2fc63dcca8bd74443ae4dbed361064899b06376",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_015_630Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_015_630Hz.wav",
+            "titulo": "Tono 630 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998096,
+          "cue_row": 30,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D06V1_015xxxxx",
+          "srst": {
+            "index": 161,
+            "data_offset": 947152416,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Tono 650 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_016_650Hz.wav",
+            "sha256": "f0638430e38be14f81643d71aaf0a7d628521461e98f9aa5d3292340bd7e6834",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_016_650Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_016_650Hz.wav",
+            "titulo": "Tono 650 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998097,
+          "cue_row": 32,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D06V2_016xxxxx",
+          "srst": {
+            "index": 162,
+            "data_offset": 947188784,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Tono 670 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_017_670Hz.wav",
+            "sha256": "338d1e8ff0600ed5a1dfb07e481da0e498e8ea6ec4f81ea192e7b2102f33e39c",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_017_670Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_017_670Hz.wav",
+            "titulo": "Tono 670 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998098,
+          "cue_row": 34,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D06V3_017xxxxx",
+          "srst": {
+            "index": 163,
+            "data_offset": 947225152,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        }
+      ]
+    },
+    {
+      "i": 6,
+      "nombre": "♪Disco 07 sin tope♪",
+      "descripcion": "Disco 7 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+      "apariencia": 3680,
+      "donante_fila": 2285,
+      "donante_ord": 61,
+      "fila": 9,
+      "ordinal": 49,
+      "name_index": 291,
+      "text_id": 294,
+      "donor_tail": [
+        1,
+        0,
+        0
+      ],
+      "versiones": [
+        {
+          "n": 1,
+          "titulo": "Tono 690 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_018_690Hz.wav",
+            "sha256": "715702bb9ce33bf35c408883a7c4fbb876247bc368e48dd4180160c3664d9332",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_018_690Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_018_690Hz.wav",
+            "titulo": "Tono 690 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998099,
+          "cue_row": 36,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D07V1_018xxxxx",
+          "srst": {
+            "index": 164,
+            "data_offset": 947261520,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Tono 710 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_019_710Hz.wav",
+            "sha256": "42b494446b1e2c74547f11994c29174fe4bf6bbebfb4efc06953f390221f2af8",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_019_710Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_019_710Hz.wav",
+            "titulo": "Tono 710 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998100,
+          "cue_row": 38,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D07V2_019xxxxx",
+          "srst": {
+            "index": 165,
+            "data_offset": 947297888,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Tono 730 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_020_730Hz.wav",
+            "sha256": "04ab015223f785fe52d376fa9ad6e7b6fda3a7b105bf390fb0730e2bb37a9830",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_020_730Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_020_730Hz.wav",
+            "titulo": "Tono 730 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998101,
+          "cue_row": 40,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D07V3_020xxxxx",
+          "srst": {
+            "index": 166,
+            "data_offset": 947334256,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        }
+      ]
+    },
+    {
+      "i": 7,
+      "nombre": "♪Disco 08 sin tope♪",
+      "descripcion": "Disco 8 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+      "apariencia": 3681,
+      "donante_fila": 2286,
+      "donante_ord": 62,
+      "fila": 10,
+      "ordinal": 52,
+      "name_index": 292,
+      "text_id": 295,
+      "donor_tail": [
+        1,
+        0,
+        0
+      ],
+      "versiones": [
+        {
+          "n": 1,
+          "titulo": "Tono 750 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_021_750Hz.wav",
+            "sha256": "dcbb368b046061cea28b9e36094551830c618e1fc3b87cd0e6e554b303382178",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_021_750Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_021_750Hz.wav",
+            "titulo": "Tono 750 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998102,
+          "cue_row": 42,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D08V1_021xxxxx",
+          "srst": {
+            "index": 167,
+            "data_offset": 947370624,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Tono 770 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_022_770Hz.wav",
+            "sha256": "9ecd682c5c884f18ce80753889930bf3d9cd19ccad07ba936995c363caf2f9c9",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_022_770Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_022_770Hz.wav",
+            "titulo": "Tono 770 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998103,
+          "cue_row": 44,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D08V2_022xxxxx",
+          "srst": {
+            "index": 168,
+            "data_offset": 947406992,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Tono 790 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_023_790Hz.wav",
+            "sha256": "a25dc6af5eb46a57f100d7de27d7125acbecf4b085ae84dc6d4ba62542a9874d",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_023_790Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_023_790Hz.wav",
+            "titulo": "Tono 790 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998104,
+          "cue_row": 46,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D08V3_023xxxxx",
+          "srst": {
+            "index": 169,
+            "data_offset": 947443360,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        }
+      ]
+    },
+    {
+      "i": 8,
+      "nombre": "♪Disco 09 sin tope♪",
+      "descripcion": "Disco 9 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+      "apariencia": 3682,
+      "donante_fila": 2287,
+      "donante_ord": 63,
+      "fila": 11,
+      "ordinal": 53,
+      "name_index": 293,
+      "text_id": 296,
+      "donor_tail": [
+        2,
+        0,
+        0
+      ],
+      "versiones": [
+        {
+          "n": 1,
+          "titulo": "Tono 810 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_024_810Hz.wav",
+            "sha256": "1947f7c9c96a690083b4e8df3005e3d400bb8b1f0305d39a7e8e3f62083d44f4",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_024_810Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_024_810Hz.wav",
+            "titulo": "Tono 810 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998105,
+          "cue_row": 48,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D09V1_024xxxxx",
+          "srst": {
+            "index": 170,
+            "data_offset": 947479728,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Tono 830 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_025_830Hz.wav",
+            "sha256": "dd6a524466ff27c82bfeebfbd0748777d859af691639cbf65da2eb381817c5dd",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_025_830Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_025_830Hz.wav",
+            "titulo": "Tono 830 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998106,
+          "cue_row": 50,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D09V2_025xxxxx",
+          "srst": {
+            "index": 171,
+            "data_offset": 947516096,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Tono 850 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_026_850Hz.wav",
+            "sha256": "776bece7fbd67617dc89d7c4072e4f52e4eb037d6d61446447333409bd6d4f52",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_026_850Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_026_850Hz.wav",
+            "titulo": "Tono 850 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998107,
+          "cue_row": 52,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D09V3_026xxxxx",
+          "srst": {
+            "index": 172,
+            "data_offset": 947552464,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        }
+      ]
+    },
+    {
+      "i": 9,
+      "nombre": "♪Disco 10 sin tope♪",
+      "descripcion": "Disco 10 de la demo sin tope de t_15db2ada: 3 tonos de 2 s; banco 0x3a160928 ampliado con route=grow.",
+      "apariencia": 3683,
+      "donante_fila": 3789,
+      "donante_ord": 39,
+      "fila": 12,
+      "ordinal": 54,
+      "name_index": 294,
+      "text_id": 297,
+      "donor_tail": [
+        1,
+        0,
+        0
+      ],
+      "versiones": [
+        {
+          "n": 1,
+          "titulo": "Tono 870 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_027_870Hz.wav",
+            "sha256": "1d517200e23702d430b189ee00af14f53d1b3de20a22064601a553e3e698b2d4",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_027_870Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_027_870Hz.wav",
+            "titulo": "Tono 870 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998108,
+          "cue_row": 54,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D10V1_027xxxxx",
+          "srst": {
+            "index": 173,
+            "data_offset": 947588832,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Tono 890 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_028_890Hz.wav",
+            "sha256": "8ca92d401c295be5fda029d2638637b12145aa086d413752a69841a0c474d2e8",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_028_890Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_028_890Hz.wav",
+            "titulo": "Tono 890 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998109,
+          "cue_row": 56,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D10V2_028xxxxx",
+          "srst": {
+            "index": 174,
+            "data_offset": 947625200,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Tono 910 Hz",
+          "cuando": {
+            "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_029_910Hz.wav",
+            "sha256": "87f769532ec0b8673b2a7b3ec3d4069e31a8d6cab5fdb3b0ca2ec770f105cb0e",
+            "bytes": 384044,
+            "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_029_910Hz.wav",
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "duration": 2.0,
+            "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_029_910Hz.wav",
+            "titulo": "Tono 910 Hz",
+            "dur_s": 2,
+            "loop_s": 0
+          },
+          "cue_id": 3237998110,
+          "cue_row": 58,
+          "dur_s": 2,
+          "loop_s": 0,
+          "flags": 256,
+          "banco_nombre": "GBS_MIX_D10V3_029xxxxx",
+          "srst": {
+            "index": 175,
+            "data_offset": 947661568,
+            "data_size": 36328,
+            "cipher_size": 36328,
+            "channels": 2,
+            "sample_rate": 48000,
+            "num_samples": 96000,
+            "loop_start": 0
+          }
+        }
+      ]
+    }
+  ],
+  "entrada": [
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_000_330Hz.wav",
+      "sha256": "d39b4dc3cb3f154cfe46893e08403d65a1fb78313f3d87859d33bd8b6ee45602",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_000_330Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_000_330Hz.wav",
+      "titulo": "Tono 330 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_001_350Hz.wav",
+      "sha256": "2af62162f056f4021f8600c94a8439af6db83fcaff66c986d2d1925413a846d3",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_001_350Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_001_350Hz.wav",
+      "titulo": "Tono 350 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_002_370Hz.wav",
+      "sha256": "f03c2c57b0a2f26a407ff1bd4c135cd27cda8ae2a45df97b8bd875a25cf18497",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_002_370Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_002_370Hz.wav",
+      "titulo": "Tono 370 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_003_390Hz.wav",
+      "sha256": "fea6886da0e9afa75a5ce3f7d964f5fd279d47fc5d368e5d662f019272083c4d",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_003_390Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_003_390Hz.wav",
+      "titulo": "Tono 390 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_004_410Hz.wav",
+      "sha256": "06c1615ed701392c77b78faf783cbee58213dd19067a4d6250677584bfc96559",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_004_410Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_004_410Hz.wav",
+      "titulo": "Tono 410 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_005_430Hz.wav",
+      "sha256": "d1c8a13654de898994620f17c05895780460e67844edd3434ef95ac989485af3",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_005_430Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_005_430Hz.wav",
+      "titulo": "Tono 430 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_006_450Hz.wav",
+      "sha256": "02973bc2bb850fa6c6de840b59f367135988e68e1a4fcfd80782a21fa3aa3094",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_006_450Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_006_450Hz.wav",
+      "titulo": "Tono 450 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_007_470Hz.wav",
+      "sha256": "03466c1b035edbf4b3d0d517e0dc0f2a862fda1642e6ece692dc0f8bc1209a48",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_007_470Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_007_470Hz.wav",
+      "titulo": "Tono 470 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_008_490Hz.wav",
+      "sha256": "e702d53f4f58765bb820ea162dbf0034016712fc75a8be6b8a8b81f0412a68e4",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_008_490Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_008_490Hz.wav",
+      "titulo": "Tono 490 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_009_510Hz.wav",
+      "sha256": "feb8fc8d74377dc58bd74d99b7a97bfaf2691f80e0126877b7fa7226bbb9e812",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_009_510Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_009_510Hz.wav",
+      "titulo": "Tono 510 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_010_530Hz.wav",
+      "sha256": "3e1ee63e15a225dbf8901473f49dc9e82dda21950bf8f24c99db6962ca1fd33a",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_010_530Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_010_530Hz.wav",
+      "titulo": "Tono 530 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_011_550Hz.wav",
+      "sha256": "b2f0841c843d45f906e2ab9743ddd1df913cc3712da9ae70babca8160a91ccb5",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_011_550Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_011_550Hz.wav",
+      "titulo": "Tono 550 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_012_570Hz.wav",
+      "sha256": "a8c4e6d7bdc6cc1fbf299bc90d79953a96d365412d1807cc26bddb56fc97dc70",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_012_570Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_012_570Hz.wav",
+      "titulo": "Tono 570 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_013_590Hz.wav",
+      "sha256": "8f8490fc92c16e0d408c062b4d4a6e77fc056713037951e1be0b9d27ae5b9f37",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_013_590Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_013_590Hz.wav",
+      "titulo": "Tono 590 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_014_610Hz.wav",
+      "sha256": "f5e07db68a27938b18348b666b465ffd69ef96fb5373c41f6389b79ee09a33cc",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_014_610Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_014_610Hz.wav",
+      "titulo": "Tono 610 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_015_630Hz.wav",
+      "sha256": "8716248fa7612dcffc1b5728b2fc63dcca8bd74443ae4dbed361064899b06376",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_015_630Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_015_630Hz.wav",
+      "titulo": "Tono 630 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_016_650Hz.wav",
+      "sha256": "f0638430e38be14f81643d71aaf0a7d628521461e98f9aa5d3292340bd7e6834",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_016_650Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_016_650Hz.wav",
+      "titulo": "Tono 650 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_017_670Hz.wav",
+      "sha256": "338d1e8ff0600ed5a1dfb07e481da0e498e8ea6ec4f81ea192e7b2102f33e39c",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_017_670Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_017_670Hz.wav",
+      "titulo": "Tono 670 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_018_690Hz.wav",
+      "sha256": "715702bb9ce33bf35c408883a7c4fbb876247bc368e48dd4180160c3664d9332",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_018_690Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_018_690Hz.wav",
+      "titulo": "Tono 690 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_019_710Hz.wav",
+      "sha256": "42b494446b1e2c74547f11994c29174fe4bf6bbebfb4efc06953f390221f2af8",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_019_710Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_019_710Hz.wav",
+      "titulo": "Tono 710 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_020_730Hz.wav",
+      "sha256": "04ab015223f785fe52d376fa9ad6e7b6fda3a7b105bf390fb0730e2bb37a9830",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_020_730Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_020_730Hz.wav",
+      "titulo": "Tono 730 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_021_750Hz.wav",
+      "sha256": "dcbb368b046061cea28b9e36094551830c618e1fc3b87cd0e6e554b303382178",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_021_750Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_021_750Hz.wav",
+      "titulo": "Tono 750 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_022_770Hz.wav",
+      "sha256": "9ecd682c5c884f18ce80753889930bf3d9cd19ccad07ba936995c363caf2f9c9",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_022_770Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_022_770Hz.wav",
+      "titulo": "Tono 770 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_023_790Hz.wav",
+      "sha256": "a25dc6af5eb46a57f100d7de27d7125acbecf4b085ae84dc6d4ba62542a9874d",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_023_790Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_023_790Hz.wav",
+      "titulo": "Tono 790 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_024_810Hz.wav",
+      "sha256": "1947f7c9c96a690083b4e8df3005e3d400bb8b1f0305d39a7e8e3f62083d44f4",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_024_810Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_024_810Hz.wav",
+      "titulo": "Tono 810 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_025_830Hz.wav",
+      "sha256": "dd6a524466ff27c82bfeebfbd0748777d859af691639cbf65da2eb381817c5dd",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_025_830Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_025_830Hz.wav",
+      "titulo": "Tono 830 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_026_850Hz.wav",
+      "sha256": "776bece7fbd67617dc89d7c4072e4f52e4eb037d6d61446447333409bd6d4f52",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_026_850Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_026_850Hz.wav",
+      "titulo": "Tono 850 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_027_870Hz.wav",
+      "sha256": "1d517200e23702d430b189ee00af14f53d1b3de20a22064601a553e3e698b2d4",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_027_870Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_027_870Hz.wav",
+      "titulo": "Tono 870 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_028_890Hz.wav",
+      "sha256": "8ca92d401c295be5fda029d2638637b12145aa086d413752a69841a0c474d2e8",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_028_890Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_028_890Hz.wav",
+      "titulo": "Tono 890 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    },
+    {
+      "origen": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_029_910Hz.wav",
+      "sha256": "87f769532ec0b8673b2a7b3ec3d4069e31a8d6cab5fdb3b0ca2ec770f105cb0e",
+      "bytes": 384044,
+      "wav": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_029_910Hz.wav",
+      "channels": 2,
+      "sample_rate": 48000,
+      "num_samples": 96000,
+      "duration": 2.0,
+      "original": "C:/Proyectos/dev/contentreform-kit\\build\\t_15db2ada-demo\\entrada\\tono_029_910Hz.wav",
+      "titulo": "Tono 910 Hz",
+      "dur_s": 2,
+      "loop_s": 0
+    }
+  ],
+  "srst": {
+    "ruta": "motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file",
+    "bytes": 947697976,
+    "sha256": "2e9075ef41927f14c9b683eb28945e6b9bd7f218f74bd024fc09c73528225065",
+    "pistas_antes": 145,
+    "pistas_despues": 175
+  },
+  "banco": {
+    "name_hash": "0x3A160928",
+    "bytes_antes": 121520,
+    "bytes_despues": 133040,
+    "sha12_original": "a0447a9557ae",
+    "streams_antes": 145,
+    "streams_despues": 175,
+    "chunks_antes": 312,
+    "chunks_despues": 372,
+    "streams_nuevos": [
+      {
+        "sound_id": "0xC0FFEE01",
+        "name": "GBS_MIX_D01V1_000xxxxx",
+        "data_offset": 946606896,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE02",
+        "name": "GBS_MIX_D01V2_001xxxxx",
+        "data_offset": 946643264,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE03",
+        "name": "GBS_MIX_D01V3_002xxxxx",
+        "data_offset": 946679632,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE04",
+        "name": "GBS_MIX_D02V1_003xxxxx",
+        "data_offset": 946716000,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE05",
+        "name": "GBS_MIX_D02V2_004xxxxx",
+        "data_offset": 946752368,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE06",
+        "name": "GBS_MIX_D02V3_005xxxxx",
+        "data_offset": 946788736,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE07",
+        "name": "GBS_MIX_D03V1_006xxxxx",
+        "data_offset": 946825104,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE08",
+        "name": "GBS_MIX_D03V2_007xxxxx",
+        "data_offset": 946861472,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE09",
+        "name": "GBS_MIX_D03V3_008xxxxx",
+        "data_offset": 946897840,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE0A",
+        "name": "GBS_MIX_D04V1_009xxxxx",
+        "data_offset": 946934208,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE0B",
+        "name": "GBS_MIX_D04V2_010xxxxx",
+        "data_offset": 946970576,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE0C",
+        "name": "GBS_MIX_D04V3_011xxxxx",
+        "data_offset": 947006944,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE0D",
+        "name": "GBS_MIX_D05V1_012xxxxx",
+        "data_offset": 947043312,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE0E",
+        "name": "GBS_MIX_D05V2_013xxxxx",
+        "data_offset": 947079680,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE0F",
+        "name": "GBS_MIX_D05V3_014xxxxx",
+        "data_offset": 947116048,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE10",
+        "name": "GBS_MIX_D06V1_015xxxxx",
+        "data_offset": 947152416,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE11",
+        "name": "GBS_MIX_D06V2_016xxxxx",
+        "data_offset": 947188784,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE12",
+        "name": "GBS_MIX_D06V3_017xxxxx",
+        "data_offset": 947225152,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE13",
+        "name": "GBS_MIX_D07V1_018xxxxx",
+        "data_offset": 947261520,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE14",
+        "name": "GBS_MIX_D07V2_019xxxxx",
+        "data_offset": 947297888,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE15",
+        "name": "GBS_MIX_D07V3_020xxxxx",
+        "data_offset": 947334256,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE16",
+        "name": "GBS_MIX_D08V1_021xxxxx",
+        "data_offset": 947370624,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE17",
+        "name": "GBS_MIX_D08V2_022xxxxx",
+        "data_offset": 947406992,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE18",
+        "name": "GBS_MIX_D08V3_023xxxxx",
+        "data_offset": 947443360,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE19",
+        "name": "GBS_MIX_D09V1_024xxxxx",
+        "data_offset": 947479728,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE1A",
+        "name": "GBS_MIX_D09V2_025xxxxx",
+        "data_offset": 947516096,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE1B",
+        "name": "GBS_MIX_D09V3_026xxxxx",
+        "data_offset": 947552464,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE1C",
+        "name": "GBS_MIX_D10V1_027xxxxx",
+        "data_offset": 947588832,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE1D",
+        "name": "GBS_MIX_D10V2_028xxxxx",
+        "data_offset": 947625200,
+        "data_size": 36328
+      },
+      {
+        "sound_id": "0xC0FFEE1E",
+        "name": "GBS_MIX_D10V3_029xxxxx",
+        "data_offset": 947661568,
+        "data_size": 36328
+      }
+    ]
+  },
+  "fdata": {
+    "ruta": "motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata",
+    "bytes": 918226288,
+    "sha256": "7d0e9000f8da7536d33ca0296c1bbc16cbdf3af4c86c512dd745525fa693fb65",
+    "inyeccion": {
+      "route": "grow",
+      "entry_size": 19709,
+      "compressed_size": 19653,
+      "desplazamiento": 464,
+      "entradas_desplazadas": 29
+    }
+  },
+  "root_rdb": {
+    "ruta": "motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb",
+    "bytes": 6156592,
+    "sha256": "d90a07ff2ff427b4ace8d16001511e6be53d1bf83f0e50e3b64a6b89a1c85297",
+    "cambios": [
+      {
+        "name_hash": "0x3A160928",
+        "campo": "file_size",
+        "antes": 121520,
+        "despues": 133040,
+        "entry_offset": 1403304,
+        "rdb_file_offset": 1403328,
+        "motivo": "banco srsa: tamano crudo del payload"
+      },
+      {
+        "name_hash": "0x3A160928",
+        "campo": "entry_off",
+        "antes": 19236,
+        "despues": 19709,
+        "entry_offset": 1403304,
+        "rdb_file_offset": 1403366,
+        "motivo": "banco srsa: entry_size en el .fdata"
+      },
+      {
+        "name_hash": "0x272C6EFB",
+        "campo": "size_in_container",
+        "antes": 946606936,
+        "despues": 947697976,
+        "entry_offset": 957708,
+        "rdb_file_offset": 957770,
+        "motivo": "srst: tamano del .file con la cola External"
+      },
+      {
+        "name_hash": "0x272C6EFB",
+        "campo": "file_size",
+        "antes": 946606880,
+        "despues": 947697920,
+        "entry_offset": 957708,
+        "rdb_file_offset": 957732,
+        "motivo": "srst: tamano del payload"
+      },
+      {
+        "name_hash": "0x1E474A88",
+        "campo": "fdata_offset",
+        "antes": 841073344,
+        "despues": 841073808,
+        "entry_offset": 735900,
+        "rdb_file_offset": 735958,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0xB02FE669",
+        "campo": "fdata_offset",
+        "antes": 841077776,
+        "despues": 841078240,
+        "entry_offset": 4228160,
+        "rdb_file_offset": 4228218,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x38602648",
+        "campo": "fdata_offset",
+        "antes": 841079008,
+        "despues": 841079472,
+        "entry_offset": 1361348,
+        "rdb_file_offset": 1361406,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x0A00E0E7",
+        "campo": "fdata_offset",
+        "antes": 841091280,
+        "despues": 841091744,
+        "entry_offset": 249852,
+        "rdb_file_offset": 249910,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x3350C568",
+        "campo": "fdata_offset",
+        "antes": 841094720,
+        "despues": 841095184,
+        "entry_offset": 1245808,
+        "rdb_file_offset": 1245866,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x53139FD9",
+        "campo": "fdata_offset",
+        "antes": 841095216,
+        "despues": 841095680,
+        "entry_offset": 2002540,
+        "rdb_file_offset": 2002598,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x549399B1",
+        "campo": "fdata_offset",
+        "antes": 852418448,
+        "despues": 852418912,
+        "entry_offset": 2039388,
+        "rdb_file_offset": 2039446,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x47195D12",
+        "campo": "fdata_offset",
+        "antes": 855343616,
+        "despues": 855344080,
+        "entry_offset": 1717100,
+        "rdb_file_offset": 1717158,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0xBB589571",
+        "campo": "fdata_offset",
+        "antes": 856076304,
+        "despues": 856076768,
+        "entry_offset": 4496008,
+        "rdb_file_offset": 4496066,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0xE4FC3BBA",
+        "campo": "fdata_offset",
+        "antes": 856179776,
+        "despues": 856180240,
+        "entry_offset": 5501572,
+        "rdb_file_offset": 5501630,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x0EBBAA7C",
+        "campo": "fdata_offset",
+        "antes": 860700176,
+        "despues": 860700640,
+        "entry_offset": 363720,
+        "rdb_file_offset": 363778,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0xA0A4465D",
+        "campo": "fdata_offset",
+        "antes": 868191952,
+        "despues": 868192416,
+        "entry_offset": 3863840,
+        "rdb_file_offset": 3863898,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x28D4863C",
+        "campo": "fdata_offset",
+        "antes": 869718240,
+        "despues": 869718704,
+        "entry_offset": 1001744,
+        "rdb_file_offset": 1001802,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x7C2BED86",
+        "campo": "fdata_offset",
+        "antes": 871079664,
+        "despues": 871080128,
+        "entry_offset": 2987020,
+        "rdb_file_offset": 2987078,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x3D647A88",
+        "campo": "fdata_offset",
+        "antes": 883066528,
+        "despues": 883066992,
+        "entry_offset": 1483612,
+        "rdb_file_offset": 1483670,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0xCEB27928",
+        "campo": "fdata_offset",
+        "antes": 883228848,
+        "despues": 883229312,
+        "entry_offset": 4970064,
+        "rdb_file_offset": 4970122,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x85E44988",
+        "campo": "fdata_offset",
+        "antes": 884784752,
+        "despues": 884785216,
+        "entry_offset": 3214032,
+        "rdb_file_offset": 3214090,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x0E148967",
+        "campo": "fdata_offset",
+        "antes": 884789184,
+        "despues": 884789648,
+        "entry_offset": 349612,
+        "rdb_file_offset": 349670,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x9644C946",
+        "campo": "fdata_offset",
+        "antes": 885714320,
+        "despues": 885714784,
+        "entry_offset": 3615068,
+        "rdb_file_offset": 3615126,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x700F04A8",
+        "campo": "fdata_offset",
+        "antes": 885929152,
+        "despues": 885929616,
+        "entry_offset": 2693948,
+        "rdb_file_offset": 2694006,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x05C0FE42",
+        "campo": "fdata_offset",
+        "antes": 895965200,
+        "despues": 895965664,
+        "entry_offset": 144340,
+        "rdb_file_offset": 144398,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x79C760AA",
+        "campo": "fdata_offset",
+        "antes": 899248368,
+        "despues": 899248832,
+        "entry_offset": 2928156,
+        "rdb_file_offset": 2928214,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x01F7A089",
+        "campo": "fdata_offset",
+        "antes": 900752880,
+        "despues": 900753344,
+        "entry_offset": 50288,
+        "rdb_file_offset": 50346,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x8A27E068",
+        "campo": "fdata_offset",
+        "antes": 904059056,
+        "despues": 904059520,
+        "entry_offset": 3316996,
+        "rdb_file_offset": 3317054,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0xF8030605",
+        "campo": "fdata_offset",
+        "antes": 910392032,
+        "despues": 910392496,
+        "entry_offset": 5960472,
+        "rdb_file_offset": 5960530,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x121BE1C5",
+        "campo": "fdata_offset",
+        "antes": 910505008,
+        "despues": 910505472,
+        "entry_offset": 446120,
+        "rdb_file_offset": 446178,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x830B0C30",
+        "campo": "fdata_offset",
+        "antes": 910756784,
+        "despues": 910757248,
+        "entry_offset": 3145244,
+        "rdb_file_offset": 3145302,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x14F3A811",
+        "campo": "fdata_offset",
+        "antes": 917826896,
+        "despues": 917827360,
+        "entry_offset": 514612,
+        "rdb_file_offset": 514670,
+        "motivo": "entrada movida por el crecimiento de otra"
+      },
+      {
+        "name_hash": "0x9D23E7F0",
+        "campo": "fdata_offset",
+        "antes": 917855008,
+        "despues": 917855472,
+        "entry_offset": 3781332,
+        "rdb_file_offset": 3781390,
+        "motivo": "entrada movida por el crecimiento de otra"
+      }
+    ],
+    "bytes_distintos": 68
+  },
+  "mod_toml": {
+    "bytes": 133761,
+    "sha256": "c8e2ce047df1febecb707fe4b29fc25723674cd5a80f449e03b26cc61d171227"
+  },
+  "total_s": 70.9
+}

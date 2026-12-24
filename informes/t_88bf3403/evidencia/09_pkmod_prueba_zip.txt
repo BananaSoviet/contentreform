@@ -1,0 +1,8 @@
+Archive:  C:/Users/eduar/AppData/Local/hermes/kanban/boards/pokopia-mods/workspaces/t_88bf3403/pkmod/prueba-id-disco-0.1.0.pkmod
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    38120  1980-01-01 00:00   mod.toml
+281570304  1980-01-01 00:00   payload/LD_C0_R.BIN
+   412704  1980-01-01 00:00   payload/LI_C0_R.IDX
+---------                     -------
+282021128                     3 files

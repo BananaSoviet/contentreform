@@ -1,0 +1,11 @@
+### Log de Recompia 0.25.5 (solo lectura): pkp.log, sesion 20-dic 2026
+### mtime del log: 2026-12-20 15:02:36.934110500 +0100
+
+$ grep -n "solo stage changed | in: from=0 to=4" pkp.log
+789:[ 18.764707 I t7008 guest-143] j.travel: solo stage changed | in: from=0 to=4 | out: session=0x00 frame_state=0 | in the previous stage 0.00 s; no record was active: not a filed trip (a room, a load, or the record already finished)
+
+$ grep -n "kind=1(save load + title)" pkp.log | head -1
+947:[ 37.031506 I t19908 guest-140] j.travel: solo sequence submit 0x113b490 | in: tm=0x78d8a8a210 kind=1(save load + title); stage=4 session=0x00 rec: phase=idle(-1) kind=4294967295 stage=0 arg=0xff f0c=0xffffffff b10..15=00 00 ff 00 00 00; from=0x2613f8; param: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 | no trip record active
+
+$ grep -n "solo area level .* stage=12" pkp.log
+819:[ 20.779602 I t7008 guest-143] j.travel: solo area level | in: stage=12 was own=0 mirror=0 max=0 | out: own=9 mirror=0 max=9 | the game reads this save's own levels; current stage 4

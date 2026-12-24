@@ -1,0 +1,41 @@
+{
+  "cuando": "2026-12-20 18:04:43",
+  "mods_dir": "C:/games/switch2/Recompia-0.25.5\\mods",
+  "ficheros": [
+    {
+      "nombre": ".modtopia",
+      "dir": true
+    },
+    {
+      "nombre": "README.txt",
+      "bytes": 370
+    },
+    {
+      "nombre": "_retirados",
+      "dir": true
+    },
+    {
+      "nombre": "community_achievements-0.4.3.pkmod",
+      "bytes": 271839,
+      "sha256": "ade35a58ae21cef59e2e90b87dd06db6b0ebcd586706af6131cb88b10d795fea",
+      "mod_id": "community_achievements"
+    },
+    {
+      "nombre": "modtopia.toml",
+      "bytes": 93
+    },
+    {
+      "nombre": "paridad-lote-datos-3-0-0-0.1.0.pkmod",
+      "bytes": 150325649,
+      "sha256": "521af1b494971ffb50443a6d1df3e0add42cb2172e653c66f83c6abdf80fdd21",
+      "mod_id": "paridad-lote-datos-3-0-0"
+    }
+  ],
+  "modtopia_toml": "order = [\"community_achievements\", \"fs-retirados\", \"paridad-lote-datos-3-0-0\"]\ndisabled = []\n",
+  "order": [
+    "community_achievements",
+    "fs-retirados",
+    "paridad-lote-datos-3-0-0"
+  ],
+  "disabled": []
+}

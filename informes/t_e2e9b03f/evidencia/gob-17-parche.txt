@@ -1,0 +1,18 @@
+  g1t 0xbc2c37f5 tex 10 4x128 bc7 almacen 2048 | parche y=24 h=8 | bytes distintos 16 (offsets 160..183) | bloque fila 6 -> GOB 10
+  g1t 0xbc2c37f5 tex 11 4x4 bc7 almacen 512 | parche y=0 h=4 | bytes distintos 8 (offsets 0..7) | bloque fila 0 -> GOB 0
+  g1t 0xbc2c37f5 tex 13 4x128 bc7 almacen 2048 | parche y=24 h=8 | bytes distintos 22 (offsets 161..191) | bloque fila 6 -> GOB 10
+  g1t 0xbc2c37f5 tex 14 256x4 bc7 almacen 8192 | parche y=0 h=4 | bytes distintos 8 (offsets 0..7) | bloque fila 0 -> GOB 0
+  g1t 0xbc2c37f5 tex 17 4x16 bc7 almacen 512 | parche y=0 h=8 | bytes distintos 18 (offsets 0..31) | bloque fila 0 -> GOB 0
+  g1t 0xbc2c37f5 tex 19 4x16 bc7 almacen 512 | parche y=0 h=8 | bytes distintos 15 (offsets 0..24) | bloque fila 0 -> GOB 0
+  g1t 0xbc2c37f5 tex 20 256x16 bc7 almacen 8192 | parche y=0 h=8 | bytes distintos 16 (offsets 0..24) | bloque fila 0 -> GOB 0
+  g1t 0xbc2c37f5 tex 26 4x256 bc7 almacen 4096 | parche y=24 h=8 | bytes distintos 16 (offsets 160..184) | bloque fila 6 -> GOB 10
+  g1t 0xbc2c37f5 tex 28 4x4 bc7 almacen 512 | parche y=0 h=4 | bytes distintos 12 (offsets 0..11) | bloque fila 0 -> GOB 0
+  g1t 0xbc2c37f5 tex 31 4x4 bc7 almacen 512 | parche y=0 h=4 | bytes distintos 8 (offsets 0..8) | bloque fila 0 -> GOB 0
+  g1t 0xbc2c37f5 tex 51 4x4 bc7 almacen 512 | parche y=0 h=4 | bytes distintos 6 (offsets 0..8) | bloque fila 0 -> GOB 0
+  g1t 0xbc2c37f5 tex 58 4x4 bc7 almacen 512 | parche y=0 h=4 | bytes distintos 7 (offsets 0..8) | bloque fila 0 -> GOB 0
+  g1t 0xbc2c37f5 tex 61 4x4 bc7 almacen 512 | parche y=0 h=4 | bytes distintos 7 (offsets 0..8) | bloque fila 0 -> GOB 0
+  g1t 0x0365923d tex 8 8x128 bc7 almacen 2048 | parche y=24 h=8 | bytes distintos 16 (offsets 160..184) | bloque fila 12 -> GOB 10
+  g1t 0xf08014c2 tex 14 4x4 bc7 almacen 512 | parche y=0 h=4 | bytes distintos 8 (offsets 0..8) | bloque fila 0 -> GOB 0
+  g1t 0xf08014c2 tex 20 4x64 bc7 almacen 1024 | parche y=24 h=8 | bytes distintos 21 (offsets 160..184) | bloque fila 6 -> GOB 10
+  g1t 0x28a53f91 tex 5 4x128 bc7 almacen 2048 | parche y=24 h=8 | bytes distintos 24 (offsets 160..187) | bloque fila 6 -> GOB 10
+texturas con relleno GOB parcheadas: 17, fallos: 0, con bloque GOB != fila: 6

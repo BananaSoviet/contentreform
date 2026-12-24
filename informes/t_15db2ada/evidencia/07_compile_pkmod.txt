@@ -1,0 +1,17 @@
+### compile
+mod: gbsound-grow-demo@0.1.0
+origen: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs (solo lectura)
+ediciones: 490  tablas: #23, #537, #1097, #4905, #4906, #4907, #4908, #4909, #4910, #4911, #4912, #4913, #4914, #4915, #4916, #4917, #4918, #4919, #4920, #4921, #4922
+game: 3.0.0
+   281573376 B  sha256 751952e9dffc…  ruta LD_C0_R.BIN
+      412704 B  sha256 892ed078fe14…  ruta LI_C0_R.IDX
+   918226288 B  sha256 7d0e9000f8da…  ruta motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata
+   947697976 B  sha256 2e9075ef4192…  ruta motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file
+     6156592 B  sha256 d90a07ff2ff4…  ruta motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb
+aviso: romfs[motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata]: sin --img no se puede anotar el original; uninstall no podra demostrar que vuelve
+aviso: romfs[motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file]: sin --img no se puede anotar el original; uninstall no podra demostrar que vuelve
+aviso: romfs[motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb]: sin --img no se puede anotar el original; uninstall no podra demostrar que vuelve
+paquete: C:\Proyectos\dev\contentreform-kit\build\t_15db2ada-demo\gbsound-grow-demo-0.1.0.pkmod
+sha256 : d2dde907973976138bdc53911a7cb401c3fdc3f5276f87845cc81633ea011d4b
+exit=0
+-rw-r--r-- 1 eduar 197609 2006366695 dic. 20 16:45 build/t_15db2ada-demo/gbsound-grow-demo-0.1.0.pkmod

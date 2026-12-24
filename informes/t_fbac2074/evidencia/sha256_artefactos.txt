@@ -1,0 +1,2 @@
+1d9ca750dac886b44838164cd07efa1d148ee00cbb6643a07d6ae4c550bac8fd *GBSoundMixtapes-1.0.0-win64.zip
+2f7c53e06f0d6de1a02da7c3cecbd74631dbbdd9441129728d16d22656ea427e *GBSoundMixtapes/GBSoundMixtapes.exe

@@ -1,0 +1,17 @@
+romfs: C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+salida: C:\Proyectos\dev\contentreform-kit\build\mixtapes-r3\pack
+contenedor: LD 13b92e73cb22de116762d9a838a7e4a3  LI 4b20a3165d10e7eb672d527754a5e328  (58 discos vanilla)
+— preparando 2 pista(s) de audio
+  disco 1 (♪Mixtape del canutito♪) v1: pasa-canutito-completa.wav -> 0:03:33  212.892 s (213 s en #23) 40875340 B 48000 Hz 2 ch
+  disco 1 (♪Mixtape del canutito♪) v2: turbocanuto-canal2.wav -> 0:03:38  217.600 s (218 s en #23) 41779244 B 48000 Hz 2 ch
+— plan: 1 disco(s), 2 pista(s) (filas de #23: 6 = 3 por pista)
+  pista 1/2 (disco 1 ♪Mixtape del canutito♪ v1) codificada en 120.7 s
+  pista 2/2 (disco 1 ♪Mixtape del canutito♪ v2) codificada en 79.0 s
+srst 0x272c6efb.file: 145 -> 147 pistas, 967433368 B
+banco 0x3A160928: 121520 B -> 122288 B, streams 145 -> 147, chunks 312 -> 316
+fdata 0x05d525ae.fdata: 918225824 B, banco 0x3A160928 121520 -> 122288 B (streams 145 -> 147, chunks 312 -> 316), route slot
+root.rdb: 6156592 B (3 campos al día)
+reparto #69: 1 disco(s) nuevo(s) × 8 grupo(s) = 8 fila(s) de entrada; 0 fila(s) de retirada; estáticos intactos: 10
+mod.toml: 20363 B ; construccion.json escrito ; total 211.8 s
+OK: 20363 B de mod.toml
+EXIT_BUILD=0

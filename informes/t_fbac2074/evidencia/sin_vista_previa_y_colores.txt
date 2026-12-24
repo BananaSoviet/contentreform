@@ -1,0 +1,16 @@
+$ grep -rin 'vista previa' tools/mixtapes/*.py docs/GUION-BUILDER-MIXTAPES-1.0.md tools/mixtapes/README.md
+[exit=1]
+
+$ grep -nE 'lbl_prev|_actualizar_preview|TAM_PREV' tools/mixtapes/app.py
+[exit=1]
+
+$ grep -n 'COLOR_OK\|COLOR_ERROR' tools/mixtapes/app.py
+65:COLOR_OK = "#206020"
+66:COLOR_ERROR = "#a00000"
+493:        self.txt_log.tag_configure("error", foreground=COLOR_ERROR)
+494:        self.txt_log.tag_configure("ok", foreground=COLOR_OK)
+732:            foreground=COLOR_OK)
+742:        self._fin_ocupado("Juego cargado", color=COLOR_OK)
+782:        self.lbl_dump.configure(text="error", foreground=COLOR_ERROR)
+1873:        self._fin_ocupado("Pack listo", color=COLOR_OK)
+1898:        self._fin_ocupado("Error", color=COLOR_ERROR)

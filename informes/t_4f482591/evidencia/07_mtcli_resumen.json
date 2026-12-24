@@ -1,0 +1,228 @@
+{
+  "cuando": "2026-12-20 17:44:43",
+  "ab": {
+    "loader": "0.12.3",
+    "seg": 15.9,
+    "mods": [
+      {
+        "id": "gbsound-demo-pack-a",
+        "name": "Pack A — Polvo de Luna",
+        "version": "0.1.0",
+        "source": "gbsound-demo-pack-a-0.1.0.pkmod",
+        "state": "ok",
+        "enabled": true,
+        "order": 0,
+        "data": true,
+        "gameplay": true,
+        "conflicts": []
+      },
+      {
+        "id": "gbsound-demo-pack-b",
+        "name": "Pack B — Botas de Agua",
+        "version": "0.1.0",
+        "source": "gbsound-demo-pack-b-0.1.0.pkmod",
+        "state": "ok",
+        "enabled": true,
+        "order": 1,
+        "data": true,
+        "gameplay": true,
+        "conflicts": []
+      }
+    ],
+    "overlay": [
+      "C:\\Proyectos\\dev\\contentreform-kit\\build\\t_4f482591-demo\\mt-ab\\mods\\.modtopia\\gbsound-demo-pack-b-0.1.0-40bd4980830e\\payload",
+      "C:\\Proyectos\\dev\\contentreform-kit\\build\\t_4f482591-demo\\mt-ab\\mods\\.modtopia\\gbsound-demo-pack-a-0.1.0-f67c0d0a78e1\\payload"
+    ],
+    "gameplay": [
+      "gbsound-demo-pack-a@0.1.0",
+      "gbsound-demo-pack-b@0.1.0"
+    ],
+    "payload_comun": [
+      "LD_C0_R.BIN",
+      "LI_C0_R.IDX",
+      "motor_asset_re/KIDS_PLATFORM_OUNCE/0x05d525ae.fdata",
+      "motor_asset_re/KIDS_PLATFORM_OUNCE/data/0x272c6efb.file",
+      "motor_asset_re/KIDS_PLATFORM_OUNCE/root.rdb"
+    ],
+    "resuelto": {
+      "srst": {
+        "pistas": 146,
+        "nuevas": [
+          {
+            "index": 146,
+            "sound_id": "0xC0FFEE01",
+            "duration": 1.8
+          }
+        ]
+      },
+      "banco": {
+        "streams": 146,
+        "nuevas": [
+          {
+            "index": 146,
+            "sound_id": "0xC0FFEE01",
+            "name": "GBS_MIX_D01V1_000xxxxx"
+          }
+        ]
+      },
+      "contenedor": {
+        "filas_1097": {
+          "1": {
+            "name_index": 158,
+            "ordinal": 0
+          },
+          "2": {
+            "name_index": 0,
+            "ordinal": 0
+          }
+        },
+        "sound_ids": [
+          "0xC0FFEE01"
+        ],
+        "nombres": [
+          "♪Disco Beta de B♪"
+        ]
+      }
+    },
+    "oculto": {
+      "srst": {
+        "pistas": 147,
+        "nuevas": [
+          {
+            "index": 146,
+            "sound_id": "0xC0FFEE01",
+            "duration": 1.6
+          },
+          {
+            "index": 147,
+            "sound_id": "0xC0FFEE02",
+            "duration": 2.0
+          }
+        ]
+      },
+      "banco": {
+        "streams": 147,
+        "nuevas": [
+          {
+            "index": 146,
+            "sound_id": "0xC0FFEE01",
+            "name": "GBS_MIX_D01V1_000xxxxx"
+          },
+          {
+            "index": 147,
+            "sound_id": "0xC0FFEE02",
+            "name": "GBS_MIX_D01V2_001xxxxx"
+          }
+        ]
+      },
+      "contenedor": {
+        "filas_1097": {
+          "1": {
+            "name_index": 158,
+            "ordinal": 0
+          },
+          "2": {
+            "name_index": 0,
+            "ordinal": 0
+          }
+        },
+        "sound_ids": [
+          "0xC0FFEE01",
+          "0xC0FFEE02"
+        ],
+        "nombres": [
+          "♪Disco Alfa de A♪"
+        ]
+      }
+    },
+    "veredicto": "Con A y B sueltos activos a la vez Modtopia da state=ok sin conflictos, pero el overlay resuelve un solo fichero por ruta: gana la raiz de B. El juego ve 146 pistas (solo la de B) y en #1097 la fila 1 de B (la de A esta pisada: las dos filas 1, ordinal 0, nameIndex 158 y cue 0xC0FFEE01); el disco y las dos pistas de A no se sirven."
+  },
+  "bib": {
+    "loader": "0.12.3",
+    "seg": 8.1,
+    "mods": [
+      {
+        "id": "gbsound-demo-biblioteca",
+        "name": "Biblioteca — Pack A + Pack B",
+        "version": "0.1.0",
+        "source": "gbsound-demo-biblioteca-0.1.0.pkmod",
+        "state": "ok",
+        "enabled": true,
+        "order": 0,
+        "data": true,
+        "gameplay": true,
+        "conflicts": []
+      }
+    ],
+    "overlay": [
+      "C:\\Proyectos\\dev\\contentreform-kit\\build\\t_4f482591-demo\\mt-bib\\mods\\.modtopia\\gbsound-demo-biblioteca-0.1.0-49049b329b27\\payload"
+    ],
+    "gameplay": [
+      "gbsound-demo-biblioteca@0.1.0"
+    ],
+    "resuelto": {
+      "srst": {
+        "pistas": 148,
+        "nuevas": [
+          {
+            "index": 146,
+            "sound_id": "0xC0FFEE01",
+            "duration": 1.6
+          },
+          {
+            "index": 147,
+            "sound_id": "0xC0FFEE02",
+            "duration": 2.0
+          },
+          {
+            "index": 148,
+            "sound_id": "0xC0FFEE03",
+            "duration": 1.8
+          }
+        ]
+      },
+      "banco": {
+        "streams": 148,
+        "nuevas": [
+          {
+            "index": 146,
+            "sound_id": "0xC0FFEE01",
+            "name": "GBS_MIX_D01V1_000xxxxx"
+          },
+          {
+            "index": 147,
+            "sound_id": "0xC0FFEE02",
+            "name": "GBS_MIX_D01V2_001xxxxx"
+          },
+          {
+            "index": 148,
+            "sound_id": "0xC0FFEE03",
+            "name": "GBS_MIX_D02V1_002xxxxx"
+          }
+        ]
+      },
+      "contenedor": {
+        "filas_1097": {
+          "1": {
+            "name_index": 158,
+            "ordinal": 0
+          },
+          "2": {
+            "name_index": 252,
+            "ordinal": 44
+          }
+        },
+        "sound_ids": [
+          "0xC0FFEE01",
+          "0xC0FFEE02",
+          "0xC0FFEE03"
+        ],
+        "nombres": [
+          "♪Disco Alfa de A♪",
+          "♪Disco Beta de B♪"
+        ]
+      }
+    },
+    "veredicto": "La biblioteca es un solo .pkmod con una raiz: sirve a la vez las 3 pistas (0xC0FFEE01..03) y los 2 discos (filas 1 y 2 de #1097, nameIndex 158 y 252); el juego ve srst 148 pistas y banco 148 streams."
+  }
+}
