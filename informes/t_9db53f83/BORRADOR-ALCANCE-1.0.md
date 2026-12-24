@@ -118,7 +118,7 @@ La 1.0 = **tres demos** (`ESTADO.md:20`; `informes/t_73f23429/DOSSIER-G-DEMO3.md
 | **G-FIRMA-G1G2** | Mirar Gyarados r4 (banco recompuesto) y firmar G1/G2 | 26–27-dic |
 | **G-RELEASE-1.0** | Firma de la release pública de la 3.0.0 (sin releases en `BananaSoviet/contentreform`) | tras la demo |
 
-**Nota para el revisor / quien corte la release:** `docs/ALCANCE-1.0.md` **no está** en la `WHITELIST` de `tools/build_release.py:57-83`, así que no viajará en la release hasta que se añada esa línea (fuera del alcance de esta tarjeta: no se toca `build_release.py`). `git ls-remote origin refs/heads/master` = `14c1487…` (verificado 24-dic 18:3x); esta tarjeta commitea en `master` sin push (la tarjeta `t_cb90d351` es la del push).
+**Nota para el revisor / quien corte la release:** `docs/ALCANCE-1.0.md` **no está** en la `WHITELIST` de `tools/build_release.py:57-83`, así que no viajará en la release hasta que se añada esa línea (fuera del alcance de esta tarjeta: no se toca `build_release.py`). `git ls-remote origin refs/heads/master` = `14c1487…` (medido 24-dic 18:57Z): en origin no están `0a8f3cf` (dossier G-DEMO3) ni `eaf61fb` (este commit, sin push; la tarjeta `t_cb90d351` es la del push).
 
 ---
 
