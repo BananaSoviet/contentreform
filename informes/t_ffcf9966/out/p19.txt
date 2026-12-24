@@ -1,0 +1,37 @@
+== #1706 filas ==
+ fila 0 (0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+ fila 1 (3105, 3106, 3107, 3108, 3109, 3110, 3111, 3112, 3113, 0)
+   == bloque 3105 ids tabla bloque: True ultimo u16: 0
+ fila 2 (3114, 3115, 3116, 3117, 3118, 3119, 3120, 3121, 3122, 0)
+   == bloque 3114 ids tabla bloque: True ultimo u16: 0
+ fila 3 (3123, 3124, 3125, 3126, 3127, 3128, 3129, 3130, 3131, 0)
+   == bloque 3123 ids tabla bloque: True ultimo u16: 0
+
+== serie 16B: pares por estado ==
+('no', 'candidato_columna', 'ge90') 1 tablas 9 B 129384
+('si', 'candidato_columna', 'ge90') 2 tablas 18 B 2056160
+('si', 'candidato_columna', 'lt90') 3 tablas 27 B 253888
+('si', 'candidato_mapa', 'ge90') 34 tablas 306 B 5154504
+('si', 'sin_referente', 'ge90') 1 tablas 9 B 28288
+     3528 14 14 dialogo Professor_Research [1487, 1.0, 0, 14, 14]
+('si', 'sin_referente', 'lt90') 10 tablas 90 B 961320
+     2646 225 163 dialogo Story_Event010 [1389, 0.865, 0, 154, 225]
+     2655 67 38 dialogo Story_Event011 [1390, 0.854, 0, 38, 67]
+     2691 57 19 dialogo Story_Event015 [1394, 0.864, 0, 22, 57]
+     2988 26 15 dialogo Story_Event042 [1427, 0.875, 0, 15, 26]
+     3033 42 26 dialogo Story_Event046 [1432, 0.889, 0, 25, 42]
+     3105 69 42 dialogo Story_Event053 [1440, 0.864, 0, 40, 69]
+     3141 69 35 dialogo Story_Event057 [1444, 0.857, 0, 30, 69]
+     3276 75 43 dialogo Story_Event071 [1459, 0.86, 0, 37, 75]
+     3861 145 54 dialogo Story_Event099 [1524, 0.889, 0, 48, 145]
+     3879 152 67 dialogo Story_Event101 [1526, 0.89, 0, 71, 152]
+
+== candidato_columna: reuso de (tab,off,w) ==
+columnas reutilizadas por >1 bloque: [('#57+4 u2', 2), ('#1124+52 u2', 8), ('#572+2 u2', 3), ('#1635+8 u2', 2), ('#1633+0 u2', 4), ('#1353+88 u2', 3)]
+
+== candidato_mapa no-serie: tabla y #bloques que comparten ref ==
+no-serie: 25 refs repetidas: [('#1715', 4), ('#1180', 2)]
+totales sin_referente originales 185: 27102424
+bloque 3105 99536 sin_referente
+bloque 3114 56928 sin_referente
+bloque 3528 28288 sin_referente

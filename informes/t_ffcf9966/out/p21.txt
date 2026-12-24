@@ -1,0 +1,7 @@
+#1706 bytes 144 cabecera count=4 version=0
+filas 1..3 (inicio, 9 ids consecutivos, u16 10, ref en registry): [(3105, True, 0, '#1706'), (3114, True, 0, '#1706'), (3123, True, 0, '#1706')]
+GUION: pares=47, con f4=tid-1378 en todas las filas=47, filas=6776, desviaciones=[]
+count del bloque ES == count de la tabla de guion: 47 / 47
+campos u16/u32 cuyo conjunto de valores == filas con texto: 0
+pares con algun campo igual al inicio del bloque: 0
+control permutacion (200 por par): J real > max barajado en 47/47 pares; max de maximos=0.855, mediana de maximos=0.477

@@ -304,9 +304,9 @@ def test_censo300_idioma_de_los_bloques_de_9(base_300):
 
 
 def test_censo300_bloques_demostrados_en_registry(base_300):
-    """Los 10 bloques con contenido/referente demostrado de §4.6 del censo."""
+    """Los 13 bloques con contenido/referente demostrado de §4.6 del censo."""
     ver = registry.BLOQUES_TEXTPOOL
-    assert len(ver) == 10
+    assert len(ver) == 13
     assert set(ver) <= set(censo300.BLOQUES_IDIOMA)
     for inicio, (que, ref, ev) in ver.items():
         assert que and ev
@@ -314,10 +314,47 @@ def test_censo300_bloques_demostrados_en_registry(base_300):
         assert spec is not None and spec.kind == "textpool"
         assert spec.language == "jp"
         if ref is not None:
-            # el referente es una tabla con el mismo `count` que el bloque
             ref_spec = tables.get(int(ref[1:]))
-            assert ref_spec is not None and ref_spec.count == spec.count
-    assert {r[1] for r in ver.values() if r[1]} == {"#70", "#1654", "#1187"}
+            assert ref_spec is not None
+            if ref == "#1706":
+                # catalogo de grupos de idioma: 4 filas x 20 B; cada fila
+                # (1..3) lista los 9 ids de tabla de un bloque (no mismo count).
+                assert ref_spec.kind == "records" and ref_spec.count == 4
+                assert ref_spec.stride == 20
+            else:
+                # el referente es una tabla con el mismo `count` que el bloque
+                assert ref_spec.count == spec.count
+    assert {r[1] for r in ver.values() if r[1]} == {"#70", "#1654", "#1187",
+                                                    "#1706"}
+
+
+def test_censo300_guion_paralelo_de_los_bloques(base_300):
+    """Serie de guion de 16 B/fila: 187 tablas #1378-#1573 y 48 bloques.
+
+    Estructura, no dump: campo +4 = tabla - 1378, count igual al del bloque,
+    J del emparejamiento en 0,85..1,00 y un solo maximo por bloque.
+    """
+    gp = registry.GUION_PARALELO_TEXTPOOL
+    assert len(gp) == 47
+    # la serie son las 187 tablas de #1378-#1573 con u16 +4 = tabla - 1378
+    # (hay 4 tablas mas de 16 B/fila version 0 en ese rango que no la siguen)
+    huecos = {1403, 1423, 1424, 1433, 1455, 1469, 1470, 1570, 1572}
+    serie_ids = set(range(1378, 1574)) - huecos
+    assert len(serie_ids) == 187
+    geo = {r[0]: r for r in censo300.RECORDS64
+           if r[2] == 16 and r[3] == 0 and r[0] in serie_ids}
+    assert set(geo) == serie_ids
+    usados = set()
+    for inicio, (tab, j, off) in gp.items():
+        assert inicio in registry.CATALOGO_TEXTPOOL
+        assert tab in serie_ids
+        assert 0.85 <= j <= 1.0 and off == 0
+        assert tab not in usados
+        usados.add(tab)
+        spec = tables.get(inicio)
+        assert spec is not None and spec.count == geo[tab][1]
+    # los tres empates no se resuelven por ordinal; 3528 no se discrimina
+    assert not ({3456, 3519, 4959, 3528} & set(gp))
 
 
 def test_censo300_catalogo_comunitario_de_los_bloques_con_idioma(base_300):

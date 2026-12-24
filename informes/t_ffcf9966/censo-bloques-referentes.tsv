@@ -1,0 +1,299 @@
+inicio	fin	count	ne_es	bytes_es	familia	idioma	estado_23dic	referente_23dic	estado_p3	referente_p3	via_p3	evidencia
+2070	2078	1000	426	68626	dialogo	si	sin_referente		sin_referente			
+2079	2087	1000	429	70679	dialogo	si	sin_referente		sin_referente			
+2088	2096	1000	428	71865	dialogo	si	sin_referente		sin_referente			
+2097	2105	1000	425	71832	dialogo	si	sin_referente		sin_referente			
+2106	2114	1000	424	68493	dialogo	si	sin_referente		sin_referente			
+2115	2123	1000	431	79628	dialogo	si	sin_referente		sin_referente			
+2124	2132	1000	423	71641	dialogo	si	sin_referente		sin_referente			
+2133	2141	1000	429	71104	dialogo	si	sin_referente		sin_referente			
+2142	2150	1000	437	76274	dialogo	si	sin_referente		sin_referente			
+2151	2159	1000	428	80343	dialogo	si	sin_referente		sin_referente			
+2160	2168	1000	430	87199	dialogo	si	sin_referente		sin_referente			
+2169	2177	1000	428	85728	dialogo	si	sin_referente		sin_referente			
+2178	2186	1000	431	83560	dialogo	si	sin_referente		sin_referente			
+2187	2195	1000	425	75539	dialogo	si	sin_referente		sin_referente			
+2196	2204	1000	424	81713	dialogo	si	sin_referente		sin_referente			
+2205	2213	1000	432	81091	dialogo	si	sin_referente		sin_referente			
+2214	2222	1000	416	77147	dialogo	si	sin_referente		sin_referente			
+2223	2231	1000	105	17864	dialogo	si	sin_referente		sin_referente			
+2232	2240	1000	149	27665	dialogo	si	sin_referente		sin_referente			
+2241	2249	1000	150	27068	dialogo	si	sin_referente		sin_referente			
+2268	2276	1024	398	3012	etiqueta_corta	si	candidato_mapa	#1715	candidato_mapa	#1715	mapa filas J=0.99	
+2277	2285	1024	398	2394	etiqueta_corta	si	candidato_mapa	#1715	candidato_mapa	#1715	mapa filas J=0.99	
+2286	2294	1024	398	1521	etiqueta_corta	si	candidato_mapa	#1715	candidato_mapa	#1715	mapa filas J=0.99	
+2295	2303	1024	398	2016	etiqueta_corta	si	candidato_mapa	#1715	candidato_mapa	#1715	mapa filas J=0.99	
+2304	2312	16	2	11	etiqueta_corta	si	sin_referente		sin_referente			
+2313	2321	16	2	15	etiqueta_corta	si	sin_referente		sin_referente			
+2322	2330	16	2	18	etiqueta_corta	si	sin_referente		sin_referente			
+2331	2339	64	51	918	etiqueta_corta	si	sin_referente		sin_referente			
+2340	2348	64	35	561	etiqueta_corta	si	candidato_mapa	#18	candidato_mapa	#18	mapa filas J=1.00	
+2349	2357	51	25	481	etiqueta_corta	si	candidato_mapa	#20	candidato_mapa	#20	mapa filas J=1.00	
+2358	2366	8	7	86	etiqueta_corta	no	sin_referente		sin_referente			
+2385	2393	128	63	5965	texto_con_marcas	si	candidato_mapa	#55	candidato_mapa	#55	mapa filas J=0.94	
+2394	2402	51	1	32	texto_largo	si	sin_referente		sin_referente			
+2403	2411	51	4	231	texto_con_marcas	si	sin_referente		sin_referente			
+2412	2420	1201	614	45039	texto_con_marcas	si	verificado	#70 fila (1201; 614 con texto)	verificado	#70 fila (1201; 614 con texto)	fila	
+2421	2429	1201	686	20424	etiqueta_corta	si	verificado	#70 fila (1201; 686 con titulo)	verificado	#70 fila (1201; 686 con titulo)	fila	
+2430	2438	51	32	626	etiqueta_corta	si	candidato_mapa	#80	candidato_mapa	#80	mapa filas J=1.00	
+2439	2447	1024	431	3439	etiqueta_corta	si	candidato_mapa	#519	candidato_mapa	#519	mapa filas J=0.98	
+2448	2456	4000	1960	36103	etiqueta_corta	si	sin_referente		sin_referente			
+2457	2465	32	3	27	etiqueta_corta	si	sin_referente		sin_referente			
+2466	2474	11	9	123	etiqueta_corta	si	sin_referente		sin_referente			
+2475	2483	256	5	1209	texto_con_marcas	no	sin_referente		sin_referente			
+2484	2492	51	3	71	etiqueta_corta	no	sin_referente		sin_referente			
+2493	2501	64	34	560	etiqueta_corta	si	candidato_mapa	#541	candidato_mapa	#541	mapa filas J=1.00	
+2502	2510	6	5	34	etiqueta_corta	si	sin_referente		sin_referente			
+2511	2519	32	21	775	texto_con_marcas	si	candidato_mapa	#571	candidato_mapa	#571	mapa filas J=1.00	
+2529	2537	701	522	46893	texto_con_marcas	si	candidato_mapa	#1374	candidato_mapa	#1374	mapa filas J=0.96	
+2538	2546	254	71	813	etiqueta_corta	si	candidato_mapa	#591	candidato_mapa	#591	mapa filas J=1.00	
+2556	2564	248	73	9175	dialogo	si	candidato_columna	#57+4 u2	candidato_columna	#57+4 u2	valores hitd=0.94 cov=0.84	
+2565	2573	73	62	11586	dialogo	si	candidato_mapa	#1380	paralela_guion	#1380	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+2574	2582	95	74	11904	dialogo	si	candidato_columna	#57+4 u2	paralela_guion	#1381	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+2583	2591	112	75	11962	dialogo	si	sin_referente		sin_referente			
+2592	2600	100	58	9704	dialogo	si	candidato_columna	#1124+52 u2	paralela_guion	#1383	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+2601	2609	100	40	6164	dialogo_parcial	si	sin_referente		sin_referente			
+2610	2618	129	76	13559	dialogo	si	sin_referente		sin_referente			
+2619	2627	190	99	23563	dialogo	si	sin_referente		sin_referente			
+2628	2636	31	12	2741	dialogo	si	sin_referente		sin_referente			
+2646	2654	225	163	25415	dialogo	si	sin_referente		paralela_guion	#1389	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+2655	2663	67	38	6798	dialogo	si	sin_referente		paralela_guion	#1390	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+2664	2672	47	31	4634	dialogo	si	candidato_columna	#572+2 u2	paralela_guion	#1391	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+2673	2681	103	68	15073	dialogo	si	sin_referente		sin_referente			
+2682	2690	115	80	13555	dialogo	si	candidato_mapa	#1393	paralela_guion	#1393	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+2691	2699	57	19	3024	dialogo	si	sin_referente		paralela_guion	#1394	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+2727	2735	144	72	13060	dialogo_parcial	si	sin_referente		sin_referente			
+2736	2744	102	60	9094	dialogo	si	sin_referente		sin_referente			
+2745	2753	100	74	15721	dialogo	si	sin_referente		sin_referente			
+2754	2762	59	39	8911	dialogo	si	candidato_columna	#572+2 u2	candidato_columna	#572+2 u2	valores hitd=0.95 cov=0.51	
+2763	2771	165	102	23193	dialogo	si	sin_referente		sin_referente			
+2772	2780	80	52	8373	dialogo	si	sin_referente		sin_referente			
+2781	2789	87	42	6751	dialogo	si	sin_referente		sin_referente			
+2799	2807	46	13	2215	dialogo	si	sin_referente		sin_referente			
+2826	2834	139	59	9067	dialogo	si	candidato_mapa	#1409	paralela_guion	#1409	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+2835	2843	201	82	14889	dialogo	si	sin_referente		sin_referente			
+2844	2852	166	60	12348	dialogo	si	sin_referente		sin_referente			
+2853	2861	183	53	8335	dialogo	si	sin_referente		sin_referente			
+2862	2870	148	61	11147	dialogo	si	sin_referente		sin_referente			
+2871	2879	105	43	5411	dialogo	si	candidato_mapa	#1414	paralela_guion	#1414	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+2880	2888	104	49	10072	dialogo	si	candidato_mapa	#1415	paralela_guion	#1415	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+2889	2897	253	94	12326	dialogo	si	sin_referente		sin_referente			
+2898	2906	222	97	12415	dialogo	si	sin_referente		sin_referente			
+2907	2915	106	21	3748	dialogo	si	sin_referente		sin_referente			
+2916	2924	116	46	10339	dialogo	si	candidato_mapa	#1419	paralela_guion	#1419	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+2925	2933	121	43	8844	dialogo	si	sin_referente		sin_referente			
+2934	2942	101	39	6567	dialogo	si	sin_referente		sin_referente			
+2943	2951	148	57	12984	dialogo	si	sin_referente		sin_referente			
+2952	2960	127	66	13079	dialogo	si	sin_referente		sin_referente			
+2961	2969	55	32	7681	dialogo	si	sin_referente		sin_referente			
+2970	2978	145	72	15636	dialogo	si	candidato_mapa	#1425	paralela_guion	#1425	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+2979	2987	77	28	5412	dialogo	si	sin_referente		sin_referente			
+2988	2996	26	15	3354	dialogo	si	sin_referente		paralela_guion	#1427	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3006	3014	89	48	11433	dialogo	si	candidato_mapa	#1429	paralela_guion	#1429	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3015	3023	23	10	3915	dialogo	si	sin_referente		sin_referente			
+3024	3032	53	24	5476	dialogo	si	sin_referente		sin_referente			
+3033	3041	42	26	6922	dialogo	si	sin_referente		paralela_guion	#1432	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3051	3059	77	35	6263	dialogo	si	candidato_mapa	#1434	paralela_guion	#1434	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3060	3068	80	35	8303	dialogo	si	candidato_mapa	#1435	paralela_guion	#1435	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3069	3077	103	35	4943	dialogo	si	sin_referente		sin_referente			
+3078	3086	122	53	12075	dialogo	si	sin_referente		sin_referente			
+3087	3095	89	44	11906	dialogo	si	sin_referente		sin_referente			
+3096	3104	54	21	4384	dialogo	si	candidato_mapa	#1439	paralela_guion	#1439	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3105	3113	69	42	10946	dialogo	si	sin_referente		verificado	#1706	fila de #1706	informes/t_ffcf9966 (p19, p21, p22)
+3114	3122	68	30	5822	dialogo	si	sin_referente		verificado	#1706	fila de #1706	informes/t_ffcf9966 (p19, p21, p22)
+3123	3131	92	39	9420	dialogo	si	candidato_mapa	#1442	verificado	#1706	fila de #1706	informes/t_ffcf9966 (p19, p21, p22)
+3132	3140	46	18	2810	dialogo	si	sin_referente		sin_referente			
+3141	3149	69	35	6688	dialogo	si	sin_referente		paralela_guion	#1444	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3150	3158	56	20	5235	dialogo	si	sin_referente		sin_referente			
+3159	3167	54	28	4237	dialogo	si	candidato_mapa	#1446	paralela_guion	#1446	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3168	3176	109	45	10191	dialogo	si	sin_referente		sin_referente			
+3177	3185	73	25	5175	dialogo	si	sin_referente		sin_referente			
+3186	3194	70	33	7875	dialogo	si	candidato_mapa	#1449	paralela_guion	#1449	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3195	3203	76	30	5838	dialogo	si	sin_referente		sin_referente			
+3204	3212	120	13	3445	dialogo	si	sin_referente		sin_referente			
+3213	3221	33	16	3027	dialogo	si	sin_referente		sin_referente			
+3222	3230	61	18	3489	dialogo	si	sin_referente		sin_referente			
+3231	3239	75	22	4699	dialogo	si	sin_referente		sin_referente			
+3240	3248	74	31	5626	dialogo	si	sin_referente		sin_referente			
+3249	3257	36	25	6885	dialogo	si	candidato_mapa	#1456	paralela_guion	#1456	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3258	3266	49	16	3375	dialogo	si	sin_referente		sin_referente			
+3276	3284	75	43	6919	dialogo	si	sin_referente		paralela_guion	#1459	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3285	3293	227	79	13411	dialogo	si	sin_referente		sin_referente			
+3294	3302	79	45	4848	dialogo	si	candidato_mapa	#1461	paralela_guion	#1461	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3303	3311	53	18	3055	dialogo	si	sin_referente		sin_referente			
+3312	3320	206	104	17349	dialogo	si	candidato_mapa	#1463	paralela_guion	#1463	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3321	3329	144	75	12130	dialogo	si	candidato_mapa	#1464	paralela_guion	#1464	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3330	3338	82	39	6961	dialogo	si	sin_referente		sin_referente			
+3339	3347	52	25	3969	dialogo	si	candidato_mapa	#1466	paralela_guion	#1466	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3348	3356	45	20	2519	dialogo	si	candidato_mapa	#1467	paralela_guion	#1467	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3357	3365	111	71	11106	dialogo	si	candidato_mapa	#1468	paralela_guion	#1468	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3456	3464	391	371	205030	dialogo	si	candidato_columna	#44+2 u2	paralela_guion	#1479	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3474	3482	39	25	3595	dialogo	si	sin_referente		sin_referente			
+3483	3491	95	46	5412	texto_con_marcas	si	sin_referente		sin_referente			
+3492	3500	262	164	37669	dialogo	si	sin_referente		sin_referente			
+3501	3509	399	315	68661	dialogo	si	sin_referente		sin_referente			
+3519	3527	42	42	23764	dialogo	si	candidato_columna	#1124+52 u2	paralela_guion	#1432	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3528	3536	14	14	3255	dialogo	si	sin_referente		sin_referente			
+3537	3545	105	34	11944	dialogo	si	sin_referente		sin_referente			
+3582	3590	49	14	4319	dialogo	si	sin_referente		sin_referente			
+3591	3599	196	4	1192	texto_con_marcas	no	sin_referente		sin_referente			
+3627	3635	274	217	51600	dialogo	si	sin_referente		sin_referente			
+3726	3734	145	78	15090	dialogo	si	candidato_mapa	#1509	paralela_guion	#1509	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3735	3743	170	87	17165	dialogo	si	sin_referente		sin_referente			
+3744	3752	119	50	11694	dialogo	si	candidato_mapa	#1511	paralela_guion	#1511	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3753	3761	27	5	831	dialogo	si	sin_referente		sin_referente			
+3762	3770	129	48	8121	dialogo	si	candidato_mapa	#1513	paralela_guion	#1513	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3771	3779	22	4	684	dialogo	si	sin_referente		sin_referente			
+3780	3788	178	63	12006	dialogo	si	sin_referente		sin_referente			
+3789	3797	15	3	401	dialogo	si	sin_referente		sin_referente			
+3798	3806	126	51	6632	dialogo	si	sin_referente		sin_referente			
+3807	3815	16	4	632	dialogo	si	sin_referente		sin_referente			
+3816	3824	100	39	6964	dialogo	si	sin_referente		sin_referente			
+3825	3833	16	3	527	dialogo	si	sin_referente		sin_referente			
+3834	3842	129	57	11707	dialogo	si	sin_referente		sin_referente			
+3843	3851	23	4	724	dialogo	si	sin_referente		sin_referente			
+3852	3860	208	125	20474	dialogo	si	sin_referente		sin_referente			
+3861	3869	145	54	14310	dialogo	si	sin_referente		paralela_guion	#1524	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3870	3878	156	101	25879	dialogo	si	sin_referente		sin_referente			
+3879	3887	152	67	16092	dialogo	si	sin_referente		paralela_guion	#1526	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3888	3896	181	74	17961	dialogo	si	sin_referente		sin_referente			
+3897	3905	115	56	15836	dialogo	si	candidato_mapa	#1528	paralela_guion	#1528	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+3996	4004	280	201	31836	dialogo	si	candidato_mapa	#1539	paralela_guion	#1539	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+4005	4013	401	207	32185	dialogo	si	sin_referente		sin_referente			
+4014	4022	389	180	30216	dialogo	si	candidato_mapa	#1541	paralela_guion	#1541	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+4023	4031	389	169	26613	dialogo	si	candidato_mapa	#1542	paralela_guion	#1542	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+4032	4040	391	211	35501	dialogo	si	candidato_mapa	#1543	paralela_guion	#1543	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+4041	4049	392	216	32336	dialogo	si	candidato_mapa	#1544	paralela_guion	#1544	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+4050	4058	401	197	30436	dialogo	si	sin_referente		sin_referente			
+4059	4067	391	192	32657	dialogo	si	candidato_mapa	#1546	paralela_guion	#1546	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+4068	4076	401	193	28068	dialogo	si	sin_referente		sin_referente			
+4077	4085	400	205	35733	dialogo	si	sin_referente		sin_referente			
+4086	4094	340	168	30218	dialogo	si	sin_referente		sin_referente			
+4095	4103	401	191	38917	dialogo	si	sin_referente		sin_referente			
+4104	4112	400	232	39347	dialogo	si	candidato_mapa	#1551	paralela_guion	#1551	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+4113	4121	331	178	35339	dialogo	si	candidato_mapa	#1552	paralela_guion	#1552	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+4122	4130	150	116	31064	dialogo	si	candidato_mapa	#1553	paralela_guion	#1553	inferencia	informes/t_ffcf9966 (p19, p21, p22)
+4131	4139	392	97	13721	texto_con_marcas	no	sin_referente		sin_referente			
+4176	4184	192	1	115	texto_con_marcas	no	sin_referente		sin_referente			
+4347	4355	30	12	270	etiqueta_corta	si	sin_referente		sin_referente			
+4356	4364	16	8	96	etiqueta_corta	si	sin_referente		sin_referente			
+4365	4373	64	54	108	etiqueta_corta	si	candidato_columna	#1168+0 u2	candidato_columna	#1168+0 u2	valores hitd=0.91 cov=0.96	
+4374	4382	30	4	88	etiqueta_corta	no	sin_referente		sin_referente			
+4392	4400	201	93	2218	etiqueta_corta	si	sin_referente		sin_referente			
+4401	4409	201	93	2304	etiqueta_corta	si	sin_referente		sin_referente			
+4410	4418	201	95	2448	etiqueta_corta	si	sin_referente		sin_referente			
+4419	4427	201	94	2549	etiqueta_corta	si	sin_referente		sin_referente			
+4428	4436	201	93	2563	etiqueta_corta	si	sin_referente		sin_referente			
+4437	4445	201	93	2538	texto_largo	si	sin_referente		sin_referente			
+4446	4454	201	93	2770	etiqueta_corta	si	sin_referente		sin_referente			
+4455	4463	201	93	2418	etiqueta_corta	si	sin_referente		sin_referente			
+4464	4472	201	93	2908	texto_largo	si	sin_referente		sin_referente			
+4473	4481	201	93	2526	etiqueta_corta	si	sin_referente		sin_referente			
+4482	4490	201	92	3007	texto_largo	si	sin_referente		sin_referente			
+4491	4499	201	93	3090	texto_largo	si	sin_referente		sin_referente			
+4500	4508	201	93	2512	etiqueta_corta	si	sin_referente		sin_referente			
+4509	4517	201	92	2769	etiqueta_corta	si	sin_referente		sin_referente			
+4518	4526	201	92	2994	texto_largo	si	sin_referente		sin_referente			
+4527	4535	201	93	2919	etiqueta_corta	si	sin_referente		sin_referente			
+4536	4544	201	92	2757	texto_largo	si	sin_referente		sin_referente			
+4545	4553	201	35	817	etiqueta_corta	si	sin_referente		sin_referente			
+4554	4562	201	47	1297	etiqueta_corta	si	sin_referente		sin_referente			
+4563	4571	201	48	1270	etiqueta_corta	si	sin_referente		sin_referente			
+4581	4589	51	10	877	texto_con_marcas	si	sin_referente		sin_referente			
+4590	4598	51	10	228	etiqueta_corta	si	sin_referente		sin_referente			
+4599	4607	51	9	226	etiqueta_corta	si	sin_referente		sin_referente			
+4608	4616	51	9	235	etiqueta_corta	si	sin_referente		sin_referente			
+4617	4625	51	9	263	etiqueta_corta	si	sin_referente		sin_referente			
+4626	4634	51	9	278	etiqueta_corta	si	sin_referente		sin_referente			
+4635	4643	51	9	306	texto_largo	si	sin_referente		sin_referente			
+4644	4652	51	9	293	texto_largo	si	sin_referente		sin_referente			
+4653	4661	51	9	271	etiqueta_corta	si	sin_referente		sin_referente			
+4662	4670	51	9	252	etiqueta_corta	si	sin_referente		sin_referente			
+4671	4679	51	9	361	texto_largo	si	sin_referente		sin_referente			
+4680	4688	51	9	372	texto_largo	si	sin_referente		sin_referente			
+4689	4697	51	9	433	texto_con_marcas	si	sin_referente		sin_referente			
+4698	4706	51	9	539	texto_con_marcas	si	sin_referente		sin_referente			
+4707	4715	51	9	366	texto_largo	si	sin_referente		sin_referente			
+4716	4724	51	9	297	texto_largo	si	sin_referente		sin_referente			
+4725	4733	51	9	359	texto_largo	si	sin_referente		sin_referente			
+4734	4742	51	9	385	texto_con_marcas	si	sin_referente		sin_referente			
+4743	4751	51	9	391	texto_largo	si	sin_referente		sin_referente			
+4752	4760	51	1	3	etiqueta_corta	no	sin_referente		sin_referente			
+4761	4769	51	1	3	etiqueta_corta	no	sin_referente		sin_referente			
+4770	4778	51	2	74	texto_con_marcas	si	sin_referente		sin_referente			
+4788	4796	101	69	1186	etiqueta_corta	si	candidato_columna	#14+18 u2	candidato_columna	#14+18 u2	valores hitd=0.90 cov=0.80	
+4806	4814	501	277	26259	texto_con_marcas	si	verificado	id de habitat (501; 277 con texto)	verificado	id de habitat (501; 277 con texto)	fila	
+4815	4823	31	24	294	etiqueta_corta	si	candidato_mapa	#1083	candidato_mapa	#1083	mapa filas J=1.00	
+4824	4832	101	63	1260	etiqueta_corta	si	candidato_mapa	#1086	candidato_mapa	#1086	mapa filas J=1.00	
+4833	4841	30	2	44	etiqueta_corta	no	sin_referente		sin_referente			
+4842	4850	51	44	4577	texto_con_marcas	si	candidato_columna	#1124+52 u2	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.86	
+4851	4859	51	44	1693	texto_con_marcas	si	candidato_columna	#1124+52 u2	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.86	
+4860	4868	51	44	3361	texto_con_marcas	si	candidato_columna	#1124+52 u2	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.86	
+4869	4877	11	9	331	texto_largo	si	sin_referente		sin_referente			
+4878	4886	801	662	20644	texto_con_marcas	si	sin_referente		sin_referente			
+4887	4895	21	16	148	etiqueta_corta	si	candidato_mapa	#1099	candidato_mapa	#1099	mapa filas J=0.94	
+4896	4904	101	77	1789	etiqueta_corta	si	candidato_mapa	#1111	candidato_mapa	#1111	mapa filas J=0.90	
+4923	4931	401	265	3085	etiqueta_corta	si	candidato_columna	#1671+0 u2	candidato_columna	#1671+0 u2	valores hitd=0.99 cov=0.97	
+4932	4940	11	9	91	etiqueta_corta	no	sin_referente		sin_referente			
+4941	4949	51	46	980	etiqueta_corta	si	candidato_columna	#1124+52 u2	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.83	
+4950	4958	21	10	111	etiqueta_corta	si	sin_referente		sin_referente			
+4959	4967	100	99	13412	texto_con_marcas	no	candidato_columna	#1134+0 u2	candidato_columna	#1134+0 u2	valores hitd=1.00 cov=0.82	
+4968	4976	81	43	19471	texto_con_marcas	si	candidato_columna	#1124+52 u2	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.88	
+4977	4985	64	7	2719	texto_con_marcas	si	sin_referente		sin_referente			
+4986	4994	128	70	29401	texto_con_marcas	si	candidato_columna	#1134+2 u2	candidato_columna	#1134+2 u2	valores hitd=0.99 cov=0.97	
+4995	5003	64	20	7237	texto_con_marcas	si	candidato_columna	#572+2 u2	candidato_columna	#572+2 u2	valores hitd=0.91 cov=0.95	
+5004	5012	64	18	6320	texto_con_marcas	si	candidato_columna	#1635+8 u2	candidato_columna	#1635+8 u2	valores hitd=1.00 cov=1.00	
+5013	5021	64	4	1668	texto_con_marcas	si	sin_referente		sin_referente			
+5022	5030	64	13	1327	texto_con_marcas	si	sin_referente		sin_referente			
+5031	5039	81	29	12703	texto_con_marcas	si	candidato_columna	#1635+8 u2	candidato_columna	#1635+8 u2	valores hitd=0.94 cov=0.59	
+5040	5048	64	9	3746	texto_con_marcas	si	sin_referente		sin_referente			
+5049	5057	64	8	2861	texto_con_marcas	si	sin_referente		sin_referente			
+5058	5066	64	5	1717	texto_con_marcas	si	sin_referente		sin_referente			
+5067	5075	64	5	226	texto_largo	si	sin_referente		sin_referente			
+5076	5084	61	1	143	texto_con_marcas	si	sin_referente		sin_referente			
+5085	5093	256	18	607	texto_largo	si	candidato_columna	#1189+10 u2	candidato_columna	#1189+10 u2	valores hitd=1.00 cov=1.00	
+5094	5102	30	12	269	etiqueta_corta	no	sin_referente		sin_referente			
+5103	5111	22	4	381	texto_con_marcas	si	sin_referente		sin_referente			
+5112	5120	64	51	3384	texto_con_marcas	si	candidato_mapa	#1620	candidato_mapa	#1620	mapa filas J=1.00	
+5121	5129	21	13	367	etiqueta_corta	si	sin_referente		sin_referente			
+5130	5138	11	7	133	etiqueta_corta	si	sin_referente		sin_referente			
+5139	5147	11	6	152	etiqueta_corta	si	sin_referente		sin_referente			
+5148	5156	64	38	421	etiqueta_corta	si	candidato_mapa	#1169	candidato_mapa	#1169	mapa filas J=1.00	
+5157	5165	11	6	76	etiqueta_corta	si	sin_referente		sin_referente			
+5166	5174	1000	397	47949	texto_con_marcas	si	candidato_mapa	#1180	candidato_mapa	#1180	mapa filas J=1.00	
+5175	5183	1000	22	195	etiqueta_corta	si	sin_referente		sin_referente			
+5184	5192	1000	397	1985	etiqueta_corta	no	candidato_mapa	#1180	candidato_mapa	#1180	mapa filas J=1.00	
+5193	5201	1000	397	6691	etiqueta_corta	si	candidato_mapa	#1180	candidato_mapa	#1180	mapa filas J=1.00	
+5202	5210	1000	397	2713	etiqueta_corta	no	candidato_mapa	#1180	candidato_mapa	#1180	mapa filas J=1.00	
+5211	5219	1024	402	3022	etiqueta_corta	si	verificado	#1654 fila=id de especie (402 con nombre)	verificado	#1654 fila=id de especie (402 con nombre)	fila	
+5220	5228	61	11	74	etiqueta_corta	si	verificado	#1187 fila=id de movimiento (61; fila 6)	verificado	#1187 fila=id de movimiento (61; fila 6)	fila	
+5229	5237	61	8	1174	texto_con_marcas	si	verificado	#1187 fila=id de movimiento (61)	verificado	#1187 fila=id de movimiento (61)	fila	
+5238	5246	32	18	111	etiqueta_corta	si	candidato_mapa	#1189	candidato_mapa	#1189	mapa filas J=1.00	
+5247	5255	11	2	122	texto_con_marcas	si	sin_referente		sin_referente			
+5265	5273	32	7	154	etiqueta_corta	si	sin_referente		sin_referente			
+5274	5282	6	5	39	etiqueta_corta	si	sin_referente		sin_referente			
+5283	5291	13	11	126	etiqueta_corta	si	sin_referente		sin_referente			
+5292	5300	13	6	100	etiqueta_corta	si	sin_referente		sin_referente			
+5301	5309	13	6	90	etiqueta_corta	si	sin_referente		sin_referente			
+5310	5318	16	10	272	etiqueta_corta	si	sin_referente		sin_referente			
+5319	5327	64	29	87	etiqueta_corta	si	candidato_columna	#1633+0 u2	candidato_columna	#1633+0 u2	valores hitd=0.93 cov=0.93	
+5328	5336	51	38	768	etiqueta_corta	si	candidato_mapa	#1300	candidato_mapa	#1300	mapa filas J=1.00	
+5337	5345	101	57	1286	etiqueta_corta	si	sin_referente		sin_referente			
+5346	5354	1500	398	8795	etiqueta_corta	si	candidato_columna	#538+28 u2	candidato_columna	#538+28 u2	valores hitd=0.93 cov=0.89	
+5355	5363	64	34	313	etiqueta_corta	si	verificado	id de especialidad (64; 21 = pintar)	verificado	id de especialidad (64; 21 = pintar)	fila	
+5364	5372	32	9	123	etiqueta_corta	si	sin_referente		sin_referente			
+5373	5381	128	20	224	etiqueta_corta	si	candidato_mapa	#1342	candidato_mapa	#1342	mapa filas J=1.00	
+5382	5390	101	52	5588	texto_con_marcas	si	candidato_columna	#1633+0 u2	candidato_columna	#1633+0 u2	valores hitd=1.00 cov=0.56	
+5391	5399	101	52	2079	texto_con_marcas	si	candidato_columna	#1633+0 u2	candidato_columna	#1633+0 u2	valores hitd=1.00 cov=0.56	
+5400	5408	101	52	4643	texto_con_marcas	si	candidato_columna	#1633+0 u2	candidato_columna	#1633+0 u2	valores hitd=1.00 cov=0.56	
+5409	5417	354	290	13569	texto_largo	si	verificado	mensajes de pintura/ Camuflaje (354)	verificado	mensajes de pintura/ Camuflaje (354)	contenido	
+5418	5426	31	21	305	etiqueta_corta	si	candidato_mapa	#1626	candidato_mapa	#1626	mapa filas J=1.00	
+5427	5435	5	4	41	etiqueta_corta	si	sin_referente		sin_referente			
+5436	5444	1701	320	67675	texto_con_marcas	si	sin_referente		sin_referente			
+5445	5453	16	9	129	etiqueta_corta	si	sin_referente		sin_referente			
+5454	5462	501	220	27187	texto_con_marcas	si	verificado	cuerpo de la ayuda (501; 220 con texto)	verificado	cuerpo de la ayuda (501; 220 con texto)	contenido	
+5463	5471	501	245	6168	etiqueta_corta	si	verificado	titulos de la ayuda (501; 245 con texto)	verificado	titulos de la ayuda (501; 245 con texto)	contenido	
+5472	5480	251	165	19761	texto_con_marcas	si	candidato_columna	#1353+88 u2	candidato_columna	#1353+88 u2	valores hitd=0.92 cov=0.72	
+5481	5489	251	165	6742	texto_con_marcas	si	candidato_columna	#1353+88 u2	candidato_columna	#1353+88 u2	valores hitd=0.92 cov=0.72	
+5490	5498	251	165	14403	texto_con_marcas	si	candidato_columna	#1353+88 u2	candidato_columna	#1353+88 u2	valores hitd=0.92 cov=0.72	
+5499	5507	51	46	891	etiqueta_corta	si	candidato_columna	#1124+52 u2	candidato_columna	#1124+52 u2	valores hitd=1.00 cov=0.83	

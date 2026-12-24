@@ -113,6 +113,72 @@ BLOQUES_TEXTPOOL: dict[int, tuple[str, str | None, str]] = {
            "informes/t_43d3305e §1.4"),
     5463: ("titulos de la ayuda (501; ES #5468, 245)", None,
            "informes/t_43d3305e §1.4"),
+    3105: ("dialogo Story_Event053 (69; ES #3110, 42 con texto)", "#1706",
+           "fila; fila 1 de #1706 = ids 3105..3113; informes/t_ffcf9966"),
+    3114: ("dialogo Story_Event054 (68; ES #3119, 30 con texto)", "#1706",
+           "fila; fila 2 de #1706 = ids 3114..3122; informes/t_ffcf9966"),
+    3123: ("dialogo Story_Event055 (92; ES #3128, 39 con texto)", "#1706",
+           "fila; fila 3 de #1706 = ids 3123..3131; informes/t_ffcf9966"),
+}
+
+#: Tabla de guion paralela a un bloque de 9: `inicio -> (tabla, J, offset)`.
+#: La tabla es de 16 B/fila, version 0, de la serie #1378-#1573 (su u16 +4 =
+#: tabla - 1378 en el 100 % de las filas, 187 tablas) y su fila i corresponde a
+#: la fila i del bloque (mismo count; J = Jaccard entre filas con byte +offset
+#: no nulo y filas con texto ES, 0,85-1,00). NO es un mapa id -> fila: ningun
+#: campo u16/u32 tiene por valores el conjunto de filas con texto y ninguno
+#: lleva el id del bloque (docs/CENSO-3.0.0.md §4.6, informes/t_ffcf9966).
+#: Solo pares con un unico maximo y J real > max barajado (200 permutaciones);
+#: fuera 3456, 3519 y 4959 (varias tablas empatadas) y 3528 (#1487, count 14
+#: con las 14 filas con texto: la mascara no discrimina).
+GUION_PARALELO_TEXTPOOL: dict[int, tuple[int, float, int]] = {
+    2565: (1380, 0.910, 0),
+    2574: (1381, 0.855, 0),
+    2592: (1383, 0.864, 0),
+    2646: (1389, 0.865, 0),
+    2655: (1390, 0.854, 0),
+    2664: (1391, 0.875, 0),
+    2682: (1393, 0.940, 0),
+    2691: (1394, 0.864, 0),
+    2826: (1409, 0.906, 0),
+    2871: (1414, 0.911, 0),
+    2880: (1415, 0.940, 0),
+    2916: (1419, 0.913, 0),
+    2970: (1425, 0.917, 0),
+    2988: (1427, 0.875, 0),
+    3006: (1429, 0.904, 0),
+    3033: (1432, 0.889, 0),
+    3051: (1434, 0.946, 0),
+    3060: (1435, 0.943, 0),
+    3096: (1439, 0.909, 0),
+    3105: (1440, 0.864, 0),
+    3123: (1442, 0.905, 0),
+    3141: (1444, 0.857, 0),
+    3159: (1446, 0.903, 0),
+    3186: (1449, 0.939, 0),
+    3249: (1456, 0.960, 0),
+    3276: (1459, 0.860, 0),
+    3294: (1461, 0.956, 0),
+    3312: (1463, 0.962, 0),
+    3321: (1464, 0.973, 0),
+    3339: (1466, 1.000, 0),
+    3348: (1467, 1.000, 0),
+    3357: (1468, 0.944, 0),
+    3726: (1509, 0.914, 0),
+    3744: (1511, 0.962, 0),
+    3762: (1513, 0.922, 0),
+    3861: (1524, 0.889, 0),
+    3879: (1526, 0.890, 0),
+    3897: (1528, 0.965, 0),
+    3996: (1539, 0.990, 0),
+    4014: (1541, 0.984, 0),
+    4023: (1542, 0.983, 0),
+    4032: (1543, 1.000, 0),
+    4041: (1544, 0.991, 0),
+    4059: (1546, 0.937, 0),
+    4104: (1551, 0.978, 0),
+    4113: (1552, 0.973, 0),
+    4122: (1553, 1.000, 0),
 }
 
 #: Nombre de tabla de cada bloque de 9 con idioma segun el catalogo comunitario

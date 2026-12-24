@@ -1,0 +1,7 @@
+familias (stride, ver, off, C) con >=3 tablas:
+  (16, 0, 4, 1378) -> 187 tablas ids 1378..1573
+Traceback (most recent call last):
+  File "C:\Proyectos\dev\contentreform-kit\informes\t_ffcf9966\sondas\p12_familias_ordinal.py", line 47, in <module>
+    for st, N, ne in bycount.get(cnt, []):
+        ^^^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 2)
