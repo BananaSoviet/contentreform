@@ -10,8 +10,8 @@
 2. **Serie de guion paralela declarada como inferencia** [I]: `registry.GUION_PARALELO_TEXTPOOL` (47 bloques → tabla de 16 B/fila, J, offset del byte). Es tabla paralela de guion; no hay consumidor leído en el binario que la una al bloque **[NP]**.
 3. **`#1706` es referente literal de 3 bloques** [P: p19, p21]. Tabla de 4 filas × 20 B (`count=4`, `version=0`, 144 B): fila 0 a ceros; filas 1–3 = los 9 ids consecutivos de cada bloque + u16 0: 3105 (`Story_Event053`), 3114 (`Story_Event054`), 3123 (`Story_Event055`). Añadidos a `registry.BLOQUES_TEXTPOOL` (pasa de 10 a 13 entradas; es catálogo de grupo de idioma, no mismo `count`). 3105 y 3114 estaban en `sin_referente` (18 tablas, 156.464 B); 3123 era `candidato_mapa`.
 4. **Candidatos revisados** (59 mapa + 29 columna = 88): 38 pasan a `paralela_guion` (33 mapa + 5 columna; 2 de ellos con empate), 3123 de mapa pasa a verificado; **quedan 49 con solo candidato** (25 mapa + 24 columna), cuyo criterio (mismo count/máscara o valores) se cumple sin estructura acompañante. `#1180` (1.000 filas × 8 B, `version=2`, 397 filas no nulas) empareja por máscara exacta con `#5166`/`#5193` y `#5184`/`#5202` (397 filas con texto) pero sin campo que apunte al texto: sigue candidato.
-5. **Cifras** (283 bloques con idioma, 40.188.912 B) [P: p23, `censo-bloques-referentes.tsv`]: verificado 13 bloques / 117 tablas / 2.012.440 B (5,01 %); `paralela_guion` 47 / 423 / 8.233.888 (20,49 %); candidato_mapa 25 / 225 / 1.991.592 (4,96 %); candidato_columna 24 / 216 / 1.866.816 (4,64 %); `sin_referente` 174 / 1.566 / 26.084.176 (**64,90 %**). Salen de `sin_referente` 11 bloques / 99 tablas / 1.018.248 B = 3,76 % de los 27.102.424 B que tenía el estado (2 a verificado, 9 a paralela).
-6. **Qué son los 185 sin referente** [P: p19/p20]: `dialogo` 101 bloques (23.908.400 B; prefijos `Story_*` 73, `PokemonRequest_*` 21, `PokemonTalk_*` 20, `PokemonReaction_*` 20, `PokemonChat_*` 6, `Lore_*` 5), `etiqueta_corta` 47 (1.386.384), `texto_con_marcas` 18 (1.287.640), `texto_largo` 17 (327.792), `dialogo_parcial` 2 (192.208). Sin tabla acompañante hallada entre las 2.464 tablas estructuradas del dump.
+5. **Cifras** (283 bloques con idioma, 40.188.912 B) [P: p23, `censo-bloques-referentes.tsv`; **B raw** = suma del payload completo de las 9 tablas del bloque, columna `raw_bloque` arrastrada de `informes/t_6f7eefdb/censo-bloques-3.0.0.tsv`]: verificado 13 bloques / 117 tablas / 2.012.440 B (5,01 %); `paralela_guion` 47 / 423 / 8.233.888 (20,49 %); candidato_mapa 25 / 225 / 1.991.592 (4,96 %); candidato_columna 24 / 216 / 1.866.816 (4,64 %); `sin_referente` 174 / 1.566 / 26.084.176 (**64,90 %**). Salen de `sin_referente` 11 bloques / 99 tablas / 1.018.248 B = 3,76 % de los 27.102.424 B que tenía el estado (2 a verificado, 9 a paralela).
+6. **Qué son los 174 `sin_referente` tras el pase** [P: p24, `out/p24.txt`; 26.084.176 B raw]: `dialogo` 90 bloques (22.890.152 B), `etiqueta_corta` 47 (1.386.384), `texto_con_marcas` 18 (1.287.640), `texto_largo` 17 (327.792), `dialogo_parcial` 2 (192.208); suma 174. Los 185 iniciales tenían 101 `dialogo`; los 11 que salieron son todos `dialogo`: 3105 y 3114 a `verificado` (fila de `#1706`, p21) y 2646, 2655, 2691, 2988, 3033, 3141, 3276, 3861, 3879 a `paralela_guion` (inferencia, p19/p21/p22). Sin tabla acompañante hallada entre las 2.464 tablas estructuradas del dump.
 7. **No hecho / límites**: no se ha leído consumidor en el binario para la serie de guion ni para `#1706` **[NP]**; sin prueba en juego; los 174 `sin_referente` siguen sin tabla; no se ha tocado `docs/SPEC-*.md` (no cambia ninguna geometría de campo).
 
 ## Salida literal
@@ -29,10 +29,19 @@ control permutacion (200 por par): J real > max barajado en 47/47 pares; max de 
 # p22_control.py
 pares con J real >=0.85 y control barajado >=0.85: []
 excluido 3528: tabla #1487 N=14 |texto|=14 J=1.000 max barajado=1.000 -> no discrimina
-# p23_estado_p3.py
+# p23_estado_p3.py (extracto; resumen por estado en la tabla de §4.6)
 paralela_guion (inferencia) bloques: 47 tablas 423 B 8233888
-estado p3 (idioma si): verificado 13/117 tablas/2012440 B; paralela_guion 47/423/8233888;
-candidato_mapa 25/225/1991592; candidato_columna 24/216/1866816; sin_referente 174/1566/26084176
+tsv escrito: 298 filas
+# p24_composicion.py (completo en out/p24.txt)
+bloques con idioma: 283 tablas 2547 B raw 40188912
+sin_referente p3: 174 bloques; 1566 tablas; 26084176 B raw
+  dialogo             90 bloques    22890152 B
+  etiqueta_corta      47 bloques     1386384 B
+  texto_con_marcas    18 bloques     1287640 B
+  texto_largo         17 bloques      327792 B
+  dialogo_parcial      2 bloques      192208 B
+salieron de sin_referente: 11 bloques; 99 tablas; 1018248 B raw
+por origen: Counter({'dialogo': 11})
 ```
 
 ## Confianza y límites
@@ -43,5 +52,5 @@ candidato_mapa 25/225/1991592; candidato_columna 24/216/1866816; sin_referente 1
 
 ## Ficheros
 
-- Nuevos: `informes/t_ffcf9966/` (`sondas/p01`–`p23`, `out/`, `censo-bloques-referentes.tsv`, `LEEME.md`); `docs/CENSO-3.0.0.md` §4.6 (pase 3); `pokopia/tables/registry.py` (`BLOQUES_TEXTPOOL` +3, `GUION_PARALELO_TEXTPOOL`); `tests/test_censo300_specs.py` (test de la serie y recuentos).
+- Nuevos: `informes/t_ffcf9966/` (`sondas/p01`–`p24`, `out/`, `censo-bloques-referentes.tsv` con la columna `raw_bloque` y la traza de los 11 salidos en `out/p24.txt`, `LEEME.md`); `docs/CENSO-3.0.0.md` §4.6 (pase 3); `pokopia/tables/registry.py` (`BLOQUES_TEXTPOOL` +3, `GUION_PARALELO_TEXTPOOL`); `tests/test_censo300_specs.py` (test de la serie y recuentos).
 - Reproducir: `informes/t_ffcf9966/LEEME.md`. Commit local en `master`, sin `git push`.

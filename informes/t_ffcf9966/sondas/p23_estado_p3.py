@@ -37,9 +37,9 @@ for k in sorted(set(e for _,e in c)):
 # escribe TSV
 with open(KIT+'/informes/t_ffcf9966/censo-bloques-referentes.tsv','w',newline='',encoding='utf-8') as f:
     w=csv.writer(f,delimiter='\t',lineterminator='\n')
-    w.writerow(['inicio','fin','count','ne_es','bytes_es','familia','idioma','estado_23dic','referente_23dic','estado_p3','referente_p3','via_p3','evidencia'])
+    w.writerow(['inicio','fin','count','ne_es','bytes_es','raw_bloque','familia','idioma','estado_23dic','referente_23dic','estado_p3','referente_p3','via_p3','evidencia'])
     for st in sorted(R):
         r=R[st]; e,ref,via=est[st]
         ev='informes/t_ffcf9966 (p19, p21, p22)' if e in ('paralela_guion',) or st in ver_new else ''
-        w.writerow([r['inicio'],r['fin'],r['count'],r['ne_es'],r['bytes_es'],r['familia'],r['idioma'],r['estado'],r['referente'],e,ref,via,ev])
+        w.writerow([r['inicio'],r['fin'],r['count'],r['ne_es'],r['bytes_es'],r['raw_bloque'],r['familia'],r['idioma'],r['estado'],r['referente'],e,ref,via,ev])
 print("tsv escrito: 298 filas")

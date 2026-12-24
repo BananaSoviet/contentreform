@@ -1,0 +1,20 @@
+bloques con idioma: 283 tablas 2547 B raw 40188912
+sin_referente p3: 174 bloques; 1566 tablas; 26084176 B raw
+  dialogo             90 bloques    22890152 B
+  etiqueta_corta      47 bloques     1386384 B
+  texto_con_marcas    18 bloques     1287640 B
+  texto_largo         17 bloques      327792 B
+  dialogo_parcial      2 bloques      192208 B
+salieron de sin_referente: 11 bloques; 99 tablas; 1018248 B raw
+  2646 dialogo   -> paralela_guion #1389 238344
+  2655 dialogo   -> paralela_guion #1390 68528
+  2691 dialogo   -> paralela_guion #1394 31864
+  2988 dialogo   -> paralela_guion #1427 29112
+  3033 dialogo   -> paralela_guion #1432 60688
+  3105 dialogo   -> verificado     #1706 99536
+  3114 dialogo   -> verificado     #1706 56928
+  3141 dialogo   -> paralela_guion #1444 61568
+  3276 dialogo   -> paralela_guion #1459 72880
+  3861 dialogo   -> paralela_guion #1524 134352
+  3879 dialogo   -> paralela_guion #1526 164448
+por origen: Counter({'dialogo': 11})

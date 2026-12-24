@@ -1,0 +1,9 @@
+paralela_guion (inferencia) bloques: 47 tablas 423 B 8233888
+origen de paralela: Counter({'candidato_mapa': 33, 'sin_referente': 9, 'candidato_columna': 5}) Counter({'si': 47})
+estado p3: {('si', 'sin_referente'): 174, ('si', 'candidato_mapa'): 25, ('no', 'sin_referente'): 12, ('si', 'verificado'): 13, ('si', 'candidato_columna'): 24, ('si', 'paralela_guion'): 47, ('no', 'candidato_columna'): 1, ('no', 'candidato_mapa'): 2}
+  candidato_columna si:  24 bloques  216 tablas 1866816 B
+  candidato_mapa   si:  25 bloques  225 tablas 1991592 B
+  paralela_guion   si:  47 bloques  423 tablas 8233888 B
+  sin_referente    si: 174 bloques 1566 tablas 26084176 B
+  verificado       si:  13 bloques  117 tablas 2012440 B
+tsv escrito: 298 filas
