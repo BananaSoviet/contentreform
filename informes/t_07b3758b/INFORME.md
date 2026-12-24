@@ -42,4 +42,4 @@ bytes: 335576 de 5836640  (2.16 % de tablas, 5.75 % de bytes)
   #1174  <- 2.0.1a#1054   c=101   s=24  filas iguales 93/101 (92.1%)
   #1357  <- 2.0.1a#1210   c=161   s=184 filas iguales 161/161 (100.0%)
 ```
-Pendiente: `run-tests.py` y commit.
+Tests: `run-tests.py` 1.238 pasan, 136 saltados, 4 fallos previos ajenos (`test_check_contenido_juego`, 2× `test_check_repo`, `test_paridad_k_editarea`). Commit `77d6db3` en `master`.
