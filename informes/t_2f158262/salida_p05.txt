@@ -1,0 +1,58 @@
+serie en 34660: 374 u32, 374 son ids de escena 0x63336873
+  idx 0x000 (  0): id=0x136f60db kscl=0x5582f24d
+  idx 0x001 (  1): id=0x4cbe3448 kscl=0x01819e00
+  idx 0x002 (  2): id=0xa96a6fd8 kscl=0x1dd98c70
+  idx 0x02d ( 45): id=0xefc3e2f1 kscl=0xd23d97f7
+  idx 0x037 ( 55): id=0x336c5f46 kscl=0x746583c2
+  idx 0x04c ( 76): id=0xdb5b7c83 kscl=0x6aacb7a5
+  idx 0x05c ( 92): id=0x11cd9211 kscl=0x2a873cd7
+  idx 0x061 ( 97): id=0xb50133d6 kscl=0x59437932
+  idx 0x062 ( 98): id=0xe74adf5f kscl=0xbf27a249
+  idx 0x065 (101): id=0x4085d458 kscl=0x1c8c77f0
+  idx 0x073 (115): id=0x3ccca4b1 kscl=0xe3022e37
+  idx 0x08d (141): id=0x3a107c00 kscl=0x8b833148
+  idx 0x099 (153): id=0x5f149d8c kscl=0x0ed15b3c
+  idx 0x0a2 (162): id=0xd7dd474c kscl=0x861f097c
+  idx 0x0a9 (169): id=0x25fca3b1 kscl=0xfcea8f37
+  idx 0x0ba (186): id=0xc761ad3a kscl=0xc2a01a4e
+  idx 0x0c3 (195): id=0xbb187fb9 kscl=0xfd13702f
+  idx 0x0cb (203): id=0x9a7db56d kscl=0xed6d36fb
+  idx 0x0d8 (216): id=0x2a0e85c8 kscl=0x9eeebc80
+  idx 0x0dd (221): id=0xc6ad7e67 kscl=0x5938a041
+  idx 0x10a (266): id=0x046171d3 kscl=0x6adb4455
+  idx 0x110 (272): id=0x8e97a64d kscl=0xbaa3f21b
+  idx 0x111 (273): id=0x2c98f762 kscl=0xb1714126
+  idx 0x12d (301): id=0x253ba748 kscl=0x28310b00
+  idx 0x165 (357): id=0xaad4045a kscl=0x3a82172e
+  idx 0x167 (359): id=0x5fa5e731 kscl=0xabf3fbb7
+  idx 0x168 (360): id=0xc7c91f17 kscl=0xae403d91
+  idx 0x16d (365): id=0x9196ce6a kscl=0x8672071e
+  itemcolor en idx 0x0ac (172): id=0xe38e17c7 kscl=0xd0dd82e1
+  itemcolor en idx 0x10c (268): id=0x3b6a4a42 kscl=0x63fbda46
+  itemcolor en idx 0x110 (272): id=0x8e97a64d kscl=0xbaa3f21b
+kscl a inspeccionar: 25
+  idx 0x02d kscl 0xd23d97f7 0x00011c54.fdata len=5208: ['LCSK2600X', '0000_base_log_info_0', 'Null_All', 'Null_Log_system', 'Window', 'Null_Text', 'TextBox', 'Group_000', 'Loop_30', 'Out_30']
+  idx 0x037 kscl 0x746583c2 0x00011c54.fdata len=4513: ['LCSK2600', '0000_prt_load', 'Null_All', 'load_set', '0000_prt_load_0', '0000_prt_load_1', '0000_prt_load_2', '0000_prt_load_3', '0000_prt_load_4', '0000_prt_load_5']
+  idx 0x04c kscl 0x6aacb7a5 0x00011c54.fdata len=19616: ['LCSK2600', '0000_prt_dummy_0', '0000_prt_square_w', '0001_prt_mountain_b_0', '0001_prt_mountain_s_0', '0001_prt_mountain_s_1', '0001_prt_rock_0', '0001_prt_rock_1', '0001_prt_star_01', '0001_prt_star_02']
+  idx 0x05c kscl 0x2a873cd7 0x00011c54.fdata len=13664: ['LCSK2600`5', '0000_key_1_left', '0000_key_1_right', '0000_prt_bar_select', '0000_prt_setting_select_disable', '0000_prt_setting_select_focus', '0000_prt_setting_select_normal']
+  idx 0x061 kscl 0x59437932 0x00011c54.fdata len=12926: ['LCSK2600~2', '0000_prt_dummy_0000', '0000_prt_dummy_0001', '0000_prt_dummy_0002', '0000_prt_dummy_0003', '0000_prt_dummy_0004', '0000_prt_dummy_0005', '0100_prt_copyright', '0100_title_bg_photo', '0100_title_bg_photo_frame']
+  idx 0x062 kscl 0xbf27a249 0x00011c54.fdata len=11805: ['LCSK2600', '0000_prt_dummy_0000', '0000_prt_dummy_0002', '0000_prt_dummy_0003', '0000_prt_dummy_0004', '0000_prt_square_w', '0260_prt_badge_round_L', '0260_prt_base_badge_round', 'Null_All', 'Null_ani_all']
+  idx 0x065 kscl 0x1c8c77f0 0x00011c54.fdata len=3945: ['LCSK2600i', '0000_key_1_r', '0200_btn_inventory', 'Null_All', 'Null_ani_all', '0200_btn_inventory', 'Null_key_icon', '0000_key_1_r', 'Group_all', 'normal_loop']
+  idx 0x073 kscl 0xe3022e37 0x00011c54.fdata len=7482: ['LCSK2600:', 'icon_maplocation_09', 'icon_maplocation_eff', 'Null_All', 'Null_eff_0', 'icon_maplocation_eff_0', 'Null_eff_1', 'icon_maplocation_eff_1', 'icon_maplocation_09_0', 'icon_maplocation_09_1']
+  idx 0x08d kscl 0x8b833148 0x00011c54.fdata len=17405: ['LCSK2600', '0000_base_dialog_L', '0000_base_win_balloon_add', '0000_prt_square_w', '0300_base_tutorial_txt', '?333?h']
+  idx 0x099 kscl 0x0ed15b3c 0x00011c54.fdata len=5821: ['LCSK2600', '0213_base_pokemon_inventory', '0219_base_basket_inventory', 'Null_All', 'Null_ani_all', '0213_base_pokemon_inventory', '0219_base_basket_inventory', 'TextBox*', 'Null_CL_0200_parts_btn_item_inventory_0000%', 'CL_0200_parts_btn_item_inventory_0000%']
+  idx 0x0a2 kscl 0x861f097c 0x00011c54.fdata len=2834: ['LCSK2600', '0000_prt_square_w', '0200_win_talk_zukan_3_0line', '0200_win_talk_zukan_speker_base$', '0200_win_talk_zukan_speker_base_mask', 'Null_All', '0200_win_talk_zukan_speker_base_mask', '0200_win_talk_zukan_3_0line', 'Null_Pokemon', 'off_screen_0000']
+  idx 0x0a9 kscl 0xfcea8f37 0x00011c54.fdata len=25604: ['LCSK2600', '0200_eff_circle_0', '0200_eff_circle_1', '0200_eff_halo_1', '259_prt_heart_0', '259_prt_heart_1', '259_prt_heart_eff_L', 'icon_overhead_17', 'icon_overhead_up', '?T\\r?T\\r?']
+  idx 0x0ba kscl 0xc2a01a4e 0x00011c54.fdata len=13698: ['LCSK2600', 'Null_All', 'Null_ani_all', 'Null_habitat_table', 'Null_table_0!', 'CL_0300_parts_cursor_habitat_0000!', 'CL_0300_parts_cursor_habitat_0001!', 'CL_0300_parts_cursor_habitat_0002!', 'CL_0300_parts_cursor_habitat_0003', 'Null_table_1!']
+  idx 0x0c3 kscl 0xfd13702f 0x00011c54.fdata len=6540: ['LCSK2600', '0000_prt_scroll_cover', '0000_prt_square_w', '0300_base_skilllist', '0300_base_title_skilllist', 'icon_itemcategory_25_on', 'Null_All', 'Null_ani_all', 'Null_base', '0300_base_skilllist']
+  idx 0x0cb kscl 0xed6d36fb 0x00011c54.fdata len=5648: ['LCSK2600', '0300_base_mission_time_limit_0', '0300_base_mission_time_limit_1', '0300_base_mission_time_limit_2', 'icon_time', '?333?333?2', 'Null_ALL"', 'Win_0300_base_mission_time_limit_0', '0300_base_mission_time_limit_1"', 'Win_0300_base_mission_time_limit_1']
+  idx 0x0d8 kscl 0x9eeebc80 0x00011c54.fdata len=34627: ['LCSK2600C', '0300_wheel_base_A', '0300_wheel_base_B', '0300_wheel_base_shadow_8']
+  idx 0x0dd kscl 0x5938a041 0x00011c54.fdata len=2921: ['LCSK2600i', '0000_base_dialog_L', 'Null_All', 'Null_ani_all', 'CL_0300_parts_win_dex_apps', 'Null_base', 'Win_0000_base_dialog_L', 'CL_0361_parts_tutorial_info_txt', 'CL_0361_parts_tutorial_page', 'CL_0360_parts_tutorial_list_txt']
+  idx 0x111 kscl 0xb1714126 0x00011c54.fdata len=39620: ['LCSK2600', 'halo_1', 'halo_2', 'halo_3', 'prt_coin_0', 'prt_coin_1', 'prt_coin_2', 'prt_coin_3', 'prt_coin_4', 'prt_coin_5']
+  idx 0x12d kscl 0x28310b00 0x00011c54.fdata len=3525: ['LCSK2600', '0000_prt_dummy_0', '0500_base_comfort_pokemon', 'icon_comfort_clear', 'icon_comfort_rea', 'icon_comfort_up', '?QNl?QNl?x', 'Null_All', 'Null_ani_all', 'Null_pokemon']
+  idx 0x165 kscl 0x3a82172e 0x00011c54.fdata len=14781: ['LCSK2600', '0000_base_dialog_L', '0000_base_dialog_S', '0000_prt_square_w', '0300_base_tutorial_txt', '0800_icon_team_members_off']
+  idx 0x167 kscl 0xabf3fbb7 0x00011c54.fdata len=6208: ['LCSK2600@', '0000_prt_square_transparent', '0000_prt_square_w', '0810_prt_load_gauge_bar', '0810_prt_load_gauge_base', '0810_prt_load_gauge_deco_0', '0810_prt_load_gauge_deco_1', 'Null_All', 'reset_b', 'win_base']
+  idx 0x168 kscl 0xae403d91 0x00011c54.fdata len=3572: ['LCSK2600', '0000_prt_dummy_0000', '0810_prt_load_pc_ball_1', '0810_prt_load_tube_1', 'Null_All', '0810_prt_load_tube_1', '0810_prt_load_pc_ball_1', '0000_prt_dummy_0000', 'Loop_pokemon', '?ffffff']
+  idx 0x16d kscl 0x8672071e 0x00011c54.fdata len=6135: ['LCSK2600', '0800_prt_frame_r23', 'Null_All', 'Win_0800_prt_frame_r23(', 'CL_0000_item']
+  idx 0x10a kscl 0x6adb4455 0x00184b41.fdata len=3831: ['LCSK2600', '0200_prt_photo_editing_normal', "Null_All'", "Win_0200_prt_photo_editing_normal_alpha'", 'Win_0200_prt_photo_editing_normal_color', 'frame_move']
+  idx 0x110 kscl 0xbaa3f21b 0x00184b41.fdata len=6049: ['LCSK2600', '0200_prt_itemcolor_base', 'Null_All', 'Null_in_out', 'Win_0200_prt_itemcolor_base', 'CL_0000_parts_tab_caption', 'Null_btn', 'CL_0400_parts_btn_dyeing_0000', 'CL_0400_parts_btn_dyeing_0001', 'CL_0400_parts_btn_dyeing_0002']

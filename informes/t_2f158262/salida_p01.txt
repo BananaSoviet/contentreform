@@ -1,0 +1,84 @@
+A) 0x208be13a: 374 registros tipo 0x63336873 (en orden de fichero)
+   idx= 83 id=0x3b6a4a42 off=76276 pairs=11
+      kind=5 hash=0x15be61ad vals=['0x63fbda46']
+      kind=5 hash=0xda7d5749 vals=['0x0']
+      kind=5 hash=0xc6e534d4 vals=['0xab4636fe']
+      kind=5 hash=0xa55f4e04 vals=['0x0']
+      kind=5 hash=0x3a4941c7 vals=['0x0']
+      kind=5 hash=0xe24f46e8 vals=['0x0']
+      kind=4 hash=0xf3d15462 vals=['0x1']
+      kind=5 hash=0x16ac4d88 vals=['0xa999e13a', '0xdbbfe252', '0x26d132', '0x217382', '0x1ec86b', '0x26520c', '0x1ed04a', '0x24aa38', '0x267812', '0x8be38b2a', '0x62e2f442', '0x1c5d0322', '0x25f85572', '0x3faab15b', '0x272309fc', '0x46506a3a', '0x4b0c7628', '0xc937ca02', '0x7d9c0a6c', '0xe82bc4a5', '0xf3c4b809', '0xcac42121', '0x843e3001', '0x8dd98251', '0xa78bde3a', '0x8f0436db', '0xae319719', '0xb2eda307', '0x3118f6e1', '0xe57d374b', '0x500cf184', '0x5ba5e4e8', '0x32a54e00', '0xec1f5ce0', '0xf5baaf30', '0xf6d0b19', '0xf6e563ba', '0x1612c3f8', '0x1acecfe6', '0x98fa23c0', '0x4d5e642a', '0xb7ee1e63', '0x1ec27c', '0x24c5b5']
+      kind=5 hash=0x35851775 vals=['0x15adf4b3', '0xb4a1803b', '0x292e795b', '0x50f8110b', '0x55ade442', '0x12afc1c1', '0xe3432543', '0x725eb315', '0x601e4e7b', '0xd71328c3', '0xbfa6ac4b', '0xb8856b', '0x9c076d1b', '0x5dee1952', '0x2bb607d1', '0x7af6c953', '0x10586525', '0x51913a8b', '0xae716561', '0x428a6d48', '0x54eae4c4', '0x3d7e684c', '0x7e90416c', '0x19df291c', '0xdbc5d553', '0xa98dc3d2', '0xf8ce8554', '0x8e302126', '0xcf68f68c', '0x2c492162', '0xc0622949', '0xd2c2a0c5', '0xbb56244d', '0xfc67fd6d', '0x97b6e51d', '0x599d9154', '0x27657fd3', '0x76a64155', '0xc07dd27', '0x4d40b28d', '0xaa20dd63', '0x3e39e54a', '0x5d29af51', '0x45408e38']
+      kind=5 hash=0xc4f8efeb vals=['0xe2e43333', '0x50ae86ef', '0x90a5b54f', '0xdcaf5f9f', '0xdc8f9f08', '0x28f8bf29', '0x35dfd067', '0x24b83555', '0x33020c2f', '0xd66dc723', '0xec769edf', '0x2b096d3f', '0x252bc78f', '0xec6e8df8', '0x6a89fd19', '0x1462f057', '0x3e368745', '0x6a90e41f', '0x2cd5d589', '0x86cb0242', '0xbe0f9d82', '0xd418753e', '0x12ab439e', '0xccd9dee', '0xd4106457', '0x522bd378', '0xfc04c6b6', '0x25d85da4', '0x5232ba7e', '0x1477abe8', '0x6e6cd8a1', '0xa5b173e1', '0xbbba4b9d', '0xfa4d19fd', '0xf46f744d', '0xbbb23ab6', '0x39cda9d7', '0xe3a69d15', '0xd7a3403', '0x39d490dd', '0xfc198247', '0x560eaf00', '0xa11c0799', '0x6c61fd52']
+      kind=5 hash=0xea6c772e vals=['0x0']
+   idx=219 id=0x8e97a64d off=191540 pairs=11
+      kind=5 hash=0x15be61ad vals=['0xbaa3f21b']
+      kind=5 hash=0xda7d5749 vals=['0x0']
+      kind=5 hash=0xc6e534d4 vals=['0xab4636fe']
+      kind=5 hash=0xa55f4e04 vals=['0x0']
+      kind=5 hash=0x3a4941c7 vals=['0x0']
+      kind=5 hash=0xe24f46e8 vals=['0x0']
+      kind=4 hash=0xf3d15462 vals=['0x0']
+      kind=5 hash=0x16ac4d88 vals=['0xa999e13a', '0xdbbfe252', '0x26d132', '0x217382', '0x1ec86b', '0x26520c', '0x1ed04a', '0x24aa38', '0x267812', '0x8be38b2a', '0x62e2f442', '0x1c5d0322', '0x25f85572', '0x3faab15b', '0x272309fc', '0x46506a3a', '0x4b0c7628', '0xc937ca02', '0x7d9c0a6c', '0xe82bc4a5', '0xf3c4b809', '0xcac42121', '0x843e3001', '0x8dd98251', '0xa78bde3a', '0x8f0436db', '0xae319719', '0xb2eda307', '0x3118f6e1', '0xe57d374b', '0x500cf184', '0x5ba5e4e8', '0x32a54e00', '0xec1f5ce0', '0xf5baaf30', '0xf6d0b19', '0xf6e563ba', '0x1612c3f8', '0x1acecfe6', '0x98fa23c0', '0x4d5e642a', '0xb7ee1e63', '0x1ec27c', '0x24c5b5']
+      kind=5 hash=0x35851775 vals=['0x15adf4b3', '0xb4a1803b', '0x292e795b', '0x50f8110b', '0x55ade442', '0x12afc1c1', '0xe3432543', '0x725eb315', '0x601e4e7b', '0xd71328c3', '0xbfa6ac4b', '0xb8856b', '0x9c076d1b', '0x5dee1952', '0x2bb607d1', '0x7af6c953', '0x10586525', '0x51913a8b', '0xae716561', '0x428a6d48', '0x54eae4c4', '0x3d7e684c', '0x7e90416c', '0x19df291c', '0xdbc5d553', '0xa98dc3d2', '0xf8ce8554', '0x8e302126', '0xcf68f68c', '0x2c492162', '0xc0622949', '0xd2c2a0c5', '0xbb56244d', '0xfc67fd6d', '0x97b6e51d', '0x599d9154', '0x27657fd3', '0x76a64155', '0xc07dd27', '0x4d40b28d', '0xaa20dd63', '0x3e39e54a', '0x5d29af51', '0x45408e38']
+      kind=5 hash=0xc4f8efeb vals=['0xe2e43333', '0x50ae86ef', '0x90a5b54f', '0xdcaf5f9f', '0xdc8f9f08', '0x28f8bf29', '0x35dfd067', '0x24b83555', '0x33020c2f', '0xd66dc723', '0xec769edf', '0x2b096d3f', '0x252bc78f', '0xec6e8df8', '0x6a89fd19', '0x1462f057', '0x3e368745', '0x6a90e41f', '0x2cd5d589', '0x86cb0242', '0xbe0f9d82', '0xd418753e', '0x12ab439e', '0xccd9dee', '0xd4106457', '0x522bd378', '0xfc04c6b6', '0x25d85da4', '0x5232ba7e', '0x1477abe8', '0x6e6cd8a1', '0xa5b173e1', '0xbbba4b9d', '0xfa4d19fd', '0xf46f744d', '0xbbb23ab6', '0x39cda9d7', '0xe3a69d15', '0xd7a3403', '0x39d490dd', '0xfc198247', '0x560eaf00', '0xa11c0799', '0x6c61fd52']
+      kind=5 hash=0xea6c772e vals=['0x0']
+   idx=338 id=0xe38e17c7 off=301140 pairs=11
+      kind=5 hash=0x15be61ad vals=['0xd0dd82e1']
+      kind=5 hash=0xda7d5749 vals=['0x0']
+      kind=5 hash=0xc6e534d4 vals=['0xab4636fe']
+      kind=5 hash=0xa55f4e04 vals=['0x0']
+      kind=5 hash=0x3a4941c7 vals=['0x0']
+      kind=5 hash=0xe24f46e8 vals=['0x0']
+      kind=4 hash=0xf3d15462 vals=['0x0']
+      kind=5 hash=0x16ac4d88 vals=['0xa999e13a', '0xdbbfe252', '0x26d132', '0x217382', '0x1ec86b', '0x26520c', '0x1ed04a', '0x24aa38', '0x267812', '0x8be38b2a', '0x62e2f442', '0x1c5d0322', '0x25f85572', '0x3faab15b', '0x272309fc', '0x46506a3a', '0x4b0c7628', '0xc937ca02', '0x7d9c0a6c', '0xe82bc4a5', '0xf3c4b809', '0xcac42121', '0x843e3001', '0x8dd98251', '0xa78bde3a', '0x8f0436db', '0xae319719', '0xb2eda307', '0x3118f6e1', '0xe57d374b', '0x500cf184', '0x5ba5e4e8', '0x32a54e00', '0xec1f5ce0', '0xf5baaf30', '0xf6d0b19', '0xf6e563ba', '0x1612c3f8', '0x1acecfe6', '0x98fa23c0', '0x4d5e642a', '0xb7ee1e63', '0x1ec27c', '0x24c5b5']
+      kind=5 hash=0x35851775 vals=['0x15adf4b3', '0xb4a1803b', '0x292e795b', '0x50f8110b', '0x55ade442', '0x12afc1c1', '0xe3432543', '0x725eb315', '0x601e4e7b', '0xd71328c3', '0xbfa6ac4b', '0xb8856b', '0x9c076d1b', '0x5dee1952', '0x2bb607d1', '0x7af6c953', '0x10586525', '0x51913a8b', '0xae716561', '0x428a6d48', '0x54eae4c4', '0x3d7e684c', '0x7e90416c', '0x19df291c', '0xdbc5d553', '0xa98dc3d2', '0xf8ce8554', '0x8e302126', '0xcf68f68c', '0x2c492162', '0xc0622949', '0xd2c2a0c5', '0xbb56244d', '0xfc67fd6d', '0x97b6e51d', '0x599d9154', '0x27657fd3', '0x76a64155', '0xc07dd27', '0x4d40b28d', '0xaa20dd63', '0x3e39e54a', '0x5d29af51', '0x45408e38']
+      kind=5 hash=0xc4f8efeb vals=['0xe2e43333', '0x50ae86ef', '0x90a5b54f', '0xdcaf5f9f', '0xdc8f9f08', '0x28f8bf29', '0x35dfd067', '0x24b83555', '0x33020c2f', '0xd66dc723', '0xec769edf', '0x2b096d3f', '0x252bc78f', '0xec6e8df8', '0x6a89fd19', '0x1462f057', '0x3e368745', '0x6a90e41f', '0x2cd5d589', '0x86cb0242', '0xbe0f9d82', '0xd418753e', '0x12ab439e', '0xccd9dee', '0xd4106457', '0x522bd378', '0xfc04c6b6', '0x25d85da4', '0x5232ba7e', '0x1477abe8', '0x6e6cd8a1', '0xa5b173e1', '0xbbba4b9d', '0xfa4d19fd', '0xf46f744d', '0xbbb23ab6', '0x39cda9d7', '0xe3a69d15', '0xd7a3403', '0x39d490dd', '0xfc198247', '0x560eaf00', '0xa11c0799', '0x6c61fd52']
+      kind=5 hash=0xea6c772e vals=['0x0']
+B) pares y valores distintos en los 374:
+   par 0x15be61ad distintos=374 (ej ['0x421081b3'])
+   par 0x16ac4d88 distintos=1 [((2845434170, 3686785618, 2543922, 2192258, 2017387, 2511372, 2019402, 2402872, 2521106, 2346945322, 1659040834, 475857698, 637031794, 1068151131, 656607740, 1179675194, 1259107880, 3375876610, 2107378284, 3895182501, 4089755657, 3401851169, 2218668033, 2379842129, 2810961466, 2399418075, 2922485529, 3001918215, 823719649, 3850188619, 1343025540, 1537598696, 849694208, 3961478368, 4122652464, 258804505, 4142228410, 370328568, 449761254, 2566529984, 1298031658, 3085835875, 2015868, 2409909), 374)]
+   par 0x35851775 distintos=1 [((363721907, 3030483003, 690911579, 1358434571, 1437459522, 313508289, 3812828483, 1918808853, 1612598907, 3608357059, 3215371339, 12092779, 2617732379, 1575885138, 733349841, 2062993747, 274228517, 1368472203, 2926667105, 1116368200, 1424680132, 1031694412, 2123383148, 434055452, 3687175507, 2844640210, 4174284116, 2385518886, 3479762572, 742990178, 3227658569, 3535970501, 3142984781, 4234673517, 2545345821, 1503498580, 660963283, 1990607189, 201841959, 1296085645, 2854280547, 1043981642, 1563012945, 1161858616), 374)]
+   par 0x3a4941c7 distintos=4 [((0,), 371), ((2,), 1), ((1,), 1), ((1000,), 1)]
+   par 0xa55f4e04 distintos=2 [((0,), 373), ((1000,), 1)]
+   par 0xc4f8efeb distintos=1 [((3806606131, 1353615087, 2426778959, 3702480799, 3700399880, 687390505, 903860327, 616052053, 855772207, 3597518627, 3967196895, 722038079, 623626127, 3966668280, 1787428121, 342028375, 1043760965, 1787880479, 752211337, 2261451330, 3188694402, 3558372670, 313213854, 214801902, 3557844055, 1378603896, 4228171446, 634936740, 1379056254, 343387112, 1852627105, 2779870177, 3149548445, 4199356925, 4100944973, 3149019830, 969779671, 3819347221, 226112515, 970232029, 4229530183, 1443802880, 2702968729, 1818361170), 374)]
+   par 0xc6e534d4 distintos=1 [((2873505534,), 374)]
+   par 0xda7d5749 distintos=1 [((0,), 374)]
+   par 0xe24f46e8 distintos=1 [((0,), 374)]
+   par 0xea6c772e distintos=1 [((0,), 374)]
+   par 0xf3d15462 distintos=2 [((0,), 284), ((1,), 90)]
+C) kt_hash de nombres candidatos:
+   0200_prt_itemcolor_base          0x9d9832b6
+   Win_0200_prt_itemcolor_base      0xe1a23619
+   itemcolor_base                   0x010a2a80
+   0200_prt_itemcolor_base.kscl     0x72108db5
+   itemcolor                        0x84529190
+D) 0x6d011726 len=85880 cabecera=(b'_DOK0000', 28, 24, 82)
+   id 0x3b6a4a42 en offset=35732
+   id 0x8e97a64d en offset=35748
+   id 0xe38e17c7 en offset=35348
+   arranque de la serie de ids en u32: offset=34660 (en el medio hay 268 ids antes del de itemcolor)
+   idx=  0 (0x000) id=0x136f60db  kscl=0x5582f24d
+   idx=  1 (0x001) id=0x4cbe3448  kscl=0x01819e00
+   idx=  2 (0x002) id=0xa96a6fd8  kscl=0x1dd98c70
+   idx= 45 (0x02d) id=0xefc3e2f1  kscl=0xd23d97f7
+   idx= 98 (0x062) id=0xe74adf5f  kscl=0xbf27a249
+   idx=101 (0x065) id=0x4085d458  kscl=0x1c8c77f0
+   idx=115 (0x073) id=0x3ccca4b1  kscl=0xe3022e37
+   idx=141 (0x08d) id=0x3a107c00  kscl=0x8b833148
+   idx=162 (0x0a2) id=0xd7dd474c  kscl=0x861f097c
+   idx=169 (0x0a9) id=0x25fca3b1  kscl=0xfcea8f37
+   idx=172 (0x0ac) id=0xe38e17c7  kscl=0xd0dd82e1
+   idx=186 (0x0ba) id=0xc761ad3a  kscl=0xc2a01a4e
+   idx=195 (0x0c3) id=0xbb187fb9  kscl=0xfd13702f
+   idx=203 (0x0cb) id=0x9a7db56d  kscl=0xed6d36fb
+   idx=216 (0x0d8) id=0x2a0e85c8  kscl=0x9eeebc80
+   idx=221 (0x0dd) id=0xc6ad7e67  kscl=0x5938a041
+   idx=266 (0x10a) id=0x046171d3  kscl=0x6adb4455
+   idx=268 (0x10c) id=0x3b6a4a42  kscl=0x63fbda46
+   idx=272 (0x110) id=0x8e97a64d  kscl=0xbaa3f21b
+   idx=273 (0x111) id=0x2c98f762  kscl=0xb1714126
+   idx=301 (0x12d) id=0x253ba748  kscl=0x28310b00
+   idx=357 (0x165) id=0xaad4045a  kscl=0x3a82172e
+   idx=365 (0x16d) id=0x9196ce6a  kscl=0x8672071e
+   total u32 desde arranque: 12805

@@ -1,0 +1,26 @@
+constantes layout en pkp_layout.h: 60
+nombres unicos en los 3 kscl: 125
+fnv1a: coincidencias con constantes layout: 4
+    ('Null_btn', 155426747, 'kNameButton')
+    ('CL_0000_parts_btn_common_triggerL', 2914723992, 'kNameHeaderL')
+    ('CL_0000_parts_btn_common_triggerR', 3149610658, 'kNameHeaderR')
+    ('Null_All', 32807288, 'kNameFrame')
+fnv1a de panes itemcolor:
+    0200_prt_itemcolor_base            0x38e86e51 
+    Win_0200_prt_itemcolor_base        0xc658ddf8 
+    0200_prt_editing_pattern           0xb43be9a0 
+    0300_base_skilllist                0x45492abe 
+    0300_base_title_skilllist          0x89a27def 
+    CL_0400_parts_btn_dyeing_0000      0x3b4dae69 
+    CL_0000_parts_tab_caption          0xe3d53353 
+    itemcolor_base                     0x49499bff 
+fnv1: coincidencias con constantes layout: 0
+fnv1 de panes itemcolor:
+    0200_prt_itemcolor_base            0x0f26e539 
+    Win_0200_prt_itemcolor_base        0x93bbc7ba 
+    0200_prt_editing_pattern           0xf9c229ba 
+    0300_base_skilllist                0xef514a5c 
+    0300_base_title_skilllist          0xd2f86173 
+    CL_0400_parts_btn_dyeing_0000      0xae9e221d 
+    CL_0000_parts_tab_caption          0x7984239f 
+    itemcolor_base                     0xb38e63d7 
