@@ -72,6 +72,8 @@ WHITELIST = [
     "docs/MOD-OVERLAY.md",
     "docs/SPEC-CONTAINER.md",
     "docs/SPEC-NAMES.md",
+    # Alcance de la 1.0: documento publico en ingles, enlazado desde README.
+    "docs/ALCANCE-1.0.md",
     "patches",
     "pokopia",
     "schemas",
@@ -115,6 +117,7 @@ MD_PERMITIDOS = {
     "docs/MOD-OVERLAY.md",
     "docs/SPEC-CONTAINER.md",
     "docs/SPEC-NAMES.md",
+    "docs/ALCANCE-1.0.md",
     "patches/README.md",
     "ejemplos/a1-texto-hueco0/LEEME.md",
     "ejemplos/a2-nameindex-hueco0/LEEME.md",

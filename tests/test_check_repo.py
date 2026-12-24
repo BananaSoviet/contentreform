@@ -199,6 +199,38 @@ def test_lista_blanca_se_lee_del_constructor_de_la_release():
     assert "informes" not in entradas and "tools" not in entradas, entradas
 
 
+def _build_release():
+    """`tools/build_release.py` cargado por ruta: vive en tools/, no es importable."""
+    ruta = RAIZ / "tools" / "build_release.py"
+    spec = importlib.util.spec_from_file_location("build_release_del_repo", ruta)
+    modulo = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modulo)  # type: ignore[union-attr]
+    return modulo
+
+
+def test_el_alcance_de_la_1_0_viaja_en_la_release(tmp_path):
+    """`docs/ALCANCE-1.0.md` tiene que entrar y pasar la compuerta de `.md`.
+
+    Hacen falta las dos cosas: la WHITELIST decide que fichero se archiva y
+    `MD_PERMITIDOS` rechaza cualquier `.md` no declarado aunque ya este en la
+    release. Y el guardian de estructura tiene que dar por buena la carpeta con
+    ese documento dentro.
+    """
+    build_release = _build_release()
+    assert "docs/ALCANCE-1.0.md" in build_release.WHITELIST, "falta de la WHITELIST"
+    assert "docs/ALCANCE-1.0.md" in build_release.MD_PERMITIDOS, "falta de MD_PERMITIDOS"
+    sueltos = sorted(
+        e for e in build_release.WHITELIST
+        if e.lower().endswith(".md") and e not in build_release.MD_PERMITIDOS
+    )
+    assert sueltos == [], "entradas .md de la lista blanca sin declarar: %s" % sueltos
+
+    (tmp_path / "docs").mkdir()
+    (tmp_path / "docs" / "ALCANCE-1.0.md").write_text("# scope\n", encoding="utf-8")
+    (tmp_path / "README.md").write_text("# repo\n", encoding="utf-8")
+    assert build_release.comprobar_estructura(tmp_path) == []
+
+
 # ---------------------------------------------------------------------------
 # Aviso de texto en claro en un mod (no es un fallo: es un aviso)
 # ---------------------------------------------------------------------------
