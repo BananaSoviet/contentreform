@@ -1,0 +1,558 @@
+{
+ "0": {
+  "id": 0,
+  "menciones": [
+   "2.0.1.toml:79 ntroller (index global 0x34c3828 into the npad id table 0x2849768): 2 full-key connected, 0 handheld connected",
+   "2.0.1.toml:198 slot 3 (vt+0x18) of vtable 0x325ab78: execute callback of field-ability-1 command 82 (co",
+   "2.0.1.toml:235 9 binds GOT 0x3486398 (base 0x325a5e8) + 0x10 = vtable 0x325a5f8 at command +0x730, kind byte +0x738 = 9",
+   "2.0.1.toml:240 ute (vf+0x18) of held-item command kind 9 (class vtable 0x325a5f8 slot 3); only runs for a local player; eats when it"
+  ],
+  "r64_201a": {
+   "count": 201,
+   "stride": 4,
+   "version": 0,
+   "tail": 4,
+   "len": 872,
+   "stride_alt": [
+    [
+     4,
+     4
+    ]
+   ]
+  },
+  "c97_300": [],
+  "c97_300_mismo_id": [
+   0
+  ]
+ },
+ "1": {
+  "id": 1,
+  "menciones": [
+   "2.0.1.toml:3112 x10c248); content condition 0xaf0 compares it (op table 1 >, 2 >=, 3 ==, 4 <=, 5 <)",
+   "3.0.0.toml:3114 x10c248); content condition 0xaf0 compares it (op table 1 >, 2 >=, 3 ==, 4 <=, 5 <)"
+  ],
+  "r64_201a": {
+   "count": 2001,
+   "stride": 16,
+   "version": 0,
+   "tail": 0,
+   "len": 32080,
+   "stride_alt": [
+    [
+     16,
+     0
+    ]
+   ]
+  },
+  "c97_300": []
+ },
+ "51": {
+  "id": 51,
+  "menciones": [
+   "2.0.1.toml:1126 an object id (from vt+0x260) to a row of building table 51",
+   "3.0.0.toml:1128 an object id (from vt+0x260) to a row of building table 51"
+  ],
+  "r64_201a": {
+   "count": 128,
+   "stride": 92,
+   "version": 0,
+   "tail": 0,
+   "len": 11840,
+   "stride_alt": [
+    [
+     92,
+     0
+    ]
+   ]
+  },
+  "c97_300": []
+ },
+ "70": {
+  "id": 70,
+  "menciones": [
+   "2.0.1.toml:319 , flag) evaluates row condition `which` live from table 70 via the kind function table; kind 0 or > 0x17 -> 1",
+   "3.0.0.toml:321 , flag) evaluates row condition `which` live from table 70 via the kind function table; kind 0 or > 0x17 -> 1"
+  ],
+  "r64_201a": {
+   "count": 2048,
+   "stride": 36,
+   "version": 3,
+   "tail": 0,
+   "len": 73792,
+   "stride_alt": [
+    [
+     36,
+     0
+    ]
+   ]
+  },
+  "c97_300": []
+ },
+ "514": {
+  "id": 514,
+  "menciones": [
+   "2.0.1.toml:415 table 514 (manager table slot 0x7a, rows 0..100): first loop decides",
+   "3.0.0.toml:417 table 514 (manager table slot 0x7a, rows 0..100): first loop decides"
+  ],
+  "r64_201a": {
+   "count": 101,
+   "stride": 4,
+   "version": 0,
+   "tail": 4,
+   "len": 472,
+   "stride_alt": [
+    [
+     4,
+     4
+    ]
+   ]
+  },
+  "c97_300": [
+   572
+  ]
+ },
+ "516": {
+  "id": 516,
+  "menciones": [
+   "2.0.1.toml:1225 nt of u16 thresholds (+0..+0x12) <= points in the table 516 row for the stage; down=1 uses the lower set +0x14..+0x24",
+   "3.0.0.toml:1227 nt of u16 thresholds (+0..+0x12) <= points in the table 516 row for the stage; down=1 uses the lower set +0x14..+0x24"
+  ],
+  "r64_201a": {
+   "count": 13,
+   "stride": 40,
+   "version": 0,
+   "tail": 0,
+   "len": 584,
+   "stride_alt": [
+    [
+     40,
+     0
+    ]
+   ]
+  },
+  "c97_300": [
+   574
+  ]
+ },
+ "537": {
+  "id": 537,
+  "menciones": [
+   "2.0.1.toml:3173 er stage (index = stage); row of table slot 0x91 (table 537) -> u16 BGM id; lives in m_advanceSaveData +0x1040",
+   "3.0.0.toml:3175 er stage (index = stage); row of table slot 0x91 (table 537) -> u16 BGM id; lives in m_advanceSaveData +0x1040"
+  ],
+  "r64_201a": {
+   "count": 251,
+   "stride": 4,
+   "version": 0,
+   "tail": 4,
+   "len": 1072,
+   "stride_alt": [
+    [
+     4,
+     4
+    ]
+   ]
+  },
+  "c97_300": []
+ },
+ "960": {
+  "id": 960,
+  "menciones": [
+   "2.0.1.toml:1383 reader of table 1093 / table 960 talk tables (caller 0xaf12c)",
+   "3.0.0.toml:1385 reader of table 1093 / table 960 talk tables (caller 0xaf12c)"
+  ],
+  "r64_201a": {
+   "count": 201,
+   "stride": 72,
+   "version": 2,
+   "tail": 0,
+   "len": 14536,
+   "stride_alt": [
+    [
+     72,
+     0
+    ]
+   ]
+  },
+  "c97_300": []
+ },
+ "983": {
+  "id": 983,
+  "menciones": [
+   "2.0.1.toml:326 (item) item category (table 983 +0x3a) == 2 and its object id maps via 0xa58540 to a buildi",
+   "2.0.1.toml:345 t w2, flag w3) gives a purchase by item category (table 983 row +0x3a): 0x0e/0x11/0x12 nothing; 0x0f recipe via 0x2e724",
+   "2.0.1.toml:2718 4, 8, 21, 18, 16 by frequency) [item table (romfs table 983) record]",
+   "3.0.0.toml:328 (item) item category (table 983 +0x3a) == 2 and its object id maps via 0xa58540 to a buildi"
+  ],
+  "r64_201a": {
+   "count": 4600,
+   "stride": 68,
+   "version": 3,
+   "tail": 0,
+   "len": 312864,
+   "stride_alt": [
+    [
+     68,
+     0
+    ]
+   ]
+  },
+  "c97_300": []
+ },
+ "1054": {
+  "id": 1054,
+  "menciones": [
+   "2.0.1.toml:1828 (group = table 1054 row +0x11) -> kept tally R[0x3565860] u32[group] + sum over",
+   "2.0.1.toml:2513 base of the habitat group tally (u32 per table 1054 group, 0x194 bytes) read by 0x6166d8; list of extra entries",
+   "3.0.0.toml:1830 (group = table 1054 row +0x11) -> kept tally R[0x3565860] u32[group] + sum over",
+   "3.0.0.toml:2515 # base of the habitat group tally (u32 per table 1054 group, 0x194 bytes) read by 0x6166d8; list of extra entries"
+  ],
+  "r64_201a": {
+   "count": 101,
+   "stride": 24,
+   "version": 0,
+   "tail": 0,
+   "len": 2488,
+   "stride_alt": [
+    [
+     24,
+     0
+    ]
+   ]
+  },
+  "c97_300": []
+ },
+ "1093": {
+  "id": 1093,
+  "menciones": [
+   "2.0.1.toml:1383 reader of table 1093 / table 960 talk tables (caller 0xaf12c)",
+   "2.0.1.toml:1388 talk selector stage reading table 1093 rows +6/+7/+8 (calls return 0x4c791c / 0x4c7958 / 0x4c79ac)",
+   "3.0.0.toml:1385 reader of table 1093 / table 960 talk tables (caller 0xaf12c)",
+   "3.0.0.toml:1390 talk selector stage reading table 1093 rows +6/+7/+8 (calls return 0x4c791c / 0x4c7958 / 0x4c79ac)"
+  ],
+  "r64_201a": {
+   "count": 8,
+   "stride": 12,
+   "version": 2,
+   "tail": 0,
+   "len": 160,
+   "stride_alt": [
+    [
+     12,
+     0
+    ]
+   ]
+  },
+  "c97_300": [
+   1213
+  ]
+ },
+ "1105": {
+  "id": 1105,
+  "menciones": [
+   "2.0.1.toml:1224 tage of 0x28407c(idx), plus a facility bonus from table 1105",
+   "3.0.0.toml:1226 tage of 0x28407c(idx), plus a facility bonus from table 1105"
+  ],
+  "r64_201a": {
+   "count": 6,
+   "stride": 4,
+   "version": 0,
+   "tail": 0,
+   "len": 88,
+   "stride_alt": [
+    [
+     4,
+     0
+    ]
+   ]
+  },
+  "c97_300": [
+   1225
+  ]
+ },
+ "1108": {
+  "id": 1108,
+  "menciones": [
+   "2.0.1.toml:421 9 gimmick, w20 local record id, x21 row holder of table 1108 at +0x4a; tbz w0 after 0xa94bbc at 0x7e6938",
+   "3.0.0.toml:423 9 gimmick, w20 local record id, x21 row holder of table 1108 at +0x4a; tbz w0 after 0xa94bbc at 0x7e6938"
+  ],
+  "r64_201a": {
+   "count": 32,
+   "stride": 16,
+   "version": 0,
+   "tail": 0,
+   "len": 576,
+   "stride_alt": [
+    [
+     16,
+     0
+    ]
+   ]
+  },
+  "c97_300": [
+   1228
+  ]
+ },
+ "1183": {
+  "id": 1183,
+  "menciones": [
+   "2.0.1.toml:2515 default row of the stage table (romfs table 1183, 8-byte rows, +2 = stage type: 1 story, 2 Dream, 3 town, 4",
+   "3.0.0.toml:2517 default row of the stage table (romfs table 1183, 8-byte rows, +2 = stage type: 1 story, 2 Dream, 3 town, 4"
+  ],
+  "r64_201a": {
+   "count": 32,
+   "stride": 8,
+   "version": 2,
+   "tail": 0,
+   "len": 320,
+   "stride_alt": [
+    [
+     8,
+     0
+    ]
+   ]
+  },
+  "c97_300": []
+ },
+ "1200": {
+  "id": 1200,
+  "menciones": [
+   "2.0.1.toml:1713 max level of table 1200 rows of this stage whose quest is done; used for the warp p",
+   "3.0.0.toml:1715 max level of table 1200 rows of this stage whose quest is done; used for the warp p"
+  ],
+  "r64_201a": {
+   "count": 21,
+   "stride": 12,
+   "version": 0,
+   "tail": 4,
+   "len": 320,
+   "stride_alt": [
+    [
+     12,
+     4
+    ]
+   ]
+  },
+  "c97_300": [
+   1345
+  ]
+ },
+ "1203": {
+  "id": 1203,
+  "menciones": [
+   "2.0.1.toml:1735 1206/table 1204/table 1205/table 1210/table 1207/table 1203); rejects id outside 1..1000",
+   "3.0.0.toml:1737 1206/table 1204/table 1205/table 1210/table 1207/table 1203); rejects id outside 1..1000"
+  ],
+  "r64_201a": {
+   "count": 201,
+   "stride": 184,
+   "version": 3,
+   "tail": 0,
+   "len": 37048,
+   "stride_alt": [
+    [
+     184,
+     0
+    ]
+   ]
+  },
+  "c97_300": [
+   1348
+  ]
+ },
+ "1204": {
+  "id": 1204,
+  "menciones": [
+   "2.0.1.toml:1735 ) quest id -> table row pointer (zone tables 1206/table 1204/table 1205/table 1210/table 1207/table 1203); rejects id ou",
+   "3.0.0.toml:1737 ) quest id -> table row pointer (zone tables 1206/table 1204/table 1205/table 1210/table 1207/table 1203); rejects id ou"
+  ],
+  "r64_201a": {
+   "count": 161,
+   "stride": 184,
+   "version": 0,
+   "tail": 0,
+   "len": 29688,
+   "stride_alt": [
+    [
+     184,
+     0
+    ]
+   ]
+  },
+  "c97_300": [
+   1351
+  ]
+ },
+ "1205": {
+  "id": 1205,
+  "menciones": [
+   "2.0.1.toml:1735 -> table row pointer (zone tables 1206/table 1204/table 1205/table 1210/table 1207/table 1203); rejects id outside 1..10",
+   "3.0.0.toml:1737 -> table row pointer (zone tables 1206/table 1204/table 1205/table 1210/table 1207/table 1203); rejects id outside 1..10"
+  ],
+  "r64_201a": {
+   "count": 161,
+   "stride": 184,
+   "version": 0,
+   "tail": 0,
+   "len": 29688,
+   "stride_alt": [
+    [
+     184,
+     0
+    ]
+   ]
+  },
+  "c97_300": [
+   1352
+  ]
+ },
+ "1206": {
+  "id": 1206,
+  "menciones": [
+   "2.0.1.toml:1735 (id) quest id -> table row pointer (zone tables 1206/table 1204/table 1205/table 1210/table 1207/table 1203); re",
+   "3.0.0.toml:1737 (id) quest id -> table row pointer (zone tables 1206/table 1204/table 1205/table 1210/table 1207/table 1203); re"
+  ],
+  "r64_201a": {
+   "count": 161,
+   "stride": 184,
+   "version": 0,
+   "tail": 0,
+   "len": 29688,
+   "stride_alt": [
+    [
+     184,
+     0
+    ]
+   ]
+  },
+  "c97_300": [
+   1353
+  ]
+ },
+ "1207": {
+  "id": 1207,
+  "menciones": [
+   "2.0.1.toml:1735 zone tables 1206/table 1204/table 1205/table 1210/table 1207/table 1203); rejects id outside 1..1000",
+   "3.0.0.toml:1737 zone tables 1206/table 1204/table 1205/table 1210/table 1207/table 1203); rejects id outside 1..1000"
+  ],
+  "r64_201a": {
+   "count": 161,
+   "stride": 184,
+   "version": 0,
+   "tail": 0,
+   "len": 29688,
+   "stride_alt": [
+    [
+     184,
+     0
+    ]
+   ]
+  },
+  "c97_300": [
+   1354
+  ]
+ },
+ "1208": {
+  "id": 1208,
+  "menciones": [
+   "2.0.1.toml:1720 flags every wait-list A quest whose table 1208 row has +4 or +5 in 1..200 without testing the request reco",
+   "3.0.0.toml:1722 flags every wait-list A quest whose table 1208 row has +4 or +5 in 1..200 without testing the request reco"
+  ],
+  "r64_201a": {
+   "count": 101,
+   "stride": 8,
+   "version": 0,
+   "tail": 0,
+   "len": 872,
+   "stride_alt": [
+    [
+     8,
+     0
+    ]
+   ]
+  },
+  "c97_300": []
+ },
+ "1209": {
+  "id": 1209,
+  "menciones": [
+   "2.0.1.toml:1230 2 offered, 3 active, 4 in progress, 5 done, from table 1209 and quest states",
+   "2.0.1.toml:1280 requests app: unique-via-table 1209 rows (kind 3) use 0x10f180; 0xe8e9e0 builds kind 4 rows (ow",
+   "3.0.0.toml:1232 2 offered, 3 active, 4 in progress, 5 done, from table 1209 and quest states",
+   "3.0.0.toml:1282 requests app: unique-via-table 1209 rows (kind 3) use 0x10f180; 0xe8e9e0 builds kind 4 rows (ow"
+  ],
+  "r64_201a": {
+   "count": 201,
+   "stride": 28,
+   "version": 0,
+   "tail": 4,
+   "len": 5696,
+   "stride_alt": [
+    [
+     28,
+     4
+    ]
+   ]
+  },
+  "c97_300": []
+ },
+ "1210": {
+  "id": 1210,
+  "menciones": [
+   "2.0.1.toml:1735 w pointer (zone tables 1206/table 1204/table 1205/table 1210/table 1207/table 1203); rejects id outside 1..1000",
+   "3.0.0.toml:1737 w pointer (zone tables 1206/table 1204/table 1205/table 1210/table 1207/table 1203); rejects id outside 1..1000"
+  ],
+  "r64_201a": {
+   "count": 161,
+   "stride": 184,
+   "version": 0,
+   "tail": 0,
+   "len": 29688,
+   "stride_alt": [
+    [
+     184,
+     0
+    ]
+   ]
+  },
+  "c97_300": [
+   1357
+  ]
+ },
+ "4609": {
+  "id": 4609,
+  "menciones": [
+   "2.0.1.toml:1404 6 text ids 1..800 through table slot 0x3b8 (banks table 4609..table 4617 by language)",
+   "3.0.0.toml:1406 6 text ids 1..800 through table slot 0x3b8 (banks table 4609..table 4617 by language)"
+  ],
+  "r64_201a": null,
+  "c97_300": []
+ },
+ "4617": {
+  "id": 4617,
+  "menciones": [
+   "2.0.1.toml:1404 ..800 through table slot 0x3b8 (banks table 4609..table 4617 by language)",
+   "3.0.0.toml:1406 ..800 through table slot 0x3b8 (banks table 4609..table 4617 by language)"
+  ],
+  "r64_201a": null,
+  "c97_300": []
+ },
+ "4880": {
+  "id": 4880,
+  "menciones": [
+   "2.0.1.toml:2356 u8 per PC tile 0..5 = text id in bank table 4880: [1, 2, 6, 5, 7, 8] = challenges, shop, link play (tile 2),",
+   "3.0.0.toml:2358 # u8 per PC tile 0..5 = text id in bank table 4880: [1, 2, 6, 5, 7, 8] = challenges, shop, link play (tile 2),"
+  ],
+  "r64_201a": null,
+  "c97_300": []
+ },
+ "5123": {
+  "id": 5123,
+  "menciones": [
+   "2.0.1.toml:1269 nd 0x44, text id}) shows a notice line (e.g. text table 5123 line 0x10d); also used for the NPC busy line 0xf1",
+   "3.0.0.toml:1271 nd 0x44, text id}) shows a notice line (e.g. text table 5123 line 0x10d); also used for the NPC busy line 0xf1"
+  ],
+  "r64_201a": null,
+  "c97_300": []
+ }
+}

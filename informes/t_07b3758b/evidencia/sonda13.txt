@@ -1,0 +1,29 @@
+familias por forma del cuerpo:
+  filas       1636 tablas     4079976 B  (69.9 % de bytes)
+  constante    643 tablas      461912 B  (7.9 % de bytes)
+  cadena       169 tablas     1291584 B  (22.1 % de bytes)
+  pool4          2 tablas        3168 B  (0.1 % de bytes)
+
+tablas con texto (ascii o CJK): 171
+  por subforma: {'cadena': 169, 'pool4': 2}
+
+payloads repetidos: 57 grupos, 1325 tablas, 283088 bytes en repetidas
+bloques de >=9 ids consecutivos con el MISMO payload: 22
+   18 ids 1025..1042
+   9 ids 2250..2258
+   27 ids 2700..2726
+   9 ids 2997..3005
+   9 ids 3267..3275
+   72 ids 3384..3455
+   9 ids 3465..3473
+   27 ids 3555..3581
+   27 ids 3600..3626
+   90 ids 3636..3725
+   90 ids 3906..3995
+   27 ids 4149..4175
+   54 ids 4221..4274
+   9 ids 4284..4292
+   9 ids 2790..2798
+
+#2250 c=1000 s=9 v=2 t=0  primeros 36 B de cuerpo: 401f000000000000391f000000000000321f0000000000002b1f000000000000241f0000
+  filas 0..3: ['401f00000000000039', '1f000000000000321f', '0000000000002b1f00', '0000000000241f0000']

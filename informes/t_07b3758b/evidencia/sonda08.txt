@@ -1,0 +1,5 @@
+tipos en kidstypeinfodb.yml: 1375 (hashes unicos 1375)
+hashes totales (tipos+props) en el yml: 4957
+u32 examinados: 1461225 ; coinciden con nombre de tipo: 0 (0.0000 %)
+tablas con >=1 coincidencia: 0 de 2450
+tablas con >=20%% de filas con coincidencia:

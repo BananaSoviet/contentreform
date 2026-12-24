@@ -1,0 +1,69 @@
+tablas con texto: 171
+  texto_localizado     53 tablas     661168 B
+  ruido               112 tablas     605880 B
+  marcador              1 tablas      16448 B
+  SE_nombres            2 tablas       8248 B
+  Scene_nombres         1 tablas       1920 B
+  plantilla             1 tablas        904 B
+  TrackGain             1 tablas        184 B
+
+no ruido:
+  #1015  c=31   s=48  texto_localizado {'kana': 0, 'han': 14, 'hangul': 0, 'asc': 0}
+  #1229  c=64   s=29  Scene_nombres    
+  #1261  c=300  s=23  SE_nombres       
+  #1281  c=101  s=12  SE_nombres       
+  #1372  c=128  s=20  texto_localizado {'kana': 508, 'han': 0, 'hangul': 0, 'asc': 0}
+  #1373  c=1024 s=16  marcador         
+  #1599  c=8    s=15  texto_localizado {'kana': 0, 'han': 0, 'hangul': 12, 'asc': 0}
+  #1621  c=32   s=15  texto_localizado {'kana': 55, 'han': 39, 'hangul': 0, 'asc': 0}
+  #1667  c=100  s=8   texto_localizado {'kana': 0, 'han': 2, 'hangul': 0, 'asc': 0}
+  #1668  c=502  s=12  texto_localizado {'kana': 0, 'han': 3, 'hangul': 5, 'asc': 11}
+  #1677  c=2801 s=12  texto_localizado {'kana': 0, 'han': 3, 'hangul': 4, 'asc': 10}
+  #1678  c=501  s=28  texto_localizado {'kana': 0, 'han': 2, 'hangul': 2, 'asc': 0}
+  #1680  c=12001 s=8   texto_localizado {'kana': 0, 'han': 8, 'hangul': 4, 'asc': 7}
+  #1682  c=501  s=8   texto_localizado {'kana': 0, 'han': 2, 'hangul': 0, 'asc': 0}
+  #1683  c=501  s=8   texto_localizado {'kana': 0, 'han': 2, 'hangul': 0, 'asc': 0}
+  #1684  c=6001 s=8   texto_localizado {'kana': 0, 'han': 7, 'hangul': 4, 'asc': 0}
+  #1687  c=6071 s=8   texto_localizado {'kana': 0, 'han': 5, 'hangul': 4, 'asc': 2}
+  #1688  c=17239 s=8   texto_localizado {'kana': 0, 'han': 13, 'hangul': 9, 'asc': 0}
+  #1690  c=6001 s=8   texto_localizado {'kana': 0, 'han': 8, 'hangul': 6, 'asc': 0}
+  #1691  c=6001 s=8   texto_localizado {'kana': 0, 'han': 11, 'hangul': 4, 'asc': 3}
+  #1692  c=6001 s=8   texto_localizado {'kana': 0, 'han': 30, 'hangul': 2, 'asc': 9}
+  #1693  c=1501 s=8   texto_localizado {'kana': 0, 'han': 4, 'hangul': 2, 'asc': 0}
+  #1697  c=4201 s=8   texto_localizado {'kana': 0, 'han': 1, 'hangul': 1, 'asc': 8}
+  #1700  c=1001 s=8   texto_localizado {'kana': 0, 'han': 1, 'hangul': 2, 'asc': 0}
+  #1701  c=301  s=8   texto_localizado {'kana': 0, 'han': 1, 'hangul': 0, 'asc': 2}
+  #2522  c=16   s=18  texto_localizado {'kana': 0, 'han': 0, 'hangul': 0, 'asc': 4}
+  #26    c=3    s=40  TrackGain        
+  #3042  c=1    s=28  texto_localizado {'kana': 6, 'han': 1, 'hangul': 0, 'asc': 0}
+  #3043  c=1    s=28  texto_localizado {'kana': 6, 'han': 1, 'hangul': 0, 'asc': 0}
+  #3044  c=1    s=28  texto_localizado {'kana': 6, 'han': 1, 'hangul': 0, 'asc': 0}
+  #3045  c=1    s=28  texto_localizado {'kana': 6, 'han': 1, 'hangul': 0, 'asc': 0}
+  #3046  c=1    s=28  texto_localizado {'kana': 6, 'han': 1, 'hangul': 0, 'asc': 0}
+  #3047  c=1    s=28  texto_localizado {'kana': 6, 'han': 1, 'hangul': 0, 'asc': 0}
+  #3048  c=1    s=28  texto_localizado {'kana': 6, 'han': 1, 'hangul': 0, 'asc': 0}
+  #3049  c=1    s=28  texto_localizado {'kana': 6, 'han': 1, 'hangul': 0, 'asc': 0}
+  #3050  c=1    s=28  texto_localizado {'kana': 6, 'han': 1, 'hangul': 0, 'asc': 0}
+  #3511  c=10   s=78  texto_localizado {'kana': 0, 'han': 0, 'hangul': 0, 'asc': 14}
+  #3513  c=10   s=84  texto_localizado {'kana': 0, 'han': 0, 'hangul': 0, 'asc': 17}
+  #3517  c=10   s=84  plantilla        
+  #5256  c=32   s=7   texto_localizado {'kana': 5, 'han': 0, 'hangul': 0, 'asc': 2}
+  #5257  c=32   s=7   texto_localizado {'kana': 5, 'han': 0, 'hangul': 0, 'asc': 2}
+  #5258  c=32   s=7   texto_localizado {'kana': 5, 'han': 0, 'hangul': 0, 'asc': 2}
+  #5259  c=32   s=7   texto_localizado {'kana': 5, 'han': 0, 'hangul': 0, 'asc': 2}
+  #5260  c=32   s=7   texto_localizado {'kana': 5, 'han': 0, 'hangul': 0, 'asc': 2}
+  #5261  c=32   s=7   texto_localizado {'kana': 5, 'han': 0, 'hangul': 0, 'asc': 2}
+  #5262  c=32   s=7   texto_localizado {'kana': 5, 'han': 0, 'hangul': 0, 'asc': 2}
+  #5263  c=32   s=7   texto_localizado {'kana': 5, 'han': 0, 'hangul': 0, 'asc': 2}
+  #5264  c=32   s=7   texto_localizado {'kana': 5, 'han': 0, 'hangul': 0, 'asc': 2}
+  #563   c=601  s=8   texto_localizado {'kana': 0, 'han': 0, 'hangul': 14, 'asc': 15}
+  #600   c=21   s=8   texto_localizado {'kana': 0, 'han': 2, 'hangul': 0, 'asc': 0}
+  #61    c=513  s=76  texto_localizado {'kana': 0, 'han': 0, 'hangul': 5, 'asc': 58}
+  #643   c=31   s=48  texto_localizado {'kana': 0, 'han': 14, 'hangul': 0, 'asc': 0}
+  #779   c=31   s=48  texto_localizado {'kana': 0, 'han': 19, 'hangul': 0, 'asc': 0}
+  #810   c=31   s=48  texto_localizado {'kana': 0, 'han': 9, 'hangul': 0, 'asc': 0}
+  #844   c=31   s=48  texto_localizado {'kana': 0, 'han': 19, 'hangul': 0, 'asc': 0}
+  #864   c=31   s=48  texto_localizado {'kana': 0, 'han': 14, 'hangul': 0, 'asc': 4}
+  #909   c=31   s=48  texto_localizado {'kana': 0, 'han': 42, 'hangul': 0, 'asc': 0}
+  #944   c=31   s=48  texto_localizado {'kana': 0, 'han': 0, 'hangul': 4, 'asc': 0}
+  #989   c=31   s=48  texto_localizado {'kana': 0, 'han': 0, 'hangul': 12, 'asc': 0}

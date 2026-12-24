@@ -1,0 +1,54 @@
+anclas exactas (id 2.0.1a -> primer id 3.0.0 con mismo sha): 7499
+
+objetivo  delta_prev  delta_next  id3_prob  en_2450?
+  #51     4           4           55        si c=128 s=92 v=0 t=0
+  #70     4           5           -         no
+  #537    62          62          599       si c=251 s=4 v=0 t=4
+  #960    113         113         1073      si c=201 s=72 v=3 t=0
+  #983    114         114         1097      no
+  #1054   119         120         -         no
+  #1183   143         143         1326      si c=32 s=8 v=2 t=0
+  #1200   145         145         1345      si c=21 s=12 v=0 t=4
+  #1208   147         147         1355      si c=101 s=8 v=0 t=0
+  #1209   147         147         1356      si c=201 s=28 v=0 t=4
+  #1      None        4           -         no
+  #112    -30         -30         82        no
+  #514    58          58          572       si c=101 s=4 v=0 t=4
+  #516    58          58          574       si c=13 s=40 v=0 t=0
+  #1093   120         120         1213      si c=8 s=12 v=2 t=0
+  #1105   120         120         1225      si c=6 s=4 v=0 t=0
+  #1108   120         120         1228      si c=32 s=16 v=0 t=0
+  #1203   145         145         1348      si c=201 s=184 v=3 t=0
+  #1204   147         147         1351      si c=161 s=184 v=0 t=0
+  #1205   147         147         1352      si c=161 s=184 v=0 t=0
+  #1206   147         147         1353      si c=161 s=184 v=0 t=0
+  #1207   147         147         1354      si c=161 s=184 v=0 t=0
+  #1210   147         147         1357      si c=161 s=184 v=0 t=0
+
+deltas mas frecuentes: [(592, 1219), (206, 974), (392, 417), (64, 370), (148, 299), (242, 158), (278, 136), (595, 109), (269, 85), (300, 69), (179, 62), (287, 57), (5, 41), (120, 37), (4, 30)]
+tramos de delta constante (anclas): 3670; primeros 25:
+   id2=2 -> id3=6 delta=+4
+   id2=71 -> id3=76 delta=+5
+   id2=78 -> id3=82 delta=+4
+   id2=79 -> id3=82 delta=+3
+   id2=80 -> id3=82 delta=+2
+   id2=81 -> id3=82 delta=+1
+   id2=82 -> id3=82 delta=+0
+   id2=83 -> id3=82 delta=-1
+   id2=84 -> id3=82 delta=-2
+   id2=85 -> id3=82 delta=-3
+   id2=86 -> id3=82 delta=-4
+   id2=87 -> id3=92 delta=+5
+   id2=88 -> id3=82 delta=-6
+   id2=89 -> id3=82 delta=-7
+   id2=90 -> id3=82 delta=-8
+   id2=91 -> id3=82 delta=-9
+   id2=92 -> id3=82 delta=-10
+   id2=93 -> id3=82 delta=-11
+   id2=94 -> id3=82 delta=-12
+   id2=95 -> id3=100 delta=+5
+   id2=98 -> id3=82 delta=-16
+   id2=99 -> id3=82 delta=-17
+   id2=100 -> id3=82 delta=-18
+   id2=101 -> id3=82 delta=-19
+   id2=102 -> id3=107 delta=+5

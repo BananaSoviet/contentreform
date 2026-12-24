@@ -1,0 +1,31 @@
+tablas con cadenas ASCII >=5 bytes: 68 de 2450 ; total cadenas: 1881
+muestra (primeras 25 por numero de cadenas):
+  #1373  c=1024  s=16  n=1018 ['-2146826265', '-2146826265', '-2146826265']
+  #1261  c=300   s=23  n=174  ['SE_EVT_EMO_EXCLAMATION', 'SE_EVT_EMO_QUESTION', 'SE_EVT_EMO_ANNOY']
+  #1309  c=41    s=112 n=80   ['"E)\\/?', '0?333?', 'L?333?']
+  #1702  c=151   s=164 n=78   ['`jGff&?', 'zEff&?H', 'p?ff&?{']
+  #532   c=1024  s=32  n=66   ['?333?', '@333?', '?ff&@']
+  #1125  c=750   s=20  n=61   ['@33s?n', '@fff?x', '?ff&@33']
+  #61    c=513   s=76  n=58   ['aE=5)F', 'H-yEa', ')LpEfI']
+  #1229  c=64    s=29  n=46   ['Scene_GlobalFade_wBGM', 'Scene_2P_GlobalFade_wBGM', 'Scene_GlobalFade']
+  #1186  c=1024  s=104 n=24   ['?ff&Aff&A', '?ffRBffRBE', '?33;B33;BQ']
+  #3513  c=10    s=84  n=17   ['Buongiorno! Ti stavi facendo un bel sonn', 'Oh? Stai cercando qualcosa?', 'Oooh! Ma questo ']
+  #563   c=601   s=8   n=15   ['hI^c}?7', '%}L){u%', 'szQD4']
+  #3511  c=10    s=78  n=14   ['Rise and shine! You certainly look well ', 'Hm? Are you looking for something?', 'Oho! A <$cdef(27)>Pok']
+  #886   c=31    s=48  n=14   [' |voP', ' |voP', ' |voP']
+  #1007  c=31    s=48  n=12   ['Q$eLP', 'Q$eLP', 'Q$eLP']
+  #3517  c=10    s=84  n=11   ['!<br>', ' <$cdef(27)>', '</color>']
+  #1668  c=502   s=12  n=11   ['j ,U4', '/1Uo?', '%4B9J']
+  #1677  c=2801  s=12  n=10   ['}NAzj', "'mX;?", '@Kzp=']
+  #752   c=31    s=48  n=10   ['|:}M0', '|:}M0', '|:}M0']
+  #1692  c=6001  s=8   n=9    ['l@?lQ', 'bfF&d', '&b<fu']
+  #1281  c=101   s=12  n=9    ['SE_GMK_S002_FIREWORK2_EXPLOSION_WHITE', 'SE_GMK_S002_CLOCK2_LOOP', 'SE_GMK_S002_CLOCK2_CHIME']
+  #735   c=31    s=48  n=9    ['W\\1EK4', 'W\\1EK4', 'W\\1EK4']
+  #726   c=31    s=48  n=9    ["UE+ '", "UE+ '", "UE+ '"]
+  #1697  c=4201  s=8   n=8    ['m?F@o', 'k !ry', 'm5[gJ']
+  #1680  c=12001 s=8   n=7    ['Y62N#', 'lFbS#', '`|7n#']
+  #973   c=31    s=48  n=7    ['L.+n<', 'L.+n<', 'L.+n<']
+
+stubs con ref en vtable forma #1227 (vtable[0]=0xb145c0 y +0x48=stub): 1272 de 2025 ids
+de las 2.450, con vtable forma #1227: 1156 (47.2%)
+bytes de esas: 3797320 de 5836640 (65.1%)
