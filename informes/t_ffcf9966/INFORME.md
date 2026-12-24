@@ -27,7 +27,8 @@ campos u16/u32 cuyo conjunto de valores == filas con texto: 0
 pares con algun campo igual al inicio del bloque: 0
 control permutacion (200 por par): J real > max barajado en 47/47 pares; max de maximos=0.855, mediana de maximos=0.477
 # p22_control.py
-pares con J real >=0.85 y control barajado >=0.85: [(3528, 1487, 14, 14, 1.0, 1.0)]
+pares con J real >=0.85 y control barajado >=0.85: []
+excluido 3528: tabla #1487 N=14 |texto|=14 J=1.000 max barajado=1.000 -> no discrimina
 # p23_estado_p3.py
 paralela_guion (inferencia) bloques: 47 tablas 423 B 8233888
 estado p3 (idioma si): verificado 13/117 tablas/2012440 B; paralela_guion 47/423/8233888;
