@@ -26,4 +26,5 @@
   estan en marcha (recompia.exe)». No se ha cerrado el juego. Ninguno es de estos ficheros.
 - **Guardianes sobre el doc público:** `tools/check_repo.py <copia>` → OK (0 hallazgos);
   `tools/check_contenido_juego.py <copia>` → 0 cadenas del juego.
+- **Ronda 2 (revisión):** `docs/ALCANCE-1.0.md` sustituye el «0,06 % campo» del techo v2 por la medida de hoy del `registry` (80 campos en 9 tablas: 44 `verified`, 29 `inference`, 7 `unknown`);
 - **Aviso para la release:** `docs/ALCANCE-1.0.md` no está en `WHITELIST` (`tools/build_release.py:57-83`); añadir la línea si debe viajar. **Sin push.**

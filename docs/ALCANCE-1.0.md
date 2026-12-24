@@ -77,14 +77,16 @@ Still in progress: the colour of the repainted Gyarados in the world and on its 
 
 Of the 10,507 non-empty entries (602,619,398 bytes), **98.51 %** of the bytes can be rewritten in
 form: 21 readers plus the declared text tables read them and rebuild them byte for byte, without
-knowing any field by name.
-Only **0.06 %** (one field) has a field name verified well enough to be edited by name with
-confidence. The remaining 1.49 % is outside form: 2,454 small record tables (1.00 %), 12 entries
-without a reader (0.35 %) and 9 read-only entries (0.14 %).
+knowing any field by name. The other 1.49 % is outside form: 2,454 small record tables (1.00 %),
+12 entries without a reader (0.35 %) and 9 read-only entries (0.14 %).
 
-The two numbers are both true and they answer different questions: the kit can carry almost any
-byte back exactly, and it can explain very few of them by name. Name-level knowledge is growing
-table by table, and it is tracked as an open list, not as a promise.
+Name-level knowledge is smaller and counted by field, not by bytes: **80 fields in 9 tables carry a
+name, 44 of them verified** against a written specification, 29 marked as inference and 7 still
+without a confirmed meaning.
+
+Both views are true and they answer different questions: the kit can carry almost any byte back
+exactly, and it can name only a small part of them. Name-level knowledge is growing table by
+table, and it is tracked as an open list, not as a promise.
 
 ## Where to go next
 
