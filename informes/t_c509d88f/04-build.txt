@@ -1,0 +1,8 @@
+release  : C:\Proyectos\dev\contentreform-kit\build\release\1.0.0
+commit   : 48e25c76ac1c2feda60d449b51331d9a4a1c9abb
+ficheros : 274 de 27 entradas de la lista blanca
+guardian : OK - 274 ficheros revisados: sin material prohibido, sin ficheros de mas de 5 MB, sin secretos, sin rutas locales, enlaces y anclas resuelven.
+contenido : OK - 271 fichero(s) escaneado(s), 0 cadenas del juego
+suite    : 901 passed, 87 skipped in 79.99s (0:01:19)
+OK - release 1.0.0 escrita en C:\Proyectos\dev\contentreform-kit\build\release\1.0.0 (274 ficheros)
+exit=0
