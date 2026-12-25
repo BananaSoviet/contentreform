@@ -1,0 +1,32 @@
+Fuentes de la comunidad consultadas — citas literales (extraidas el 2026-12-25)
+
+1) Modtopia — https://github.com/Dittobyte/modtopia
+"## A mod loader for Pokopia, the way Forge is for Minecraft."
+"Add or replace game files | `assets/` in the package (your own work only)"
+"Recompia (0.11.1 and later) | Nothing to install: Modtopia is part of it."
+Implicacion: el repintado viaja como fichero reemplazado (nuestro .fdata), no como codigo.
+
+2) Pokopia Recomp wiki — https://pokopiarecomp.wiki/multiplayer-mods/
+"Layered `romfs_mod` folders ... Replaces or merges files matching the game's top-level `romfs`"
+"Note that mods replacing shader archives are not supported."
+Implicacion: no tocar archivos que contengan shaders; el .fdata de Gyarados no los contiene.
+
+3) pokopia-data-formats — https://github.com/BananaSoviet/pokopia-data-formats
+(clon: https://github.com/eduardosmulero-tech/pokopia-data-formats)
+"| `docs/SPEC-G1M.md` | `G1M` models | header, chunks, sections, mesh counting | revision 1 — published |"
+"### Not measured, and not claimed"
+"... `G1M` material, shader, palette and socket sections; ..."
+Implicacion: los offsets de MATERIALS/SHADER_PARAMS salen de medirlos (inventario.py), no de la spec.
+
+4) Estado shiny en Pokopia
+- https://www.videogameschronicle.com/guide/pokemon-pokopia-shiny
+  "it currently appears that Shiny Pokémon aren't in Pokémon Pokopia."
+  "Pokemon Pokopia, you only find one of each species of Pokemon"
+- https://pokopia.center/posts/pokopia-shiny-pokemon-hunting-guide-2026
+  "No, Shiny Pokemon do not exist in Pokemon Pokopia ... There are no 1/500 shiny rolls ... no Shiny Charm."
+  "No chaining or bait resets: Reloading outside a habitat or befriend repeats won't boost shiny odds because there's no shiny flag to roll."
+Implicacion: no hay mecanismo nativo de variante al que engancharse; el color solo sale del modelo.
+
+5) PokoHex — https://github.com/berichan/PokoHex
+"notably PokoHex, a GPL-3.0 save editor" (citado en el README de pokopia-data-formats)
+Implicacion: editor de saves; no repinta modelos -> no aplica.
