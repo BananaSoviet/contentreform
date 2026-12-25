@@ -1,0 +1,425 @@
+{
+ "align_trials": {
+  "64": 4909,
+  "128": 4729,
+  "256": 0,
+  "512": 6280,
+  "1024": 9237
+ },
+ "bin_md5": "13b92e73cb22de116762d9a838a7e4a3",
+ "bin_sha256": "bd6ca42dca25e346c79c07550695667128818c86140ab930c15049ec3ee5e5e6",
+ "bin_size": 281570304,
+ "block_align_trials_mismatch": {
+  "32": 8067,
+  "64": 8067,
+  "128": 0,
+  "256": 8067,
+  "512": 8067,
+  "1024": 8067
+ },
+ "block_gap_nonzero": 0,
+ "block_gap_nonzero_entries": 0,
+ "block_size_hist": {
+  "0x10000": {
+   "blocks": 8680,
+   "entries": 7988,
+   "max_index": 6297,
+   "max_payload": 4315804,
+   "min_index": 12188,
+   "min_payload": 0
+  },
+  "0x20000": {
+   "blocks": 35,
+   "entries": 7,
+   "max_index": 6207,
+   "max_payload": 1869324,
+   "min_index": 6294,
+   "min_payload": 16100
+  },
+  "0x80000": {
+   "blocks": 656,
+   "entries": 72,
+   "max_index": 6182,
+   "max_payload": 48768688,
+   "min_index": 6218,
+   "min_payload": 568
+  }
+ },
+ "blocks_both": 0,
+ "blocks_comp": 9351,
+ "blocks_neither": 0,
+ "blocks_raw": 20,
+ "blocks_total": 9371,
+ "cand": {
+  "big_block_smallest": [
+   [
+    568,
+    6218,
+    "0x80000",
+    1
+   ],
+   [
+    568,
+    6219,
+    "0x80000",
+    1
+   ],
+   [
+    568,
+    6226,
+    "0x80000",
+    1
+   ],
+   [
+    568,
+    6227,
+    "0x80000",
+    1
+   ],
+   [
+    568,
+    6228,
+    "0x80000",
+    1
+   ],
+   [
+    568,
+    6229,
+    "0x80000",
+    1
+   ],
+   [
+    568,
+    6230,
+    "0x80000",
+    1
+   ],
+   [
+    568,
+    6231,
+    "0x80000",
+    1
+   ]
+  ],
+  "big_block_top": [
+   [
+    48768688,
+    6182,
+    "0x80000",
+    94
+   ],
+   [
+    34480304,
+    6179,
+    "0x80000",
+    66
+   ],
+   [
+    32393392,
+    6180,
+    "0x80000",
+    62
+   ],
+   [
+    32047696,
+    6190,
+    "0x80000",
+    62
+   ],
+   [
+    26114128,
+    6187,
+    "0x80000",
+    50
+   ]
+  ],
+  "comp_multi_top": [
+   [
+    48768688,
+    6182
+   ],
+   [
+    34480304,
+    6179
+   ],
+   [
+    32393392,
+    6180
+   ],
+   [
+    32047696,
+    6190
+   ],
+   [
+    26114128,
+    6187
+   ]
+  ],
+  "comp_single_top": [
+   [
+    460112,
+    6203
+   ],
+   [
+    348216,
+    6234
+   ],
+   [
+    348216,
+    6238
+   ],
+   [
+    178800,
+    6293
+   ],
+   [
+    174136,
+    6217
+   ]
+  ],
+  "header_only": [
+   {
+    "blockSize": 65536,
+    "header": [
+     65536,
+     0,
+     0
+    ],
+    "index": 12188,
+    "offset": 116359936,
+    "packed": 128,
+    "slot_sha256": "cb1b09a2f5bf589949341a07542d08c82160e0c07314df2165ac9060fb651fb2"
+   }
+  ],
+  "last_raw_block_top": [
+   [
+    131094,
+    11642
+   ],
+   [
+    65550,
+    10812
+   ]
+  ],
+  "raw_large_top": [
+   [
+    15134496,
+    12892
+   ],
+   [
+    14931584,
+    12889
+   ],
+   [
+    14800736,
+    12886
+   ],
+   [
+    14740984,
+    12884
+   ],
+   [
+    14726648,
+    12883
+   ]
+  ]
+ },
+ "comp_entries": {
+  "count": 8467,
+  "header_raw_mismatch": 0,
+  "nblocks0": 1,
+  "nblocks1": 7627,
+  "nblocks_gt1": 439,
+  "nblocks_mismatch": 0,
+  "nonzero": 8066,
+  "walk_end_mismatch": 0,
+  "zero": 401
+ },
+ "comp_slot_also_equals_want": 0,
+ "decoded_entries": 8067,
+ "distinct_offsets": 10509,
+ "empty_forms": {
+  "form1_flag0_noslot": 1989,
+  "form2_flag1_noslot": 400,
+  "form3_header_nblocks0": 1
+ },
+ "entries": 12897,
+ "first_offset": 0,
+ "flags": {
+  "0": 4430,
+  "1": 8467
+ },
+ "form3_records": [
+  {
+   "blockSize": 65536,
+   "header": [
+    65536,
+    0,
+    0
+   ],
+   "index": 12188,
+   "offset": 116359936,
+   "packed": 128,
+   "slot_sha256": "cb1b09a2f5bf589949341a07542d08c82160e0c07314df2165ac9060fb651fb2"
+  }
+ ],
+ "gap_distinct_sizes": 86,
+ "gap_max": 255,
+ "gap_min": 4,
+ "gap_nonzero_padding": 0,
+ "gap_size_hist": {
+  "4": 7,
+  "7": 2,
+  "8": 11,
+  "12": 9,
+  "16": 6,
+  "20": 11,
+  "23": 1,
+  "24": 14,
+  "28": 3,
+  "31": 2,
+  "32": 8,
+  "36": 8,
+  "40": 10,
+  "44": 12,
+  "48": 7,
+  "52": 9,
+  "56": 13,
+  "60": 9,
+  "64": 9,
+  "68": 7,
+  "72": 10,
+  "76": 10,
+  "79": 2,
+  "80": 12,
+  "84": 12,
+  "88": 7,
+  "92": 6,
+  "95": 1,
+  "96": 29,
+  "100": 7,
+  "103": 3,
+  "104": 5,
+  "108": 21,
+  "112": 6,
+  "116": 4,
+  "119": 3,
+  "120": 11,
+  "124": 12,
+  "127": 3,
+  "128": 2628,
+  "132": 6,
+  "135": 1,
+  "136": 5,
+  "140": 17,
+  "143": 3,
+  "144": 6,
+  "148": 7,
+  "151": 4,
+  "152": 450,
+  "156": 11,
+  "160": 19,
+  "164": 13,
+  "167": 5,
+  "168": 4,
+  "172": 6,
+  "175": 12,
+  "176": 20,
+  "180": 16,
+  "183": 8,
+  "184": 8,
+  "188": 9,
+  "191": 6,
+  "192": 4,
+  "196": 8,
+  "199": 9,
+  "200": 13,
+  "204": 5,
+  "207": 18,
+  "208": 12,
+  "212": 5,
+  "215": 19,
+  "216": 9,
+  "220": 3,
+  "223": 27,
+  "224": 9,
+  "228": 12,
+  "231": 47,
+  "232": 14,
+  "236": 5,
+  "239": 174,
+  "240": 14,
+  "244": 8,
+  "247": 457,
+  "248": 21,
+  "252": 571,
+  "255": 1
+ },
+ "gaps_nonzero_records": 5051,
+ "gaps_zero_records": 7845,
+ "idx_md5": "4b20a3165d10e7eb672d527754a5e328",
+ "idx_sha256": "eca718fc01ded049d49aee399ce21fa3df8b5f9f77fed9040da9132d6817f4ce",
+ "idx_size": 412704,
+ "last_nonempty_end": 281570096,
+ "last_nonempty_index": 12894,
+ "last_record": [
+  281570304,
+  0,
+  0,
+  0
+ ],
+ "last_record_prev": [
+  281570304,
+  0,
+  0,
+  0
+ ],
+ "neg_fields": 0,
+ "offset_max": 281570304,
+ "offset_min": 0,
+ "offsets_ascending_violations": 0,
+ "offsets_not_256_aligned": 0,
+ "overlaps": 0,
+ "packed_size_max": 16965248,
+ "packed_size_min": 0,
+ "payload_sha256_concat": "efd15ec97e5382002812dc7f2302f6cd3f738b15c8de208fbadc8a8d835f5cd5",
+ "payload_sha256_global_stream": "91fcfe1ef39e6155879faac1ad93fe76109974763da4aa277a9a0ced76a5092a",
+ "problems": 0,
+ "raw_entries": {
+  "count": 4430,
+  "eq": 4430,
+  "max_index": 12892,
+  "max_payload": 15134496,
+  "min_index": 7493,
+  "min_payload": 4,
+  "nonzero": 2441,
+  "total_payload": 167391724,
+  "zero": 1989
+ },
+ "raw_size_max": 48768688,
+ "raw_size_min": 0,
+ "raw_slot_byte4_78": 0,
+ "raw_slot_sizes": {
+  "14": 1,
+  "16": 2,
+  "18": 16,
+  "22": 1
+ },
+ "raw_slot_valid_looking_prefix": 0,
+ "records_above_bin": 0,
+ "sum_packed": 280756204,
+ "sum_padding": 814100,
+ "sum_raw": 602619398,
+ "tail_after_last_nonempty": 208,
+ "tail_all_zero": true,
+ "zero_payload_last_index": [
+  12868,
+  12895,
+  12896
+ ],
+ "zero_payload_records_count": 2389,
+ "zlib_fcheck_bad": 0,
+ "zlib_headers": {
+  "78da": 9351
+ }
+}

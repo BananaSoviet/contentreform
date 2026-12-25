@@ -1,0 +1,1084 @@
+{
+ "desc_es": {
+  "count": 4000,
+  "first_nonempty_row": 82,
+  "header_a_first_rows": [
+   32064,
+   32065,
+   32066,
+   32067,
+   32068,
+   32069
+  ],
+  "last_nonempty_row": 3339,
+  "last_row_a_plus_len": 193243,
+  "nonempty_rows": 1746,
+  "payload_len": 193248,
+  "pool_start": 32064,
+  "row_158": {
+   "len": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "row_2963": {
+   "len": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "entries": 12897,
+ "items": {
+  "count": 6000,
+  "row4001_nameIndex": 1,
+  "row63_nameIndex": 2281,
+  "row63_r": 2284,
+  "row64_nameIndex": 2282,
+  "row64_r": 2285,
+  "stride": 56,
+  "version": 3
+ },
+ "tables": {
+  "de": {
+   "emptyblock_count": 1481,
+   "emptyblock_equals_minus3": false,
+   "fields_rows1": 23994,
+   "index": 4918,
+   "land_rows1": 23994,
+   "minus3_count": 1485,
+   "minus3_first_last": [
+    0,
+    3999
+   ],
+   "minus3_set_sorted_head": [
+    0,
+    158,
+    252,
+    284,
+    285,
+    286,
+    287,
+    291
+   ],
+   "missing_examples": [],
+   "named_count": 2515,
+   "named_min_max": [
+    4,
+    3344
+   ],
+   "pool_len": 328066,
+   "pool_start": 128070,
+   "row0_ints": [
+    128000,
+    127997,
+    127994,
+    127991,
+    127988,
+    127985
+   ],
+   "row4_ints": [
+    128280,
+    128298,
+    128316,
+    128335,
+    128353,
+    128371
+   ],
+   "slot1_equals_A": 2347,
+   "slot1_len_min_max": [
+    3,
+    38
+   ],
+   "slot4_equals_A": 1720,
+   "slots": 23999,
+   "top_word_pairs": [
+    [
+     "0x00000000",
+     "0x00000000",
+     1484
+    ],
+    [
+     "0x20202020",
+     "0x00012020",
+     558
+    ],
+    [
+     "0x00000000",
+     "0x00010000",
+     395
+    ],
+    [
+     "0x10101010",
+     "0x00011010",
+     299
+    ],
+    [
+     "0x20202020",
+     "0x000a2020",
+     119
+    ],
+    [
+     "0x40404040",
+     "0x00014040",
+     118
+    ],
+    [
+     "0x10404040",
+     "0x00011010",
+     80
+    ],
+    [
+     "0x00000000",
+     "0x000b0000",
+     77
+    ]
+   ],
+   "zero_word_pairs_at_24_28": 1484
+  },
+  "en": {
+   "emptyblock_count": 1481,
+   "emptyblock_equals_minus3": false,
+   "fields_rows1": 23994,
+   "index": 4915,
+   "land_rows1": 23994,
+   "minus3_count": 1485,
+   "minus3_first_last": [
+    0,
+    3999
+   ],
+   "minus3_set_sorted_head": [
+    0,
+    158,
+    252,
+    284,
+    285,
+    286,
+    287,
+    291
+   ],
+   "missing_examples": [],
+   "named_count": 2515,
+   "named_min_max": [
+    4,
+    3344
+   ],
+   "pool_len": 226034,
+   "pool_start": 128070,
+   "row0_ints": [
+    128000,
+    127997,
+    127994,
+    127991,
+    127988,
+    127985
+   ],
+   "row4_ints": [
+    128106,
+    128122,
+    128119,
+    128136,
+    128152,
+    128149
+   ],
+   "slots": 24000,
+   "top_word_pairs": [
+    [
+     "0x00000000",
+     "0x00000000",
+     1484
+    ],
+    [
+     "0x00000000",
+     "0x00010000",
+     1146
+    ],
+    [
+     "0x01000001",
+     "0x00010000",
+     266
+    ],
+    [
+     "0x00000000",
+     "0x000a0000",
+     214
+    ],
+    [
+     "0x00000000",
+     "0x000b0000",
+     199
+    ],
+    [
+     "0x00000080",
+     "0x00010000",
+     175
+    ],
+    [
+     "0x02020002",
+     "0x00010200",
+     97
+    ],
+    [
+     "0x00000001",
+     "0x000a0000",
+     54
+    ]
+   ],
+   "zero_word_pairs_at_24_28": 1484
+  },
+  "es": {
+   "emptyblock_count": 1481,
+   "emptyblock_equals_minus3": false,
+   "fields_rows1": 23994,
+   "index": 4919,
+   "land_rows1": 23994,
+   "minus3_count": 1485,
+   "minus3_first_last": [
+    0,
+    3999
+   ],
+   "minus3_set_sorted_head": [
+    0,
+    158,
+    252,
+    284,
+    285,
+    286,
+    287,
+    291
+   ],
+   "missing_examples": [],
+   "named_count": 2515,
+   "named_min_max": [
+    4,
+    3344
+   ],
+   "pool_len": 228162,
+   "pool_start": 128070,
+   "row0_ints": [
+    128000,
+    127997,
+    127994,
+    127991,
+    127988,
+    127985
+   ],
+   "row4_ints": [
+    128118,
+    128135,
+    128132,
+    128150,
+    128167,
+    128164
+   ],
+   "slots": 23995,
+   "top_word_pairs": [
+    [
+     "0x00000000",
+     "0x00000000",
+     1484
+    ],
+    [
+     "0x00800000",
+     "0x00018000",
+     795
+    ],
+    [
+     "0x10900010",
+     "0x00019000",
+     362
+    ],
+    [
+     "0x00800000",
+     "0x000a8000",
+     193
+    ],
+    [
+     "0x00900050",
+     "0x00018000",
+     127
+    ],
+    [
+     "0x00800000",
+     "0x000b8000",
+     112
+    ],
+    [
+     "0x10900050",
+     "0x00019000",
+     81
+    ],
+    [
+     "0x02820002",
+     "0x00018200",
+     73
+    ]
+   ],
+   "zero_word_pairs_at_24_28": 1484
+  },
+  "fr": {
+   "emptyblock_count": 1481,
+   "emptyblock_equals_minus3": false,
+   "fields_rows1": 23994,
+   "index": 4916,
+   "land_rows1": 23994,
+   "minus3_count": 1485,
+   "minus3_first_last": [
+    0,
+    3999
+   ],
+   "minus3_set_sorted_head": [
+    0,
+    158,
+    252,
+    284,
+    285,
+    286,
+    287,
+    291
+   ],
+   "missing_examples": [],
+   "named_count": 2515,
+   "named_min_max": [
+    4,
+    3344
+   ],
+   "pool_len": 230266,
+   "pool_start": 128070,
+   "row0_ints": [
+    128000,
+    127997,
+    127994,
+    127991,
+    127988,
+    127985
+   ],
+   "row4_ints": [
+    128138,
+    128155,
+    128152,
+    128170,
+    128187,
+    128184
+   ],
+   "slots": 23999,
+   "top_word_pairs": [
+    [
+     "0x00000000",
+     "0x00000000",
+     1484
+    ],
+    [
+     "0x00800000",
+     "0x00018000",
+     798
+    ],
+    [
+     "0x10900010",
+     "0x00019000",
+     315
+    ],
+    [
+     "0x00800040",
+     "0x00018000",
+     246
+    ],
+    [
+     "0x00800000",
+     "0x000a8000",
+     158
+    ],
+    [
+     "0x41810041",
+     "0x00018100",
+     115
+    ],
+    [
+     "0x00800000",
+     "0x000b8000",
+     107
+    ],
+    [
+     "0x00900050",
+     "0x00018000",
+     87
+    ]
+   ],
+   "zero_word_pairs_at_24_28": 1484
+  },
+  "it": {
+   "emptyblock_count": 1481,
+   "emptyblock_equals_minus3": false,
+   "fields_rows1": 23994,
+   "index": 4917,
+   "land_rows1": 23994,
+   "minus3_count": 1485,
+   "minus3_first_last": [
+    0,
+    3999
+   ],
+   "minus3_set_sorted_head": [
+    0,
+    158,
+    252,
+    284,
+    285,
+    286,
+    287,
+    291
+   ],
+   "missing_examples": [],
+   "named_count": 2515,
+   "named_min_max": [
+    4,
+    3344
+   ],
+   "pool_len": 231850,
+   "pool_start": 128070,
+   "row0_ints": [
+    128000,
+    127997,
+    127994,
+    127991,
+    127988,
+    127985
+   ],
+   "row4_ints": [
+    128112,
+    128129,
+    128126,
+    128143,
+    128160,
+    128157
+   ],
+   "slots": 23995,
+   "top_word_pairs": [
+    [
+     "0x00000000",
+     "0x00000000",
+     1484
+    ],
+    [
+     "0x00000000",
+     "0x00010000",
+     814
+    ],
+    [
+     "0x10100010",
+     "0x00011000",
+     289
+    ],
+    [
+     "0x00400040",
+     "0x00010000",
+     218
+    ],
+    [
+     "0x00000000",
+     "0x000a0000",
+     166
+    ],
+    [
+     "0x00410041",
+     "0x00010000",
+     152
+    ],
+    [
+     "0x00000000",
+     "0x000b0000",
+     103
+    ],
+    [
+     "0x00500050",
+     "0x00010000",
+     89
+    ]
+   ],
+   "zero_word_pairs_at_24_28": 1484
+  },
+  "jp": {
+   "emptyblock_count": 1481,
+   "emptyblock_equals_minus3": false,
+   "fields_rows1": 23994,
+   "index": 4914,
+   "land_rows1": 23994,
+   "minus3_count": 1485,
+   "minus3_first_last": [
+    0,
+    3999
+   ],
+   "minus3_set_sorted_head": [
+    0,
+    158,
+    252,
+    284,
+    285,
+    286,
+    287,
+    291
+   ],
+   "missing_examples": [],
+   "named_count": 2515,
+   "named_min_max": [
+    4,
+    3344
+   ],
+   "pool_len": 91778,
+   "pool_start": 128070,
+   "row0_ints": [
+    128000,
+    127997,
+    127994,
+    127991,
+    127988,
+    127985
+   ],
+   "row4_ints": [
+    127986,
+    128010,
+    128007,
+    128004,
+    128001,
+    127998
+   ],
+   "slots": 23994,
+   "top_word_pairs": [
+    [
+     "0x00000000",
+     "0x00010000",
+     1839
+    ],
+    [
+     "0x00000000",
+     "0x00000000",
+     1484
+    ],
+    [
+     "0x00000000",
+     "0x000a0000",
+     382
+    ],
+    [
+     "0x00000000",
+     "0x000b0000",
+     247
+    ],
+    [
+     "0x00000000",
+     "0x00080000",
+     32
+    ],
+    [
+     "0x00000000",
+     "0x00090000",
+     15
+    ],
+    [
+     "0x00000000",
+     "0x00120000",
+     1
+    ]
+   ],
+   "zero_word_pairs_at_24_28": 1484
+  },
+  "kr": {
+   "emptyblock_count": 1481,
+   "emptyblock_equals_minus3": false,
+   "fields_rows1": 23994,
+   "index": 4921,
+   "land_rows1": 23994,
+   "minus3_count": 1485,
+   "minus3_first_last": [
+    0,
+    3999
+   ],
+   "minus3_set_sorted_head": [
+    0,
+    158,
+    252,
+    284,
+    285,
+    286,
+    287,
+    291
+   ],
+   "missing_examples": [],
+   "named_count": 2515,
+   "named_min_max": [
+    4,
+    3344
+   ],
+   "pool_len": 211226,
+   "pool_start": 128070,
+   "row0_ints": [
+    128000,
+    127997,
+    127994,
+    127991,
+    127988,
+    127985
+   ],
+   "row4_ints": [
+    128196,
+    128215,
+    128212,
+    128231,
+    128250,
+    128247
+   ],
+   "slots": 23998,
+   "top_word_pairs": [
+    [
+     "0x00000000",
+     "0x00010000",
+     1839
+    ],
+    [
+     "0x00000000",
+     "0x00000000",
+     1484
+    ],
+    [
+     "0x00000000",
+     "0x000a0000",
+     382
+    ],
+    [
+     "0x00000000",
+     "0x000b0000",
+     247
+    ],
+    [
+     "0x00000000",
+     "0x00080000",
+     32
+    ],
+    [
+     "0x00000000",
+     "0x00090000",
+     15
+    ],
+    [
+     "0x00000000",
+     "0x00120000",
+     1
+    ]
+   ],
+   "zero_word_pairs_at_24_28": 1484
+  },
+  "zh-CN": {
+   "emptyblock_count": 1481,
+   "emptyblock_equals_minus3": false,
+   "fields_rows1": 23994,
+   "index": 4922,
+   "land_rows1": 23994,
+   "minus3_count": 1485,
+   "minus3_first_last": [
+    0,
+    3999
+   ],
+   "minus3_set_sorted_head": [
+    0,
+    158,
+    252,
+    284,
+    285,
+    286,
+    287,
+    291
+   ],
+   "missing_examples": [],
+   "named_count": 2515,
+   "named_min_max": [
+    4,
+    3344
+   ],
+   "pool_len": 178514,
+   "pool_start": 128070,
+   "row0_ints": [
+    128000,
+    127997,
+    127994,
+    127991,
+    127988,
+    127985
+   ],
+   "row4_ints": [
+    128124,
+    128139,
+    128136,
+    128151,
+    128166,
+    128163
+   ],
+   "slots": 23998,
+   "top_word_pairs": [
+    [
+     "0x00000000",
+     "0x00010000",
+     1839
+    ],
+    [
+     "0x00000000",
+     "0x00000000",
+     1484
+    ],
+    [
+     "0x00000000",
+     "0x000a0000",
+     382
+    ],
+    [
+     "0x00000000",
+     "0x000b0000",
+     247
+    ],
+    [
+     "0x00000000",
+     "0x00080000",
+     32
+    ],
+    [
+     "0x00000000",
+     "0x00090000",
+     15
+    ],
+    [
+     "0x00000000",
+     "0x00120000",
+     1
+    ]
+   ],
+   "zero_word_pairs_at_24_28": 1484
+  },
+  "zh-TW": {
+   "emptyblock_count": 1481,
+   "emptyblock_equals_minus3": false,
+   "fields_rows1": 23994,
+   "index": 4920,
+   "land_rows1": 23994,
+   "minus3_count": 1485,
+   "minus3_first_last": [
+    0,
+    3999
+   ],
+   "minus3_set_sorted_head": [
+    0,
+    158,
+    252,
+    284,
+    285,
+    286,
+    287,
+    291
+   ],
+   "missing_examples": [],
+   "named_count": 2515,
+   "named_min_max": [
+    4,
+    3344
+   ],
+   "pool_len": 180090,
+   "pool_start": 128070,
+   "row0_ints": [
+    128000,
+    127997,
+    127994,
+    127991,
+    127988,
+    127985
+   ],
+   "row4_ints": [
+    128124,
+    128139,
+    128136,
+    128151,
+    128166,
+    128163
+   ],
+   "slots": 24001,
+   "top_word_pairs": [
+    [
+     "0x00000000",
+     "0x00010000",
+     1839
+    ],
+    [
+     "0x00000000",
+     "0x00000000",
+     1484
+    ],
+    [
+     "0x00000000",
+     "0x000a0000",
+     382
+    ],
+    [
+     "0x00000000",
+     "0x000b0000",
+     247
+    ],
+    [
+     "0x00000000",
+     "0x00080000",
+     32
+    ],
+    [
+     "0x00000000",
+     "0x00090000",
+     15
+    ],
+    [
+     "0x00000000",
+     "0x00120000",
+     1
+    ]
+   ],
+   "zero_word_pairs_at_24_28": 1484
+  }
+ },
+ "vectors": {
+  "de_id_first": {
+   "r": 4,
+   "slots": [
+    {
+     "length": 20,
+     "offset": 128070,
+     "sha256": "294458c64bda2bd08105338b7bce14d1db6d86d16f998c2d5dc61930350e7125",
+     "slot": 0
+    },
+    {
+     "length": 20,
+     "offset": 128091,
+     "sha256": "294458c64bda2bd08105338b7bce14d1db6d86d16f998c2d5dc61930350e7125",
+     "slot": 1
+    },
+    {
+     "length": 21,
+     "offset": 128112,
+     "sha256": "eb501ad2b8d0e55762feceb7c2f6a67073a2c9275593284be3bae213be3c6e73",
+     "slot": 2
+    },
+    {
+     "length": 20,
+     "offset": 128134,
+     "sha256": "294458c64bda2bd08105338b7bce14d1db6d86d16f998c2d5dc61930350e7125",
+     "slot": 3
+    },
+    {
+     "length": 20,
+     "offset": 128155,
+     "sha256": "294458c64bda2bd08105338b7bce14d1db6d86d16f998c2d5dc61930350e7125",
+     "slot": 4
+    },
+    {
+     "length": 21,
+     "offset": 128176,
+     "sha256": "eb501ad2b8d0e55762feceb7c2f6a67073a2c9275593284be3bae213be3c6e73",
+     "slot": 5
+    }
+   ]
+  },
+  "first_named": 4,
+  "first_unnamed": 161,
+  "last_named": 3344,
+  "rows": [
+   {
+    "case": "first named",
+    "lang": "jp",
+    "length": 30,
+    "offset": 128070,
+    "r": 4,
+    "sha256": "652281bc8c1c21700ee0815e96219034d870e5f73cd9b85228118ecbb27281ed",
+    "slot_index": 0,
+    "slot_name": "singular"
+   },
+   {
+    "case": "first named",
+    "lang": "jp",
+    "length": 0,
+    "offset": 128102,
+    "r": 4,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "slot_index": 2,
+    "slot_name": "plural"
+   },
+   {
+    "case": "first named",
+    "lang": "en",
+    "length": 18,
+    "offset": 128070,
+    "r": 4,
+    "sha256": "132d0ebd4c51640ef3ad2a84b384e7af90125bf7d834c53b4d31a89a1dfa5570",
+    "slot_index": 0,
+    "slot_name": "singular"
+   },
+   {
+    "case": "first named",
+    "lang": "en",
+    "length": 19,
+    "offset": 128090,
+    "r": 4,
+    "sha256": "e00e34cd63f3e0795f931a0ad0ee0ae31aef63c200b35194cdc65e6562a95d06",
+    "slot_index": 2,
+    "slot_name": "plural"
+   },
+   {
+    "case": "first named",
+    "lang": "es",
+    "length": 19,
+    "offset": 128070,
+    "r": 4,
+    "sha256": "9ca4c5493c7f23cea6663ddeb154f27ae2388d04596d556a6d917780cf543765",
+    "slot_index": 0,
+    "slot_name": "singular"
+   },
+   {
+    "case": "first named",
+    "lang": "es",
+    "length": 20,
+    "offset": 128091,
+    "r": 4,
+    "sha256": "8347a1aaaebc312569c0d32ca5b5a02adb2b31326b3cd0db0060c3aab0091886",
+    "slot_index": 2,
+    "slot_name": "plural"
+   },
+   {
+    "case": "first named",
+    "lang": "zh-CN",
+    "length": 21,
+    "offset": 128070,
+    "r": 4,
+    "sha256": "18ac6f6b23ef0d8b6ed7fb0e6904343f1f6ce908dce463d956ada5fc0b26e991",
+    "slot_index": 0,
+    "slot_name": "singular"
+   },
+   {
+    "case": "first named",
+    "lang": "zh-CN",
+    "length": 21,
+    "offset": 128093,
+    "r": 4,
+    "sha256": "18ac6f6b23ef0d8b6ed7fb0e6904343f1f6ce908dce463d956ada5fc0b26e991",
+    "slot_index": 2,
+    "slot_name": "plural"
+   },
+   {
+    "case": "last named",
+    "lang": "jp",
+    "length": 27,
+    "offset": 215867,
+    "r": 3344,
+    "sha256": "8818310ac7f7adfc871db591b1ac4ba3d4cab16cf395a860fbd0015d8c2a1576",
+    "slot_index": 20040,
+    "slot_name": "singular"
+   },
+   {
+    "case": "last named",
+    "lang": "jp",
+    "length": 0,
+    "offset": 215896,
+    "r": 3344,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "slot_index": 20042,
+    "slot_name": "plural"
+   },
+   {
+    "case": "last named",
+    "lang": "en",
+    "length": 12,
+    "offset": 350094,
+    "r": 3344,
+    "sha256": "fd6f6e66e9cf9a693013fb53c505213aeebc1c2b3e815d376c1f3a4f8e8d9cbe",
+    "slot_index": 20040,
+    "slot_name": "singular"
+   },
+   {
+    "case": "last named",
+    "lang": "en",
+    "length": 13,
+    "offset": 350108,
+    "r": 3344,
+    "sha256": "96f4bb525cbdbf3f9e30dcc638db90fd2843bebd9973424e9a19c5d54647586b",
+    "slot_index": 20042,
+    "slot_name": "plural"
+   },
+   {
+    "case": "last named",
+    "lang": "es",
+    "length": 12,
+    "offset": 352225,
+    "r": 3344,
+    "sha256": "945998f8a68b12517bb9cf76f162bddb2e7a18ec0d7aff6abd23c83a9d548977",
+    "slot_index": 20040,
+    "slot_name": "singular"
+   },
+   {
+    "case": "last named",
+    "lang": "es",
+    "length": 14,
+    "offset": 352239,
+    "r": 3344,
+    "sha256": "ce7228b34438058405ea1797d28c2d7b2e7e5583c19466e0e84ac4dba960c85c",
+    "slot_index": 20042,
+    "slot_name": "plural"
+   },
+   {
+    "case": "last named",
+    "lang": "zh-CN",
+    "length": 12,
+    "offset": 302578,
+    "r": 3344,
+    "sha256": "d9140607e504ee1d2c5826052168685ac6c66aec974c438a16949be3772c8764",
+    "slot_index": 20040,
+    "slot_name": "singular"
+   },
+   {
+    "case": "last named",
+    "lang": "zh-CN",
+    "length": 12,
+    "offset": 302592,
+    "r": 3344,
+    "sha256": "d9140607e504ee1d2c5826052168685ac6c66aec974c438a16949be3772c8764",
+    "slot_index": 20042,
+    "slot_name": "plural"
+   },
+   {
+    "case": "empty block",
+    "lang": "es",
+    "length": 0,
+    "offset": 140094,
+    "r": 161,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "slot_index": 942,
+    "slot_name": "singular"
+   },
+   {
+    "case": "empty block",
+    "lang": "es",
+    "length": 0,
+    "offset": 140096,
+    "r": 161,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "slot_index": 944,
+    "slot_name": "plural"
+   },
+   {
+    "case": "empty block",
+    "lang": "jp",
+    "length": 0,
+    "offset": 133398,
+    "r": 161,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "slot_index": 942,
+    "slot_name": "singular"
+   },
+   {
+    "case": "empty block",
+    "lang": "jp",
+    "length": 0,
+    "offset": 133400,
+    "r": 161,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "slot_index": 944,
+    "slot_name": "plural"
+   }
+  ]
+ }
+}

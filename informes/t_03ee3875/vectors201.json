@@ -1,0 +1,159 @@
+{
+ "naive": {
+  "bad_records": 81,
+  "failed_checks": 163,
+  "first_failing_record": 5879,
+  "records_failing_unconditional_zlib_parse": 60,
+  "records_with_other_blockSize": 62,
+  "records_with_wrong_nblocks_at_0x10000": 41
+ },
+ "recompress_200": {
+  "blocks": 236,
+  "blocks_reproduced": 236,
+  "entries_checked": 200,
+  "raw_blocks": 0,
+  "sample": {
+   "index": 0,
+   "rebuilt_slot_len": 384,
+   "slot_identical": true,
+   "stored_slot_len": 384
+  }
+ },
+ "recompress_all": {
+  "blocks": 8853,
+  "blocks_reproduced": 8853,
+  "entries_checked": 7686,
+  "raw_blocks": 19,
+  "sample": {
+   "index": 0,
+   "rebuilt_slot_len": 384,
+   "slot_identical": true,
+   "stored_slot_len": 384
+  }
+ },
+ "vectors": [
+  {
+   "flag": 0,
+   "index": 12294,
+   "offset": 232372992,
+   "packedSize": 14931584,
+   "payload_len": 14931584,
+   "payload_sha256": "9ef5565a45d35d406590ebe1364348d829dd906c7a324515bdb8ae884bedfeb3",
+   "rawSize": 14931584,
+   "slot_sha256": "9ef5565a45d35d406590ebe1364348d829dd906c7a324515bdb8ae884bedfeb3"
+  },
+  {
+   "blockSize": 65536,
+   "block_kinds": [
+    "comp",
+    "comp",
+    "comp",
+    "comp",
+    "comp",
+    "comp"
+   ],
+   "first_block_at": 128,
+   "flag": 1,
+   "header_rawSize": 327744,
+   "index": 40,
+   "nBlocks": 6,
+   "offset": 44032,
+   "packedSize": 31360,
+   "payload_len": 327744,
+   "payload_sha256": "84d16993a3d6bd8506971aee5e069188f5acefa75619f655e8f02c2c3f60370d",
+   "rawSize": 327744,
+   "slotSizes": [
+    8366,
+    4156,
+    4944,
+    8186,
+    5135,
+    30
+   ],
+   "slot_sha256": "378a1cab5e7216b5f7dc3376ef1f830bf0ba3b762416a0bb3899580810ba0953",
+   "walk_end": 31360
+  },
+  {
+   "blockSize": 65536,
+   "block_kinds": [
+    "comp"
+   ],
+   "first_block_at": 128,
+   "flag": 1,
+   "header_rawSize": 1088,
+   "index": 42,
+   "nBlocks": 1,
+   "offset": 86784,
+   "packedSize": 512,
+   "payload_len": 1088,
+   "payload_sha256": "f45654d2c4b2063a62b52d3aeb1fc4cbe297a7103a9761a99d23d4abe9b09525",
+   "rawSize": 1088,
+   "slotSizes": [
+    364
+   ],
+   "slot_sha256": "a0782f58a6da532af073173b278cfd4e63fb6962f03e453250bfa24c970c715e",
+   "walk_end": 512
+  },
+  {
+   "blockSize": 65536,
+   "block_kinds": [],
+   "first_block_at": 128,
+   "flag": 1,
+   "header_rawSize": 0,
+   "index": 11596,
+   "nBlocks": 0,
+   "offset": 111944192,
+   "packedSize": 128,
+   "payload_len": 0,
+   "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "rawSize": 0,
+   "slotSizes": [],
+   "slot_sha256": "cb1b09a2f5bf589949341a07542d08c82160e0c07314df2165ac9060fb651fb2",
+   "walk_end": 128
+  },
+  {
+   "blockSize": 524288,
+   "block_kinds": [
+    "comp"
+   ],
+   "first_block_at": 128,
+   "flag": 1,
+   "header_rawSize": 568,
+   "index": 5918,
+   "nBlocks": 1,
+   "offset": 98521088,
+   "packedSize": 256,
+   "payload_len": 568,
+   "payload_sha256": "0fbf20d96641280ac7a6ba3061e46f67bd6a69c94333c2cabe95aaf179889fe6",
+   "rawSize": 568,
+   "slotSizes": [
+    53
+   ],
+   "slot_sha256": "4a2331a6b3329fbb5b41e745d9b823ef57af11a32e6fbf4464674f05a1c96068",
+   "walk_end": 256
+  },
+  {
+   "blockSize": 65536,
+   "block_kinds": [
+    "comp",
+    "raw"
+   ],
+   "first_block_at": 128,
+   "flag": 1,
+   "header_rawSize": 65550,
+   "index": 10220,
+   "nBlocks": 2,
+   "offset": 109422848,
+   "packedSize": 11264,
+   "payload_len": 65550,
+   "payload_sha256": "f8aaf7af8665112a39058b8e8991bac8f35d4534a39a39ba2a220791ca229e8b",
+   "rawSize": 65550,
+   "slotSizes": [
+    10907,
+    14
+   ],
+   "slot_sha256": "eb54ccdac0f35ef1fb4d78a2798f681274bc7e84808ea5e448e7f9d8284b1718",
+   "walk_end": 11264
+  }
+ ]
+}
