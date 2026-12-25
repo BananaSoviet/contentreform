@@ -255,7 +255,7 @@ def test_sin_vista_previa_y_sigue_el_icono_elegido(app):
     assert "Apariencia 1" in app.lbl_apinfo.cget("text")
 
 
-def test_codigo_sin_restos_de_vista_previa():
+def test_codigo_sin_residuos_de_vista_previa():
     for nombre in ("app.py",):
         src = open(os.path.join(RAIZ, "tools", "mixtapes", nombre), encoding="utf-8").read()
         assert "vista previa" not in src.lower(), nombre
