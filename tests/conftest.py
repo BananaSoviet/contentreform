@@ -19,11 +19,11 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if RAIZ not in sys.path:
     sys.path.insert(0, RAIZ)
 
-#: `tools/` NO viaja en la release (lista blanca de build_release.py). Estos
-#: modulos importan scripts de ahi, asi que dentro del artefacto no pueden
-#: recolectarse: se omiten solo ahi, con el mismo criterio con el que otros
-#: tests del repo se saltan con `allow_module_level=True` cuando tools/ falta.
-#: En el arbol de trabajo (con tools/) se corren todos, sin excepcion.
+#: `tools/` e `informes/` NO viajan en la release (lista blanca de
+#: build_release.py). Estos modulos importan scripts de ahi, asi que dentro del
+#: artefacto no pueden recolectarse: se omiten solo ahi, con el mismo criterio
+#: con el que otros tests del repo se saltan con `allow_module_level=True`
+#: cuando tools/ falta. En el arbol de trabajo (con tools/) se corren todos.
 _EN_ARTEFACTO = not os.path.isdir(os.path.join(RAIZ, "tools"))
 
 _MODULOS_CON_TOOLS = frozenset({
@@ -38,6 +38,18 @@ _MODULOS_CON_TOOLS = frozenset({
     "test_romfs_img.py",
     "test_scripts_mud.py",
     "test_shinificar_regresion.py",
+    "test_h0_no_dano.py",
+    "test_h0_nombres_descripciones.py",
+    "test_mixtapes_biblioteca.py",
+    "test_mixtapes_dependencias.py",
+    "test_mixtapes_dump.py",
+    "test_mixtapes_iconos.py",
+    "test_mixtapes_id_disco.py",
+    "test_mixtapes_reinstalar.py",
+    "test_mixtapes_ui.py",
+    "test_reparto_pack.py",
+    "test_resolver_item_asset.py",
+    "test_sonda_clima.py",
 })
 
 if _EN_ARTEFACTO:
