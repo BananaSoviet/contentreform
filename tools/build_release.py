@@ -96,7 +96,7 @@ WHITELIST = [
 #: Los `LEEME.md` de `ejemplos/` se declaran uno a uno: son las instrucciones
 #: del ejemplo y viajan con el, no documentos internos. `ejemplos` ya es entrada
 #: de la WHITELIST, pero la comprobacion de `.md` es una compuerta aparte: sin
-#: estas cinco lineas el builder rechaza la release (medido 19-nov).
+#: estas lineas el builder rechaza la release (medido 19-nov).
 #:
 #: `docs/COMMANDS.md` viaja porque README lo anuncia como referencia publica.
 #: `docs/guide/install-mods.md` viaja porque es la guia corta de dos paginas que
@@ -123,7 +123,11 @@ MD_PERMITIDOS = {
     "ejemplos/a2-nameindex-hueco0/LEEME.md",
     "ejemplos/a7-cantidad-hueco0/LEEME.md",
     "ejemplos/b3-texto-nuevo/LEEME.md",
+    "ejemplos/compuesto-merge-3-0-0/LEEME.md",
     "ejemplos/m3-add-copy/LEEME.md",
+    "ejemplos/objeto-nuevo-3-0-0/LEEME.md",
+    "ejemplos/texturas-3-0-0/LEEME.md",
+    "ejemplos/update-zona-3-0-0/LEEME.md",
 }
 
 #: Prefijos que no pueden aparecer en la release pase lo que pase. La lista
