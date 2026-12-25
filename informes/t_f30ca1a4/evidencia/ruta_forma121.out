@@ -1,0 +1,32 @@
+forma 121: DEF_MODEL_PKG=126 DEF_RES=116 run=2.50 walk=1.00
+  pkg 126 -> nombre PM00130_GYARADOSU_00_00 (hash 0xaf5f1423, indice 1961 en el cargador de personajes)
+  0xd186ceeb 0x294e5f8c -> 0xc4b9b28d 0x58f6a03e -> modelo 0xd40b3c8f 0x96e42e0b
+  (tabla de definiciones: entrada contenedor #1147, stride 296; paquetes: #521)
+modelo   oid 0x96e42e0b eid 0xb290631c type 0xd40b3c8f  g1m=0x709613eb texstate=0xaf5cea0c
+  g1m    entrada 0x738d2a35.fdata off 0x12a7610 usize 352200
+  texstate oid 0xaf5cea0c type 0x3059b9c3  ktid=0xefb6f7f0
+  ktid   entrada 0x738d2a35.fdata off 0x12da1c0 usize 184  pares=23
+    slot   0 texobj 0x473f47db g1t 0x68f55f96  0x738d2a35.fdata off 0x120354f0 usize   700468  dxt1  1024x1024 mips=9 (0x60)
+    slot   1 texobj 0x2b160771 g1t 0x255da9c0  0x738d2a35.fdata off 0x12040ed0 usize   700468  dxt1  1024x1024 mips=9 (0x60)
+    slot   2 texobj 0xe6bf3590 g1t 0xff13f726  0x738d2a35.fdata off 0x03b8a010 usize      564  rgba32f    1x1    mips=1 (0x0d)
+    slot   3 texobj 0x0be4e70d g1t 0xa11f03a4  0x738d2a35.fdata off 0x1204c970 usize  1399348  bc5   1024x1024 mips=9 (0x64)
+    slot   4 texobj 0xe7e8ef02 g1t 0xb25fcecf  0x738d2a35.fdata off 0x12141af0 usize   700468  dxt1  1024x1024 mips=9 (0x60)
+    slot   5 texobj 0x4ac6eadc g1t 0xfd33cf35  0x738d2a35.fdata off 0x12181f40 usize   700468  dxt1  1024x1024 mips=9 (0x60)
+    slot   6 texobj 0x2e9daa72 g1t 0xb99c195f  0x738d2a35.fdata off 0x1218ded0 usize   700468  dxt1  1024x1024 mips=9 (0x60)
+    slot   7 texobj 0xea46d891 g1t 0xff13f726  0x738d2a35.fdata off 0x03b8a010 usize      564  rgba32f    1x1    mips=1 (0x0d)
+    slot   8 texobj 0x0f6c8a0e g1t 0x355d7343  0x738d2a35.fdata off 0x12199c40 usize  1399348  bc5   1024x1024 mips=9 (0x64)
+    slot   9 texobj 0xd07d2b94 g1t 0x4839f17d  0x738d2a35.fdata off 0x12246ce0 usize   700468  bc4   1024x1024 mips=9 (0x63)
+    slot  10 texobj 0xeb709203 g1t 0x469e3e6e  0x738d2a35.fdata off 0x1228ac30 usize      564  rgba32f    1x1    mips=1 (0x0d)
+    slot  11 texobj 0x5302eae3 g1t 0xe49f318e  0x738d2a35.fdata off 0x1228ad50 usize    45108  dxt1   256x256  mips=7 (0x60)
+    slot  12 texobj 0x942ae08d g1t 0x5e4ffa24  0x738d2a35.fdata off 0x1228c630 usize    45108  dxt1   256x256  mips=7 (0x60)
+    slot  13 texobj 0x47a3f28e g1t 0xff13f726  0x738d2a35.fdata off 0x03b8a010 usize      564  rgba32f    1x1    mips=1 (0x0d)
+    slot  14 texobj 0xbc739d71 g1t 0x51c9d3c0  0x738d2a35.fdata off 0x1228df10 usize    88628  bc5    256x256  mips=7 (0x64)
+    slot  15 texobj 0xa1a5b32b g1t 0xfdee9ff5  0x05d525ae.fdata off 0x25964da0 usize      564  r32f     1x1    mips=1 (0x0b)
+    slot  16 texobj 0xa28442dc g1t 0x3948b442  0x738d2a35.fdata off 0x08e96ae0 usize      564  rgba32f    1x1    mips=1 (0x0d)
+    slot  17 texobj 0x4b6fc01d g1t 0xe49f318e  0x738d2a35.fdata off 0x1228ad50 usize    45108  dxt1   256x256  mips=7 (0x60)
+    slot  18 texobj 0x8c97b5c7 g1t 0x5e4ffa24  0x738d2a35.fdata off 0x1228c630 usize    45108  dxt1   256x256  mips=7 (0x60)
+    slot  19 texobj 0x4010c7c8 g1t 0xff13f726  0x738d2a35.fdata off 0x03b8a010 usize      564  rgba32f    1x1    mips=1 (0x0d)
+    slot  20 texobj 0xb4e072ab g1t 0x51c9d3c0  0x738d2a35.fdata off 0x1228df10 usize    88628  bc5    256x256  mips=7 (0x64)
+    slot  21 texobj 0x9a128865 g1t 0xfdee9ff5  0x05d525ae.fdata off 0x25964da0 usize      564  r32f     1x1    mips=1 (0x0b)
+    slot  22 texobj 0x9af11816 g1t 0x3948b442  0x738d2a35.fdata off 0x08e96ae0 usize      564  rgba32f    1x1    mips=1 (0x0d)
+
