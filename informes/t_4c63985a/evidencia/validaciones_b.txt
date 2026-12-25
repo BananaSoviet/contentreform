@@ -1,0 +1,39 @@
+### variante b: mod validate (carpeta)
+mod: shinydex-gyarados-mat1b@0.1.0  (0 ediciones de bytes, 0 de texto, 1 fichero(s) de overlay)
+  contenedor: C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0-copia-contenedor
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)
+rc=0
+
+### variante b: mod validate (.pkmod)
+mod: shinydex-gyarados-mat1b@0.1.0  (0 ediciones de bytes, 0 de texto, 1 fichero(s) de overlay)
+  contenedor: C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0-copia-contenedor
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)
+rc=0
+
+### variante b: mod apply --dry-run
+mod: shinydex-gyarados-mat1b@0.1.0
+contenedor: C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0-copia-contenedor   [dry-run]
+md5 antes : BIN 13b92e73cb22de116762d9a838a7e4a3  IDX 4b20a3165d10e7eb672d527754a5e328
+  ningun parche activo tras evaluar when: no se escribe nada
+resultado: OK
+rc=0
+
+### variante b: mod try --seco
+[seco] validado: shinydex-gyarados-mat1b@0.1.0 base 3.0.0 contra C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+[seco] celdas: sin celdas declaradas
+[seco] usaria el paquete: C:\Proyectos\dev\contentreform-kit\build\pkmod\shinydex-gyarados-mat1b-0.1.0.pkmod
+[seco] instalaria: C:\games\switch2\Recompia-0.25.5\mods\shinydex-gyarados-mat1b-0.1.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "shinydex-gyarados-mat1b"; disabled -= "shinydex-gyarados-mat1b"  (no se escribe nada)
+[seco] mira en pantalla: Gyarados rojo en el que cabeza, corona, aletas y cola usan los mapas de sombreado, normal y suciedad del cuerpo conservando su propio atlas de color; cuerpo y bigotes no cambian; ojos e iconos no se tocan.
+rc=0
+
+### variante b: segundo empaquetado
+mod: shinydex-gyarados-mat1b@0.1.0
+img: (sin --img: no se anota el original)
+  cubre      719767549 B  sha256 5dae62867e62…  ruta motor_asset_re/KIDS_PLATFORM_OUNCE/0x738d2a35.fdata
+                           original d7103a512d17
+paquete: C:\Proyectos\dev\contentreform-kit\build\t_4c63985a\pkmod2b\shinydex-gyarados-mat1b-0.1.0.pkmod
+sha256 : b02117a357f9ac7447af05d65fbf241fc6af11f3bb26a16b57eac6f0cc166c21
+rc=0

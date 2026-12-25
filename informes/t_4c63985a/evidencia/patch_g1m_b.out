@@ -1,0 +1,8 @@
+g1m original: 352200 B  sha256 b070bd2ede80008f5f87f5966ae120e22277bc07195e7236d97c1fbd93fdba42
+g1m parcheado: 352212 B  sha256 d4869bd3f2b6364d224c050958805e19477803d5cac032bbf0ae5bc4b8123613
+MATERIALS antes : [{'bytes': 76, 'n_tex': 5, 'tipos': [1, 2, 3, 19, 73], 'ids': [0, 4, 3, 1, 2]}, {'bytes': 88, 'n_tex': 6, 'tipos': [1, 2, 3, 5, 19, 73], 'ids': [5, 10, 8, 9, 6, 7]}, {'bytes': 88, 'n_tex': 6, 'tipos': [1, 2, 3, 5, 19, 73], 'ids': [11, 16, 14, 15, 12, 13]}, {'bytes': 88, 'n_tex': 6, 'tipos': [1, 2, 3, 5, 19, 73], 'ids': [17, 22, 20, 21, 18, 19]}]
+MATERIALS despues: [{'bytes': 88, 'n_tex': 6, 'tipos': [1, 2, 3, 5, 19, 73], 'ids': [0, 10, 8, 9, 1, 2]}, {'bytes': 88, 'n_tex': 6, 'tipos': [1, 2, 3, 5, 19, 73], 'ids': [5, 10, 8, 9, 6, 7]}, {'bytes': 88, 'n_tex': 6, 'tipos': [1, 2, 3, 5, 19, 73], 'ids': [11, 16, 14, 15, 12, 13]}, {'bytes': 88, 'n_tex': 6, 'tipos': [1, 2, 3, 5, 19, 73], 'ids': [17, 22, 20, 21, 18, 19]}]
+submesh (shaderParamIndex, materialIndex) antes: [(0, 0), (1, 1), (0, 0), (2, 2), (3, 3), (1, 1)]
+submesh (shaderParamIndex, materialIndex) despues: [(0, 0), (1, 1), (0, 0), (2, 2), (3, 3), (1, 1)]
+validacion estructural: OK (chunks, secciones, geometria, buffers y SHADER_PARAMS identicos)
+escrito build/t_4c63985a/g1m_709613eb.mat0b.bin

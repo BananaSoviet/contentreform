@@ -1,0 +1,33 @@
+MATERIALS sec tamano=352 count=4  offsets de bloque:
+  mat0: 76 B en off 0  n_tex=5  tipos=[1, 2, 3, 19, 73]  ids=[0, 4, 3, 1, 2]
+  mat1: 88 B en off 76  n_tex=6  tipos=[1, 2, 3, 5, 19, 73]  ids=[5, 10, 8, 9, 6, 7]
+  mat2: 88 B en off 164  n_tex=6  tipos=[1, 2, 3, 5, 19, 73]  ids=[11, 16, 14, 15, 12, 13]
+  mat3: 88 B en off 252  n_tex=6  tipos=[1, 2, 3, 5, 19, 73]  ids=[17, 22, 20, 21, 18, 19]
+atlas mat0 0x68f55f96: media [231.8, 57.2, 61.2] top [([239, 53, 58], 911248), ([230, 121, 115], 67200), ([132, 49, 49], 62416), ([230, 57, 58], 1745), ([230, 53, 58], 1472)]
+atlas mat1 0xfd33cf35: media [236.4, 118.0, 88.5] top [([239, 53, 58], 615648), ([230, 215, 123], 351008), ([255, 255, 255], 37120), ([230, 61, 58], 20356), ([239, 206, 123], 18716)]
+
+== sub0  mat=0  nv=184 ntri=256 area=5247
+   sobre atlas mat0: media [239.0, 53.0, 58.0]  clases% {'rojo_239_53_58': 100.0}  lejos 0.0
+   sobre atlas mat1: media [234.4, 134.0, 90.5]  clases% {'rojo_239_53_58': 50.06, 'crema_230_215_123': 49.94}  lejos 0.0
+
+== sub1  mat=1  nv=1365 ntri=1928 area=101585
+   sobre atlas mat0: media [230.6, 54.4, 58.7]  clases% {'rojo_239_53_58': 89.99, 'granate_132_49_49': 7.58, 'coral_230_121_115': 2.43}  lejos 0.0
+   sobre atlas mat1: media [235.3, 123.8, 87.2]  clases% {'rojo_239_53_58': 56.46, 'crema_230_215_123': 42.83, 'blanco_255': 0.71}  lejos 0.0
+
+== sub2  mat=0  nv=2566 ntri=3838 area=73035
+   sobre atlas mat0: media [231.3, 56.2, 60.3]  clases% {'rojo_239_53_58': 88.15, 'granate_132_49_49': 6.77, 'coral_230_121_115': 5.08}  lejos 0.0
+   sobre atlas mat1: media [236.1, 121.4, 89.3]  clases% {'rojo_239_53_58': 58.57, 'crema_230_215_123': 38.11, 'blanco_255': 3.33}  lejos 0.0
+
+== sub3  mat=2  nv=46 ntri=74 area=338
+   sobre atlas mat0: media [221.0, 52.3, 56.5]  clases% {'rojo_239_53_58': 83.19, 'granate_132_49_49': 16.81}  lejos 0.0
+   sobre atlas mat1: media [235.9, 134.3, 96.7]  clases% {'rojo_239_53_58': 51.13, 'crema_230_215_123': 43.63, 'blanco_255': 5.24}  lejos 0.0
+
+== sub4  mat=3  nv=46 ntri=74 area=338
+   sobre atlas mat0: media [221.0, 52.3, 56.5]  clases% {'rojo_239_53_58': 83.19, 'granate_132_49_49': 16.81}  lejos 0.0
+   sobre atlas mat1: media [235.9, 134.3, 96.7]  clases% {'rojo_239_53_58': 51.13, 'crema_230_215_123': 43.63, 'blanco_255': 5.24}  lejos 0.0
+
+== sub5  mat=1  nv=142 ntri=212 area=3393
+   sobre atlas mat0: media [230.0, 121.0, 115.0]  clases% {'coral_230_121_115': 100.0}  lejos 0.0
+   sobre atlas mat1: media [239.0, 53.0, 58.0]  clases% {'rojo_239_53_58': 100.0}  lejos 0.0
+
+escrito C:\Proyectos\dev\contentreform-kit\informes\t_4c63985a\evidencia\uv_mat1.json

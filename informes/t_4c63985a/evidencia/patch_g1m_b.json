@@ -1,0 +1,340 @@
+{
+ "variante": "b",
+ "g1m_antes": {
+  "bytes": 352200,
+  "sha256": "b070bd2ede80008f5f87f5966ae120e22277bc07195e7236d97c1fbd93fdba42",
+  "gm1g_size": 339084,
+  "secciones": [
+   {
+    "tipo": "GEOMETRY_SOCKETS",
+    "offset": 48,
+    "tamano": 272,
+    "count": 4
+   },
+   {
+    "tipo": "MATERIALS",
+    "offset": 320,
+    "tamano": 352,
+    "count": 4
+   },
+   {
+    "tipo": "SHADER_PARAMS",
+    "offset": 672,
+    "tamano": 2092,
+    "count": 4
+   },
+   {
+    "tipo": "VERTEX_BUFFERS",
+    "offset": 2764,
+    "tamano": 295840,
+    "count": 6
+   },
+   {
+    "tipo": "VERTEX_ATTRIBUTES",
+    "offset": 298604,
+    "tamano": 420,
+    "count": 6
+   },
+   {
+    "tipo": "JOINT_PALETTES",
+    "offset": 299024,
+    "tamano": 1096,
+    "count": 4
+   },
+   {
+    "tipo": "INDEX_BUFFER",
+    "offset": 300120,
+    "tamano": 38376,
+    "count": 6
+   },
+   {
+    "tipo": "SUBMESH",
+    "offset": 338496,
+    "tamano": 348,
+    "count": 6
+   },
+   {
+    "tipo": "MESH_LOD",
+    "offset": 338844,
+    "tamano": 240,
+    "count": 1
+   }
+  ],
+  "materiales": [
+   {
+    "bytes": 76,
+    "n_tex": 5,
+    "tipos": [
+     1,
+     2,
+     3,
+     19,
+     73
+    ],
+    "ids": [
+     0,
+     4,
+     3,
+     1,
+     2
+    ]
+   },
+   {
+    "bytes": 88,
+    "n_tex": 6,
+    "tipos": [
+     1,
+     2,
+     3,
+     5,
+     19,
+     73
+    ],
+    "ids": [
+     5,
+     10,
+     8,
+     9,
+     6,
+     7
+    ]
+   },
+   {
+    "bytes": 88,
+    "n_tex": 6,
+    "tipos": [
+     1,
+     2,
+     3,
+     5,
+     19,
+     73
+    ],
+    "ids": [
+     11,
+     16,
+     14,
+     15,
+     12,
+     13
+    ]
+   },
+   {
+    "bytes": 88,
+    "n_tex": 6,
+    "tipos": [
+     1,
+     2,
+     3,
+     5,
+     19,
+     73
+    ],
+    "ids": [
+     17,
+     22,
+     20,
+     21,
+     18,
+     19
+    ]
+   }
+  ],
+  "submesh_shader_material": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    1,
+    1
+   ]
+  ]
+ },
+ "g1m_despues": {
+  "bytes": 352212,
+  "sha256": "d4869bd3f2b6364d224c050958805e19477803d5cac032bbf0ae5bc4b8123613",
+  "gm1g_size": 339096,
+  "secciones": [
+   {
+    "tipo": "GEOMETRY_SOCKETS",
+    "offset": 48,
+    "tamano": 272,
+    "count": 4
+   },
+   {
+    "tipo": "MATERIALS",
+    "offset": 320,
+    "tamano": 364,
+    "count": 4
+   },
+   {
+    "tipo": "SHADER_PARAMS",
+    "offset": 684,
+    "tamano": 2092,
+    "count": 4
+   },
+   {
+    "tipo": "VERTEX_BUFFERS",
+    "offset": 2776,
+    "tamano": 295840,
+    "count": 6
+   },
+   {
+    "tipo": "VERTEX_ATTRIBUTES",
+    "offset": 298616,
+    "tamano": 420,
+    "count": 6
+   },
+   {
+    "tipo": "JOINT_PALETTES",
+    "offset": 299036,
+    "tamano": 1096,
+    "count": 4
+   },
+   {
+    "tipo": "INDEX_BUFFER",
+    "offset": 300132,
+    "tamano": 38376,
+    "count": 6
+   },
+   {
+    "tipo": "SUBMESH",
+    "offset": 338508,
+    "tamano": 348,
+    "count": 6
+   },
+   {
+    "tipo": "MESH_LOD",
+    "offset": 338856,
+    "tamano": 240,
+    "count": 1
+   }
+  ],
+  "materiales": [
+   {
+    "bytes": 88,
+    "n_tex": 6,
+    "tipos": [
+     1,
+     2,
+     3,
+     5,
+     19,
+     73
+    ],
+    "ids": [
+     0,
+     10,
+     8,
+     9,
+     1,
+     2
+    ]
+   },
+   {
+    "bytes": 88,
+    "n_tex": 6,
+    "tipos": [
+     1,
+     2,
+     3,
+     5,
+     19,
+     73
+    ],
+    "ids": [
+     5,
+     10,
+     8,
+     9,
+     6,
+     7
+    ]
+   },
+   {
+    "bytes": 88,
+    "n_tex": 6,
+    "tipos": [
+     1,
+     2,
+     3,
+     5,
+     19,
+     73
+    ],
+    "ids": [
+     11,
+     16,
+     14,
+     15,
+     12,
+     13
+    ]
+   },
+   {
+    "bytes": 88,
+    "n_tex": 6,
+    "tipos": [
+     1,
+     2,
+     3,
+     5,
+     19,
+     73
+    ],
+    "ids": [
+     17,
+     22,
+     20,
+     21,
+     18,
+     19
+    ]
+   }
+  ],
+  "submesh_shader_material": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    1,
+    1
+   ]
+  ]
+ },
+ "delta_bytes": 12
+}

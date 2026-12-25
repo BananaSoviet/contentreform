@@ -1,0 +1,10 @@
+dump 0x738d2a35.fdata   719767549 B  sha256 d7103a512d173309ffd9af157741398b3ecffb284c498f38caca851e9d452cba
+v7   0x738d2a35.fdata   719767549 B  sha256 1ef6f12f0d4943536491541685e03958d1f78e64e62bb9aae81ded44aaf66234
+g1m 0x709613eb: 352200 B en ambos (v7 == dump) sha256 b070bd2ede80008f5f87f5966ae120e22277bc07195e7236d97c1fbd93fdba42
+variante b: g1m 352212 B sha256 d4869bd3f2b6364d224c050958805e19477803d5cac032bbf0ae5bc4b8123613
+repack: 7711 entradas, 719767549 B, sha256 5dae62867e6227f7fb1f0ba457f79192e41af4ea289c483d61ec6b7395692cbf  reemplazos ['0x709613eb']
+entradas: 7711; distintas del v7: 1 (0x709613eb, su ranura [19559952, 19767744)); bytes distintos fuera de la ranura: 0; tramos distintos dentro: 918
+g1t del modelo (14): identicos al v7
+moddir: C:/Proyectos/dev/contentreform-kit\build\t_4c63985a\shinydex-gyarados-mat1b
+payload: C:/Proyectos/dev/contentreform-kit\build\t_4c63985a\shinydex-gyarados-mat1b\payload\motor_asset_re\KIDS_PLATFORM_OUNCE\0x738d2a35.fdata  719767549 B  sha256 5dae62867e6227f7fb1f0ba457f79192e41af4ea289c483d61ec6b7395692cbf
+informe: C:\Proyectos\dev\contentreform-kit\informes\t_4c63985a\evidencia\build_mod_b.json

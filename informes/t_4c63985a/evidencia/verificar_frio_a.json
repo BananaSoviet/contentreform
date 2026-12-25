@@ -1,0 +1,84 @@
+{
+ "variante": "a",
+ "pkmod": "C:/Proyectos/dev/contentreform-kit\\build\\pkmod\\shinydex-gyarados-mat1-0.1.0.pkmod",
+ "md5_antes": "8a939757cd43d32ed5c2713173b87e74",
+ "md5_despues": "32e449a2c5dbbde38f4d715bd3b7d779",
+ "sha256_antes": "d7103a512d173309ffd9af157741398b3ecffb284c498f38caca851e9d452cba",
+ "sha256_despues": "959682633ee1adee11d4fd4cf198aee7f5b59c2f690c7cb6f6874a0cdfa2df70",
+ "payload_sha256": "959682633ee1adee11d4fd4cf198aee7f5b59c2f690c7cb6f6874a0cdfa2df70",
+ "payload_bytes": 719767549,
+ "roundtrip_identico": true,
+ "entradas": 7711,
+ "entradas_distintas": [
+  "0x709613eb",
+  "0x68f55f96",
+  "0x255da9c0",
+  "0xb25fcecf",
+  "0xfd33cf35",
+  "0xb99c195f"
+ ],
+ "tramos_distintos": 2105,
+ "tramos_fuera_ranuras": 0,
+ "materiales_ids": [
+  [
+   5,
+   10,
+   8,
+   9,
+   6,
+   7
+  ],
+  [
+   5,
+   10,
+   8,
+   9,
+   6,
+   7
+  ],
+  [
+   11,
+   16,
+   14,
+   15,
+   12,
+   13
+  ],
+  [
+   17,
+   22,
+   20,
+   21,
+   18,
+   19
+  ]
+ ],
+ "submesh_shader_material": [
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   1,
+   1
+  ]
+ ],
+ "geometria_igual_dump": true,
+ "dump_intacto": true
+}

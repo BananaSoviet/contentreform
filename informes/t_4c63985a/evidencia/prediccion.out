@@ -1,0 +1,14 @@
+pieza          sm     area  ACTUAL (atlas/clases%)             -> TRAS sub0/sub2->mat1
+corona          0     5247  0x68f55f96 {"rojo_239_53_58": 100.0}    -> 0xfd33cf35 {"rojo_239_53_58": 50.1, "crema_230_215_123": 49.9}
+cabeza          2     9561  0x68f55f96 {"rojo_239_53_58": 100.0}    -> 0xfd33cf35 {"rojo_239_53_58": 88.4, "crema_230_215_123": 6.5, "blanco_255": 5.0}
+frillo          2     8182  0x68f55f96 {"rojo_239_53_58": 100.0}    -> 0xfd33cf35 {"rojo_239_53_58": 46.1, "crema_230_215_123": 39.0, "blanco_255": 14.9}
+mandibulas      2     4945  0x68f55f96 {"granate_132_49_49": 100.0} -> 0xfd33cf35 {"crema_230_215_123": 70.7, "rojo_239_53_58": 27.9, "blanco_255": 1.4}
+boca_fondo      2     4981  0x68f55f96 {"coral_230_121_115": 74.5, "rojo_239_53_58": 25.5} -> 0xfd33cf35 {"rojo_239_53_58": 74.9, "crema_230_215_123": 14.8, "blanco_255": 10.3}
+espigas         2     7109  0x68f55f96 {"rojo_239_53_58": 100.0}    -> 0xfd33cf35 {"rojo_239_53_58": 52.1, "crema_230_215_123": 45.7, "blanco_255": 2.1}
+aleta_mejilla   2     7123  0x68f55f96 {"rojo_239_53_58": 100.0}    -> 0xfd33cf35 {"rojo_239_53_58": 72.5, "crema_230_215_123": 27.5}
+aleta_dorsal    2    16943  0x68f55f96 {"rojo_239_53_58": 100.0}    -> 0xfd33cf35 {"rojo_239_53_58": 64.8, "crema_230_215_123": 35.2}
+aleta_cola      2    14191  0x68f55f96 {"rojo_239_53_58": 100.0}    -> 0xfd33cf35 {"crema_230_215_123": 60.6, "rojo_239_53_58": 39.4}
+cuerpo          1    98058  0xfd33cf35 {"rojo_239_53_58": 58.5, "crema_230_215_123": 41.5} -> 0xfd33cf35 {"rojo_239_53_58": 58.5, "crema_230_215_123": 41.5}
+boca_dientes    1     3527  0xfd33cf35 {"crema_230_215_123": 79.6, "blanco_255": 20.4} -> 0xfd33cf35 {"crema_230_215_123": 79.6, "blanco_255": 20.4}
+bigotes         5     3393  0xfd33cf35 {"rojo_239_53_58": 100.0}    -> 0xfd33cf35 {"rojo_239_53_58": 100.0}
+escrito C:\Proyectos\dev\contentreform-kit\informes\t_4c63985a\evidencia\prediccion.json

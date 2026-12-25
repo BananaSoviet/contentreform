@@ -1,0 +1,11 @@
+entrada 0x709613eb  v7 : Entry(offset=19559952, entry_size=207792, compressed_size=207656, uncompressed_size=352200, entry_type=20, name_hash=1888883691, type_ktid=1446764273, flags=4194304)
+entrada 0x709613eb  new: Entry(offset=19559952, entry_size=207792, compressed_size=207656, uncompressed_size=352212, entry_type=20, name_hash=1888883691, type_ktid=1446764273, flags=4194304)
+g1m v7  352200 B sha256 b070bd2ede80008f5f87f5966ae120e22277bc07195e7236d97c1fbd93fdba42
+g1m new 352212 B sha256 bea89017d5bc1c9608e8133df39dca941f029ce44447e4da76dc52583e58a0a2
+GM1G en 0x333c; MATERIALS datos en 0x3488 (340 B); SUBMESH datos en 0x55d88 (336 B)
+cabeceras: total G1M 0x55fc8->0x55fd4 ; GM1G size 0x52c8c->0x52c98 ; MATERIALS size 0x160->0x16c
+prefijo identico hasta 0x8; sufijo identico de 439 B (desde 0x55e11 en v7 / 0x55e1d en new)
+bytes distintos entre v7 y new (compensando el desplazamiento de +12): 0 []
+MATERIALS nueva = mat1(viejo[76:164]) x2 + mat2 + mat3: True
+bytes cambiados fuera de la region MATERIALS (offset en new): [('0x8', 200, 212), ('0x3344', 140, 152), ('0x3480', 96, 108), ('0x55da8', 0, 1), ('0x55dac', 0, 1), ('0x55e18', 0, 1), ('0x55e1c', 0, 1)]
+posiciones del sufijo que difieren (ademas de las listadas): []

@@ -1,0 +1,30 @@
+### mod validate (carpeta)
+mod: shinydex-gyarados-mat1@0.1.0  (0 ediciones de bytes, 0 de texto, 1 fichero(s) de overlay)
+  contenedor: C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0-copia-contenedor
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)
+rc=0
+
+### mod validate (.pkmod)
+mod: shinydex-gyarados-mat1@0.1.0  (0 ediciones de bytes, 0 de texto, 1 fichero(s) de overlay)
+  contenedor: C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0-copia-contenedor
+  img: (sin --img: no se comprueban los original_sha256)
+resultado: OK (0 errores, 0 avisos)
+rc=0
+
+### mod apply --dry-run
+mod: shinydex-gyarados-mat1@0.1.0
+contenedor: C:\Proyectos\dev\contentreform-kit\build\banco-unico-3.0.0-copia-contenedor   [dry-run]
+md5 antes : BIN 13b92e73cb22de116762d9a838a7e4a3  IDX 4b20a3165d10e7eb672d527754a5e328
+  ningun parche activo tras evaluar when: no se escribe nada
+resultado: OK
+rc=0
+
+### mod try --seco
+[seco] validado: shinydex-gyarados-mat1@0.1.0 base 3.0.0 contra C:\games\switch2\Recompia-0.25.5\nup_dump\base\romfs
+[seco] celdas: sin celdas declaradas
+[seco] usaria el paquete: C:\Proyectos\dev\contentreform-kit\build\pkmod\shinydex-gyarados-mat1-0.1.0.pkmod
+[seco] instalaria: C:\games\switch2\Recompia-0.25.5\mods\shinydex-gyarados-mat1-0.1.0.pkmod  (copiar; mods/ existe)
+[seco] modtopia.toml: order += "shinydex-gyarados-mat1"; disabled -= "shinydex-gyarados-mat1"  (no se escribe nada)
+[seco] mira en pantalla: Gyarados rojo con un solo material para todas las piezas: cabeza, corona, aletas, cola, cuerpo y bigotes usan el mismo material del cuerpo; los mapas de color del normal al rojo ya estan pintados (vientre crema, dientes blancos, boca y lengua originales). Solo se cambia el modelo 0x709613eb dentro de 0x738d2a35.fdata; ojos e iconos no se tocan.
+rc=0
