@@ -95,7 +95,7 @@ def _app_construir():
 
 
 def _snap(mod_id, version):
-    return {"romfs": "C:/no/usado", "discos": [], "retirar": [],
+    return {"romfs": "no/usado", "discos": [], "retirar": [],
             "mod": {"id": mod_id, "name": "Pack", "version": version,
                     "authors": ["Edu"], "descripcion": ""}}
 
@@ -185,11 +185,11 @@ def test_mensaje_pack_listo_dice_la_version_sustituida(monkeypatch):
     app.registros = []
     app._log = lambda msg, **kw: app.registros.append(msg)
     app._hecho_construir({
-        "pkg": "C:/mods/sh2hits-0.2.0.pkmod", "bytes": 1234, "seg": 5.0,
+        "pkg": "mods/sh2hits-0.2.0.pkmod", "bytes": 1234, "seg": 5.0,
         "directo": True, "id": "sh2hits", "version": "0.2.0",
         "retirados": [{"archivo": "sh2hits-0.1.0.pkmod", "id": "sh2hits",
                        "version": "0.1.0",
-                       "destino": "C:/mods/_retirados/sh2hits-0.1.0.pkmod"}],
+                       "destino": "mods/_retirados/sh2hits-0.1.0.pkmod"}],
     })
     assert "sh2hits 0.1.0" in visto["cuerpo"]
     assert "sustituyó" in visto["cuerpo"]

@@ -22,7 +22,7 @@ from tools.mixtapes import biblioteca as B  # noqa: E402
 def _proy(mod_id="pack-a", nombre="Pack A", discos=None, retirar=None, autores=None):
     if discos is None:
         discos = [{"nombre": "Disco %s" % mod_id, "descripcion": "Desc del disco", "apariencia": 3674,
-                   "versiones": [{"titulo": "Tema A1", "ruta": "C:/tmp/no-existe-a1.wav"}]}]
+                   "versiones": [{"titulo": "Tema A1", "ruta": "tmp/no-existe-a1.wav"}]}]
     return {
         "format": B.FORMAT_PROY,
         "romfs": "",

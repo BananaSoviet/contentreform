@@ -272,7 +272,7 @@ class _InvColor(InvFalso):
 
 
 class _ResFalso:
-    romfs = "C:/x/romfs"
+    romfs = "x/romfs"
     notas = ["nota 1"]
 
 
@@ -289,7 +289,7 @@ def test_estado_del_dump_verde_al_cargar_y_rojo_al_fallar(app, monkeypatch):
     log = app.txt_log.get("1.0", "end")
     assert "Juego cargado" in log
     # el aviso de error del dump sale en rojo
-    app._error_dump("En C:/x no hay dump de Pokopia")
+    app._error_dump("En x no hay dump de Pokopia")
     assert str(app.lbl_dump.cget("foreground")) == A.COLOR_ERROR
     assert str(app.lbl_dump.cget("text")) == "error"
     assert "no hay dump" in app.lbl_error_dump.cget("text")
@@ -351,7 +351,7 @@ def test_avance_real_por_pasos():
     a.procesar("mod.toml: 500 B ; construccion.json escrito ; total 4.0 s")
     a.marcar_empaquetando()
     assert a.paso == 4 and 0 < a.pct < 100
-    a.procesar("pkmod: C:/x/mixtape-0.1.0.pkmod")
+    a.procesar("pkmod: x/mixtape-0.1.0.pkmod")
     assert a.pct == 100
     assert "Paso 4 de 4" in a.texto() or a.hechos == a.unidades
 

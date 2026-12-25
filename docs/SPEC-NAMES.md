@@ -780,5 +780,4 @@ Zero mismatches in the pointer landing, zero invalid UTF-8, zero non-zero paddin
 of either build.
 
 **Related:** [SPEC-CONTAINER.md](SPEC-CONTAINER.md) · [GLOSSARY.md](GLOSSARY.md) ·
-[SPEC-ITEM-ROW.md](SPEC-ITEM-ROW.md) · [MOD-FORMAT.md](MOD-FORMAT.md) ·
-[CENSO-3.0.0.md](CENSO-3.0.0.md) · [COMMANDS.md](COMMANDS.md)
+[MOD-FORMAT.md](MOD-FORMAT.md) · [COMMANDS.md](COMMANDS.md)

@@ -1,6 +1,6 @@
 """Pruebas con los dumps reales: apariencias y miniaturas de ambas bases (2.0.1a y 3.0.0).
 
-Se saltan solas si el dump no está en esta máquina (rutas de las copias de lectura).
+Se saltan solas si no se exportan PKP_ROMFS_300 / PKP_ROMFS_201A (o no existe el dump).
 """
 from __future__ import annotations
 
@@ -11,8 +11,8 @@ import pytest
 from tools.mixtapes import construir as nucleo
 from tools.mixtapes import iconos, inventario
 
-ROMFS_300 = r"C:/Games/switch2/Recompia-0.25.5/nup_dump/base/romfs"
-ROMFS_201A = r"C:/Games/switch2/pokopia/dump/Pokopia_v2.0.1a/updates/655360/romfs"
+ROMFS_300 = os.environ.get("PKP_ROMFS_300") or "romfs-3.0.0"
+ROMFS_201A = os.environ.get("PKP_ROMFS_201A") or "romfs-2.0.1a"
 
 pytestmark = pytest.mark.skipif(
     not (os.path.isfile(os.path.join(ROMFS_300, "LD_C0_R.BIN"))
